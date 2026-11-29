@@ -190,6 +190,15 @@ const TWO_WAY_WHY = 'two-way sync (Google calendar.events, Outlook Calendars.Rea
  * Focus and Move: their videos and music load from our public Hetzner
  * storage. The anchor is on a <p>, invisible to the <h2> id comparison below.
  */
+/**
+ * Recipes from TikTok: the phone reads a public TikTok post (its text and
+ * cover picture link), the twin of "Recipes from Instagram". It must be live
+ * before the app version that reads TikTok. The anchor is on a <p>, invisible
+ * to the <h2> id comparison below.
+ */
+const TIKTOK_MUST_CONTAIN = { terms: [], privacy: ['id="tiktok-recipes"'] };
+const TIKTOK_WHY = 'recipes from TikTok (the phone reads the post, the twin of Instagram recipes) are in every locale — see claude-prompts/2026-11-29/001';
+
 const FOCUS_MOVE_MUST_CONTAIN = { terms: [], privacy: ['id="focus-move-media"'] };
 const FOCUS_MOVE_WHY = 'Focus and Move videos and music from our Hetzner storage are in every locale — see claude-prompts/2026-11-22/001';
 
@@ -294,6 +303,10 @@ for (const id of LEGAL_IDS) {
 
     for (const must of TWO_WAY_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${TWO_WAY_WHY}`);
+    }
+
+    for (const must of TIKTOK_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${TIKTOK_WHY}`);
     }
 
     for (const must of FOCUS_MOVE_MUST_CONTAIN[id]) {
