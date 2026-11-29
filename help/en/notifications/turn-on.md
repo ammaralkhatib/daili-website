@@ -11,8 +11,6 @@ updated: 2026-09-30
 order: 1
 media: notifications-turn-on
 related: notifications-choose, notifications-help
-checklist: 3
-checklistDoneIf: notificationsOn
 ---
 daili can remind you about events, to-dos, birthdays and habits, and tell you when someone in your family changes something. For that, your phone has to allow it.
 

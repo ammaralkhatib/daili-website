@@ -15,8 +15,6 @@ tipTitle: Plan it together
 tipBody: Invite your partner. You both see the same calendar and lists.
 tipSkipIf: hasOtherLoginMember
 tipPriority: 90
-checklist: 1
-checklistDoneIf: hasOtherLoginMember
 ---
 Everyone in your family sees the same calendar, lists and birthdays.
 

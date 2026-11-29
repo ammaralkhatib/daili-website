@@ -11,8 +11,6 @@ updated: 2026-09-24
 media: birthdays-add
 order: 1
 related: birthdays-reminders, birthdays-import, birthdays-comments
-checklist: 5
-checklistDoneIf: hasCelebrations
 ---
 Never miss a birthday again. Everyone in your family sees the same list, with the next one at the top.
 

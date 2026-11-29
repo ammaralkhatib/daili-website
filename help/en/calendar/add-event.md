@@ -11,7 +11,7 @@ updated: 2026-11-26
 media: calendar-add-event
 order: 2
 related: calendar-repeating, calendar-reminders, calendar-private, calendar-photo, meals-share-sheet, calendar-shift-plan
-checklist: 2
+checklist: 1
 checklistDoneIf: hasEvent
 ---
 Everyone in your family sees a new event straight away.

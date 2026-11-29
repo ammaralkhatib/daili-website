@@ -11,7 +11,7 @@ updated: 2026-11-16
 media: lists-shopping
 order: 1
 related: lists-categories, lists-move-items, meals-to-shopping, notifications-choose, budget-bills, lists-stock
-checklist: 4
+checklist: 2
 checklistDoneIf: hasListItem
 ---
 ![The Groceries list with Milk marked urgent and two items under Recently bought. I'm going shopping is circled.](lists-shopping)

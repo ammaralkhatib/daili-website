@@ -14,7 +14,7 @@ tipTitle: Your plan on your home screen
 tipBody: Add a daili widget and see what's next without opening the app.
 tipSkipIf: hasWidget
 tipPriority: 80
-checklist: 6
+checklist: 3
 checklistDoneIf: hasWidget
 ---
 daili has widgets for your calendar (**Calendar**, **Next up** with a countdown), **Shopping**, **To-dos**, **Habits**, **Birthday countdown**, **Tonight's dinner**, **Quick add** (**Event**, **To-do**, **Item**, **Note**) and **Quick note**.
