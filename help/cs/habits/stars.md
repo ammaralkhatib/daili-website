@@ -2,21 +2,23 @@
 id: habits-stars
 title: Hvězdy a tvůj kamarád
 summary: Jak návyky a domácí práce dávají hvězdy a jak se s tebou zvířecí kamarád raduje, když je získáš.
-keywords: hvězdy, hvězda, kamarád, zvířátko, vyber si kamaráda, pro dnešek hotovo, získat hvězdy, děti, motivace, odměny
-translatedFrom: 2026-11-16
+keywords: hvězdy, hvězda, kamarád, zvířátko, vyber si kamaráda, herní vzhled, oslava, pohyblivé klipy, získat hvězdy, děti, motivace, odměny
+translatedFrom: 2026-11-29
 ---
-Každý splněný den návyku dá tolik hvězd, kolik je nastaveno v řádku **Hvězdy** u návyku: 0, 1, 2, 3, 5 nebo 10. Domácí práce dává své vlastní hvězdy.
+Splněný den návyku nebo domácí práce dá tolik hvězd, kolik nastavil rodič.
 
-1. Hvězdy se počítají nejvýš z 5 návyků denně na člověka. Domácí práce jsou navíc.
-2. Počítadlo dá hvězdy, když dosáhne cíle. Dny volna a soukromé návyky nedávají žádné.
+1. Hvězdy se počítají nejvýš z 5 splněných návyků denně na člověka. Další se počítají taky, ale bez hvězd. Domácí práce jsou navíc.
+2. Dny volna a soukromé návyky nedávají žádné.
 3. Návyky **Společně** plní jen rodinné odměny.
 
-Kamarád je zvířátko, které se s tebou raduje. Klepni na **Tvůj kamarád** v části **Odměny**, nebo, až ho vybereš, na kamaráda vedle **Dnes**. Vyber jedno z 12 zvířátek, nebo **Bez kamaráda, jen hvězdy**.
+Kamarád je zvířátko, které se s tebou raduje. V části **Odměny** klepni na **Tvůj kamarád**. Vyber jedno z 12 zvířátek nebo **Bez kamaráda, jen hvězdy**.
 
 ![Panel Vyber si kamaráda s dvanácti zvířátky a volbou Bez kamaráda, jen hvězdy.](habits-buddy)
 
-Tvůj kamarád je vidět vedle **Dnes**, ve zprávě o hvězdě po odškrtnutí a na panelech odměn. Když je hotový každý návyk a každá domácí práce na dnešek, raduje se v okně **Pro dnešek hotovo!**. Zavřeš ho klepnutím na **Hurá!**.
+Když je zapnutý **Herní vzhled** (nahoře na tom panelu), tvůj kamarád stojí vedle **+** a poskočí, když odškrtneš. Pro dnešek hotovo? Začne oslava. Když je vypnutý, sedí vedle **Dnes** a místo oslavy se ukáže **Pro dnešek hotovo!**.
+
+Díky volbě **Stáhnout pohyblivé klipy** tamtéž se tvůj kamarád hýbe, když na něj klepneš, když odškrtneš i při oslavě. Klipy se stahují jednou pro každý telefon; na mobilních datech se daili nejdřív zeptá.
 
 ![Karta Pro dnešek hotovo! se zajíčkem, Hotovo: 4 · +2 hvězdy dnes a Hurá!](habits-all-done)
 
-> Note: Každý si vybírá vlastního kamaráda. Pro dítě bez přihlášení ho vybere správce.
+> Note: Každý si vybírá vlastního kamaráda; pro dítě bez přihlášení ho vybere rodič, který taky může komukoli přepnout herní vzhled.

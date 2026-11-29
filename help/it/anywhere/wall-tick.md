@@ -3,16 +3,18 @@ id: anywhere-wall-tick
 title: Spunta e aggiungi cose sullo schermo a parete
 summary: Tocca un'attività, un articolo della spesa o un'abitudine sullo schermo di famiglia, e conta per la persona giusta. Lì puoi anche aggiungere cose e goderti i premi.
 keywords: parete, schermo a parete, schermo di famiglia, tablet, spuntare, chi l'ha fatto, annulla, aggiungere, premi, bambini, faccende
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
-Su uno schermo di famiglia collegato, tocca un'attività, un articolo della spesa o un'abitudine per spuntarlo.
+Su uno schermo di famiglia, tocca un'attività, un articolo della spesa o un'abitudine per spuntarlo.
 
-La spunta conta per la persona a cui appartiene. Per un articolo della spesa, un'attività senza nessuno o con più persone, o un'abitudine che fate insieme, lo schermo chiede **Chi l’ha fatto?** Tocca la tua foto. I bambini senza account ricevono il merito delle proprie abitudini.
+La spunta conta per la sua persona. Gli articoli della spesa, le attività senza nessuno o con più persone e le abitudini comuni chiedono **Chi l’ha fatto?** I bambini senza account ricevono il merito delle loro abitudini.
 
-**Annulla** compare per 5 secondi. È l'unico modo per togliere una spunta qui. Un'attività ricorrente non ha **Annulla**.
+**Annulla** compare per 5 secondi (non per le attività ricorrenti).
 
-Il **+** rotondo in alto a destra aggiunge un evento, un'attività, un articolo della spesa o un pasto. Prima scegli chi sta aggiungendo.
+Il **+** rotondo in alto a destra aggiunge eventi, attività, spesa e pasti. Prima scegli chi sta aggiungendo.
 
-I premi stanno sotto le abitudini di ogni persona. Un genitore tocca **Fatto!** su un premio completo. **Premio** sotto una colonna ne aggiunge uno nuovo. Entrambi chiedono prima **Chi sei?**
+Un genitore tocca **Fatto!** su un premio completo. **Premio** sotto una colonna ne aggiunge uno nuovo; solo un genitore ne aggiunge uno per una sola persona. Entrambi chiedono prima **Chi sei?**
+
+Con la modalità gioco, la colonna di ogni persona mostra il suo compagno, e una festa quando è tutto fatto. Il pulsante del suono in basso a sinistra disattiva i suoni di gioco.
 
 > Note: Una bacheca aperta con **Apri la bacheca qui** o **Avvia la modalità parete** dal tuo account mostra soltanto.

@@ -3,16 +3,18 @@ id: anywhere-wall-tick
 title: Marcar y añadir cosas en la pantalla de pared
 summary: Toca una tarea, un artículo de la compra o un hábito en la pantalla familiar y cuenta para la persona correcta. También puedes añadir cosas y disfrutar de los premios.
 keywords: pantalla de pared, pantalla familiar, tableta, marcar, quién lo hizo, deshacer, añadir, premios, niños, tareas de casa
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
-En una pantalla familiar conectada, toca una tarea, un artículo de la compra o un hábito para marcarlo.
+En una pantalla familiar, toca una tarea, un artículo de la compra o un hábito para marcarlo.
 
-Cuenta para la persona a la que pertenece. Un artículo de la compra, una tarea sin nadie asignado o con varias personas, y un hábito que hacéis juntos preguntan **¿Quién lo hizo?** Toca tu foto. Los niños sin cuenta propia reciben el mérito de sus propios hábitos.
+Cuenta para su persona. Los artículos de la compra, las tareas sin nadie asignado o con varias personas, y los hábitos conjuntos preguntan **¿Quién lo hizo?** Los niños sin cuenta propia reciben el mérito de sus hábitos.
 
-**Deshacer** aparece durante 5 segundos. Es la única forma de quitar una marca aquí. Una tarea que se repite no tiene **Deshacer**.
+**Deshacer** aparece durante 5 segundos (no en tareas que se repiten).
 
-El **+** redondo de arriba a la derecha añade un evento, una tarea, un artículo de la compra o una comida. Primero elige quién añade.
+El **+** redondo de arriba a la derecha añade eventos, tareas, compras y comidas. Primero elige quién añade.
 
-Los premios están debajo de los hábitos de cada persona. Un padre o una madre toca **¡Hecho!** en un premio completo. **Premio** debajo de una columna añade uno nuevo. Los dos preguntan primero **¿Quién eres?**
+Un padre o una madre toca **¡Hecho!** en un premio completo. **Premio** debajo de una columna añade uno nuevo; solo un padre o una madre añade uno para una sola persona. Los dos preguntan primero **¿Quién eres?**
+
+Con el modo juego, la columna de cada persona muestra su compañero, y una fiesta cuando todo está hecho. El botón de sonido abajo a la izquierda silencia los sonidos del juego.
 
 > Note: Un tablero abierto con **Abrir el tablero aquí** o **Iniciar modo pared** con tu propia sesión solo muestra las cosas.

@@ -2,21 +2,23 @@
 id: habits-stars
 title: Sterren en je maatje
 summary: Hoe gewoontes en klusjes sterren opleveren, en het dierenmaatje dat met je meejuicht als je ze verdient.
-keywords: sterren, ster, maatje, dier, kies je maatje, alles klaar, sterren verdienen, kinderen, motivatie, beloningen
-translatedFrom: 2026-11-16
+keywords: sterren, ster, maatje, dier, kies je maatje, spelmodus, feestje, bewegende clips, sterren verdienen, kinderen, motivatie, beloningen
+translatedFrom: 2026-11-29
 ---
-Elke afgeronde gewoontedag levert de sterren op uit de regel **Sterren** van de gewoonte: 0, 1, 2, 3, 5 of 10. Een klusje levert zijn eigen sterren op.
+Een afgeronde gewoontedag of een gedaan klusje levert de sterren op die een ouder heeft ingesteld.
 
-1. Sterren tellen van maximaal 5 gewoontes per persoon per dag. Klusjes komen erbovenop.
-2. Een teller levert zijn sterren op als het doel is gehaald. Rustdagen en privégewoontes leveren niets op.
+1. Sterren tellen van maximaal 5 afgeronde gewoontes per persoon per dag. Meer tellen ook mee, maar zonder sterren. Klusjes komen erbovenop.
+2. Rustdagen en privégewoontes leveren niets op.
 3. **Samen**-gewoontes vullen alleen gezinsbeloningen.
 
-Een maatje is een dier dat met je meejuicht. Tik in **Beloningen** op **Je maatje**, of, als je er een hebt gekozen, op je maatje naast **Vandaag**. Kies een van de 12 dieren, of **Geen maatje, alleen sterren**.
+Een dierenmaatje juicht met je mee. Tik in **Beloningen** op **Je maatje**. Kies een van de 12 dieren, of **Geen maatje, alleen sterren**.
 
 ![Het venster Kies je maatje met twaalf dieren en Geen maatje, alleen sterren.](habits-buddy)
 
-Je maatje staat naast **Vandaag**, in het sterrenbericht na het afvinken en in de beloningsvensters. Is elke gewoonte en elk klusje van vandaag gedaan, dan juicht het mee in de kaart **Alles klaar voor vandaag!** Tik op **Joepie!** om hem te sluiten.
+Staat **Spelmodus** aan (bovenaan dat venster), dan staat je maatje bij de **+** en springt het op als je afvinkt. Alles klaar voor vandaag? Dan begint er een feestje. Staat het uit, dan zit je maatje bij **Vandaag** en zie je in plaats daarvan **Alles klaar voor vandaag!**.
+
+Met **Bewegende clips laden** daar beweegt je maatje als je erop tikt, afvinkt en feest viert. Ze laden één keer per telefoon; met mobiele data vraagt daili het eerst.
 
 ![De kaart Alles klaar voor vandaag! met het konijntje, 4 klaar · +2 sterren vandaag en Joepie!](habits-all-done)
 
-> Note: Iedereen kiest een eigen maatje. Een beheerder kiest er een voor een kind zonder login.
+> Note: Iedereen kiest een eigen maatje; een ouder kiest er een voor een kind zonder login en kan bij iedereen de spelmodus wisselen.

@@ -7,19 +7,19 @@ keywords: chores, chore, jobs, housework, dishes, take turns, first one gets it,
 routes: /habits/chores/new, /habits/:id/chore
 tryIt: /habits
 since: 1.17.0
-updated: 2026-11-16
+updated: 2026-11-29
 media: habits-chores
 order: 3
-related: habits-what, habits-stars, habits-rewards, family-roles
+related: habits-what, habits-stars, habits-rewards, family-roles, habits-archived
 ---
-Chores, like the dishes, show on **Habits** below the habits. Only admins (parents) add and change them.
+Chores show on **Habits** below the habits. Only parents add and change them.
 
 ![Emma's Habits page with the Chores section: Do the dishes (Emma's turn today), Take out the trash (first one gets it), Tidy your room. The Chores heading is circled.](habits-chores)
 
 1. On **Habits**, tap **+**, then **Chore**.
 2. Tap a suggestion or type a name. Pick the **Stars**.
-3. Under **Who does it?**, pick people, in turn order.
-4. With two or more people, under **How is it shared?** pick **Everyone does it**, **Take turns** (one a day; weekly for **A few times a week**) or **First one gets it**.
+3. Under **Who does it?**, pick people.
+4. With two or more, under **How is it shared?** pick **Everyone does it**, **Take turns** or **First one gets it**. For turns, drag ≡ to change who goes first.
 5. Under **When?**, pick **Every day**, **Some days**, **A few times a week** or **Just once**.
 6. Tap **Add chore**.
 
@@ -29,10 +29,8 @@ Chores, like the dishes, show on **Habits** below the habits. Only admins (paren
 
 ![The New chore form with First one gets it and When: Just once, Day: Today. The When card is circled.](habits-chore-form-once)
 
-Or tap **No chores yet — add one**.
-
 ![The Habits screen with No chores yet — add one under Chores. The card is circled.](habits-chores-empty)
 
-To change one, open it and tap the pencil. In **Edit chore**, the menu has **Archive** (keeps its history) and **Delete** (removes every tick).
+A weekly **First one gets it** chore is taken once done enough that week. Open a chore: **This month** shows who did it. Its pencil opens **Edit chore**, with **Archive** and **Delete** in the menu.
 
-> Note: Each person ticks their own; with **Take turns**, only whoever's turn it is. An admin can tick for a child without a login.
+> Note: Everyone ticks their own; with **Take turns**, whoever's turn it is. A parent can tap a child's done chore, then **Not done**; its stars are taken back. Chores work on the web too.

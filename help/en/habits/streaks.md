@@ -7,7 +7,7 @@ keywords: streak, rest day, pause, holiday, vacation, days in a row, sick, skip,
 routes: /habits/:id
 tryIt: /habits
 since: 1.6.0
-updated: 2026-11-10
+updated: 2026-11-29
 media: habits-streaks
 order: 5
 related: habits-tick, habits-rewards
@@ -16,7 +16,7 @@ A streak counts the days in a row you did a habit. For a habit you do a few time
 
 ![A habit's own page with its year grid and a month calendar. The chips with the streak, Best 19 and Every day are circled.](habits-streaks)
 
-1. Open a habit to see your **Current streak** and your **Best**.
+1. Open a habit. Its chips show your streak, like "12 days", and your **Best**.
 2. Busy day? Open a habit and tap ⋯, or hold a yes/no habit, then tap **Rest day today**. It covers all your habits today.
 3. Going away? In the same menu, tap **Pause for a few days** and pick the last day of the break.
 

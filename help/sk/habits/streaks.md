@@ -3,13 +3,13 @@ id: habits-streaks
 title: Série a dni voľna
 summary: Udrž sériu a použi deň voľna alebo pauzu, aby ju rušný deň či dovolenka neprerušili.
 keywords: séria, deň voľna, pauza, prázdniny, dovolenka, dni po sebe, choroba, vynechať, najlepšia séria, prestávka
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-29
 ---
 Séria počíta dni po sebe, v ktoré bol návyk splnený. Pri návyku, ktorý robíš niekoľkokrát týždenne, počíta týždne.
 
 ![Vlastná stránka návyku s ročnou mriežkou a mesačným kalendárom. Zakrúžkované sú čipy so sériou, Rekord 19 a Každý deň.](habits-streaks)
 
-1. Otvor návyk a uvidíš údaj **Súčasná séria** a svoj **Rekord**.
+1. Otvor návyk. Jeho čipy ukazujú tvoju sériu, napríklad „12 dní“, a tvoj **Rekord**.
 2. Rušný deň? Otvor návyk a ťukni na ⋯, alebo podrž návyk typu áno/nie, a potom ťukni na **Dnes deň voľna**. Platí pre všetky tvoje návyky v ten deň.
 3. Ideš preč? V tej istej ponuke ťukni na **Pauza na pár dní** a vyber posledný deň prestávky.
 

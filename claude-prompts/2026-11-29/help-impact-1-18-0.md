@@ -147,12 +147,12 @@ focus-timer: new — the timer also shows on the iPhone's Dynamic Island and loc
 
 ### List items
 
-#### [ ] #139 Habits game texts
+#### [x] #139 Habits game texts — done (005): habits-stars (Game look switch, buddy by +, party), account-preferences (Game sounds row), anywhere-wall-tick (buddy, party, sound button on the board); bubble, "N of M done" and "quiet on silent" left out (word cap)
 habits-stars: Game look switch in the buddy sheet · habits-what: buddy next to +, bubble, party, sounds quiet on
 silent · settings: Game sounds row · wall-display (web): buddy, N of M done, party, Sound button. From app 004–006
 (2026-11-18) and web 001 (2026-11-18).
 
-#### [ ] #47 (habits part) habits-new / habits-create, habits-rewards, family-roles, habits-chores
+#### [x] #47 (habits part) habits-new / habits-create, habits-rewards, family-roles, habits-chores — done (005): habits-rewards, habits-create, habits-what, habits-chores, habits-stars (5-a-day), family-roles (email hint), anywhere-wall-tick; web: rewards + chores on the web
 - Rewards: only a parent makes, changes or deletes a reward for ONE person (also one a child wants for himself);
   children make family rewards and still ask for their own star rewards; a parent's yes works only while the child
   still has the stars; deleting a reward never gives spent stars back.
@@ -168,18 +168,18 @@ silent · settings: Game sounds row · wall-display (web): buddy, N of M done, p
 - Check first: the 1.17.0 help commit `40afc548` ("tablets, chores, rewards, buddy, shared notes") may already say
   much of this.
 
-#### [ ] #446 (habits part) habits-buddy, habits-chores, NEW habits-archive
+#### [x] #446 (habits part) habits-buddy, habits-chores, NEW habits-archive — done (005): habits-stars (picker, No buddy, just stars); NEW habits-archived + /habits/archived out of "pending"; "starts at 1" needs no help line
 habits-buddy: the picker stays open, Done closes it, star circle ("No buddy, just stars") at the end of the grid, a
 picked buddy cheers and hops · habits-chores: "A few times a week" starts at 1 · NEW route `/habits/archived`:
 write a short article "Archived habits and chores" (bring one back) and remove `/habits/archived` from "pending" in
 `help/routes-allowlist.json` in the same commit.
 
-#### [ ] #438 (habits part) habit screen, buddy bar, drag sort, turn order
+#### [x] #438 (habits part) habit screen, buddy bar, drag sort, turn order — done (005): habits-tick (tick on the habit page, fix a day this week), habits-streaks (chips), habits-what (hold and drag), habits-chores (drag ≡, This month), habits-stars (buddy by +); Habits/Rewards at the bottom already in habits-rewards
 From app 2026-11-27/089 "Help impact" (in part 006's list): habit screen shorter + tick on its own screen, buddy
 bigger next to +, Habits and Rewards side by side, hold and drag to sort, chores: drag to change who goes first,
 chore month view.
 
-#### [ ] #490 Buddy moving clips (ON in 1.18.0 — 84 clips are live)
+#### [x] #490 Buddy moving clips (ON in 1.18.0 — 84 clips are live) — done (005): habits-stars
 One line in the buddy article (habits-buddy or habits-what): with the game look on, the buddy picker shows
 **Load moving clips** (with the size) — after the download the buddy plays a short clip when you tap it (a random
 one of its tap clips), when you tick and at the day's party. Words from `app_en.arb` keys `habitsBuddyClips…`.
@@ -187,18 +187,18 @@ The clips need internet once; then they stay on the phone.
 
 ### Hints from "none" parts
 
-#### [ ] app 2026-11-29/007 — "Your buddy can move: load its clips in the buddy picker." (the help line for #490)
-#### [ ] api 2026-11-25/092 — optional, rewards: when you say yes to one ask and the stars no longer cover the child's other asks, those are answered "Not now" by themselves and the stars go back
+#### [x] app 2026-11-29/007 — "Your buddy can move: load its clips in the buddy picker." (the help line for #490) — done (005): habits-stars
+#### [-] api 2026-11-25/092 — optional, rewards: when you say yes to one ask and the stars no longer cover the child's other asks, those are answered "Not now" by themselves and the stars go back — skipped: optional, and habits-rewards is at the word cap
 
 ### Report parts
 
-#### [ ] app `claude-reports/claude-reports/2026-11-16/076-reward-ready-to-enjoy.md`
+#### [x] app `claude-reports/claude-reports/2026-11-16/076-reward-ready-to-enjoy.md` — done (005): habits-rewards
 
 `habits-rewards`: after a parent approves a star reward, it waits under "Ready to enjoy" with
 **Plan it** and **We did it** (on the parent's and the child's phone). "Later" keeps it there.
 Only **We did it** moves it to Enjoyed. The short "Approved" card on "Needs your answer" is gone.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-18/002-parents-set-prices-and-stars.md`
+#### [x] app `claude-reports/claude-reports/2026-11-18/002-parents-set-prices-and-stars.md` — done (005): habits-rewards, habits-create, habits-what
 
 - **Rewards / "make a reward"**: a child can now make only FAMILY rewards; rewards for one
   person (also for himself) are made, changed and deleted by a parent. A child still asks for
@@ -207,54 +207,54 @@ Only **We did it** moves it to Enjoyed. The short "Approved" card on "Needs your
   parent sets it from the habit's page (star button at the top).
 - **Habits / "who is it for"**: "Together" is offered only to parents.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-18/003-parent-untick-weekly-first-daily-limit.md`
+#### [x] app `claude-reports/claude-reports/2026-11-18/003-parent-untick-weekly-first-daily-limit.md` — done (005): habits-chores, habits-stars
 
 `habits-chores`: a parent can now tap a child's finished chore to mark it as not done (confirm first; the stars go back). A weekly "first one gets it" chore now looks taken for everyone once its ticks for the week are used up. A child who reaches the daily star limit sees one line that the tick still counts.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-18/004-habits-game-look-and-poses.md`
+#### [x] app `claude-reports/claude-reports/2026-11-18/004-habits-game-look-and-poses.md` — done (005): habits-stars; the greyed "{name} picks the buddy" left out (word cap)
 
 habits-stars: the buddy sheet now has a "Game look" switch at the top. A parent can switch it for anyone, and for a child with a login the parent sees the animals greyed ("{name} picks the buddy").
 
-#### [ ] app `claude-reports/claude-reports/2026-11-18/005-habits-game-buddy-next-to-plus.md`
+#### [x] app `claude-reports/claude-reports/2026-11-18/005-habits-game-buddy-next-to-plus.md` — done (005): habits-stars; bubble and tap-jump left out (word cap)
 
 habits-what: with the game look ON, the buddy now sits next to the "+" button (no longer by "Today"), hops when you tick, and says how many are left in a small speech bubble ("2 more to the party!", "Let's go!", "Rest day!"). Tapping it makes it jump. The buddy is changed from the Rewards tab's buddy row.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-18/006-habits-game-party-and-sounds.md`
+#### [x] app `claude-reports/claude-reports/2026-11-18/006-habits-game-party-and-sounds.md` — done (005): habits-stars (party), account-preferences (Game sounds)
 
 - habits-what: with the game look ON, finishing every habit for the day opens a big party ("All done, {name}!", confetti, a short tune). It closes with a tap anywhere, with Yay!, or by itself. Ticks make a soft pop and tapping the buddy makes a little "boop". The sounds are quiet when the phone is on silent.
 - settings: new row "Game sounds" under Vibration. It turns the Habits game sounds on or off for this phone (ON by default).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/043-group-a-habits-buddy-focus-switches.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/043-group-a-habits-buddy-focus-switches.md` — done (005): habits-stars (picker); "starts at 1" needs no help line; switch look = pictures only; Focus part done in 004
 
 - `habits-buddy`: the picker stays open, Done closes it, "No buddy" is a star circle at the end of the grid, a picked buddy cheers and hops.
 - `focus`: change the buddy in the Focus settings; "Loading your buddy…" shows a spinner.
 - `habits-chores`: "A few times a week" starts at 1.
 - Switches look different (grey when off) — screenshots in the Help center may be out of date.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/044-group-a-archived-habits-list.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/044-group-a-archived-habits-list.md` — done (005): NEW habits-archived; /habits/archived removed from "pending"
 
 - `new screen /habits/archived`
 - `habits-archive: where to find archived habits and bring them back` — at the end of the Habits screen, "Archived (N)", then "Bring it back".
 - The website's help check (`daili-website/tools/test-check-help.mjs`, `help/routes-allowlist.json`) reads the app's route list and fails on an app route that has no article and is not in the allow-list. So the help sync must add `/habits/archived` (an article route or an allow-list entry). The website was not edited.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/086-habit-detail-review.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/086-habit-detail-review.md` — done (005): habits-tick, habits-streaks, habits-chores (This month)
 
 - `habits detail: tick on the habit's screen, no big streak card, year + this week, person switch changes everything`
 - `chores: new "This month" card`
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/087-habits-buddy-bar.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/087-habits-buddy-bar.md` — done (005): habits-stars (buddy by +); "on by default" left out (word cap); pictures owed
 
 `habits-buddy / game look: the buddy is bigger and stands next to "+"; game look is on by default for everyone`.
 Also: the Help pictures that use `myBuddy` (`habits-what`, `habits-tick`, `habits-star-toast`,
 `habits-all-done` in `tool/help-shots.json`) will now show the big buddy and the party screen
 (Lena's game look is ON now) when they are next re-made.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/088-habits-drag-sort-turn-order.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/088-habits-drag-sort-turn-order.md` — done (005): habits-what, habits-chores
 
 - habits: hold a card and drag it to sort (all views)
 - chores form: numbered turn order with a drag handle
 
-#### [ ] api `claude-reports/claude-reports/2026-11-18/001-parents-set-prices-and-stars.md`
+#### [x] api `claude-reports/claude-reports/2026-11-18/001-parents-set-prices-and-stars.md` — done (005): habits-rewards, habits-create
 
 The help article ids live outside this repo and I could not find them, so here they are by topic:
 - **Rewards / "make a reward"**: only a parent can now make, change or delete a reward for one
@@ -265,45 +265,45 @@ The help article ids live outside this repo and I could not find them, so here t
 - **Habits / "stars per habit"**: a habit a child makes is worth 1 star, and only a parent can
   change that. A parent can change the stars of a child's habit, and nothing else on it.
 
-#### [ ] api `claude-reports/claude-reports/2026-11-18/002-parent-untick-weekly-first-daily-limit.md`
+#### [x] api `claude-reports/claude-reports/2026-11-18/002-parent-untick-weekly-first-daily-limit.md` — done (005): habits-chores, habits-stars
 
 habits-chores article:
 - a parent can mark a child's chore as not done (untick);
 - a weekly "first one gets it" chore can be done only as often as it is due each week, and after that it shows as taken;
 - once a person has 5 stars from habits in a day, a habit tick still counts but earns no star. Chores are not limited. The app will show one short line about it (app side).
 
-#### [ ] api `claude-reports/claude-reports/2026-11-27/081-habits-order-turns-game-look.md`
+#### [x] api `claude-reports/claude-reports/2026-11-27/081-habits-order-turns-game-look.md` — done (005): habits-chores (turn order); "on by default" left out (word cap)
 
 - habits game look: on by default for everyone
 - chores: the turn order can be changed (app)
 
-#### [ ] web `claude-reports/claude-reports/2026-11-18/001-board-habits-game-look.md`
+#### [x] web `claude-reports/claude-reports/2026-11-18/001-board-habits-game-look.md` — done (005): anywhere-wall-tick
 
 wall-display: the Habits tab shows a child's buddy, "N of M done", a bubble and a small party, and the rail has a new Sound on/off button.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-20/007-rewards-2-stars-you-spend-parent-question.md`
+#### [x] web `claude-reports/claude-reports/2026-11-20/007-rewards-2-stars-you-spend-parent-question.md` — done (005): habits-rewards (web path); the parent question was already in family-roles
 
 - `habits-rewards`: on the web, person rewards cost stars, ask / yes / not now, Ready to enjoy.
 - `habits-stars`: parents set a habit's stars on the web too.
 - `family-roles`: the owner is asked once whether a new member is a parent.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-20/008-chores-on-the-web.md`
+#### [x] web `claude-reports/claude-reports/2026-11-20/008-chores-on-the-web.md` — done (005): habits-chores
 
 - `habits-chores`: chores can be seen, ticked and made on the web too.
 - Related ids found in `../daili-website/help/`: `habits-chores-empty`, `habits-chore-form`,
   `habits-chore-form-once` (media keys). `habits-stars` and `habits-rewards` are unchanged.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-21/004-board-reward-subjects-chores-rings-periwinkle.md`
+#### [x] web `claude-reports/claude-reports/2026-11-21/004-board-reward-subjects-chores-rings-periwinkle.md` — done (005): anywhere-wall-tick
 
 Help impact: anywhere-wall-tick: "**Reward** under a column adds a new one" — a member who is not
 a parent now only adds a reward for the whole family there. A reward for one person is a parent's
 job. The article should say that.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-26/070-board-person-stripes.md`
+#### [-] web `claude-reports/claude-reports/2026-11-26/070-board-person-stripes.md` — skipped: optional line for the wall-display guide page (wall/en.json), outside this prompt
 
 wall-display guide: an event with several people shows one line per person (optional line)
 
-#### [ ] web `claude-reports/claude-reports/2026-11-26/071-chores-once-a-week.md`
+#### [=] web `claude-reports/claude-reports/2026-11-26/071-chores-once-a-week.md` — already true: the help names no start number for "A few times a week"
 
 habits-chores: "A few times a week" starts at 1 (same as the app)
 

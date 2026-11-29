@@ -5,20 +5,20 @@ summary: Rakentakaa pieniä tapoja perheenä. Näe yhden henkilön tavat kerrall
 keywords: tavat, tapaseuranta, rutiini, perheen tavoitteet, yhdessä, lapset, hyvät tavat, jokainen, vaihda henkilöä, lista, vuosiruudukko, tähdet
 tipTitle: Rakentakaa tapoja yhdessä
 tipBody: Merkitkää pieniä tapoja perheenä. Valmiit tavat ja kotityöt tuovat tähtiä palkintoihin.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-29
 ---
-Tapa on pieni asia, jonka haluat tehdä usein, kuten lukeminen tai veden juominen. Löydät ne aloitusnäytöltä kohdasta **Tavat**. Jokainen tapa on yhtä kolmesta lajista. Valitset sen kohdassa **Kuka sen tekee?**
+Tapa on pieni asia, jonka haluat tehdä usein, kuten lukeminen. Löydät ne aloitusnäytöltä kohdasta **Tavat**. Valitse yksi kolmesta lajista kohdassa **Kuka sen tekee?**
 
 1. **Vain minä**: tapa vain sinulle.
-2. **Jokainen erikseen**: jokainen mukana oleva merkitsee omansa ja kerää oman putkensa.
-3. **Yhdessä**: yksi merkintä koko perheelle, ja kuka tahansa voi tehdä sen.
+2. **Jokainen erikseen**: jokainen merkitsee omansa ja kerää oman putkensa.
+3. **Yhdessä**: yksi merkintä koko perheelle, ja kuka tahansa voi tehdä sen. Vain vanhemmat luovat sellaisen.
 
 ![Tavat-näkymä: omat tapasi, tähtimerkki, pupu Tänään-kohdan vieressä ja ”1/4 tehty”, tapakortit ruudukkoineen sekä Kotityöt-osio. Oikean alakulman +-painike on ympyröity.](habits-what)
 
 **Tavat** näyttää yhden henkilön kerrallaan. Napauta **Vaihda henkilöä**, niin näet jonkun toisen tavat tai **Yhdessä**-tavat. Vain ylläpitäjät näkevät siellä lapset, joilla ei ole kirjautumista.
 
-Jokaisella tapakortilla on ruudukko sen päivistä; avaa kortti, niin näet koko vuoden. Kohdan **Tänään** vieressä olevat painikkeet vaihtavat näkymien **Kortit**, **Lista** ja **Tiivis** välillä.
+Jokaisella tapakortilla on ruudukko sen päivistä; avaa kortti, niin näet koko vuoden. Ylhäällä olevat painikkeet vaihtavat näkymien **Kortit**, **Lista** ja **Tiivis** välillä. Pidä korttia painettuna ja vedä sitä, niin järjestys muuttuu kaikille.
 
 Lisää tapa painikkeella **+** (ylläpitäjät: myös kotityöt). Valmiit tavat ja kotityöt tuovat tähtiä välilehdelle **Palkinnot**.
 
-> Note: Jos sinulla oli tapoja ennen päivitystä, näet kerran ilmoituksen **Tavat ovat nyt yksinkertaisempia**.
+> Note: Arkistoidut tavat odottavat lopussa kohdassa **Arkistoidut**.

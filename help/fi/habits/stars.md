@@ -2,21 +2,23 @@
 id: habits-stars
 title: Tähdet ja kaverisi
 summary: Miten tavat ja kotityöt tuovat tähtiä, ja kaverieläin, joka iloitsee kanssasi, kun ansaitset niitä.
-keywords: tähdet, tähti, kaveri, eläin, valitse kaverisi, kaikki tehty, ansaitse tähtiä, lapset, motivaatio, palkinnot
-translatedFrom: 2026-11-16
+keywords: tähdet, tähti, kaveri, eläin, valitse kaverisi, pelitila, juhlat, liikkuvat klipit, ansaitse tähtiä, lapset, motivaatio, palkinnot
+translatedFrom: 2026-11-29
 ---
-Jokainen valmis tapapäivä tuo tavan **Tähdet**-rivillä asetetut tähdet: 0, 1, 2, 3, 5 tai 10. Kotityö tuo omat tähtensä.
+Valmis tapapäivä tai kotityö tuo tähdet, jotka vanhempi on asettanut.
 
-1. Tähtiä lasketaan enintään 5 tavasta päivässä henkilöä kohden. Kotityöt tulevat sen päälle.
-2. Laskuri tuo tähtensä, kun sen tavoite täyttyy. Lepopäivät ja yksityiset tavat eivät tuo tähtiä.
+1. Tähtiä lasketaan enintään 5 valmiista tavasta päivässä henkilöä kohden. Useammatkin lasketaan, mutta ilman tähtiä. Kotityöt tulevat sen päälle.
+2. Lepopäivät ja yksityiset tavat eivät tuo tähtiä.
 3. **Yhdessä**-tavat täyttävät vain perheen palkintoja.
 
-Kaveri on eläin, joka iloitsee kanssasi. Napauta näkymässä **Palkinnot** kohtaa **Kaverisi** tai, kun olet valinnut kaverin, kaveriasi kohdan **Tänään** vieressä. Valitse yksi 12 eläimestä tai **Ei kaveria, vain tähtiä**.
+Kaverieläin iloitsee kanssasi. Napauta näkymässä **Palkinnot** kohtaa **Kaverisi**. Valitse yksi 12 eläimestä tai **Ei kaveria, vain tähtiä**.
 
 ![Valitse kaverisi -paneeli, jossa on kaksitoista eläintä ja Ei kaveria, vain tähtiä.](habits-buddy)
 
-Kaverisi näkyy kohdan **Tänään** vieressä, tähti-ilmoituksessa merkinnän jälkeen ja palkintoikkunoissa. Kun kaikki tämän päivän tavat ja kotityöt on tehty, se iloitsee kortissa **Kaikki tehty tältä päivältä!** Napauta **Jee!**, niin kortti sulkeutuu.
+Kun **Pelitila** on päällä (paneelin ylälaidassa), kaverisi seisoo painikkeen **+** vieressä ja hyppää, kun merkitset. Kaikki tehty tältä päivältä? Juhlat alkavat. Kun se on pois päältä, kaveri istuu kohdan **Tänään** vieressä, ja sen sijaan näkyy **Kaikki tehty tältä päivältä!**
+
+Kun samassa paikassa on valittu **Lataa liikkuvat klipit**, kaverisi liikkuu, kun napautat sitä, merkitset ja juhlit. Klipit ladataan kerran puhelinta kohden; mobiilidatalla daili kysyy ensin.
 
 ![Kaikki tehty tältä päivältä! -kortti, jossa on pupu, 4 tehty · +2 tähteä tänään ja Jee!](habits-all-done)
 
-> Note: Jokainen valitsee oman kaverinsa. Ylläpitäjä valitsee kaverin lapselle, jolla ei ole kirjautumista.
+> Note: Jokainen valitsee oman kaverinsa; vanhempi valitsee kaverin lapselle, jolla ei ole kirjautumista, ja voi vaihtaa kenen tahansa pelitilan.

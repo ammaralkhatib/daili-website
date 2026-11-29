@@ -2,21 +2,23 @@
 id: habits-stars
 title: Stjerner og din makker
 summary: Sådan giver vaner og pligter stjerner, og dyremakkeren, der hepper med dig, når du tjener dem.
-keywords: stjerner, stjerne, makker, dyr, vælg din makker, alt klaret, tjen stjerner, børn, motivation, belønninger
-translatedFrom: 2026-11-16
+keywords: stjerner, stjerne, makker, dyr, vælg din makker, spil-look, fest, levende klip, tjen stjerner, børn, motivation, belønninger
+translatedFrom: 2026-11-29
 ---
-Hver fuldført vanedag giver de stjerner, der er valgt i vanens række **Stjerner**: 0, 1, 2, 3, 5 eller 10. En pligt giver sine egne stjerner.
+En fuldført vanedag eller pligt giver de stjerner, en forælder har valgt.
 
-1. Stjerner tæller fra op til 5 vaner om dagen pr. person. Pligter kommer oveni.
-2. En tæller giver sine stjerner, når målet er nået. Hviledage og private vaner giver ingen.
+1. Stjerner tæller fra op til 5 fuldførte vaner om dagen pr. person. Flere tæller stadig, bare uden stjerner. Pligter kommer oveni.
+2. Hviledage og private vaner giver ingen.
 3. Vaner med **Sammen** fylder kun familiebelønninger.
 
-En makker er et dyr, der hepper med dig. Tryk på **Din makker** i **Belønninger**, eller, når du har valgt en, på din makker ved siden af **I dag**. Vælg et af 12 dyr eller **Ingen makker, kun stjerner**.
+En dyremakker hepper med dig. Tryk på **Din makker** i **Belønninger**. Vælg et af 12 dyr eller **Ingen makker, kun stjerner**.
 
 ![Arket Vælg din makker med tolv dyr og Ingen makker, kun stjerner.](habits-buddy)
 
-Din makker vises ved siden af **I dag**, i stjernebeskeden efter et flueben og på belønningsarkene. Når alle vaner og pligter for i dag er klaret, hepper den i kortet **Alt klaret for i dag!** Tryk på **Hurra!** for at lukke det.
+Med **Spil-look** slået til (øverst på arket) står din makker ved **+** og hopper, når du sætter flueben. Alt klaret for i dag? Så starter en fest. Slået fra sidder den ved **I dag**, og **Alt klaret for i dag!** vises i stedet.
+
+Med **Hent levende klip** samme sted bevæger din makker sig, når du trykker på den, sætter flueben og fester. Klippene hentes én gang pr. telefon; på mobildata spørger daili først.
 
 ![Kortet Alt klaret for i dag! med kaninen, 4 klaret · +2 stjerner i dag og Hurra!](habits-all-done)
 
-> Note: Alle vælger deres egen makker. En admin vælger en for et barn uden login.
+> Note: Alle vælger deres egen makker; en forælder vælger for et barn uden login og kan skifte alles spil-look.

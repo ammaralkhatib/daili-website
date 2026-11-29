@@ -5,20 +5,20 @@ summary: Bangun kebiasaan kecil sebagai keluarga. Lihat kebiasaan satu orang sek
 keywords: kebiasaan, pelacak kebiasaan, rutinitas, target keluarga, bersama, anak, kebiasaan baik, masing-masing, ganti orang, daftar centang, kisi setahun, bintang
 tipTitle: Bangun kebiasaan bersama
 tipBody: Centang kebiasaan kecil bersama keluarga. Kebiasaan dan pekerjaan rumah tangga yang selesai memberi bintang untuk hadiah.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-29
 ---
-Kebiasaan adalah hal kecil yang ingin sering Anda lakukan, seperti membaca atau minum air. Temukan di Beranda pada **Kebiasaan**. Setiap kebiasaan adalah salah satu dari tiga jenis. Anda memilihnya di bawah **Siapa yang melakukannya?**
+Kebiasaan adalah hal kecil yang ingin sering Anda lakukan, seperti membaca. Temukan di Beranda pada **Kebiasaan**. Pilih salah satu dari tiga jenis di bawah **Siapa yang melakukannya?**
 
 1. **Hanya saya**: kebiasaan untuk Anda sendiri.
-2. **Masing-masing**: setiap peserta mencentang untuk dirinya dan punya rentetannya sendiri.
-3. **Bersama**: satu centang untuk seluruh keluarga, dan siapa pun boleh memberikannya.
+2. **Masing-masing**: setiap orang mencentang untuk dirinya dan punya rentetannya sendiri.
+3. **Bersama**: satu centang untuk seluruh keluarga, dan siapa pun boleh memberikannya. Hanya orang tua yang bisa membuatnya.
 
 ![Layar Kebiasaan: Kebiasaanmu, chip bintang, kelinci di samping Hari ini dengan "1 dari 4 selesai", kartu kebiasaan dengan kisinya, dan bagian Pekerjaan rumah tangga. Tombol + di kanan bawah dilingkari.](habits-what)
 
 **Kebiasaan** menampilkan satu orang sekaligus. Ketuk **Ganti orang** untuk melihat milik orang lain, atau kebiasaan **Bersama**. Hanya admin yang melihat anak tanpa login di sana.
 
-Setiap kartu kebiasaan punya kisi hari-harinya; buka kartunya untuk melihat setahun penuh. Tombol di samping **Hari ini** beralih antara **Kartu**, **Daftar**, dan **Ringkas**.
+Setiap kartu kebiasaan punya kisi hari-harinya; buka kartunya untuk melihat setahun penuh. Tombol di bagian atas beralih antara **Kartu**, **Daftar**, dan **Ringkas**. Tekan lama dan seret kartu untuk mengurutkannya bagi semua orang.
 
 Tambahkan kebiasaan dengan **+** (admin: juga pekerjaan rumah tangga). Kebiasaan dan pekerjaan rumah tangga yang selesai memberi bintang untuk **Hadiah**.
 
-> Note: Jika Anda sudah punya kebiasaan sebelum pembaruan, **Kebiasaan jadi lebih sederhana** muncul sekali.
+> Note: Kebiasaan yang diarsipkan menunggu di bagian paling bawah, di **Diarsipkan**.

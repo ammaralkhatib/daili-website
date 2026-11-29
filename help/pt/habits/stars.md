@@ -2,21 +2,23 @@
 id: habits-stars
 title: Estrelas e seu companheiro
 summary: Como hábitos e afazeres ganham estrelas, e o bichinho companheiro que comemora com você quando você ganha.
-keywords: estrelas, estrela, companheiro, bichinho, escolha seu companheiro, tudo feito por hoje, ganhar estrelas, crianças, motivação, recompensas
-translatedFrom: 2026-11-16
+keywords: estrelas, estrela, companheiro, bichinho, escolha seu companheiro, modo jogo, festa, clipes animados, ganhar estrelas, crianças, motivação, recompensas
+translatedFrom: 2026-11-29
 ---
-Cada dia de hábito cumprido ganha as estrelas definidas na linha **Estrelas** do hábito: 0, 1, 2, 3, 5 ou 10. Um afazer ganha as próprias estrelas.
+Um dia de hábito cumprido ou um afazer ganha as estrelas que um dos pais definiu.
 
-1. Contam as estrelas de até 5 hábitos por dia, por pessoa. Os afazeres contam além disso.
-2. Um contador ganha as estrelas quando chega à meta. Dias de descanso e hábitos privados não dão nenhuma.
+1. Contam as estrelas de até 5 hábitos cumpridos por dia, por pessoa. Os outros continuam contando, mas sem estrelas. Os afazeres contam além disso.
+2. Dias de descanso e hábitos privados não dão nenhuma.
 3. Hábitos **Juntos** só enchem recompensas da família.
 
-O companheiro é um bichinho que comemora com você. Toque em **Seu companheiro** em **Recompensas** ou, depois de escolher, no seu companheiro ao lado de **Hoje**. Escolha um dos 12 bichinhos, ou **Sem companheiro, só estrelas**.
+O companheiro é um bichinho que comemora com você. Em **Recompensas**, toque em **Seu companheiro**. Escolha um dos 12 bichinhos ou **Sem companheiro, só estrelas**.
 
 ![A janela Escolha seu companheiro com doze bichinhos e Sem companheiro, só estrelas.](habits-buddy)
 
-Seu companheiro aparece ao lado de **Hoje**, na mensagem de estrelas depois de marcar e nas janelas de recompensa. Quando todos os hábitos e afazeres de hoje estiverem feitos, ele comemora no cartão **Tudo feito por hoje!** Para fechar, toque em **Oba!**
+Com **Modo jogo** ligado (no alto dessa janela), seu companheiro fica ao lado do **+** e pula quando você marca. Tudo feito por hoje? Começa uma festa. Desligado, ele fica ao lado de **Hoje**; em vez da festa, aparece **Tudo feito por hoje!**.
+
+Com **Carregar clipes animados** ali, seu companheiro se mexe quando você toca nele, quando marca e na festa. Os clipes são carregados uma vez por celular; nos dados móveis, o daili pergunta antes.
 
 ![O cartão Tudo feito por hoje! com o coelhinho, 4 feitos · +2 estrelas hoje e Oba!](habits-all-done)
 
-> Note: Cada pessoa escolhe o próprio companheiro. Um admin escolhe um para uma criança sem acesso próprio.
+> Note: Cada pessoa escolhe o próprio companheiro; um dos pais escolhe por uma criança sem acesso próprio e pode mudar o modo jogo de qualquer pessoa.
