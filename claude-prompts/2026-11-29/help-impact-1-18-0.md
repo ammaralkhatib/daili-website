@@ -51,52 +51,52 @@ in your report) — never take or change a picture file.
 
 ### List items
 
-#### [ ] #156 New article Exercise (list title says "Move")
+#### [x] #156 New article Exercise (list title says "Move") — done: new habits-exercise (004)
 Until it exists the Help button on the Exercise screens opens the Help home. Cover: routines and levels; session
 buttons (Pause, Back, Skip, +10 s, X); sounds (beeps, voice, music); week goal and statistics; videos and mobile
 data; offline (pictures); the safety note. Source: app report 2026-11-19/012 "Help impact". `help/routes-allowlist.json`
 has `/move`, `/move/routine/:key`, `/move/session`, `/move/statistics` under "pending" — remove them in the SAME
 commit that adds this article, or the build goes red.
 
-#### [ ] #143 New article Focus timer
+#### [x] #143 New article Focus timer — done: new habits-focus (004)
 New screen `/focus` and Home tile Focus. Cover: start, pause, breaks, minutes and rounds (the Timer sheet), the
 sound, keep the screen on, the buddy and its video, offline. The onboarding picker has a Focus card. Switch
 "Start breaks and rounds by itself" in the Timer sheet: OFF (default) waits for a tap after each end; ON starts the
 break and the next round alone, with a notice for each end; the last round always waits in Well done, the long break
 is always a tap. Remove `/focus` from "pending" in the same commit.
 
-#### [ ] #497 Focus on the Dynamic Island and lock screen (app 2026-11-29/011)
+#### [x] #497 Focus on the Dynamic Island and lock screen (app 2026-11-29/011) — done: in habits-focus (004)
 The timer also shows on the Dynamic Island and the lock screen (iOS 16.1+): buddy head, time, round circle, one
 button on iOS 17 (Pause / Resume / Start break / Next round); off switch "Lock screen & Dynamic Island" in the timer
 settings. Goes into the Focus article.
 
-#### [ ] #446 (Focus part) change the buddy in the Focus settings; "Loading your buddy…" shows a spinner (app 2026-11-26/043, its other lines are in part 005)
+#### [x] #446 (Focus part) change the buddy in the Focus settings; "Loading your buddy…" shows a spinner (app 2026-11-26/043, its other lines are in part 005) — done: Buddy row in Timer settings is in habits-focus; the "Loading your buddy…" spinner left out (word cap)
 
 ### Hints from "none" parts
 
-#### [ ] app 2026-11-19/013 — a routine counts when at least half of it was done; Exercise opens full screen
-#### [ ] app 2026-11-26/070 — the feature is called "Exercise" everywhere (no "Move")
+#### [x] app 2026-11-19/013 — a routine counts when at least half of it was done; Exercise opens full screen — done: half rule in habits-exercise; full screen needs no help line
+#### [x] app 2026-11-26/070 — the feature is called "Exercise" everywhere (no "Move") — done: the name is Exercise in all 25 languages
 
 ### Report parts
 
-#### [ ] app `claude-reports/claude-reports/2026-11-18/008-focus-timer-screen.md`
+#### [x] app `claude-reports/claude-reports/2026-11-18/008-focus-timer-screen.md` — done: habits-focus
 
 new screen `/focus` (the article comes with 010's list).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-18/010-focus-home-tile-texts-tests.md`
+#### [x] app `claude-reports/claude-reports/2026-11-18/010-focus-home-tile-texts-tests.md` — done: habits-focus; the onboarding Focus card is covered by start-features (now links to it)
 
 New screen `/focus` and a new Home tile "Focus". A new article **"Focus timer"** is needed: start,
 pause, breaks, the minutes and rounds (the Timer sheet), the sound, keeping the screen on, the
 buddy and its video, and offline. The onboarding picker has a new Focus card.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-19/001-focus-auto-start-switch.md`
+#### [x] app `claude-reports/claude-reports/2026-11-19/001-focus-auto-start-switch.md` — done: habits-focus
 
 `focus-timer` (the coming "Focus timer" article): it must name the switch "Start breaks and rounds by
 itself" in the Timer sheet. OFF (the default) waits for a tap after each end. ON starts the break and
 the next round by themselves, and the phone gets a notice for each end. The last round always waits
 in "Well done!", and the long break is always a tap.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-19/012-move-videos-tile-counts.md`
+#### [x] app `claude-reports/claude-reports/2026-11-19/012-move-videos-tile-counts.md` — done: habits-exercise
 
 New screens `/move`, `/move/routine/:key`, `/move/session` and `/move/statistics`, plus the new Home
 tile "Move".
@@ -112,31 +112,31 @@ A new Help article "Move" is needed. It should cover:
 
 Until then, the Help button on these routes falls back to the Help home (a test checks it).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-19/015-move-show-me-how-sheet.md`
+#### [x] app `claude-reports/claude-reports/2026-11-19/015-move-show-me-how-sheet.md` — done: habits-exercise (Show me how, AI demo, sloth pictures offline)
 
 Help article "Move" (list item 156): must explain "Show me how" — the button in the session
 (open at the start of a step, then a small round button), the sheet with 3 steps and "Take
 care", the demo video made with AI (marked "Demo"), and the sloth card "Demo video not loaded
 right now" when no video is on the phone (offline, mobile data "Not now", still loading).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-22/009-focus-live-activity.md`
+#### [x] app `claude-reports/claude-reports/2026-11-22/009-focus-live-activity.md` — done: gate open since app f2bf8901; in habits-focus
 
 later, with #249. When the gate opens, Focus help gets one line about the island and the off switch.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-22/010-focus-live-activity-button.md`
+#### [x] app `claude-reports/claude-reports/2026-11-22/010-focus-live-activity-button.md` — done: habits-focus
 
 later, with #249. When the gate opens, Focus help gets one line about the island, its button and the
 off switch.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/084-move-cards-exercise-flip.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/084-move-cards-exercise-flip.md` — done: habits-exercise; new card look = picture only; "tap an exercise row for a demo" left out (word cap)
 
 `exercise (Move) help: routine cards look new; tap an exercise row to see a demo`
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/085-move-session-cheer-next-up-early-end.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/085-move-session-cheer-next-up-early-end.md` — done: habits-exercise (cheer, Next up, Good start!)
 
 exercise (Move) help: cheer after each exercise; next exercise shown during rest; end screen when stopping early
 
-#### [ ] app `claude-reports/claude-reports/2026-11-29/011-focus-island-new-heads-on.md`
+#### [x] app `claude-reports/claude-reports/2026-11-29/011-focus-island-new-heads-on.md` — done: habits-focus
 
 focus-timer: new — the timer also shows on the iPhone's Dynamic Island and lock screen; switch
 "Lock screen & Dynamic Island" in the timer settings

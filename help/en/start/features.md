@@ -9,7 +9,7 @@ since: 1.10.0
 updated: 2026-11-26
 mediaPending: old shot is out of date; re-shoot help-shots id start-features
 order: 7
-related: start-edit-home, start-create-family, cycle-start
+related: start-edit-home, start-create-family, cycle-start, habits-exercise, habits-focus
 ---
 Right after you create or join your first family, daili asks **What do you want to use Daili for?** Every card starts ticked.
 
