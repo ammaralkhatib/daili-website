@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Pengingat, kunci, kalender, dan data Siklus Anda
 summary: Atur pengingat pribadi, kunci Siklus, tampilkan di kalender Anda sendiri, dan simpan data di ponsel Anda.
 keywords: pengingat, kunci, face id, sidik jari, privasi, kalender, ekspor, impor, cadangan, hapus
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 Di Siklus, ketuk ikon roda gigi untuk **Pengaturan siklus**.
 
@@ -16,4 +16,4 @@ Di Siklus, ketuk ikon roda gigi untuk **Pengaturan siklus**.
 
 Data Anda tetap di ponsel ini dan cadangannya, tidak pernah di server daili. Biarkan iCloud Backup atau cadangan Google tetap menyala.
 
-> Note: Keluar dari akun menghentikan pengingat. Menghapus akun akan menghapus data di ponsel ini. Selengkapnya di kebijakan privasi di daili.app.
+> Note: Keluar dari akun menghentikan pengingat. Menghapus akun di aplikasi akan menghapus data di ponsel ini. Selengkapnya di kebijakan privasi kami.

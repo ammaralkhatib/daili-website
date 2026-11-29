@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Nyalakan notifikasi
 summary: Izinkan daili mengirim pengingat dan kabar keluarga ke ponsel ini.
 keywords: notifikasi, nyalakan, izinkan, aktifkan, push, peringatan, pengingat, izin, suara, tidak berbunyi
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 daili bisa mengingatkan Anda tentang acara, tugas, ulang tahun, dan kebiasaan, dan memberi tahu saat seseorang di keluarga mengubah sesuatu. Untuk itu, ponsel Anda harus mengizinkannya.
 
@@ -16,4 +16,4 @@ daili bisa mengingatkan Anda tentang acara, tugas, ulang tahun, dan kebiasaan, d
 
 Pesannya hilang begitu notifikasi menyala.
 
-> Note: daili juga bertanya sendiri beberapa saat setelah Anda mulai, dan saat Anda memasang pengingat pertama.
+> Note: daili juga bertanya sendiri di hari pertama Anda, tepat setelah langkah sambutan, dan saat Anda menyimpan sesuatu dengan pengingat.

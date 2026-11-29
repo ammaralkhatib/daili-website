@@ -3,7 +3,7 @@ id: budget-add
 title: Lägg till en utgift
 summary: Skriv beloppet på sifferknapparna, välj en kategori och spara. Lägg till från startskärmen, kopiera en post eller lägg till en inkomst i stället.
 keywords: lägga till, utgift, post, spendera, belopp, sifferknappar, kategori, inkomst, lägg till snabbt, kopiera, ångra
-translatedFrom: 2026-10-16
+translatedFrom: 2026-11-29
 ---
 1. Tryck på **Lägg till utgift** i en budget.
 2. Skriv beloppet. Din senaste kategori är redan vald.
@@ -15,7 +15,7 @@ translatedFrom: 2026-10-16
 
 Tryck på **Inkomst** högst upp för pengar som kommer in. Fler val finns under **Mer: upprepa, räkning, anteckning, kort eller kontant**. Tryck på **Ångra** direkt efter att du har sparat för att ta tillbaka posten.
 
-På startskärmen trycker du på **+** på rutan Hushållsbudget, eller på Lägg till snabbt → **Utgift**.
+På startskärmen trycker du på **+** på rutan Hushållsbudget, eller håller fingret på den runda **+** → **Utgift**.
 
 Vill du lägga till en post igen sveper du den åt höger, eller öppnar den och trycker på **Lägg till igen** under **Mer: upprepa, räkning, anteckning, kort eller kontant**. En kopia med dagens datum öppnas; spara den.
 

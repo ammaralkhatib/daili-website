@@ -1,17 +1,20 @@
 ---
 id: notifications-tips
 title: Tipy a návrhy: čo to je a ako ich vypnúť
-summary: Občas ti daili pošle krátky tip na funkciu, ktorú tvoja rodina ešte neskúsila. Tu je, ako často chodia a ako ich vypnúť.
-keywords: tipy, návrhy, upozornenie s tipom, rada, príliš veľa upozornení, vypnúť, zastaviť, večer
-translatedFrom: 2026-11-10
+summary: Krátke tipy k funkciám daili, len ak súhlasíš. Tu je, ako často chodia a ako ich zapnúť alebo vypnúť.
+keywords: tipy, návrhy, upozornenie s tipom, rada, príliš veľa upozornení, vypnúť, zapnúť, zastaviť, večer, áno
+translatedFrom: 2026-11-29
 ---
-Tip je jedno krátke upozornenie o funkcii daili, ktorú ešte nepoužívaš. Ťukni naň a dostaneš sa tam.
+Tip je krátke upozornenie o funkcii daili, ktorú ešte nepoužívaš. Ťukni naň a dostaneš sa tam. Tipy chodia, len ak súhlasíš.
 
-Tipy chodia najviac raz za deň a dvakrát za týždeň, a len keď sa daili deň či dva neotvorilo. Chodia podvečer, nikdy nie počas tvojho tichého režimu.
+daili sa ťa opýta: **Chceš dostávať krátke tipy k Daili?** Ťukni na **Áno** alebo **Nie, ďakujem**. Pýta sa len dospelých a len keď sú zapnuté upozornenia.
+
+Tipy chodia najviac raz za deň a dvakrát za týždeň, a len keď sa daili deň či dva neotvorilo. Chodia podvečer, nikdy nie počas tichého režimu.
 
 1. Otvor **Nastavenia** a ťukni na **Upozornenia**.
-2. Vypni **Tipy a návrhy**. Je to posledný prepínač, nad **E-mail**.
+2. Zapni alebo vypni **Tipy a návrhy**. Je to posledný prepínač, nad **E-mail**. Na začiatku je vypnutý; zapnutie je tiež súhlas.
+3. Alebo podrž tip. iPhone: ťukni na **Vypnúť tipy**. Android: vypni **Tipy a návrhy**.
 
-Na app.daili.app je ten istý prepínač v nastaveniach upozornení, vo vlastnej skupine.
+Na app.daili.app je tiež v nastaveniach upozornení.
 
 > Note: Karty s tipmi v aplikácii sú samostatné. Vypne ich **Zobrazovať tipy** v časti **Nastavenia**.

@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Rappels de Cycle, verrouillage, calendrier et tes données
 summary: Règle des rappels privés, verrouille Cycle, affiche-le dans ton propre calendrier et garde tes données sur ton téléphone.
 keywords: rappel, verrouillage, face id, empreinte, confidentialité, calendrier, export, import, sauvegarde, supprimer
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 Dans Cycle, touche la roue dentée pour ouvrir les **Réglages du cycle**.
 
@@ -16,4 +16,4 @@ Dans Cycle, touche la roue dentée pour ouvrir les **Réglages du cycle**.
 
 Tes données restent sur ce téléphone et dans sa sauvegarde, jamais sur le serveur de daili. Garde iCloud Backup ou la sauvegarde Google activée.
 
-> Note: Te déconnecter arrête les rappels. Supprimer ton compte efface les données sur ce téléphone. Plus d'infos dans la politique de confidentialité sur daili.app.
+> Note: Te déconnecter arrête les rappels. Supprimer ton compte dans l'app efface les données sur ce téléphone. Plus d'infos dans notre politique de confidentialité.

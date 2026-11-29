@@ -3,13 +3,13 @@ id: start-read-aloud
 title: Voorlezen: hoor wat er vandaag is
 summary: Eén tik en je telefoon leest je dag voor. Kies de stem en de snelheid, of verberg de knop.
 keywords: voorlezen, spreken, stem, luisteren, horen, tekst naar spraak, snelheid, mooiere stem, premium stem, toegankelijkheid, ochtend
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-29
 ---
 daili kan je dag voorlezen, met de eigen stem van je telefoon. Er wordt niets verstuurd.
 
 ![Het startscherm met de knop Voorlezen, een pratend gezichtje, naast de +. De knop Voorlezen is omcirkeld.](home-read-aloud)
 
-1. Tik op het startscherm op de knop met het pratende gezichtje naast **+**. Je hoort wat **Vandaag** toont: afspraken, taken, gewoontes, boodschappen, maaltijden en verjaardagen.
+1. Tik op het startscherm op de knop met het pratende gezichtje naast **+**. Je hoort wat **Vandaag** toont: afspraken, taken, gewoontes, boodschappen, maaltijden en hoeveel verjaardagen er zijn, zonder namen.
 2. Tik er nog eens op om te stoppen. Als je het startscherm verlaat, stopt het ook.
 3. Houd de knop ingedrukt om de instellingen te openen.
 

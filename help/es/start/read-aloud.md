@@ -3,13 +3,13 @@ id: start-read-aloud
 title: Leer en voz alta: escucha lo que hay hoy
 summary: Un toque y tu teléfono te lee el día. Elige la voz y la velocidad, u oculta el botón.
 keywords: leer en voz alta, hablar, voz, escuchar, oír, texto a voz, velocidad, voz mejor, voz premium, accesibilidad, mañana
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-29
 ---
 daili puede leerte el día con la propia voz de tu teléfono. No se envía nada a ningún sitio.
 
 ![La pantalla de inicio con el botón Leer en voz alta, una cara que habla, junto al +. El botón Leer en voz alta está marcado con un círculo.](home-read-aloud)
 
-1. En la pantalla de inicio, toca el botón de la cara que habla junto al **+**. Oyes lo que muestra **Hoy**: eventos, tareas, hábitos, compras, comidas y cumpleaños.
+1. En la pantalla de inicio, toca el botón de la cara que habla junto al **+**. Oyes lo que muestra **Hoy**: eventos, tareas, hábitos, compras, comidas, y cuántos cumpleaños hay, sin nombres.
 2. Tócalo otra vez para pararlo. Salir de la pantalla de inicio también lo para.
 3. Mantenlo pulsado para abrir sus ajustes.
 

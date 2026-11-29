@@ -3,7 +3,7 @@ id: account-feedback
 title: Send feedback, eller bedøm daili
 summary: Skriv til os direkte fra appen, eller giv en bedømmelse i App Store eller Google Play.
 keywords: feedback, kontakt, support, skriv til os, fejl, idé, problem, bedøm, anmeldelse, stjerner, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Har du fundet en fejl eller fået en idé? Vi læser alle beskeder.
 
@@ -16,4 +16,4 @@ Har du fundet en fejl eller fået en idé? Vi læser alle beskeder.
 
 E-mailen har allerede din appversion, telefonens system og dit sprog nederst. Det hjælper os med at svare hurtigere.
 
-> Note: Ingen mailapp på telefonen? Skriv til support@daili.app.
+> Note: Ingen mailapp på telefonen? daili viser vores adresse, support@daili.app, med **Kopiér adresse** og **Del**.

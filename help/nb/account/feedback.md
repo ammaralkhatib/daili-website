@@ -3,7 +3,7 @@ id: account-feedback
 title: Send tilbakemelding, eller vurder daili
 summary: Skriv til oss rett fra appen, eller gi en vurdering i App Store eller Google Play.
 keywords: tilbakemelding, kontakt, support, skriv til oss, feil, idé, problem, vurder, anmeldelse, stjerner, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Har du funnet en feil, eller fått en idé? Vi leser alle meldinger.
 
@@ -16,4 +16,4 @@ Har du funnet en feil, eller fått en idé? Vi leser alle meldinger.
 
 E-posten har allerede appversjonen, telefonens system og språket ditt nederst. Det hjelper oss å svare raskere.
 
-> Note: Ingen e-postapp på telefonen? Skriv til support@daili.app.
+> Note: Ingen e-postapp på telefonen? Da viser daili adressen vår, support@daili.app, med **Kopier adresse** og **Del**.

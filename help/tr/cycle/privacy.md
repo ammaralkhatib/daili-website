@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Döngü hatırlatıcıları, kilit, takvim ve verilerin
 summary: Gizli hatırlatıcılar kur, Döngü'yü kilitle, kendi takviminde göster ve verilerini telefonunda tut.
 keywords: hatırlatıcı, kilit, face id, parmak izi, gizlilik, takvim, dışa aktar, içe aktar, yedek, sil
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 **Döngü ayarları** için Döngü'de dişli simgesine dokun.
 
@@ -16,4 +16,4 @@ translatedFrom: 2026-11-13
 
 Verilerin bu telefonda ve yedeğinde kalır, asla daili'nin sunucusuna gitmez. iCloud Backup'ı ya da Google yedeğini açık tut.
 
-> Note: Çıkış yapmak hatırlatıcıları durdurur. Hesabını silmek bu telefondaki verileri siler. Ayrıntılar daili.app'teki gizlilik politikasında.
+> Note: Çıkış yapmak hatırlatıcıları durdurur. Hesabını uygulamada silmek bu telefondaki verileri siler. Ayrıntılar gizlilik politikamızda.

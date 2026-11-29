@@ -3,7 +3,7 @@ id: account-feedback
 title: Kirim masukan atau beri nilai daili
 summary: Tulis ke kami langsung dari aplikasi, atau beri nilai di App Store atau Google Play.
 keywords: masukan, kontak, dukungan, kirim email, bug, ide, masalah, beri nilai, ulasan, bintang, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Menemukan bug, atau punya ide? Kami membaca setiap pesan.
 
@@ -16,4 +16,4 @@ Menemukan bug, atau punya ide? Kami membaca setiap pesan.
 
 Email itu sudah berisi versi aplikasi, sistem ponsel, dan bahasa Anda di bagian bawah. Itu membantu kami menjawab lebih cepat.
 
-> Note: Tidak ada aplikasi email di ponsel Anda? Tulis ke support@daili.app.
+> Note: Tidak ada aplikasi email di ponsel Anda? daili menampilkan alamat kami, support@daili.app, dengan **Salin alamat** dan **Bagikan**.

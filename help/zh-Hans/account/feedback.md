@@ -3,7 +3,7 @@ id: account-feedback
 title: 发送反馈或给 daili 打分
 summary: 直接在应用里给我们写信，或者在 App Store 或 Google Play 打分。
 keywords: 反馈, 联系, 客服, 发邮件, bug, 想法, 问题, 打分, 评价, 星级, 应用商店
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 发现了 bug，或者有什么想法？每条消息我们都会看。
 
@@ -16,4 +16,4 @@ translatedFrom: 2026-10-12
 
 邮件底部已经附上了你的应用版本、手机系统和语言，这样我们能更快回复。
 
-> Note: 手机上没有邮件应用？请写信到 support@daili.app。
+> Note: 手机上没有邮件应用？daili 会显示我们的地址 support@daili.app，并提供**复制地址**和**分享**。

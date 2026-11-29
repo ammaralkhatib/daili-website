@@ -3,7 +3,7 @@ id: budget-add
 title: Aggiungi una spesa
 summary: Digita l'importo sul tastierino, scegli una categoria e salva. Aggiungi dalla schermata iniziale, copia un movimento o aggiungi un'entrata.
 keywords: aggiungere, spesa, movimento, spendere, importo, tastierino, categoria, entrata, aggiunta rapida, copiare, annullare
-translatedFrom: 2026-10-16
+translatedFrom: 2026-11-29
 ---
 1. In un bilancio, tocca **Aggiungi spesa**.
 2. Digita l'importo. La tua ultima categoria è già scelta.
@@ -15,7 +15,7 @@ translatedFrom: 2026-10-16
 
 Tocca **Entrata** in alto per i soldi in arrivo. Ripeti, bolletta e nota sono in **Altro: ripeti, bolletta, nota, carta o contanti**. Tocca **Annulla** subito dopo aver salvato per tornare indietro.
 
-Nella schermata iniziale, tocca **+** sul riquadro Bilancio, oppure Aggiunta rapida → **Spesa**.
+Nella schermata iniziale, tocca **+** sul riquadro Bilancio, oppure tieni premuto il **+** rotondo → **Spesa**.
 
 Per aggiungere di nuovo un movimento, scorrilo verso destra, oppure aprilo e tocca **Aggiungi di nuovo** in **Altro: ripeti, bolletta, nota, carta o contanti**. Si apre una copia con la data di oggi; salvala.
 

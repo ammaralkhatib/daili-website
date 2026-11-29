@@ -3,7 +3,7 @@ id: budget-add
 title: Tilføj en udgift
 summary: Skriv beløbet på taltastaturet, vælg en kategori, og gem. Tilføj fra startskærmen, kopiér en post, eller tilføj en indtægt i stedet.
 keywords: tilføj, udgift, post, bruge, beløb, taltastatur, kategori, indtægt, tilføj hurtigt, kopiér, fortryd
-translatedFrom: 2026-10-16
+translatedFrom: 2026-11-29
 ---
 1. Tryk på **Tilføj udgift** i et budget.
 2. Skriv beløbet. Din seneste kategori er allerede valgt.
@@ -15,7 +15,7 @@ translatedFrom: 2026-10-16
 
 Tryk på **Indtægt** øverst for penge, der kommer ind. Flere valg finder du under **Mere: gentag, regning, note, kort eller kontant**. Tryk på **Fortryd** lige efter, at du har gemt, for at trække posten tilbage.
 
-På startskærmen trykker du på **+** på feltet Husholdningsbudget eller på Tilføj hurtigt → **Udgift**.
+På startskærmen trykker du på **+** på feltet Husholdningsbudget eller holder den runde **+** nede → **Udgift**.
 
 Vil du tilføje en post igen, så swipe den til højre, eller åbn den, og tryk på **Tilføj igen** under **Mere: gentag, regning, note, kort eller kontant**. En kopi med dagens dato åbner; gem den.
 

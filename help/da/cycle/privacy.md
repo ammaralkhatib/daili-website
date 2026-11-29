@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Cyklus: påmindelser, lås, kalender og dine data
 summary: Indstil private påmindelser, lås Cyklus, vis den i din egen kalender, og hold dine data på din telefon.
 keywords: påmindelse, lås, face id, fingeraftryk, privatliv, kalender, eksport, import, sikkerhedskopi, slet
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 Tryk på tandhjulet i Cyklus for **Indstillinger for cyklus**.
 
@@ -16,4 +16,4 @@ Tryk på tandhjulet i Cyklus for **Indstillinger for cyklus**.
 
 Dine data bliver på denne telefon og i dens sikkerhedskopi, aldrig på dailis server. Hold iCloud Backup eller Googles sikkerhedskopi slået til.
 
-> Note: Når du logger ud, stopper påmindelserne. Sletter du din konto, slettes dataene på denne telefon. Mere i privatlivspolitikken på daili.app.
+> Note: Når du logger ud, stopper påmindelserne. Sletter du din konto i appen, slettes dataene på denne telefon. Mere i vores privatlivspolitik.

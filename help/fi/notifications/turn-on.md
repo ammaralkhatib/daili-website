@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Ota ilmoitukset käyttöön
 summary: Anna dailin lähettää muistutuksia ja perheen päivityksiä tähän puhelimeen.
 keywords: ilmoitukset, ota käyttöön, salli, aktivoi, push, hälytykset, muistutukset, lupa, ääni, ei soi
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 daili voi muistuttaa tapahtumista, tehtävistä, syntymäpäivistä ja tavoista sekä kertoa, kun joku perheessäsi muuttaa jotain. Sitä varten puhelimesi täytyy sallia se.
 
@@ -16,4 +16,4 @@ daili voi muistuttaa tapahtumista, tehtävistä, syntymäpäivistä ja tavoista 
 
 Huomautus katoaa heti, kun ilmoitukset ovat päällä.
 
-> Note: daili kysyy myös itse vähän aloittamisen jälkeen ja silloin, kun asetat ensimmäisen muistutuksesi.
+> Note: daili kysyy myös itse ensimmäisenä päivänäsi heti tervetulovaiheiden jälkeen sekä silloin, kun tallennat jotain muistutuksen kanssa.

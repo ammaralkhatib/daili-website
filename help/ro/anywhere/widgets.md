@@ -5,16 +5,16 @@ summary: Vezi-ți planurile, bifează sarcini și cumpărături sau adaugă ceva
 keywords: widget, widgeturi, ecran principal, ecran de blocare, iphone, android, obiceiuri, cină, adăugare rapidă, zi de naștere, bifează, adaugă widget
 tipTitle: Planul tău pe ecranul telefonului
 tipBody: Adaugă un widget daili și vezi ce urmează fără să deschizi aplicația.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-29
 ---
-daili are widgeturi pentru calendar (**Calendar**, **Urmează** cu numărătoare inversă), **Cumpărături**, **Sarcini**, obiceiuri, numărătoarea până la zilele de naștere, cina de diseară, **Adăugare rapidă** (**Eveniment**, **Sarcină**, **Articol**, **Notiță**) și **Notiță rapidă**.
+daili are widgeturi pentru calendar (**Calendar**, **Urmează**), **Cumpărături**, **Sarcini**, **Obiceiuri**, **Numărătoare până la ziua de naștere**, **Cina de diseară**, **Adăugare rapidă** (4 butoane pe care le alegi tu) și **Notiță rapidă**.
 
 1. Ține apăsat pe un loc gol de pe ecranul de pornire.
 2. Pe iPhone, apasă pe **Editează**, apoi pe **Adaugă un widget**. Pe Android, apasă pe **Widgeturi**.
 3. Găsește daili, alege un widget și o mărime.
 4. Pe iPhone, apasă pe **Adaugă un widget**. Pe Android, trage-l la locul lui.
 
-Bifează sarcini, cumpărături și obiceiuri direct pe widget, chiar și pe cele înguste și înalte de pe Android. **+** adaugă ceva; apasă în altă parte ca să deschizi daili.
+Bifează sarcini, cumpărături și obiceiuri direct pe widget. Fără internet, bifele la sarcini și cumpărături rămân și se trimit mai târziu. **+** adaugă ceva; apasă în altă parte ca să deschizi daili.
 
 Widgetul **Calendar** arată și calendarele legate și pe cele din telefon. Un eveniment nou din telefon apare după ce deschizi daili.
 

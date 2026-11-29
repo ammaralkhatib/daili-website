@@ -3,7 +3,7 @@ id: account-feedback
 title: 의견 보내기와 daili 평가하기
 summary: 앱에서 바로 메일을 보내거나, App Store나 Google Play에 평점을 남겨 주세요.
 keywords: 의견, 피드백, 문의, 고객 지원, 메일, 버그, 아이디어, 문제, 평가, 리뷰, 별점, 앱스토어
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 버그를 찾았거나 아이디어가 있나요? 메시지는 하나도 빠짐없이 읽어요.
 
@@ -16,4 +16,4 @@ translatedFrom: 2026-10-12
 
 메일 아래쪽에는 앱 버전, 휴대폰 시스템, 언어가 이미 들어 있어요. 그래서 더 빨리 답해 드릴 수 있어요.
 
-> Note: 휴대폰에 메일 앱이 없나요? support@daili.app으로 메일을 보내 주세요.
+> Note: 휴대폰에 메일 앱이 없나요? daili가 저희 주소 support@daili.app을 **주소 복사**, **공유**와 함께 보여 줘요.

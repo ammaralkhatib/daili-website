@@ -3,7 +3,7 @@ id: account-feedback
 title: Envoyer un commentaire ou noter daili
 summary: Écris-nous directement depuis l'app, ou laisse une note dans l'App Store ou sur Google Play.
 keywords: commentaire, avis, contact, support, nous écrire, bug, idée, problème, noter, étoiles, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Tu as trouvé un bug, ou tu as une idée ? Nous lisons chaque message.
 
@@ -16,4 +16,4 @@ Tu as trouvé un bug, ou tu as une idée ? Nous lisons chaque message.
 
 En bas de l'e-mail, il y a déjà la version de l'app, le système de ton téléphone et ta langue. Cela nous aide à répondre plus vite.
 
-> Note: Pas d'app de messagerie sur ton téléphone ? Écris à support@daili.app.
+> Note: Pas d'app de messagerie sur ton téléphone ? daili affiche notre adresse, support@daili.app, avec **Copier l’adresse** et **Partager**.

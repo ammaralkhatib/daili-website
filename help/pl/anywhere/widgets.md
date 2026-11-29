@@ -5,16 +5,16 @@ summary: Zobacz swoje plany, odhaczaj zadania i zakupy albo dodaj coś nowego �
 keywords: widżet, widżety, ekran główny, ekran blokady, iphone, android, nawyki, kolacja, szybkie dodawanie, urodziny, odhaczanie, dodaj widżet
 tipTitle: Twój plan na ekranie głównym
 tipBody: Dodaj widżet daili i zobacz, co cię czeka, bez otwierania aplikacji.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-29
 ---
-daili ma widżety z planami (**Kalendarz**, **Najbliższe** z odliczaniem), **Zakupy**, **Zadania**, **Nawyki**, **Odliczanie do urodzin**, **Dzisiejsza kolacja**, **Szybkie dodawanie** (**Wydarzenie**, **Zadanie**, **Element**, **Notatka**) i **Szybka notatka**.
+daili ma widżety z planami (**Kalendarz**, **Najbliższe**), **Zakupy**, **Zadania**, **Nawyki**, **Odliczanie do urodzin**, **Dzisiejsza kolacja**, **Szybkie dodawanie** (4 przyciski do wyboru) i **Szybka notatka**.
 
 1. Przytrzymaj puste miejsce na ekranie głównym.
 2. Na iPhonie dotknij **Edycja**, a potem **Dodaj widżet**. Na Androidzie dotknij **Widżety**.
 3. Znajdź daili, wybierz widżet i rozmiar.
 4. Na iPhonie dotknij **Dodaj widżet**. Na Androidzie przeciągnij go na miejsce.
 
-Odhaczaj zadania, zakupy i nawyki prosto na widżecie, na Androidzie nawet na wąskich i wysokich. **+** pozwala coś dodać; dotknij w innym miejscu, żeby otworzyć daili.
+Odhaczaj zadania, zakupy i nawyki prosto na widżecie. Bez internetu odhaczone zadania i zakupy pozostają odhaczone, a daili wyśle je później. **+** pozwala coś dodać; dotknij w innym miejscu, żeby otworzyć daili.
 
 Widżet **Kalendarz** pokazuje też połączone kalendarze i kalendarze z telefonu. Nowe wydarzenie z telefonu pojawi się, gdy otworzysz daili.
 

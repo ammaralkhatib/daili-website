@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Attivare le notifiche
 summary: Lascia che daili mandi promemoria e aggiornamenti della famiglia a questo telefono.
 keywords: notifiche, attivare, consentire, abilitare, push, avvisi, promemoria, permesso, suono, non suona
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 daili può ricordarti eventi, attività, compleanni e abitudini, e dirti quando qualcuno della famiglia cambia qualcosa. Per farlo, il telefono deve consentirlo.
 
@@ -16,4 +16,4 @@ daili può ricordarti eventi, attività, compleanni e abitudini, e dirti quando 
 
 L'avviso sparisce appena le notifiche sono attive.
 
-> Note: daili te lo chiede anche da solo poco dopo che hai iniziato, e quando imposti il tuo primo promemoria.
+> Note: daili te lo chiede anche da solo il primo giorno, subito dopo i passi di benvenuto, e quando salvi qualcosa con un promemoria.

@@ -3,7 +3,7 @@ id: budget-add
 title: Tambah pengeluaran
 summary: Ketik jumlahnya di papan angka, pilih kategori, lalu simpan. Tambah dari Beranda, salin catatan, atau tambah pemasukan.
 keywords: tambah, pengeluaran, catatan, belanja, jumlah, papan angka, kategori, pemasukan, tambah cepat, salin, urungkan
-translatedFrom: 2026-10-16
+translatedFrom: 2026-11-29
 ---
 1. Di anggaran, ketuk **Tambah pengeluaran**.
 2. Ketik jumlahnya. Kategori terakhir Anda sudah terpilih.
@@ -15,7 +15,7 @@ translatedFrom: 2026-10-16
 
 Ketuk **Pemasukan** di atas untuk uang masuk. Ulangi, tagihan, dan catatan ada di **Lainnya: ulangi, tagihan, catatan, kartu atau tunai**. Ketuk **Urungkan** tepat setelah menyimpan untuk membatalkannya.
 
-Di Beranda, ketuk **+** di kotak Anggaran, atau Tambah cepat → **Pengeluaran**.
+Di Beranda, ketuk **+** di kotak Anggaran, atau tekan lama tombol bulat **+** → **Pengeluaran**.
 
 Untuk menambah catatan lagi, geser ke kanan, atau buka lalu ketuk **Tambah lagi** di **Lainnya: ulangi, tagihan, catatan, kartu atau tunai**. Salinan bertanggal hari ini terbuka; simpan.
 

@@ -5,19 +5,19 @@ summary: Vezi vremea acolo unde ești sau pentru un oraș ales de tine și adaug
 keywords: vremea, prognoză, ploaie, temperatură, locație, oraș, vânt, uv, răsărit, apus, rezumat zilnic, pe ore
 tipTitle: Vremea e pe Azi
 tipBody: Vezi vremea de azi și când vine ploaia, acolo unde ești sau pentru un oraș ales de tine.
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
-În partea de sus a ecranului **Azi**, apasă pe **Folosește locația mea** sau pe **Alege un oraș**.
+Pe ecranul principal, apasă pe vremea din partea de sus sau pe dala **Vremea**. Prima dată, apasă pe **Folosește locația mea** sau pe **Alege un oraș**.
 
-1. Apasă pe card ca să deschizi ecranul **Vremea**.
-2. Vezi următoarele 24 de ore și **10 zile**. Apasă pe o zi ca să-i vezi orele.
+1. Ecranul **Vremea** arată următoarele 24 de ore și **10 zile**.
+2. Apasă pe o zi ca să-i vezi orele.
 3. Derulează în jos pentru vânt, UV, umiditate, răsărit și apus.
 
 ![Ecranul Vremea, cu cerul, orele următoare și 10 zile. Rândul de azi este încercuit.](start-weather)
 
-Pe ecranul principal, vremea din partea de sus deschide ecranul **Vremea**. Dala **Vremea** îți spune când vine ploaia. Ca s-o ascunzi: **⋯** → **Ascunde vremea**, sau **Vremea pe Azi** în **Setări**.
+Pe **Azi**, rândul cu vremea îl deschide și el. Ca să ascunzi vremea din Azi: **⋯** → **Ascunde vremea din Azi** aici, sau **Vremea pe Azi** în **Setări**.
 
-În **Calendar**, fișa zilei de azi sau a unei zile care urmează arată vremea în dreapta sus. Pe ecranul principal, apasă pe următorul eveniment din cardul săptămânii ca să vezi vremea pe ore.
+În **Calendar**, fișa zilei de azi sau a unei zile care urmează arată vremea oră cu oră. Pe ecranul principal, apasă pe evenimentele din cardul săptămânii ca să vezi vremea pe ore.
 
 ![Fișa zilei de azi cu vremea în dreapta sus (16° / 7°). Vremea este încercuită.](calendar-day-weather)
 

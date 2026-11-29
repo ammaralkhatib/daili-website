@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Pripomienky Cyklu, zámok, kalendár a tvoje údaje
 summary: Nastav si súkromné pripomienky, zamkni Cyklus, zobraz ho vo svojom kalendári a nechaj si údaje v telefóne.
 keywords: pripomienka, zámok, face id, odtlačok prsta, súkromie, kalendár, export, import, záloha, vymazať
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 V Cykle ťukni na ozubené koliesko, otvoria sa **Nastavenia cyklu**.
 
@@ -16,4 +16,4 @@ V Cykle ťukni na ozubené koliesko, otvoria sa **Nastavenia cyklu**.
 
 Tvoje údaje zostávajú v tomto telefóne a v jeho zálohe, nikdy nie na serveri daili. Nechaj zapnuté iCloud Backup alebo zálohu Google.
 
-> Note: Po odhlásení prestanú pripomienky. Vymazaním účtu sa údaje v tomto telefóne zmažú. Viac v zásadách ochrany súkromia na daili.app.
+> Note: Po odhlásení prestanú pripomienky. Vymazaním účtu v aplikácii sa údaje v tomto telefóne zmažú. Viac v našich zásadách ochrany súkromia.

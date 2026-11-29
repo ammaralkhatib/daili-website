@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Zyklus: Erinnerungen, Sperre, Kalender und deine Daten
 summary: Stell private Erinnerungen ein, sperre Zyklus, zeig ihn in deinem eigenen Kalender und behalte deine Daten auf deinem Handy.
 keywords: erinnerung, sperre, face id, fingerabdruck, privatsphäre, kalender, export, import, backup, löschen
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 Tippe in Zyklus auf das Zahnrad für die **Zyklus-Einstellungen**.
 
@@ -16,4 +16,4 @@ Tippe in Zyklus auf das Zahnrad für die **Zyklus-Einstellungen**.
 
 Deine Daten bleiben auf diesem Handy und in seinem Backup, nie auf dem Server von daili. Lass iCloud Backup oder das Google-Backup an.
 
-> Note: Wenn du dich abmeldest, stoppen die Erinnerungen. Wenn du dein Konto löschst, werden die Daten auf diesem Handy gelöscht. Mehr in der Datenschutzerklärung auf daili.app.
+> Note: Wenn du dich abmeldest, stoppen die Erinnerungen. Wenn du dein Konto in der App löschst, werden die Daten auf diesem Handy gelöscht. Mehr in unserer Datenschutzerklärung.

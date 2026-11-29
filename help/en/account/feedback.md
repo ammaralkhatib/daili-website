@@ -7,7 +7,7 @@ keywords: feedback, contact, support, email us, bug, idea, problem, rate, review
 routes: /settings
 tryIt: /settings
 since: 1.1.0
-updated: 2026-10-12
+updated: 2026-11-29
 order: 8
 media: account-feedback
 related: notifications-help
@@ -23,4 +23,4 @@ Found a bug, or have an idea? We read every message.
 
 The email already has your app version, your phone's system and your language at the bottom. That helps us answer faster.
 
-> Note: No mail app on your phone? Write to support@daili.app.
+> Note: No mail app on your phone? daili shows our address, support@daili.app, with **Copy address** and **Share**.

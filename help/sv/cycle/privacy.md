@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Menscykel: påminnelser, lås, kalender och dina data
 summary: Ställ in privata påminnelser, lås Menscykel, visa den i din egen kalender och ha dina data på din telefon.
 keywords: påminnelse, lås, face id, fingeravtryck, integritet, kalender, export, import, säkerhetskopia, radera
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 Tryck på kugghjulet i Menscykel för **Inställningar för menscykel**.
 
@@ -16,4 +16,4 @@ Tryck på kugghjulet i Menscykel för **Inställningar för menscykel**.
 
 Dina data stannar på den här telefonen och i dess säkerhetskopia, aldrig på dailis server. Ha iCloud Backup eller Googles säkerhetskopiering påslagen.
 
-> Note: Om du loggar ut slutar påminnelserna. Om du raderar ditt konto raderas data på den här telefonen. Mer i integritetspolicyn på daili.app.
+> Note: Om du loggar ut slutar påminnelserna. Om du raderar ditt konto i appen raderas data på den här telefonen. Mer i vår integritetspolicy.

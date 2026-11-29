@@ -3,7 +3,7 @@ id: budget-add
 title: Adaugă o cheltuială
 summary: Scrie suma pe tastatura numerică, alege o categorie și salvează. Adaugă de pe ecranul principal, copiază o înregistrare sau adaugă un venit.
 keywords: adaugă, cheltuială, înregistrare, sumă, tastatură numerică, categorie, venit, adăugare rapidă, copiază, anulează
-translatedFrom: 2026-10-16
+translatedFrom: 2026-11-29
 ---
 1. Într-un buget, apasă pe **Adaugă o cheltuială**.
 2. Scrie suma. Ultima ta categorie e deja aleasă.
@@ -15,7 +15,7 @@ translatedFrom: 2026-10-16
 
 Pentru banii care intră, apasă sus pe **Venit**. Repetarea, factura și nota sunt la **Mai mult: repetare, factură, notă, card sau numerar**. Imediat după salvare, apasă pe **Anulează** ca s-o retragi.
 
-Pe ecranul principal, apasă pe **+** pe cardul Buget sau pe Adăugare rapidă → **Cheltuială**.
+Pe ecranul principal, apasă pe **+** pe cardul Buget sau ține apăsat pe **+** rotund → **Cheltuială**.
 
 Ca să adaugi din nou o înregistrare, glisează pe ea spre dreapta sau deschide-o și apasă pe **Adaugă din nou** la **Mai mult: repetare, factură, notă, card sau numerar**. Se deschide o copie cu data de azi; salveaz-o.
 

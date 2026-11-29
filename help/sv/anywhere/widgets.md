@@ -5,16 +5,16 @@ summary: Se dina planer, bocka av uppgifter och inköp eller lägg till något n
 keywords: widget, widgetar, hemskärm, låsskärm, iphone, android, vanor, middag, snabbt lägga till, födelsedag, bocka av, lägg till widget
 tipTitle: Din planering på hemskärmen
 tipBody: Lägg till en daili-widget och se vad som händer härnäst utan att öppna appen.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-29
 ---
-daili har widgetar för kalendern (**Kalender**, **Näst på tur** med nedräkning), **Inköp**, **Uppgifter**, **Vanor**, nedräkning till födelsedagar, kvällens middag, **Lägg till snabbt** (**Händelse**, **Uppgift**, **Post**, **Anteckning**) och **Snabbanteckning**.
+daili har widgetar för kalendern (**Kalender**, **Näst på tur**), **Inköp**, **Uppgifter**, **Vanor**, nedräkning till födelsedagar, kvällens middag, **Lägg till snabbt** (4 knappar som du väljer) och **Snabbanteckning**.
 
 1. Håll fingret på en tom plats på hemskärmen.
 2. På iPhone trycker du på **Redigera** och sedan på **Lägg till widget**. På Android trycker du på **Widgetar**.
 3. Leta upp daili, välj en widget och en storlek.
 4. På iPhone trycker du på **Lägg till widget**. På Android drar du den på plats.
 
-Bocka av uppgifter, inköp och vanor direkt i widgeten, även i smala, höga widgetar på Android. **+** lägger till något; tryck någon annanstans så öppnas daili.
+Bocka av uppgifter, inköp och vanor direkt i widgeten. Utan internet ligger bockarna för uppgifter och inköp kvar och skickas senare. **+** lägger till något; tryck någon annanstans så öppnas daili.
 
 Widgeten **Kalender** visar också länkade kalendrar och telefonens kalendrar. En ny händelse i telefonen syns när du har öppnat daili.
 

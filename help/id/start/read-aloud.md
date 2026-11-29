@@ -3,13 +3,13 @@ id: start-read-aloud
 title: Bacakan: dengarkan agenda hari ini
 summary: Satu ketukan dan ponsel Anda membacakan hari Anda. Pilih suara dan kecepatannya, atau sembunyikan tombolnya.
 keywords: bacakan, baca keras, suara, dengarkan, teks ke suara, kecepatan, suara lebih bagus, suara premium, aksesibilitas, pagi
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-29
 ---
 daili bisa membacakan hari Anda, dengan suara ponsel Anda sendiri. Tidak ada yang dikirim ke mana pun.
 
 ![Beranda dengan tombol Bacakan, wajah yang berbicara, di sebelah +. Tombol Bacakan dilingkari.](home-read-aloud)
 
-1. Di Beranda, ketuk tombol wajah berbicara di sebelah **+**. Anda mendengar apa yang ditampilkan **Hari ini**: acara, tugas, kebiasaan, belanja, menu makan, dan ulang tahun.
+1. Di Beranda, ketuk tombol wajah berbicara di sebelah **+**. Anda mendengar apa yang ditampilkan **Hari ini**: acara, tugas, kebiasaan, belanja, menu makan, dan jumlah ulang tahun, tanpa nama.
 2. Ketuk lagi untuk berhenti. Keluar dari Beranda juga menghentikannya.
 3. Tekan lama tombolnya untuk membuka pengaturannya.
 

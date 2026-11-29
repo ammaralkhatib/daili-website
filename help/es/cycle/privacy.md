@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Recordatorios de Ciclo, bloqueo, calendario y tus datos
 summary: Pon recordatorios privados, bloquea Ciclo, muéstralo en tu propio calendario y guarda tus datos en tu teléfono.
 keywords: recordatorio, bloqueo, face id, huella, privacidad, calendario, exportar, importar, copia de seguridad, borrar
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 En Ciclo, toca el engranaje para ir a **Ajustes del ciclo**.
 
@@ -16,4 +16,4 @@ En Ciclo, toca el engranaje para ir a **Ajustes del ciclo**.
 
 Tus datos se quedan en este teléfono y en su copia de seguridad, nunca en el servidor de daili. Mantén activada iCloud Backup o la copia de seguridad de Google.
 
-> Note: Si cierras sesión, los recordatorios se detienen. Si borras tu cuenta, se borran los datos de este teléfono. Más información en la política de privacidad en daili.app.
+> Note: Si cierras sesión, los recordatorios se detienen. Si borras tu cuenta en la app, se borran los datos de este teléfono. Más información en nuestra política de privacidad.

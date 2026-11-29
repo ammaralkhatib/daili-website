@@ -1,23 +1,27 @@
 ---
 id: anywhere-widgets-settings
 title: Valitse, mitä widget näyttää
-summary: Valitse, minkä perheen tai ryhmän widget näyttää, sen ostoslista ja näyttääkö se vain sinun tehtäväsi ja tapasi vai kaikkien.
-keywords: widget, widgetin asetukset, muokkaa widgetiä, määritä uudelleen, perhe, ryhmä, ostoslista, tehtävät, tavat, vain omat, kaikki, kotinäyttö
-translatedFrom: 2026-11-16
+summary: Valitse, minkä perheen widget näyttää, sen ostoslista, kenen tehtävät ja tavat, viikkopalkki ja Pikalisäyksen painikkeet.
+keywords: widget, widgetin asetukset, muokkaa widgetiä, määritä uudelleen, perhe, ostoslista, tehtävät, tavat, vain omat, näytä viikko, pikalisäys, kotinäyttö
+translatedFrom: 2026-11-29
 ---
-Kaikissa kotinäytön widgeteissä paitsi **Pikalisäys** on omat asetukset.
+Jokaisessa kotinäytön widgetissä on asetukset.
 
 1. Paina widgetiä pitkään.
-2. Napauta iPhonessa **Muokkaa widgetiä**. Androidin versiossa 12 tai uudemmassa napauta kynää tai Määritä uudelleen. Vanhempi Android näyttää asetukset kerran, kun lisäät widgetin.
+2. Napauta iPhonessa **Muokkaa widgetiä**. Androidin versiossa 12 tai uudemmassa napauta kynää tai Määritä uudelleen. Vanhempi Android: kun lisäät sen.
 3. Valitse, mitä se näyttää. Androidissa napauta sitten **Valmis**.
 
-**Perhe tai ryhmä** (Android: ensimmäinen rivi): **Aktiivinen perhe** seuraa dailissa avoinna olevaa perhettä, tai valitse yksi perhe, joka näkyy aina. Jos widgetissä lukee **Lataa napauttamalla**, napauta sitä.
+**Perhe tai ryhmä**: **Aktiivinen perhe** seuraa dailia, tai valitse yksi perhe.
 
 **Ostokset**: valitse kohdassa **Lista** joko **Uusin** tai jokin listoistasi.
 
 **Tehtävät**: valitse kohdassa **Näytä** joko **Omat** tai **Kaikki**. **Aikaväli**: **Tänään**, **Tämä viikko** tai **Kaikki**. **Lisää listaan**: mihin listaan **+** lisää, **Viimeksi käytetty lista** tai itse valitsemasi.
 
 **Tavat**: valitse kohdassa **Näytä** joko **Perhe** tai **Vain omat**.
+
+Laita isossa **Kalenteri**-widgetissä **Näytä viikko** pois päältä, niin näet enemmän tapahtumia.
+
+**Pikalisäys**: **Painike 1** – **Painike 4**, kukin joko **Tapahtuma**, **Tehtävä**, **Kohde**, **Muistiinpano**, **Tapa** tai **Ateria**.
 
 Lukitusnäytön widgetit, **Pikalisäys** ja kello seuraavat aina aktiivista perhettä.
 

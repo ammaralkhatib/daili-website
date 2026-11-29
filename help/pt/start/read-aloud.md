@@ -3,13 +3,13 @@ id: start-read-aloud
 title: Ler em voz alta: ouça o que tem para hoje
 summary: Um toque e o celular lê o seu dia. Escolha a voz e a velocidade, ou esconda o botão.
 keywords: ler em voz alta, falar, voz, escutar, ouvir, texto para fala, velocidade, voz melhor, voz premium, acessibilidade, manhã
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-29
 ---
 O daili pode ler o seu dia para você, com a própria voz do celular. Nada é enviado para lugar nenhum.
 
 ![A tela inicial com o botão Ler em voz alta, um rosto falando, ao lado do +. O botão Ler em voz alta está circulado.](home-read-aloud)
 
-1. Na tela inicial, toque no botão do rosto falando, ao lado do **+**. Você ouve o que **Hoje** mostra: eventos, tarefas, hábitos, compras, refeições e aniversários.
+1. Na tela inicial, toque no botão do rosto falando, ao lado do **+**. Você ouve o que **Hoje** mostra: eventos, tarefas, hábitos, compras, refeições e quantos aniversários há, sem nomes.
 2. Toque de novo para parar. Sair da tela inicial também para.
 3. Toque e segure para abrir os ajustes dele.
 

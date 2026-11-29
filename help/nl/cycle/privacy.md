@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Cyclus: herinneringen, vergrendeling, agenda en je gegevens
 summary: Stel privéherinneringen in, vergrendel Cyclus, toon het in je eigen agenda en houd je gegevens op je telefoon.
 keywords: herinnering, vergrendelen, face id, vingerafdruk, privacy, agenda, exporteren, importeren, back-up, verwijderen
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 Tik in Cyclus op het tandwiel voor **Cyclusinstellingen**.
 
@@ -16,4 +16,4 @@ Tik in Cyclus op het tandwiel voor **Cyclusinstellingen**.
 
 Je gegevens blijven op deze telefoon en in de back-up ervan, nooit op de server van daili. Laat iCloud Backup of de Google-back-up aanstaan.
 
-> Note: Als je uitlogt, stoppen de herinneringen. Verwijder je je account, dan worden de gegevens op deze telefoon gewist. Meer in het privacybeleid op daili.app.
+> Note: Als je uitlogt, stoppen de herinneringen. Verwijder je je account in de app, dan worden de gegevens op deze telefoon gewist. Meer in ons privacybeleid.

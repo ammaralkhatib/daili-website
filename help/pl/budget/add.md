@@ -3,7 +3,7 @@ id: budget-add
 title: Dodaj wydatek
 summary: Wpisz kwotę na klawiaturze numerycznej, wybierz kategorię i zapisz. Dodawaj z ekranu głównego, kopiuj wpisy albo dodaj przychód.
 keywords: dodaj, wydatek, wpis, wydać, kwota, klawiatura numeryczna, kategoria, przychód, szybkie dodawanie, kopiuj, cofnij
-translatedFrom: 2026-10-16
+translatedFrom: 2026-11-29
 ---
 1. W budżecie dotknij **Dodaj wydatek**.
 2. Wpisz kwotę. Ostatnio używana kategoria jest już wybrana.
@@ -15,7 +15,7 @@ translatedFrom: 2026-10-16
 
 Dotknij **Przychód** u góry, gdy pieniądze wpływają. Powtarzanie, rachunek i notatkę znajdziesz pod **Więcej: powtarzanie, rachunek, notatka, karta lub gotówka**. Dotknij **Cofnij** zaraz po zapisaniu, żeby wycofać wpis.
 
-Na ekranie głównym dotknij **+** na kafelku Budżet albo wybierz Szybkie dodawanie → **Wydatek**.
+Na ekranie głównym dotknij **+** na kafelku Budżet albo przytrzymaj okrągły **+** → **Wydatek**.
 
 Żeby dodać wpis jeszcze raz, przesuń go w prawo albo otwórz go i dotknij **Dodaj ponownie** pod **Więcej: powtarzanie, rachunek, notatka, karta lub gotówka**. Otworzy się kopia z dzisiejszą datą; zapisz ją.
 

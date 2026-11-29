@@ -3,7 +3,7 @@ id: account-feedback
 title: Enviar comentarios o valorar daili
 summary: Escríbenos directamente desde la app, o deja una valoración en la App Store o en Google Play.
 keywords: comentarios, opinión, contacto, soporte, escribirnos, error, idea, valorar, reseña, estrellas, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 ¿Has encontrado un error o tienes una idea? Leemos todos los mensajes.
 
@@ -16,4 +16,4 @@ translatedFrom: 2026-10-12
 
 Al final del correo ya aparecen la versión de la app, el sistema de tu teléfono y tu idioma. Así podemos responder antes.
 
-> Note: ¿No tienes app de correo en el teléfono? Escribe a support@daili.app.
+> Note: ¿No tienes app de correo en el teléfono? daili muestra nuestra dirección, support@daili.app, con **Copiar dirección** y **Compartir**.

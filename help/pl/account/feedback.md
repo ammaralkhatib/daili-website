@@ -3,7 +3,7 @@ id: account-feedback
 title: Wyślij opinię albo oceń daili
 summary: Napisz do nas prosto z aplikacji albo wystaw ocenę w App Store lub Google Play.
 keywords: opinia, kontakt, pomoc techniczna, napisz do nas, błąd, pomysł, problem, oceń, recenzja, gwiazdki, app store, sklep play
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Trafił ci się błąd albo masz pomysł? Czytamy każdą wiadomość.
 
@@ -16,4 +16,4 @@ Trafił ci się błąd albo masz pomysł? Czytamy każdą wiadomość.
 
 Na dole e-maila jest już wersja aplikacji, system twojego telefonu i twój język. Dzięki temu odpowiadamy szybciej.
 
-> Note: Nie masz w telefonie aplikacji pocztowej? Napisz na support@daili.app.
+> Note: Nie masz w telefonie aplikacji pocztowej? daili pokaże nasz adres, support@daili.app, z przyciskami **Kopiuj adres** i **Udostępnij**.

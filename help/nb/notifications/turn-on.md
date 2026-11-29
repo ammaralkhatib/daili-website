@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Slå på varsler
 summary: La daili sende påminnelser og oppdateringer fra familien til denne telefonen.
 keywords: varsler, slå på, tillat, aktiver, push, varslinger, påminnelser, tillatelse, lyd, ringer ikke
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 daili kan minne deg på hendelser, oppgaver, bursdager og vaner, og si fra når noen i familien endrer noe. Da må telefonen din tillate det.
 
@@ -16,4 +16,4 @@ daili kan minne deg på hendelser, oppgaver, bursdager og vaner, og si fra når 
 
 Meldingen forsvinner så snart varsler er slått på.
 
-> Note: daili spør også selv en liten stund etter at du har begynt, og når du stiller inn din første påminnelse.
+> Note: daili spør også selv den første dagen din, rett etter velkomststegene, og når du lagrer noe med en påminnelse.

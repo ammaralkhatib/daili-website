@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Promemoria di Ciclo, blocco, calendario e i tuoi dati
 summary: Imposta promemoria privati, blocca Ciclo, mostralo nel tuo calendario e tieni i dati sul telefono.
 keywords: promemoria, blocco, face id, impronta, privacy, calendario, esportare, importare, backup, eliminare
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 In Ciclo, tocca l'ingranaggio per le **Impostazioni del ciclo**.
 
@@ -16,4 +16,4 @@ In Ciclo, tocca l'ingranaggio per le **Impostazioni del ciclo**.
 
 I tuoi dati restano su questo telefono e nel suo backup, mai sul server di daili. Tieni attivi iCloud Backup o il backup di Google.
 
-> Note: Se esci dall'account, i promemoria si fermano. Se elimini l'account, i dati su questo telefono vengono cancellati. Altre informazioni nell'informativa sulla privacy su daili.app.
+> Note: Se esci dall'account, i promemoria si fermano. Se elimini l'account nell'app, i dati su questo telefono vengono cancellati. Altre informazioni nella nostra informativa sulla privacy.

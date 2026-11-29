@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Lembretes do Ciclo, bloqueio, calendário e seus dados
 summary: Defina lembretes privados, bloqueie o Ciclo, mostre-o no seu próprio calendário e mantenha seus dados no celular.
 keywords: lembrete, bloqueio, face id, digital, privacidade, calendário, exportar, importar, backup, apagar
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 No Ciclo, toque na engrenagem para ver **Configurações do ciclo**.
 
@@ -16,4 +16,4 @@ No Ciclo, toque na engrenagem para ver **Configurações do ciclo**.
 
 Seus dados ficam neste celular e no backup dele, nunca no servidor do daili. Deixe o iCloud Backup ou o backup do Google ativado.
 
-> Note: Sair da conta interrompe os lembretes. Excluir sua conta apaga os dados deste celular. Saiba mais na política de privacidade em daili.app.
+> Note: Sair da conta interrompe os lembretes. Excluir sua conta no app apaga os dados deste celular. Saiba mais na nossa política de privacidade.

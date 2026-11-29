@@ -3,13 +3,13 @@ id: start-read-aloud
 title: Les opp: hør hva som skjer i dag
 summary: Ett trykk, så leser telefonen opp dagen din. Velg stemme og hastighet, eller skjul knappen.
 keywords: les opp, opplesning, stemme, lytte, høre, tekst til tale, hastighet, bedre stemme, premium-stemme, tilgjengelighet, morgen
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-29
 ---
 daili kan lese opp dagen din, med telefonens egen stemme. Ingenting sendes noe sted.
 
 ![Startskjermen med knappen Les opp, et snakkende ansikt, ved siden av +. Knappen Les opp er ringet inn.](home-read-aloud)
 
-1. Trykk på knappen med det snakkende ansiktet ved siden av **+** på startskjermen. Du hører det **I dag** viser: hendelser, oppgaver, vaner, innkjøp, måltider og bursdager.
+1. Trykk på knappen med det snakkende ansiktet ved siden av **+** på startskjermen. Du hører det **I dag** viser: hendelser, oppgaver, vaner, innkjøp, måltider og hvor mange bursdager det er, uten navn.
 2. Trykk på den igjen for å stoppe. Går du ut av startskjermen, stopper den også.
 3. Hold fingeren på den for å åpne innstillingene.
 

@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Pornește notificările
 summary: Lasă daili să trimită mementouri și noutăți din familie pe acest telefon.
 keywords: notificări, pornește, permite, activează, push, alerte, mementouri, permisiune, sunet, nu sună
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 daili îți poate aminti de evenimente, sarcini, zile de naștere și obiceiuri și te poate anunța când cineva din familie schimbă ceva. Pentru asta, telefonul tău trebuie să permită.
 
@@ -16,4 +16,4 @@ daili îți poate aminti de evenimente, sarcini, zile de naștere și obiceiuri 
 
 Nota dispare imediat ce notificările sunt pornite.
 
-> Note: daili te mai întreabă și singur, la puțin timp după ce începi, și când setezi primul memento.
+> Note: daili te mai întreabă și singur în prima zi, imediat după pașii de bun venit, și când salvezi ceva cu un memento.

@@ -7,7 +7,7 @@ keywords: add, expense, entry, spend, amount, number pad, category, income, quic
 routes: /budget/:id
 tryIt: /budget
 since: 1.11.0
-updated: 2026-10-16
+updated: 2026-11-29
 media: budget-entry
 order: 2
 related: budget-start, budget-bills, budget-repeating, start-edit-home
@@ -22,7 +22,7 @@ related: budget-start, budget-bills, budget-repeating, start-edit-home
 
 Tap **Income** at the top for money coming in. Repeat, bill and note are under **More: repeat, bill, note, card or cash**. Tap **Undo** right after saving to take it back.
 
-On Home, tap **+** on the Budget tile, or Quick add → **Expense**.
+On Home, tap **+** on the Budget tile, or press and hold the round **+** → **Expense**.
 
 To add an entry again, swipe it right, or open it and tap **Add again** under **More: repeat, bill, note, card or cash**. A copy dated today opens; save it.
 

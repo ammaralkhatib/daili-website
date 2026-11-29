@@ -1,21 +1,23 @@
 ---
 id: start-today
 title: Obrazovka Dnes
-summary: Všechno, co je na dnešek, v jednom seznamu: události, úkoly, nákupy a jídla.
-keywords: dnes, dnešek, agenda, denní, přehled, co je dnes, program, na dnešek, dnes večer, večeře, počasí
-translatedFrom: 2026-11-10
+summary: Všechno, co je na dnešek, na jednom panelu: události, úkoly, návyky, nákupy, jídla a narozeniny.
+keywords: dnes, dnešek, agenda, přehled, co je dnes, program, na dnešek, panel, dnes kdykoli, počasí
+translatedFrom: 2026-11-29
 ---
-Obrazovka Dnes ukazuje na jednom místě, co má tvoje rodina dnes na programu.
+Dnes ukazuje, co má tvoje rodina na programu. Na telefonu se otevře jako panel nad domovskou obrazovkou.
 
 ![Obrazovka Dnes. Zakroužkovaná je karta počasí nahoře.](start-today)
 
-1. Na domovské obrazovce klepni vpravo nahoře na ikonu kalendáře, mezi počasím a zvonkem.
-2. Projdi jednotlivé části, třeba **Úkoly**, **Nákupy** a **Dnešní jídla**.
-3. Klepnutím na odkaz pod částí, třeba **Kalendář** nebo **Všechny úkoly**, otevřeš celou obrazovku.
-4. Vrať se zpátky na domovskou obrazovku.
+1. Na telefonu se otevře sám jednou denně. Nebo klepni na ikonu kalendáře nahoře na domovské obrazovce.
+2. Nahoře je všechno s časem: události, úkoly s časem a jídla. Pod **Dnes kdykoli**: **Narozeniny**, **Úkoly**, **Návyky** a **Nákupy**.
+3. Úkoly a návyky tu můžeš odškrtnout. Většina řádků se otevře klepnutím.
+4. Zavřeš ho přejetím dolů, klepnutím na domovskou obrazovku nad ním nebo na X.
 
-Když je počasí zapnuté, jeho karta je nahoře. Stažením dolů ji obnovíš, klepnutím na ni otevřeš obrazovku **Počasí**.
+Když máš nastavené místo a zapnuté **Počasí v Dnes**, řádek s počasím pod názvem otevře **Počasí**.
 
-V části **Dnešní jídla** ukazuje **Dnes večer** dnešní večeři, s tlačítkem **Recept**, pokud má recept. Ještě nic naplánovaného? Klepni na jedno ze 3 jídel, která jíte často, a naplánuj ho, nebo na **Naplánovat týden**.
+Kdy se má otevírat, vybereš v **Nastavení** → **Zobrazit Dnes při otevření Daili**: **Jednou denně**, **Pokaždé** nebo **Nikdy**.
 
-Prázdné části zůstávají skryté. Ve volný den uvidíš **Dnes nic nemáš**.
+Prázdné skupiny zůstávají skryté. Ve volný den uvidíš **Dnes nic nemáš**.
+
+Na tabletu je Dnes celá obrazovka s kartou počasí a částí **Dnešní jídla**.

@@ -1,25 +1,25 @@
 ---
 id: start-edit-home
 title: Muokkaa aloitusnäyttöä: piilota ja järjestä ruutuja
-summary: Nosta eniten käyttämäsi ruudut ylös ja piilota ne, joita et tarvitse.
-keywords: aloitusnäyttö, ruudut, järjestä, siirrä, järjestys, piilota, poista, näytä, mukauta, asettelu, kierto
-translatedFrom: 2026-11-26
+summary: Nosta eniten käyttämäsi ruudut ylös, piilota ne, joita et tarvitse, ja valitse ruutujen koko.
+keywords: aloitusnäyttö, ruudut, järjestä, siirrä, järjestys, piilota, näytä, mukauta, asettelu, ruutujen koko, kierto
+translatedFrom: 2026-11-29
 ---
-Voit valita, mitkä ruudut aloitusnäyttö näyttää ja missä järjestyksessä. Jokaista ruutua voi siirtää tai piilottaa, myös **Muistiinpanot**.
+Jokaista aloitusnäytön ruutua voi siirtää tai piilottaa, myös **Muistiinpanot**.
 
 ![Aloitusnäyttö muokkaustilassa, jokaisessa ruudussa ×. Haalea Kierto-ruutu plusmerkkeineen on ympyröity.](start-edit-home)
 
 1. Paina aloitusnäytöllä mitä tahansa ruutua pitkään, kunnes ruudut heiluvat. Tai napauta aloitusnäytön lopussa katkoviivoin reunustettua ruutua **Muokkaa aloitusnäyttöä**.
 2. Vedä ruutu uuteen paikkaan.
 3. Piilota ruutu napauttamalla siinä **×**. Tuo piilotettu ruutu takaisin napauttamalla **+**.
-4. Napauta oikeasta alakulmasta **Valmis**.
+4. Napauta oikeasta alakulmasta **Valmis**. Sen vieressä olevasta kohdasta **Ruutujen koko** valitset kaikille ruuduille koon **Suuri**, **Keski** tai **Pieni**.
 
 ![Aloitusnäytön loppu: Perhe-ruutu ja sen jälkeen katkoviivoin reunustettu Muokkaa aloitusnäyttöä -ruutu, joka on ympyröity.](start-edit-home-tile)
 
 **Kierto** toimii kuten muutkin ruudut. Ennen käyttöönottoa siinä näkyy vain nimi; napautus avaa Kierron.
 
-Saman voi tehdä myös kohdassa **Asetukset**, osiossa **Aloitusnäyttö**: laita ruudut päälle tai pois ja vedä niitä kahvasta.
+Saman voi tehdä myös kohdassa **Asetukset**, osiossa **Aloitusnäyttö**: valitse **Ruutujen koko**, laita ruudut päälle tai pois ja vedä niitä kahvasta.
 
-Toiminnot, jotka valitsit luotuasi ensimmäisen perheesi tai liityttyäsi siihen, määräävät nämä ruudut. Ruutu **Perhe** on viimeisenä, kunnes siirrät sitä.
+Ensimmäiselle perheellesi valitsemasi toiminnot määräävät nämä ruudut. Ruutu **Perhe** on viimeisenä, kunnes siirrät sitä.
 
 > Note: Asettelu tallentuu vain tähän puhelimeen. Jokainen perheenjäsen järjestää oman aloitusnäyttönsä.

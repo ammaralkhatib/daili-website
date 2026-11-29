@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Kierron muistutukset, lukitus, kalenteri ja tietosi
 summary: Aseta yksityisiä muistutuksia, lukitse Kierto, näytä se omassa kalenterissasi ja pidä tietosi puhelimessasi.
 keywords: muistutus, lukitus, face id, sormenjälki, yksityisyys, kalenteri, vienti, tuonti, varmuuskopio, poisto
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 Napauta Kierrossa ratasta, niin pääset kohtaan **Kierron asetukset**.
 
@@ -16,4 +16,4 @@ Napauta Kierrossa ratasta, niin pääset kohtaan **Kierron asetukset**.
 
 Tietosi pysyvät tässä puhelimessa ja sen varmuuskopiossa, eivät koskaan dailin palvelimella. Pidä iCloud Backup tai Googlen varmuuskopio päällä.
 
-> Note: Uloskirjautuminen lopettaa muistutukset. Tilin poistaminen poistaa tiedot tästä puhelimesta. Lisää tietoa tietosuojaselosteessa osoitteessa daili.app.
+> Note: Uloskirjautuminen lopettaa muistutukset. Tilin poistaminen sovelluksessa poistaa tiedot tästä puhelimesta. Lisää tietoa tietosuojaselosteessamme.

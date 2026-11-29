@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Ativar as notificações
 summary: Deixe o daili mandar lembretes e novidades da família para este celular.
 keywords: notificações, ativar, ligar, permitir, habilitar, push, alertas, lembretes, permissão, som
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 O daili pode lembrar você de eventos, tarefas, aniversários e hábitos, e avisar quando alguém da família muda alguma coisa. Para isso, seu celular precisa permitir.
 
@@ -16,4 +16,4 @@ O daili pode lembrar você de eventos, tarefas, aniversários e hábitos, e avis
 
 O aviso some assim que as notificações estiverem ligadas.
 
-> Note: O daili também pergunta sozinho um pouco depois que você começa a usar, e quando você cria seu primeiro lembrete.
+> Note: O daili também pergunta sozinho no seu primeiro dia, logo depois dos passos de boas-vindas, e quando você salva algo com um lembrete.

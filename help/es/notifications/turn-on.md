@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Activar las notificaciones
 summary: Deja que daili envíe recordatorios y novedades de la familia a este teléfono.
 keywords: notificaciones, activar, permitir, habilitar, push, avisos, recordatorios, permiso, sonido, no suena
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 daili puede recordarte eventos, tareas, cumpleaños y hábitos, y avisarte cuando alguien de tu familia cambia algo. Para eso, tu teléfono tiene que permitirlo.
 
@@ -16,4 +16,4 @@ daili puede recordarte eventos, tareas, cumpleaños y hábitos, y avisarte cuand
 
 El aviso desaparece en cuanto las notificaciones están activadas.
 
-> Note: daili también te lo pregunta por su cuenta poco después de empezar, y cuando pones tu primer recordatorio.
+> Note: daili también te lo pregunta por su cuenta el primer día, justo después de los pasos de bienvenida, y cuando guardas algo con un recordatorio.

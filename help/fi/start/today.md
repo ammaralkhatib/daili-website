@@ -1,21 +1,23 @@
 ---
 id: start-today
 title: Tänään-näkymä
-summary: Kaikki tämänpäiväinen yhdessä listassa: tapahtumat, tehtävät, ostokset ja ateriat.
-keywords: tänään, päivän ohjelma, päivittäin, yleiskatsaus, mitä tänään, aikataulu, erääntyy tänään, tänä iltana, päivällinen, sää
-translatedFrom: 2026-11-10
+summary: Kaikki tämänpäiväinen yhdellä paneelilla: tapahtumat, tehtävät, tavat, ostokset, ateriat ja syntymäpäivät.
+keywords: tänään, päivän ohjelma, päivittäin, yleiskatsaus, mitä tänään, aikataulu, erääntyy tänään, paneeli, milloin tahansa tänään, sää
+translatedFrom: 2026-11-29
 ---
-Tänään-näkymä näyttää yhdellä näytöllä, mitä perheelläsi on tänään.
+Tänään-näkymä näyttää, mitä perheelläsi on tänään. Puhelimessa se avautuu paneelina aloitusnäytön päälle.
 
 ![Tänään-näkymä. Yläosan sääkortti on ympyröity.](start-today)
 
-1. Napauta aloitusnäytön oikeassa yläkulmassa kalenterikuvaketta, sään ja kellon välissä.
-2. Selaa osioita, kuten **Tehtävät**, **Ostokset** ja **Päivän ateriat**.
-3. Avaa koko näkymä napauttamalla osion alla olevaa linkkiä, kuten **Kalenteri** tai **Kaikki tehtävät**.
-4. Palaa aloitusnäyttöön menemällä takaisin.
+1. Puhelimessa se avautuu itsestään kerran päivässä. Voit myös napauttaa aloitusnäytön yläosan kalenterikuvaketta.
+2. Ylimpänä ovat päivän kellonajat: tapahtumat, kellonajalliset tehtävät ja ateriat. Kohdassa **Milloin tahansa tänään** ovat **Syntymäpäivät**, **Tehtävät**, **Tavat** ja **Ostokset**.
+3. Kuittaa tehtävät ja tavat suoraan siinä. Useimmat rivit avautuvat napauttamalla.
+4. Sulje se pyyhkäisemällä alas, napauttamalla sen yläpuolella näkyvää aloitusnäyttöä tai napauttamalla X.
 
-Kun sää on päällä, sen kortti on ylimpänä. Päivitä se vetämällä alas, tai avaa näkymä **Sää** napauttamalla korttia.
+Kun paikka on valittu ja **Sää Tänään-näkymässä** on päällä, otsikon alla oleva säärivi avaa näkymän **Sää**.
 
-Osiossa **Päivän ateriat** rivi **Tänä iltana** näyttää illan päivällisen ja painikkeen **Resepti**, jos sillä on resepti. Eikö mitään ole vielä suunniteltu? Napauta yhtä 3 ateriasta, joita syötte usein, niin se suunnitellaan, tai napauta **Suunnittele viikko**.
+Valitse, milloin se avautuu: **Asetukset** → **Näytä Tänään, kun avaan Dailin**: **Kerran päivässä**, **Joka kerta** tai **Ei koskaan**.
 
-Tyhjät osiot pysyvät piilossa. Vapaapäivänä näet tekstin **Tänään ei ole mitään**.
+Tyhjät ryhmät pysyvät piilossa. Vapaapäivänä näet tekstin **Tänään ei ole mitään**.
+
+Tabletilla Tänään on koko näytön näkymä, jossa ovat sääkortti ja **Päivän ateriat**.

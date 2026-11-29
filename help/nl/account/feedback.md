@@ -3,7 +3,7 @@ id: account-feedback
 title: Feedback sturen of daili beoordelen
 summary: Mail ons direct vanuit de app, of laat een beoordeling achter in de App Store of Google Play.
 keywords: feedback, contact, support, fout, bug, idee, probleem, beoordelen, review, sterren, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Een fout gevonden, of een idee? We lezen elk bericht.
 
@@ -16,4 +16,4 @@ Een fout gevonden, of een idee? We lezen elk bericht.
 
 Onderaan de e-mail staan al je appversie, het systeem van je telefoon en je taal. Zo kunnen we sneller antwoorden.
 
-> Note: Geen mailapp op je telefoon? Mail naar support@daili.app.
+> Note: Geen mailapp op je telefoon? daili toont ons adres, support@daili.app, met **Adres kopiëren** en **Delen**.

@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Zapnout oznámení
 summary: Dovol daili posílat připomenutí a novinky z rodiny do tohoto telefonu.
 keywords: oznámení, zapnout, povolit, aktivovat, push, upozornění, připomenutí, oprávnění, zvuk, nezvoní
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 daili ti může připomínat události, úkoly, narozeniny a návyky a dát vědět, když někdo z rodiny něco změní. K tomu to ale musí tvůj telefon povolit.
 
@@ -16,4 +16,4 @@ daili ti může připomínat události, úkoly, narozeniny a návyky a dát věd
 
 Upozornění zmizí, jakmile jsou oznámení zapnutá.
 
-> Note: daili se taky samo zeptá chvíli po začátku používání a když nastavíš první připomenutí.
+> Note: daili se taky samo zeptá první den, hned po uvítacích krocích, a když uložíš něco s připomenutím.

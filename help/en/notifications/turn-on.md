@@ -7,7 +7,7 @@ keywords: notifications, turn on, allow, enable, push, alerts, reminders, permis
 routes: /settings/notifications
 tryIt: /settings/notifications
 since: 1.1.0
-updated: 2026-09-30
+updated: 2026-11-29
 order: 1
 media: notifications-turn-on
 related: notifications-choose, notifications-help
@@ -23,4 +23,4 @@ daili can remind you about events, to-dos, birthdays and habits, and tell you wh
 
 The note disappears as soon as notifications are on.
 
-> Note: daili also asks by itself a little while after you start, and when you set your first reminder.
+> Note: daili also asks by itself on your first day, right after the welcome steps, and when you save something with a reminder.

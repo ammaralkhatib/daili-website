@@ -313,12 +313,12 @@ habits-chores: "A few times a week" starts at 1 (same as the app)
 
 ### List items
 
-#### [ ] #188 Home + and long press
+#### [x] #188 Home + and long press — done (006): start-home (tap + = new event, hold = Calendar, Shopping, To-dos, Meal plan, Note, Expense with a budget; summary), budget-add
 `help/en/budget/add.md` (~line 25) → "On Home, tap + on the Budget tile, or press and hold the round + → Expense."
 `help/en/start/home.md` (~line 19 + summary) → tap + = new event, press and hold + = quick add (Calendar, Shopping,
 To-dos, Meal plan, Note, Expense). All 25 languages.
 
-#### [ ] #465 First run polish (#462, #473)
+#### [x] #465 First run polish (#462, #473) — done (006): (1) notifications-turn-on note; (2) start-home card line (none in the first day, X hides 30 days); (3) pictures owed; (4) already true (6a8ee574)
 (1) notifications-turn-on says "daili also asks by itself a little while after you start" — now it asks once on the
 first day, right after the welcome steps. (2) The "Verify your email" box left the welcome screen. Home shows at
 most ONE reminder card, never in the account's first 24 hours: the notification card first (same look as the email
@@ -326,21 +326,21 @@ card), else "Verify your email"; X hides a card for 30 days; Settings unchanged 
 (3) Pictures of "Create a family or group" / "Join a family or group" are old — picture only, note it. (4) The
 checklist has 3 rows (website `6a8ee574`) — already true.
 
-#### [ ] #492 Read aloud never says names
+#### [x] #492 Read aloud never says names — done (006): start-read-aloud ("how many birthdays there are, without names")
 start-read-aloud says it reads "… meals and birthdays" → "… meals, and how many birthdays there are today (it never
 says names)." notifications-spoken: no change.
 
-#### [ ] #446 (start/settings part)
+#### [x] #446 (start/settings part) — done (006): family-invite (Share this code + QR code on one screen, Send by email instead); home-edit "i" not in any article; time-wheel "i" not in any article (cog line in account-preferences); free pop-up skipped; calendar-day "Now" chip and birthdays cake left for 007; switches = pictures
 home-edit (no "i" any more) · home · calendar-day weather "Now" chip (part 007 has calendar) · birthdays cake (part
 007) · family-invite: code and QR code together on one screen · onboarding: the "free" pop-up moved after the invite
 — **write nothing about "free forever"**, only skip · any article that shows the time-wheel "i": it is now a cog
 button in the corner of the wheel, no "Go to setting" · switches: OFF is grey now (pictures only).
 
-#### [ ] #438 (start/settings part) — app 2026-11-27/089 "Help impact" below
+#### [x] #438 (start/settings part) — app 2026-11-27/089 "Help impact" below — done (006): start-edit-home (Tile size), start-home (week card tap: events / days, open week swipes), start-today (phone sheet, Any time today groups), account-preferences (Minute steps, Time picker, Show Today, cog); notes/meals/Exercise lines left for 008/004
 start-edit-home, start-home, start-today, account-preferences (time picker: wheel or round clock), the week card.
 Notes, meals and Exercise lines of that report belong to parts 008 / 004.
 
-#### [ ] #47 (start/settings part)
+#### [x] #47 (start/settings part) — done (006): NEW notifications-android (since 1.18.0); anywhere-widgets (4 buttons, offline ticks); anywhere-widgets-settings (all widgets have settings, Show the week, Button 1–4); account-preferences; account-feedback (Copy address / Share); account-download-data (checklist, ZIP, 24 h); account-delete (note field; Email me once was already in 1f391e93); anywhere-tablet (Cmd/Ctrl+Enter, drag events, lists, meals); Also on silent or vibrate already true; notifications-tips (opt-in rules); sign-in/register = pictures owed
 - NEW article: **Notifications late or missing on Android** — battery settings per brand + the steps for phones
   without Google services (microG). True in 1.18: phones without Google services get event and to-do reminders —
   Daili plans them on the phone (app 2026-11-20/013); reminders keep coming even if Daili stays closed, no widget
@@ -365,18 +365,18 @@ Notes, meals and Exercise lines of that report belong to parts 008 / 004.
   LESS than today, so it is safe while tips stay off. Do not say tips are new.
 - start-sign-in / start-register: the name has no dot any more — picture only, note it.
 
-#### [ ] #248 (help lines) delete your account also on the web
+#### [x] #248 (help lines) delete your account also on the web — done (006): cycle-privacy, vault-where, account-delete note now say "in the app" — a web delete leaves Cycle, Documents and Photos on the phone (SessionCleanup never erases the vault); terms page described in the 006 report, not touched
 help `cycle/privacy.md` (~26) and `vault/where.md` (~22) say deleting your account removes the data "on this phone".
 Check in the app what happens to the phone's own data after a delete on the web; fix the words only if they are
 wrong now. The terms page is a LEGAL page — do not touch it; say in the report what it would need (Ammar reviews).
 
 ### Hints from "none" parts
 
-#### [ ] app 2026-11-25/091 — reminders on phones without Google keep coming even if Daili stays closed; no widget needed (for the new Android article)
+#### [x] app 2026-11-25/091 — reminders on phones without Google keep coming even if Daili stays closed; no widget needed (for the new Android article) — done (006): notifications-android ("They come even when daili is closed and after a restart")
 
 ### Report parts
 
-#### [ ] app `claude-reports/claude-reports/2026-11-16/073-help-pictures-1-17-0.md`
+#### [-] app `claude-reports/claude-reports/2026-11-16/073-help-pictures-1-17-0.md` — skipped (006): picture ids and alt texts of the 1.17.0 shots, already used by the 1.17.0 sync; no text line for this part
 
 Picture ids for the help sync. Alt texts for the new pictures:
 - `habits-reward-answer`: The Rewards tab for a parent. "Needs your answer": Emma asks for Ice cream outing (25 stars), with Not now and Approve. The card is circled.
@@ -403,13 +403,13 @@ Changed pictures on re-shoots:
 - `habits-what`, `habits-tick`, `habits-star-toast` now show Lena's bunny (by "Today", in the toast).
 - `lists-categories` shows Edit as the menu's first row; `account-profile` shows 15 colours and the app colour switch off.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-17/080-small-fixes-template-time-arrow-icon.md`
+#### [=] app `claude-reports/claude-reports/2026-11-17/080-small-fixes-template-time-arrow-icon.md` — already true (006): no article says "tap the arrow" (the arrow is only on the pinned Home sheet); the lists icon belongs to 008
 
 - Home help (pinned Home / tile sheet): you can now also drag the arrow, not only tap it. Worth one line if the article says "tap the arrow".
 - Lists help ("Add with details"): if it describes or shows the button's icon, it is now an up arrow, not the slider icon.
 - Habits templates, event form: no help change (bug fixes only).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/003-feedback-without-mail-app-and-minute-steps.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/003-feedback-without-mail-app-and-minute-steps.md` — done (006): account-preferences (Minute steps, 10:07 stays), account-feedback (Copy address / Share)
 
 - `account-preferences`: a new row **Minute steps** (1 minute / 5 minutes) under Time format.
   With 5, every time wheel moves in 5-minute steps. An old time like 10:07 stays as it is.
@@ -417,14 +417,14 @@ Changed pictures on re-shoots:
   a sheet with our address, **Copy address** and **Share**. Before, there was only a short
   message.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/006-calendar-widget-show-week.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/006-calendar-widget-show-week.md` — done (006): anywhere-widgets-settings (Show the week on the big Calendar widget)
 
 `widgets-settings`: new setting "Show the week" for the big Calendar widget (Android:
 long-press → Reconfigure; iPhone: Edit Widget). On = the week strip (default); off =
 more events. With the setting on, a small tall widget hides the strip by itself when
 events would not fit.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/007-quick-add-widget-choose-buttons.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/007-quick-add-widget-choose-buttons.md` — done (006): anywhere-widgets (4 buttons you choose), anywhere-widgets-settings (Button 1–4: Event, To-do, Item, Note, Habit, Meal)
 
 `widgets-settings`: the Quick add widget now has a setting (Android: long-press →
 Reconfigure; iPhone: Edit Widget). "Button 1" … "Button 4" can each be Event, To-do,
@@ -432,45 +432,45 @@ Item, Note, Habit or Meal; the default is Event, To-do, Item, Note. Also `widget
 Quick add text: Habit opens a new habit, Meal opens the meal plan with "add a meal"
 for today.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/008-home-plus-opens-new-event.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/008-home-plus-opens-new-event.md` — done (006): budget-add uses the hold menu of + (021/007 brought it back as press and hold)
 
 `budget/add`: the line "On Home, tap **+** on the Budget tile, or Quick add → **Expense**." must
 lose the Quick add part (only the Budget tile's "+" is left). `calendar/add-event` stays right
 ("the round **+**").
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/010-home-tile-sizes-picker-settings.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/010-home-tile-sizes-picker-settings.md` — done (006): start-edit-home (Tile size next to Done and in Settings → Home screen)
 
 `start/edit-home`: a new "Tile size" control next to Done in edit mode (Large / Medium /
 Small), and the same choice at the top of Settings → Home screen.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/012-offline-widget-ticks-outbox.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/012-offline-widget-ticks-outbox.md` — done (006): anywhere-widgets (offline to-do and shopping ticks are sent later)
 
 `anywhere-widgets` (`daili-website/help/en/anywhere/widgets.md`): it says "Tick off to-dos, shopping and habits
 right on the widget" and has no line about ticks without internet. New behaviour to add: without internet, a
 to-do or shopping tick stays done on the widget and is sent when you are back online (habits still need internet).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/013-local-reminders-without-push.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/013-local-reminders-without-push.md` — done (006): notifications-help (no-Google line, related to the new article) + NEW notifications-android; no microG steps (none in the app)
 
 `notifications-help`: needs a line like "Phone without Google services? Daili plans event
 and to-do reminders on the phone; changes others make arrive when you open Daili" (+ the
 microG steps if Ammar wants them). There is NO microG article yet — help prompt owed. The
 new Settings note links to `notifications-help` (web: `notifications/help`).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/014-download-my-data-delete-screen-verify-popup.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/014-download-my-data-delete-screen-verify-popup.md` — done (006): account-download-data (the verify popup comes only when the email is unverified, after the checklist); the delete page offer was already in account-delete ("Want your data? Download it first.")
 
 account (download data / delete account): "Download my data" asks you to confirm your email first in a popup; the Delete account page offers the download first.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/022-small-looks-and-tablet-keys.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/022-small-looks-and-tablet-keys.md` — done (006): anywhere-tablet (Cmd/Ctrl+Enter saves in most forms; drag events, lists and meals)
 
 `anywhere-tablet` (hidden until its release). The keyboard and mouse table gets these lines:
 - "Cmd/Ctrl+Enter: Save, in every form"
 - "Mouse drag: lists, meals (and events in Day/Week view)"
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/023-data-export-checklist.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/023-data-export-checklist.md` — done (006): account-download-data
 
 account (download data): before the export you choose what to send; the mail has one ZIP with friendly files and the full copy.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-21/001-wordmark-dot-agenda-today-attach-list-icons.md`
+#### [-] app `claude-reports/claude-reports/2026-11-21/001-wordmark-dot-agenda-today-attach-list-icons.md` — skipped (006): pictures only (start-sign-in, start-register owed); calendar lines say none
 
 - `start/sign-in`: its two pictures (`start-sign-in`, `start-register`, all languages) show "Daili"
   with the dot — the text is still true; the pictures are old after this build.
@@ -478,24 +478,24 @@ account (download data): before the export you choose what to send; the mail has
 - `calendar/add-event`: none — it only says "Attach adds a to-do, a shopping item…"; no picture of
   the attach sheet.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-21/007-home-plus-long-press-quick-add.md`
+#### [x] app `claude-reports/claude-reports/2026-11-21/007-home-plus-long-press-quick-add.md` — done (006): budget-add, start-home
 
 For the RELEASE help sync (help waits for the release):
 - `budget-add`: "On Home, tap **+** on the Budget tile, or Quick add → **Expense**." becomes
   "On Home, tap **+** on the Budget tile, or press and hold the round **+** → **Expense**."
 - `start-home` line 19 + summary: tap **+** = new event, press and hold = quick add.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-21/008-delete-reason-text-list-icon-guess-member-email.md`
+#### [x] app `claude-reports/claude-reports/2026-11-21/008-delete-reason-text-list-icon-guess-member-email.md` — done (006): account-delete ("and add a note"); lists line → 008; family-roles email hint was done in 005
 
 - `account/delete` (daili.app/help, step 3 "Pick a reason if you like"): picking "Something I need is missing" or "Something didn't work" now shows a text field right under it.
 - `lists/edit-list` and the lists articles that show the new-list screen: a new list now picks its icon from the name until you pick one yourself (the "tap the icon to change it" line is still true).
 - `family/roles` (the Members list picture `family-roles`): each member row now has a small email hint line under the name; the picture is outdated.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-22/006-delete-page-comeback-box.md`
+#### [=] app `claude-reports/claude-reports/2026-11-22/006-delete-page-comeback-box.md` — already true (006): the Email me once box is in account-delete since 1f391e93; tips/follow-ups not added (word cap)
 
 `account-delete: new box, tips and follow-up choices on the delete page; privacy reason renamed`
 
-#### [ ] app `claude-reports/claude-reports/2026-11-23/002-small-fixes-254.md`
+#### [-] app `claude-reports/claude-reports/2026-11-23/002-small-fixes-254.md` — skipped (006): optional Agenda line belongs to calendar-views (part 007 articles); the rest says none
 
 - `calendar-views` (checked `daili-website/help/en/calendar/views.md`): it names the Agenda
   but does not describe its rows. It could get one sentence: "Today is marked with a Today
@@ -503,7 +503,7 @@ For the RELEASE help sync (help waits for the release):
 - The birthday wheel, the Family rows and the Attach colours are only visual. No article
   describes them: none.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-25/030-setting-info-quick-edit-310.md`
+#### [x] app `claude-reports/claude-reports/2026-11-25/030-setting-info-quick-edit-310.md` — done (006): the time-wheel "i" became a cog (042); account-preferences says the cog changes the time settings; start-weather hide line updated
 
 none. I checked the Help sources (`daili-website/help/en/…`, read only).
 `account/preferences.md` lists Time format and Temperature unit under Settings → Preferences, and
@@ -511,7 +511,7 @@ none. I checked the Help sources (`daili-website/help/en/…`, read only).
 Both are still true. No article says these settings change ONLY in Settings, and none mentions the
 "i" or Minute steps. A later Help sync could add "or tap the small i" to both. I did not edit Help.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-25/082-today-sheet-open-rules-settings.md`
+#### [x] app `claude-reports/claude-reports/2026-11-25/082-today-sheet-open-rules-settings.md` — done (006): start-today rewritten for the phone sheet (opens once a day, close ways, weather line, Show Today when I open Daili); start-weather (no setup on Today on a phone); start-today picture owed
 
 - **Today article** (start-today, daili.app/help + the app's Help screens):
   - On a phone, Today opens as a sheet over Home. It opens by itself the first time you open Daili each day,
@@ -528,14 +528,14 @@ Both are still true. No article says these settings change ONLY in Settings, and
   `home-today` will now capture the sheet.
 - No app text changed (Req 7). Translator notes only.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/001-read-aloud-natural-sentences.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/001-read-aloud-natural-sentences.md` — done (006): start-read-aloud
 
 `start-read-aloud`: optional. The article says it reads "… meals and birthdays". That is still true,
 but birthdays are now only counted, never named. Suggested: "… meals, and how many birthdays there are
 today (it never says names)." `notifications-spoken`: none (it quotes only the event line, which did
 not change; the to-do reminder now says "Don't forget: …").
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/002-cycle-tile-for-new-phones.md`
+#### [=] app `claude-reports/claude-reports/2026-11-26/002-cycle-tile-for-new-phones.md` — already true (006): start-edit-home "Cycle works like any tile" (73e6af54); cycle-start is not in this part's scope (done in 73e6af54)
 
 - `cycle-start`: new accounts see a Cycle tile on Home (and the Cycle card ticked in the picker). A tap
   opens the intro, which now has "Not for me — hide Cycle" under Start; it hides the tile and says
@@ -543,44 +543,44 @@ not change; the to-do reminder now says "Don't forget: …").
 - `start-edit-home`: in edit mode and in Settings → Home screen the Cycle tile switches like any tile —
   "+" / ON shows it (a plain tile until Cycle is set up), "×" / OFF hides it. It no longer opens the setup.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/036-tips-ask-sheet-switch-texts.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/036-tips-ask-sheet-switch-texts.md` — done (006): notifications-tips
 
 `notifications: tips come only after a yes (one-time question, switch off at the start, adults only)`
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/037-tips-push-turn-off-button.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/037-tips-push-turn-off-button.md` — done (006): notifications-tips step 3 (iPhone Turn off tips; Android channel = Tips & suggestions)
 
 `notifications: how to turn tips off from a tip (iPhone button, Android channel)`
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/041-group-a-home-today-weather.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/041-group-a-home-today-weather.md` — done (006): home-edit "i" was never in the article; start-home checked; calendar-day "Now" chip and the birthdays cake are part 007 (start-weather now says hour by hour)
 
 - `home-edit`: the info button in Edit Home is gone.
 - Check `home` (Small tiles spacing, Today sheet tick + meal icons) and `calendar-day` (the weather hours strip: "Now" chip, more space).
 - `birthdays`: the "Next up" card has a cake icon.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/042-group-a-onboarding-invite-vault-backdrop.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/042-group-a-onboarding-invite-vault-backdrop.md` — done (006): family-invite (code and QR together); time-wheel cog (account-preferences); free pop-up skipped (never write free forever)
 
 - `family-invite`: the code and the QR code are shown together (no switch).
 - `onboarding`: the "free forever" pop-up now comes after the invite step (after a join it shows on the feature picker, as before).
 - Time wheel: the small "i" in the time sheet's title is now a settings cog in the corner of the time box, and its sheet has no "Go to setting" button. I could not find the app's help article texts here (they come from the server). If an article shows or names the "i" on the time picker, it needs this change. The `[Unreleased]` line from 2026-11-25 ("a small 'i' next to the time wheel … 'Go to setting'") is now partly out of date for the time wheel, so the release step should merge the two lines.
 - The delete spinner, the Photo tile border and the backdrop change do not change any help text.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/080-home-size-switch-small-tiles-pinned-week.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/080-home-size-switch-small-tiles-pinned-week.md` — done (006): start-home (week card tap, open week swipes); size switch look = picture
 
 - `start-edit-home`: the size switch looks new (no white frame; the chosen size is green).
 - `start-home` / week card: the pinned card has no "+" any more and opens the calendar with a link at the top ("Open calendar ›"); the week range sits at the top left.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/081-today-groups-meal-time-birthday-motion.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/081-today-groups-meal-time-birthday-motion.md` — done (006): start-today (Any time today: Birthdays, To-dos, Habits, Shopping); meals line → 008
 
 - `start-today`: "Any time today" is now split into Birthdays / To-dos / Habits / Shopping. The shopping row says "N things to buy".
 - `meals-add-meal`: the time shows as one line with "Change". The meal buttons are one row you can swipe sideways.
 - Birthdays: the "Next up" card animates once when you open the screen (no text change).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/082-time-picker-clock-dial.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/082-time-picker-clock-dial.md` — done (006): account-preferences (Time picker: Wheel / Clock; the cog)
 
 - `account-preferences`: new row "Time picker" (Wheel / Clock).
 - The time sheet's settings cog now also switches wheel / clock (sheet title "Picking a time").
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/089-polish-b-final-check.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/089-polish-b-final-check.md` — done (006): the start/settings lines (080, 081, 082); notes, meals, Exercise, habits lines belong to 008 / 004 / 005
 
 `none` for this prompt itself. Here are the Help impact lines of 080–088 in one list, for the release help sync:
 
@@ -607,11 +607,11 @@ not change; the to-do reminder now says "Don't forget: …").
 - Habits: hold a card and drag it to sort (all views). Chores form: a numbered turn order with a drag
   handle. (088)
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/090-polish-b-fixes.md`
+#### [-] app `claude-reports/claude-reports/2026-11-27/090-polish-b-fixes.md` — skipped (006): picture only (notes card), part 008's area
 
 `notes-list` (and any Help picture with a shared note card): a shared card now shows the name and "shared with …" on two lines. The text is the same; only the picture changes. Re-shoot at the release help sync.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-28/005-first-run-small-steps.md`
+#### [-] app `claude-reports/claude-reports/2026-11-28/005-first-run-small-steps.md` — skipped (006): no article shows the welcome-screen verify box; the new first run was parked (bf975bf3), /onboarding/reminder is not in HEAD; the Home card line is in start-home
 
 `onboarding` (the family step / getting started): a new user no longer sees the "Verify your email" card with
 "Resend email" and "I've clicked the link" on the first screen — only one small line ("Email not confirmed yet. You
@@ -619,7 +619,7 @@ can do it any time." + "Send again", or "Email confirmed"). Confirming later hap
 help text or picture that shows the card on the welcome screen needs the new line. New screen
 `/onboarding/reminder` (not reachable until 006).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-28/006-first-run-switch-on.md`
+#### [-] app `claude-reports/claude-reports/2026-11-28/006-first-run-switch-on.md` — skipped (006): reverted at HEAD (bf975bf3, tag onboarding-flow-parked-2026-11-28): the feature picker still shows, so start-features / start-create-family / start-join stay true
 
 `onboarding` / Getting started: the first run changed. A new user who creates a family now makes one thing
 (event, to-do or habit, with ideas), opens a gift, sees the welcome card, invites the family, may get a
@@ -628,7 +628,7 @@ question ("What do you want to use Daili for?") is no longer asked at the start 
 Settings → Home screen. New screens in the first run: `/onboarding/first-thing`, `/onboarding/gift`,
 `/onboarding/reminder`. Any help text or picture that shows the tiles step or the old pop-up needs an update.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-28/015-welcome-no-verify-box-home-card.md`
+#### [x] app `claude-reports/claude-reports/2026-11-28/015-welcome-no-verify-box-home-card.md` — done (006): start-home (one card on Home after the first day; X hides it for 30 days)
 
 The verify box moved from the welcome screen to a small card on Home (from the next app open; X closes
 it; Settings unchanged). No Help article describes the old box — I searched the app's help code, the
@@ -636,7 +636,7 @@ website content (`daili-website/content`) and the API's help sources for "verify
 found none. So: `none` for existing articles; the release help sync may add one line about the Home
 card if wanted.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-28/016-create-join-screens-filled.md`
+#### [-] app `claude-reports/claude-reports/2026-11-28/016-create-join-screens-filled.md` — skipped (006): pictures only (start-create-family, start-join owed)
 
 - The help pictures of **Create a family or group** and **Join a family or group** are old now: both
   screens have the family picture and a line on top, and the buttons are lower down. Their help
@@ -646,7 +646,7 @@ card if wanted.
   please check which Help articles show these two screens (getting started / joining a family).
 - No change to what a user types or taps.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-28/017-first-home-one-thing-notification-ask.md`
+#### [x] app `claude-reports/claude-reports/2026-11-28/017-first-home-one-thing-notification-ask.md` — done (006): notifications-turn-on note
 
 `notifications-turn-on`: its note says "daili also asks by itself a little while after you start, and
 when you set your first reminder." Still true, but now it is on the FIRST day, right after the welcome
@@ -654,19 +654,19 @@ steps (not from the second app open). The release help sync could make that line
 "daili also asks once on your first day, and when you set your first reminder." No other article
 describes when Daili asks.
 
-#### [ ] api `claude-reports/claude-reports/2026-11-20/012-friendly-data-export-files.md`
+#### [x] api `claude-reports/claude-reports/2026-11-20/012-friendly-data-export-files.md` — done (006): account-download-data (one ZIP, links 24 h)
 
 `account (download data): the export is now one ZIP with a calendar file, tables and text files, plus the full data.json; file links work for 24 hours.`
 
-#### [ ] api `claude-reports/claude-reports/2026-11-22/006-delete-comeback-contacts.md`
+#### [=] api `claude-reports/claude-reports/2026-11-22/006-delete-comeback-contacts.md` — already true (006): account-delete Email me once line (1f391e93)
 
 account-delete: the delete page can keep a "write to me" yes (phone + web prompts)
 
-#### [ ] api `claude-reports/claude-reports/2026-11-26/008-tips-opt-in-consent.md`
+#### [x] api `claude-reports/claude-reports/2026-11-26/008-tips-opt-in-consent.md` — done (006): notifications-tips
 
 `notifications: tips come only after a yes; the switch is off at the start; adults only`
 
-#### [ ] web `claude-reports/claude-reports/2026-11-22/001-delete-account-dialog.md`
+#### [=] web `claude-reports/claude-reports/2026-11-22/001-delete-account-dialog.md` — already true (006): account-delete web line (1f391e93); #248 lines fixed
 
 Help impact: account-delete: the account can now also be deleted on the web (Profile → Account → Delete account)
 

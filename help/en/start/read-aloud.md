@@ -7,7 +7,7 @@ keywords: read aloud, speak, voice, listen, hear, text to speech, speed, nicer v
 routes: /settings/read-aloud, /
 tryIt: /
 since: 1.16.0
-updated: 2026-11-10
+updated: 2026-11-29
 media: home-read-aloud
 order: 9
 related: start-today, start-home, notifications-spoken
@@ -16,7 +16,7 @@ daili can read your day to you, with your phone's own voice. Nothing is sent any
 
 ![Home with the Read aloud button, a talking face, next to the +. The Read aloud button is circled.](home-read-aloud)
 
-1. On Home, tap the talking-face button next to **+**. You hear what **Today** shows: events, to-dos, habits, shopping, meals and birthdays.
+1. On Home, tap the talking-face button next to **+**. You hear what **Today** shows: events, to-dos, habits, shopping, meals, and how many birthdays there are, without names.
 2. Tap it again to stop. Leaving Home stops it too.
 3. Press and hold it to open its settings.
 

@@ -5,16 +5,16 @@ summary: Näe suunnitelmasi, kuittaa tehtävät ja ostokset tai lisää jotain u
 keywords: widget, widgetit, kotinäyttö, lukitusnäyttö, iphone, android, tavat, illallinen, pikalisäys, syntymäpäivä, kuittaa, lisää widget
 tipTitle: Suunnitelmasi kotinäytöllä
 tipBody: Lisää daili-widget ja näe seuraavat menot avaamatta sovellusta.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-29
 ---
-dailissa on widgetit kalenterille (**Kalenteri**, **Seuraavaksi** lähtölaskennalla), **Ostokset**, **Tehtävät**, **Tavat**, syntymäpäivien lähtölaskenta, tämän illan illallinen, **Pikalisäys** (**Tapahtuma**, **Tehtävä**, **Kohde**, **Muistiinpano**) ja **Pikamuistiinpano**.
+dailissa on widgetit kalenterille (**Kalenteri**, **Seuraavaksi**), **Ostokset**, **Tehtävät**, **Tavat**, syntymäpäivien lähtölaskenta, tämän illan illallinen, **Pikalisäys** (4 itse valitsemaasi painiketta) ja **Pikamuistiinpano**.
 
 1. Paina pitkään tyhjää kohtaa kotinäytöllä.
 2. Napauta iPhonessa **Muokkaa** ja sitten **Lisää widget**. Napauta Androidilla **Widgetit**.
 3. Etsi daili, valitse widget ja koko.
 4. Napauta iPhonessa **Lisää widget**. Vedä Androidilla widget paikalleen.
 
-Kuittaa tehtävät, ostokset ja tavat suoraan widgetissä, myös kapeissa ja korkeissa widgeteissä Androidilla. **+** lisää jotain; napauta muualle, niin daili avautuu.
+Kuittaa tehtävät, ostokset ja tavat suoraan widgetissä. Ilman yhteyttä tehtävien ja ostosten kuittaukset säilyvät ja lähetetään myöhemmin. **+** lisää jotain; napauta muualle, niin daili avautuu.
 
 **Kalenteri**-widget näyttää myös linkitetyt kalenterit ja puhelimen kalenterit. Uusi puhelimen tapahtuma näkyy, kun olet avannut dailin.
 

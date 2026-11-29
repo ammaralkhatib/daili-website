@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Przypomnienia w Cyklu, blokada, kalendarz i twoje dane
 summary: Ustaw prywatne przypomnienia, zablokuj Cykl, pokaż go we własnym kalendarzu i trzymaj dane w telefonie.
 keywords: przypomnienie, blokada, face id, odcisk palca, prywatność, kalendarz, eksport, import, kopia zapasowa, usuwanie
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 W Cyklu dotknij koła zębatego, żeby otworzyć **Ustawienia cyklu**.
 
@@ -16,4 +16,4 @@ W Cyklu dotknij koła zębatego, żeby otworzyć **Ustawienia cyklu**.
 
 Twoje dane zostają w tym telefonie i jego kopii zapasowej, nigdy na serwerze daili. Nie wyłączaj iCloud Backup ani kopii zapasowej Google.
 
-> Note: Wylogowanie zatrzymuje przypomnienia. Usunięcie konta kasuje dane z tego telefonu. Więcej w polityce prywatności na daili.app.
+> Note: Wylogowanie zatrzymuje przypomnienia. Usunięcie konta w aplikacji kasuje dane z tego telefonu. Więcej w naszej polityce prywatności.

@@ -1,21 +1,23 @@
 ---
 id: start-today
 title: La pantalla Hoy
-summary: Todo lo que hay hoy, en una sola lista: eventos, tareas, compras y comidas.
-keywords: hoy, agenda, diario, resumen, qué hay hoy, horario, vence hoy, esta noche, cena, tiempo
-translatedFrom: 2026-11-10
+summary: Todo lo que hay hoy, en una sola hoja: eventos, tareas, hábitos, compras, comidas y cumpleaños.
+keywords: hoy, agenda, diario, resumen, qué hay hoy, horario, vence hoy, hoja, en cualquier momento de hoy, tiempo
+translatedFrom: 2026-11-29
 ---
-Hoy muestra lo que tiene tu familia hoy, en una sola pantalla.
+Hoy muestra lo que tiene tu familia. En el teléfono, se abre como una hoja sobre la pantalla de inicio.
 
 ![La pantalla Hoy. La tarjeta del tiempo de arriba está marcada con un círculo.](start-today)
 
-1. En la pantalla de inicio, toca el icono de calendario arriba a la derecha, entre el tiempo y la campana.
-2. Desplázate por las secciones, como **Tareas**, **Compras** y **Comidas de hoy**.
-3. Toca un enlace debajo de una sección, como **Calendario** o **Todas las tareas**, para abrir la pantalla completa.
-4. Vuelve atrás para regresar a la pantalla de inicio.
+1. En el teléfono, se abre sola una vez al día. O toca el icono de calendario arriba en la pantalla de inicio.
+2. Arriba van las horas del día: eventos, tareas con hora y comidas. En **En cualquier momento de hoy**: **Cumpleaños**, **Tareas**, **Hábitos** y **Compras**.
+3. Marca ahí tareas y hábitos. La mayoría de las filas se abren con un toque.
+4. Para cerrarla, desliza hacia abajo, toca la pantalla de inicio de arriba o toca la X.
 
-Si el tiempo está activado, su tarjeta aparece arriba. Desliza hacia abajo para actualizarla, o tócala para abrir la pantalla **Tiempo**.
+Con un lugar elegido y **El tiempo en Hoy** activado, la línea del tiempo bajo el título abre **Tiempo**.
 
-En **Comidas de hoy**, **Esta noche** muestra la cena de hoy, con **Receta** si tiene una. ¿Aún no hay nada planificado? Toca una de las 3 comidas que más soléis comer para planificarla, o **Planificar la semana**.
+Elige cuándo se abre en **Ajustes** → **Mostrar Hoy al abrir Daili**: **Una vez al día**, **Cada vez** o **Nunca**.
 
-Las secciones vacías se quedan ocultas. En un día libre ves **Hoy no hay nada pendiente**.
+Los grupos vacíos se quedan ocultos. En un día libre ves **Hoy no hay nada pendiente**.
+
+En una tableta, Hoy es una pantalla completa con la tarjeta del tiempo y **Comidas de hoy**.

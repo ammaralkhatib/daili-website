@@ -3,7 +3,7 @@ id: budget-add
 title: Añade un gasto
 summary: Escribe el importe en el teclado numérico, elige una categoría y guarda. Añade desde Inicio, copia un movimiento o añade un ingreso.
 keywords: añadir, gasto, movimiento, gastar, importe, teclado numérico, categoría, ingreso, añadir rápido, copiar, deshacer
-translatedFrom: 2026-10-16
+translatedFrom: 2026-11-29
 ---
 1. En un presupuesto, toca **Añadir gasto**.
 2. Escribe el importe. Tu última categoría ya está elegida.
@@ -15,7 +15,7 @@ translatedFrom: 2026-10-16
 
 Toca **Ingreso** arriba para el dinero que entra. Para repetirlo, marcarlo como factura o añadir una nota, abre **Más: repetir, factura, nota, tarjeta o efectivo**. Toca **Deshacer** justo después de guardar para anularlo.
 
-En Inicio, toca **+** en la tarjeta Presupuesto, o Añadir rápido → **Gasto**.
+En Inicio, toca **+** en la tarjeta Presupuesto, o mantén pulsado el **+** redondo → **Gasto**.
 
 Para añadir un movimiento otra vez, deslízalo a la derecha, o ábrelo y toca **Añadir de nuevo** en **Más: repetir, factura, nota, tarjeta o efectivo**. Se abre una copia con la fecha de hoy; guárdala.
 

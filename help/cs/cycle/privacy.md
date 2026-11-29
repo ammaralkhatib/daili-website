@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Připomenutí v Cyklu, zámek, kalendář a tvoje data
 summary: Nastav soukromá připomenutí, zamkni Cyklus, zobraz ho ve svém kalendáři a nech si data v telefonu.
 keywords: připomenutí, zámek, face id, otisk prstu, soukromí, kalendář, export, import, záloha, smazat
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 V Cyklu klepni na ozubené kolečko a otevře se **Nastavení cyklu**.
 
@@ -16,4 +16,4 @@ V Cyklu klepni na ozubené kolečko a otevře se **Nastavení cyklu**.
 
 Tvoje data zůstávají v tomto telefonu a jeho záloze, nikdy na serveru daili. Nech zapnuté iCloud Backup nebo zálohu Google.
 
-> Note: Odhlášení zastaví připomenutí. Smazáním účtu se data v tomto telefonu vymažou. Víc v zásadách ochrany osobních údajů na daili.app.
+> Note: Odhlášení zastaví připomenutí. Smazáním účtu v aplikaci se data v tomto telefonu vymažou. Víc v našich zásadách ochrany osobních údajů.

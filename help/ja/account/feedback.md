@@ -3,7 +3,7 @@ id: account-feedback
 title: ご意見を送る、dailiを評価する
 summary: アプリから直接メールを送るか、App StoreやGoogle Playで評価してください。
 keywords: ご意見, フィードバック, 問い合わせ, サポート, メール, バグ, アイデア, 評価, レビュー, 星, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 バグを見つけましたか？アイデアがありますか？メッセージはすべて読んでいます。
 
@@ -16,4 +16,4 @@ translatedFrom: 2026-10-12
 
 メールの下のほうには、アプリのバージョン、スマホのシステム、言語がはじめから入っています。そのほうが早くお返事できます。
 
-> Note: スマホにメールアプリがない場合は、support@daili.app までメールしてください。
+> Note: スマホにメールアプリがない場合は、dailiが私たちのアドレス support@daili.app を、**アドレスをコピー**と**共有**といっしょに表示します。

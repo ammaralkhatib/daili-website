@@ -3,7 +3,7 @@ id: account-feedback
 title: Geri bildirim gönder ya da daili'yi değerlendir
 summary: Bize doğrudan uygulamadan yaz ya da App Store veya Google Play'de bir değerlendirme bırak.
 keywords: geri bildirim, iletişim, destek, e-posta, hata, fikir, sorun, değerlendir, yorum, yıldız, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Bir hata mı buldun, ya da bir fikrin mi var? Her mesajı okuyoruz.
 
@@ -16,4 +16,4 @@ Bir hata mı buldun, ya da bir fikrin mi var? Her mesajı okuyoruz.
 
 E-postanın altında uygulama sürümün, telefonunun sistemi ve dilin zaten yazılıdır. Bu, daha hızlı yanıt vermemize yardımcı olur.
 
-> Note: Telefonunda e-posta uygulaması yok mu? support@daili.app adresine yaz.
+> Note: Telefonunda e-posta uygulaması yok mu? daili adresimizi, support@daili.app, **Adresi kopyala** ve **Paylaş** ile gösterir.

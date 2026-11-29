@@ -1,21 +1,23 @@
 ---
 id: start-today
 title: Het scherm Vandaag
-summary: Alles wat er vandaag is, in één lijst: afspraken, taken, boodschappen en maaltijden.
-keywords: vandaag, dagplanning, dagelijks, overzicht, wat staat er, planning, vandaag te doen, vanavond, avondeten, weer
-translatedFrom: 2026-11-10
+summary: Alles wat er vandaag is, op één blad: afspraken, taken, gewoontes, boodschappen, maaltijden en verjaardagen.
+keywords: vandaag, dagplanning, dagelijks, overzicht, wat staat er, planning, vandaag te doen, dagblad, ergens vandaag, weer
+translatedFrom: 2026-11-29
 ---
-Vandaag laat op één scherm zien wat er vandaag op het programma staat voor je gezin.
+Vandaag laat zien wat er op het programma staat voor je gezin. Op een telefoon opent het als blad over het startscherm.
 
 ![Het scherm Vandaag. De weerkaart bovenaan is omcirkeld.](start-today)
 
-1. Tik op het startscherm rechtsboven op het agenda-icoon, tussen het weer en de bel.
-2. Scrol door de onderdelen, zoals **Taken**, **Boodschappen** en **Eten vandaag**.
-3. Tik op een link onder een onderdeel, zoals **Agenda** of **Alle taken**, om het volledige scherm te openen.
-4. Ga terug om naar het startscherm te gaan.
+1. Op een telefoon opent het één keer per dag vanzelf. Of tik bovenaan het startscherm op het agenda-icoon.
+2. Bovenaan staat alles met een tijd: afspraken, taken met een tijd en maaltijden. Onder **Ergens vandaag**: **Verjaardagen**, **Taken**, **Gewoontes** en **Boodschappen**.
+3. Vink taken en gewoontes daar meteen af. De meeste regels openen met een tik.
+4. Veeg omlaag, tik op het startscherm erboven, of tik op de X om het te sluiten.
 
-Staat het weer aan, dan staat de kaart ervan bovenaan. Trek omlaag om hem te vernieuwen, of tik erop om het scherm **Weer** te openen.
+Is er een plaats gekozen en staat **Weer op Vandaag** aan, dan opent de weerregel onder de titel **Weer**.
 
-Onder **Eten vandaag** toont **Vanavond** het avondeten van vanavond, met **Recept** als het er een heeft. Nog niets gepland? Tik op een van 3 maaltijden die jullie vaak eten om die te plannen, of op **Week plannen**.
+Kies wanneer het opent in **Instellingen** → **Vandaag tonen als ik Daili open**: **Eén keer per dag**, **Elke keer** of **Nooit**.
 
-Lege onderdelen blijven verborgen. Op een vrije dag zie je **Vandaag staat er niets op de planning**.
+Lege groepen blijven verborgen. Op een vrije dag zie je **Vandaag staat er niets op de planning**.
+
+Op een tablet is Vandaag een volledig scherm, met de weerkaart en **Eten vandaag**.

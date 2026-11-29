@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Benachrichtigungen einschalten
 summary: Lass daili Erinnerungen und Neuigkeiten aus der Familie an dieses Handy schicken.
 keywords: benachrichtigungen, mitteilungen, einschalten, erlauben, aktivieren, push, hinweise, erinnerungen, berechtigung, ton, klingelt nicht
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 daili kann dich an Termine, Aufgaben, Geburtstage und Gewohnheiten erinnern und dir sagen, wenn jemand in deiner Familie etwas ändert. Dafür muss dein Handy es erlauben.
 
@@ -16,4 +16,4 @@ daili kann dich an Termine, Aufgaben, Geburtstage und Gewohnheiten erinnern und 
 
 Der Hinweis verschwindet, sobald Benachrichtigungen an sind.
 
-> Note: daili fragt auch von selbst, eine Weile nach dem Start und wenn du deine erste Erinnerung stellst.
+> Note: daili fragt auch von selbst: an deinem ersten Tag, direkt nach den Begrüßungsschritten, und wenn du etwas mit einer Erinnerung speicherst.

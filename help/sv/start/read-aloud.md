@@ -3,13 +3,13 @@ id: start-read-aloud
 title: Läs upp: hör vad som händer i dag
 summary: Ett tryck så läser telefonen upp din dag. Välj röst och hastighet, eller dölj knappen.
 keywords: läs upp, uppläsning, röst, lyssna, höra, text till tal, hastighet, bättre röst, premiumröst, hjälpmedel, morgon
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-29
 ---
 daili kan läsa upp din dag för dig, med telefonens egen röst. Inget skickas någonstans.
 
 ![Startskärmen med knappen Läs upp, ett pratande ansikte, bredvid +. Knappen Läs upp är inringad.](home-read-aloud)
 
-1. Tryck på knappen med det pratande ansiktet bredvid **+** på startskärmen. Du hör det som **I dag** visar: händelser, uppgifter, vanor, inköp, måltider och födelsedagar.
+1. Tryck på knappen med det pratande ansiktet bredvid **+** på startskärmen. Du hör det som **I dag** visar: händelser, uppgifter, vanor, inköp, måltider och hur många födelsedagar det är, utan namn.
 2. Tryck igen för att stoppa. Lämnar du startskärmen stoppas det också.
 3. Håll fingret på knappen för att öppna dess inställningar.
 

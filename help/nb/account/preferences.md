@@ -1,21 +1,21 @@
 ---
 id: account-preferences
 title: Lyst eller mørkt, språk, tidsformat, temperatur, vibrasjon
-summary: Velg mørk modus, språket ditt, 12- eller 24-timers klokke, °C eller °F, om daili skal vibrere, og KI-funksjonene.
-keywords: mørk modus, tema, utseende, språk, 24-timers, tidsformat, temperatur, celsius, fahrenheit, vibrasjon, ki, 18 år eller eldre
+summary: Velg mørk modus, språket ditt, 12- eller 24-timers klokke, hvordan du velger et klokkeslett, °C eller °F, vibrasjon og KI-funksjoner.
+keywords: mørk modus, tema, språk, 24-timers, tidsformat, minuttsteg, tidsvelger, temperatur, fahrenheit, vibrasjon, vis i dag, ki
 translatedFrom: 2026-11-29
 ---
-Trykk på bildet ditt øverst på startskjermen for å åpne **Innstillinger**. Du finner disse under **Generelt**.
+Åpne **Innstillinger**. Du finner disse under **Generelt**.
 
 ![Skjermen Innstillinger. Kortet Generelt med Språk, Tidsformat, Utseende, Vibrasjon og Temperaturenhet er ringet inn.](account-preferences)
 
-1. **Språk**: velg et språk, eller **Systemstandard** for å følge telefonen.
-2. **Tidsformat**: **24-timers**, **12-timers** eller **System** for å følge telefonen.
+1. **Språk**: velg et, eller **Systemstandard**.
+2. **Tidsformat**: **24-timers**, **12-timers** eller **System**. **Minuttsteg**: **1 minutt** eller **5 minutter**; et klokkeslett som allerede er lagret som 10:07, blir stående. **Tidsvelger**: **Hjul** eller **Klokke**. Tannhjulet på tidshjulet endrer også disse.
 3. **Utseende**: **Lyst**, **Mørkt** eller **System**. Under **Appfarge** velger du **daili-grønn** eller **Fargen min**.
-4. **Vibrasjon**: en summing når noe er gjort, lagret eller slettet. **Spillyder**: poppelydene og festmelodien i Vaner.
-5. **Vær på I dag**: værkortet øverst på skjermen **I dag**.
-6. **Temperaturenhet**: **Automatisk** følger regionen på telefonen, eller velg °C eller °F.
-7. **KI-funksjoner (Google Gemini)**: lar Googles KI lese bildene dine, videolenker og middagsønskene dine. Av? Da spør daili igjen neste gang. For voksne (18+); til det er bekreftet, vises **Jeg er 18 eller eldre** under den.
+4. **Vibrasjon**: en summing når noe er gjort eller lagret. **Spillyder**: poppelydene og festmelodien i Vaner.
+5. **Vis I dag når jeg åpner Daili** (telefon): **Én gang om dagen**, **Hver gang** eller **Aldri**. **Vær på I dag**: været på **I dag**.
+6. **Temperaturenhet**: **Automatisk**, °C eller °F.
+7. **KI-funksjoner (Google Gemini)**: lar Googles KI lese bildene dine, videolenker og middagsønskene dine. For voksne; til det er bekreftet, vises **Jeg er 18 eller eldre** under den.
 
 ![Kortet Generelt. Raden Temperaturenhet, satt til Automatisk, er ringet inn.](account-temperature)
 
@@ -23,4 +23,4 @@ Trykk på bildet ditt øverst på startskjermen for å åpne **Innstillinger**. 
 
 Disse innstillingene gjelder bare denne telefonen.
 
-> Note: Varsler kommer på språket daili bruker på den telefonen. E-poster kommer på språket du sist valgte.
+> Note: Varsler bruker språket daili har på den telefonen. E-poster kommer på språket du sist valgte.

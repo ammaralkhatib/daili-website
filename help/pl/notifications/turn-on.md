@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Włącz powiadomienia
 summary: Pozwól daili wysyłać przypomnienia i wieści od rodziny na ten telefon.
 keywords: powiadomienia, włącz, zezwól, aktywuj, push, alerty, przypomnienia, uprawnienia, dźwięk, nie dzwoni
-translatedFrom: 2026-09-30
+translatedFrom: 2026-11-29
 ---
 daili może przypominać ci o wydarzeniach, zadaniach, urodzinach i nawykach i dawać znać, gdy ktoś w rodzinie coś zmieni. Do tego twój telefon musi na to pozwolić.
 
@@ -16,4 +16,4 @@ daili może przypominać ci o wydarzeniach, zadaniach, urodzinach i nawykach i d
 
 Komunikat znika, gdy tylko powiadomienia są włączone.
 
-> Note: daili zapyta też samo, chwilę po tym, jak zaczniesz, i gdy ustawisz pierwsze przypomnienie.
+> Note: daili zapyta też samo pierwszego dnia, zaraz po krokach powitalnych, i gdy zapiszesz coś z przypomnieniem.

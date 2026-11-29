@@ -3,7 +3,7 @@ id: cycle-privacy
 title: Mementouri Ciclu, blocare, calendar și datele tale
 summary: Setează mementouri private, blochează Ciclu, arată-l în calendarul tău și păstrează datele pe telefon.
 keywords: memento, blocare, face id, amprentă, intimitate, calendar, export, import, backup, ștergere
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
 În Ciclu, apasă pe rotiță pentru **Setări ciclu**.
 
@@ -16,4 +16,4 @@ translatedFrom: 2026-11-13
 
 Datele tale rămân pe acest telefon și în backupul lui, niciodată pe serverul daili. Ține pornit iCloud Backup sau backupul Google.
 
-> Note: Dacă te deconectezi, mementourile se opresc. Ștergerea contului șterge datele de pe acest telefon. Mai multe în politica de confidențialitate pe daili.app.
+> Note: Dacă te deconectezi, mementourile se opresc. Ștergerea contului în aplicație șterge datele de pe acest telefon. Mai multe în politica noastră de confidențialitate.

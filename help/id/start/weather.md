@@ -5,19 +5,19 @@ summary: Lihat cuaca di tempat Anda berada atau di kota pilihan Anda, dan tambah
 keywords: cuaca, prakiraan cuaca, hujan, suhu, lokasi, kota, angin, uv, matahari terbit, matahari terbenam, ringkasan harian, per jam
 tipTitle: Cuaca ada di Hari ini
 tipBody: Lihat cuaca hari ini dan kapan hujan turun, di tempat Anda atau di kota pilihan Anda.
-translatedFrom: 2026-11-13
+translatedFrom: 2026-11-29
 ---
-Di bagian atas **Hari ini**, ketuk **Gunakan lokasiku** atau **Pilih kota**.
+Di Beranda, ketuk cuaca di bagian atas atau kartu **Cuaca**. Pertama kali, ketuk **Gunakan lokasiku** atau **Pilih kota**.
 
-1. Ketuk kartunya untuk membuka layar **Cuaca**.
-2. Lihat 24 jam ke depan dan **10 hari**. Ketuk satu hari untuk melihat cuaca per jamnya.
+1. Layar **Cuaca** menampilkan 24 jam ke depan dan **10 hari**.
+2. Ketuk satu hari untuk melihat cuaca per jamnya.
 3. Gulir ke bawah untuk angin, UV, kelembapan, serta matahari terbit dan terbenam.
 
 ![Layar Cuaca dengan langit, jam-jam berikutnya, dan 10 hari. Baris hari ini dilingkari.](start-weather)
 
-Di Beranda, cuaca di bagian atas membuka layar **Cuaca**. Kartu **Cuaca** memberi tahu kapan hujan turun. Untuk menyembunyikan cuaca: **⋯** → **Sembunyikan cuaca**, atau matikan **Cuaca di Hari ini** di **Pengaturan**.
+Di **Hari ini**, baris cuaca juga membukanya. Untuk menyembunyikan cuaca di Hari ini: **⋯** → **Sembunyikan cuaca di Hari ini** di layar ini, atau **Cuaca di Hari ini** di **Pengaturan**.
 
-Di **Kalender**, lembar hari ini atau hari mendatang menampilkan cuaca di kanan atas. Di Beranda, ketuk acara berikutnya di kartu minggu untuk melihat cuaca per jam.
+Di **Kalender**, lembar hari ini atau hari mendatang menampilkan cuaca per jam. Di Beranda, ketuk acara di kartu minggu untuk melihat cuaca per jam.
 
 ![Lembar hari ini dengan cuaca di kanan atas (16° / 7°). Cuacanya dilingkari.](calendar-day-weather)
 

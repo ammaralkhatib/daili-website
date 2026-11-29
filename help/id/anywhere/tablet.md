@@ -3,7 +3,7 @@ id: anywhere-tablet
 title: daili di tablet (iPad dan Android)
 summary: Tampilan lebih lega untuk tablet iPad dan Android, dengan pintasan keyboard serta dukungan mouse atau trackpad.
 keywords: tablet, ipad, tablet android, lanskap, layar besar, keyboard, mouse, trackpad, pintasan, split view, layar terpisah
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-29
 ---
 Menu di kiri berisi bagian-bagian utama aplikasi. Daftar, resep, atau hari yang dibuka tampil di samping ringkasannya. Sebagian besar formulir terbuka sebagai jendela.
 
@@ -14,12 +14,12 @@ Pintasan, dengan Cmd (iPad) atau Ctrl (Android):
 1. **N** atau **Cmd/Ctrl+N**: tambahkan sesuatu yang baru, di sebagian besar layar.
 2. **/** atau **Cmd/Ctrl+F**: cari di Resep, Catatan, Ulang tahun, atau Bantuan.
 3. **T**: hari ini di kalender. Tombol panah: satu hari atau minggu di Bulan, satu halaman di tampilan lain.
-4. **Cmd/Ctrl+Enter**: menekan tombol hijau **Simpan** atau **Buat** di formulir.
+4. **Cmd/Ctrl+Enter**: simpan, di sebagian besar formulir.
 5. **Cmd/Ctrl+1** sampai **9**: bagian-bagian di menu. **Cmd/Ctrl+,**: **Pengaturan**.
 6. **Esc**: tutup jendela.
 
 Pintasan satu tombol tidak berjalan saat Anda mengetik.
 
-Mouse atau trackpad: yang ditunjuk penunjuk akan disorot, klik kanan berfungsi seperti tekan lama, dan Anda bisa menyeret acara di Bulan.
+Mouse atau trackpad: yang ditunjuk penunjuk akan disorot, klik kanan berfungsi seperti tekan lama, dan Anda bisa menyeret acara, daftar, dan menu makan.
 
 > Note: Layar dinding itu hal lain: papan keluarga di tablet.

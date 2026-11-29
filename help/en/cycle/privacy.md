@@ -7,7 +7,7 @@ keywords: reminder, lock, face id, fingerprint, privacy, calendar, export, impor
 routes: /cycle
 tryIt: /cycle
 since: 1.10.0
-updated: 2026-11-13
+updated: 2026-11-29
 media: cycle-settings
 order: 3
 related: cycle-start, cycle-calendar
@@ -23,4 +23,4 @@ In Cycle, tap the gear for **Cycle settings**.
 
 Your data stays on this phone and its backup, never on daili's server. Keep iCloud Backup or Google backup on.
 
-> Note: Signing out stops the reminders. Deleting your account erases the data on this phone. More in the privacy policy on daili.app.
+> Note: Signing out stops reminders. Deleting your account in the app erases the data on this phone. More in our privacy policy.

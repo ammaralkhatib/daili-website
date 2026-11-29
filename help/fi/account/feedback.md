@@ -3,7 +3,7 @@ id: account-feedback
 title: Lähetä palautetta tai arvioi daili
 summary: Kirjoita meille suoraan sovelluksesta tai jätä arvio App Storeen tai Google Playhin.
 keywords: palaute, yhteydenotto, tuki, lähetä sähköpostia, virhe, idea, ongelma, arvioi, arvostelu, tähdet, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Löysitkö virheen tai onko sinulla idea? Luemme jokaisen viestin.
 
@@ -16,4 +16,4 @@ Löysitkö virheen tai onko sinulla idea? Luemme jokaisen viestin.
 
 Viestin lopussa on valmiiksi sovelluksesi versio, puhelimesi järjestelmä ja kielesi. Se auttaa meitä vastaamaan nopeammin.
 
-> Note: Eikö puhelimessasi ole sähköpostisovellusta? Kirjoita osoitteeseen support@daili.app.
+> Note: Eikö puhelimessasi ole sähköpostisovellusta? daili näyttää osoitteemme, support@daili.app, ja painikkeet **Kopioi osoite** ja **Jaa**.

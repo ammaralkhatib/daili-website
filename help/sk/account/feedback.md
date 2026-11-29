@@ -3,7 +3,7 @@ id: account-feedback
 title: Pošli spätnú väzbu alebo ohodnoť daili
 summary: Napíš nám priamo z aplikácie alebo nechaj hodnotenie v App Store či Google Play.
 keywords: spätná väzba, kontakt, podpora, napísať e-mail, chyba, nápad, problém, hodnotiť, recenzia, hviezdičky, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Našla sa chyba alebo máš nápad? Čítame každú správu.
 
@@ -16,4 +16,4 @@ Našla sa chyba alebo máš nápad? Čítame každú správu.
 
 E-mail už má dole verziu aplikácie, systém tvojho telefónu a tvoj jazyk. Pomôže nám to odpovedať rýchlejšie.
 
-> Note: Nemáš v telefóne e-mailovú aplikáciu? Napíš na support@daili.app.
+> Note: Nemáš v telefóne e-mailovú aplikáciu? daili ukáže našu adresu, support@daili.app, s tlačidlami **Kopírovať adresu** a **Zdieľať**.

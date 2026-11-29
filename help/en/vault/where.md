@@ -7,7 +7,7 @@ keywords: backup, back up, cloud, sync, private, safe, new phone, lost phone, do
 routes: /documents
 tryIt: /documents
 since: 1.0.0
-updated: 2026-09-26
+updated: 2026-11-29
 order: 2
 media: vault-where
 related: vault-documents, vault-photos, account-delete, account-download-data
@@ -19,7 +19,7 @@ Documents and Photos are your private drawer in daili. Everything you put there 
 1. **Only you see them.** Your family can't, and nothing is sent to daili's servers.
 2. **Your phone's backup can keep them.** iPhone: they're in iCloud Backup and come back on a new iPhone set up from it (if iCloud has space). Android: documents are in the Google backup (up to 25 MB for daili); photos only move with a direct phone-to-phone transfer.
 3. **Signing out keeps them.** Sign in again on this phone, and they're back.
-4. **Deleting your account removes them** from this phone straight away.
+4. **Deleting your account in the app removes them** right away.
 
 daili keeps its own copy, so deleting a file here never deletes the original. Keep the original of anything important somewhere else too.
 

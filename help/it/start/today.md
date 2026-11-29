@@ -1,21 +1,23 @@
 ---
 id: start-today
 title: La schermata Oggi
-summary: Tutto quello che c'è oggi, in un'unica lista: eventi, attività, spesa e pasti.
-keywords: oggi, agenda, giornaliero, panoramica, cosa c'è, programma, in scadenza oggi, stasera, cena, meteo
-translatedFrom: 2026-11-10
+summary: Tutto quello che c'è oggi, in un unico pannello: eventi, attività, abitudini, spesa, pasti e compleanni.
+keywords: oggi, agenda, giornaliero, panoramica, cosa c'è, programma, in scadenza oggi, pannello, oggi quando vuoi, meteo
+translatedFrom: 2026-11-29
 ---
-Oggi mostra cosa c'è in programma per la tua famiglia oggi, in un'unica schermata.
+Oggi mostra cosa c'è in programma per la tua famiglia. Sul telefono si apre come un pannello sopra la schermata iniziale.
 
 ![La schermata Oggi. La scheda del meteo in alto è cerchiata.](start-today)
 
-1. Nella schermata iniziale, tocca l'icona del calendario in alto a destra, tra il meteo e la campanella.
-2. Scorri le sezioni, come **Attività**, **Spesa** e **Pasti di oggi**.
-3. Tocca un link sotto una sezione, come **Calendario** o **Tutte le attività**, per aprire la schermata completa.
-4. Torna indietro per tornare alla schermata iniziale.
+1. Sul telefono si apre da solo una volta al giorno. Oppure tocca l'icona del calendario in alto nella schermata iniziale.
+2. In alto ci sono gli orari della giornata: eventi, attività con un orario e pasti. Sotto **Oggi, quando vuoi**: **Compleanni**, **Attività**, **Abitudini** e **Spesa**.
+3. Spunta lì attività e abitudini. Quasi tutte le righe si aprono con un tocco.
+4. Per chiuderlo, scorri verso il basso, tocca la schermata iniziale sopra, oppure tocca la X.
 
-Quando il meteo è attivo, la sua scheda sta in cima. Trascina verso il basso per aggiornarla, o toccala per aprire la schermata **Meteo**.
+Con un luogo scelto e **Meteo su Oggi** attivo, la riga del meteo sotto il titolo apre **Meteo**.
 
-Sotto **Pasti di oggi**, **Stasera** mostra la cena di stasera, con **Ricetta** se ne ha una. Non c'è ancora niente? Tocca uno dei 3 pasti che mangiate spesso per pianificarlo, oppure **Pianifica la settimana**.
+Scegli quando si apre in **Impostazioni** → **Mostra Oggi quando apro Daili**: **Una volta al giorno**, **Ogni volta** o **Mai**.
 
-Le sezioni vuote restano nascoste. In un giorno libero vedi **Oggi non c'è niente in programma**.
+I gruppi vuoti restano nascosti. In un giorno libero vedi **Oggi non c'è niente in programma**.
+
+Sul tablet, Oggi è una schermata intera con la scheda del meteo e **Pasti di oggi**.

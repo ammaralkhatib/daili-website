@@ -3,7 +3,7 @@ id: account-feedback
 title: Feedback senden oder daili bewerten
 summary: Schreib uns direkt aus der App oder gib eine Bewertung im App Store oder bei Google Play ab.
 keywords: feedback, kontakt, support, fehler, bug, idee, problem, bewerten, rezension, sterne, app store, play store
-translatedFrom: 2026-10-12
+translatedFrom: 2026-11-29
 ---
 Einen Fehler gefunden oder eine Idee? Wir lesen jede Nachricht.
 
@@ -16,4 +16,4 @@ Einen Fehler gefunden oder eine Idee? Wir lesen jede Nachricht.
 
 Unten in der E-Mail stehen schon deine App-Version, das System deines Handys und deine Sprache. So können wir schneller antworten.
 
-> Note: Keine Mail-App auf dem Handy? Schreib an support@daili.app.
+> Note: Keine Mail-App auf dem Handy? daili zeigt unsere Adresse, support@daili.app, mit **Adresse kopieren** und **Teilen**.
