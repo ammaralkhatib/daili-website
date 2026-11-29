@@ -10,6 +10,7 @@
   },
   "pending": {
     "/focus": "Focus timer (in the app, not released yet) — article at the next release help sync.",
+    "/habits/archived": "Archived habits and chores (in the app, not released yet, 1.18) — article at the next release help sync (#446).",
     "/move": "Move (in the app, not released yet) — article at the next release help sync.",
     "/move/routine/:key": "Move (in the app, not released yet) — article at the next release help sync.",
     "/move/session": "Move (in the app, not released yet) — article at the next release help sync.",
