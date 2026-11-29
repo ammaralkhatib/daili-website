@@ -1,15 +1,15 @@
 ---
 id: calendar-phone-calendars
-title: Aggiungere altri calendari: telefono, Google, link e file
-summary: Mostra i calendari del telefono o Google Calendar accanto agli eventi di famiglia, segui il calendario della scuola o importa un file.
-keywords: calendario del telefono, google calendar, aggiungere calendario, iscriversi, link, calendario scolastico, calendario di lavoro, solo io, modifica in daili, collegato, aggiornare, colore
+title: Aggiungere altri calendari: telefono, Google, Outlook, link e file
+summary: Mostra i calendari del telefono, Google o Outlook accanto agli eventi di famiglia, segui il calendario della scuola o importa un file.
+keywords: calendario del telefono, google calendar, outlook, aggiungere calendario, iscriversi, link, calendario scolastico, calendario di lavoro, solo io, modifica in daili, collegato, colore
 tipTitle: Vedi in daili i calendari del telefono
 tipBody: I calendari di lavoro, scuola o sport possono comparire accanto agli eventi di famiglia.
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-29
 ---
-1. Apri **Calendario**, tocca l'ingranaggio, poi **Aggiungi un calendario** sotto **Altri calendari**.
-2. **Calendario Apple** (iPhone) o **Calendari del telefono** (Android).
-3. **Google Calendar**: tocca **Collega**, accedi, poi scegli i calendari. **Solo io** ne tiene uno privato.
+1. Apri **Calendario**, tocca l'ingranaggio, **Aggiungi un calendario** sotto **Altri calendari**.
+2. **Calendari su questo iPhone** o **Calendari del telefono** (Android).
+3. **Google Calendar** o **Outlook**: tocca **Collega**, accedi, scegli i calendari. Fino a 3 account ciascuno. **Solo io** ne tiene uno privato.
 4. **Iscriviti con un link**: un calendario della scuola o del lavoro, per tutti (amministratori) o **Solo io**.
 5. **Importa un file (.ics)**: copia gli eventi una volta sola.
 
@@ -21,6 +21,6 @@ La voce **Appartiene a** di un calendario decide il suo colore e la sua persona 
 
 ![Una Gita scolastica sincronizzata dal calendario collegato Scuola. Modifica in Daili è cerchiato.](calendar-linked-event)
 
-Tocca un evento → **Modifica in Daili** per aggiungere persone, promemoria o note. Resta collegato: le modifiche arrivano da sole. L'hai cambiato anche tu? **Usa** o **Tieni il mio**. Eliminato alla fonte? **Elimina** o **Tieni**. Se viene da un calendario **Solo io** è privato, a meno che tu non scelga delle persone.
+Tocca un evento → **Modifica in Daili** per aggiungere persone, promemoria, note. Resta collegato. L'hai cambiato anche tu? **Usa** o **Tieni il mio**. Eliminato alla fonte? **Elimina** o **Tieni**. Se viene da un calendario **Solo io** è privato, a meno che tu non scelga delle persone.
 
 > Note: I calendari del telefono restano su questo telefono. **Modifica in Daili** nasconde qui l'evento del telefono finché non elimini il tuo. Niente aggiornamenti.

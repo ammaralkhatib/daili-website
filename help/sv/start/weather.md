@@ -17,12 +17,12 @@ Tryck på vädret högst upp på startskärmen eller på rutan **Väder**. Förs
 
 På **I dag** öppnar väderraden den också. Så döljer du vädret på I dag: **⋯** → **Dölj vädret på I dag** här, eller **Väder på I dag** i **Inställningar**.
 
-I **Kalender** visar rutan för i dag eller en kommande dag vädret timme för timme. På startskärmen trycker du på veckokortets händelser för vädret timme för timme.
+I **Kalender** visar rutan för i dag eller en kommande dag (eller dagpanelen på surfplattan) vädret timme för timme under datumet, i dag från **Nu**. På startskärmen trycker du på veckokortets händelser för vädret timme för timme.
 
-![Dagens ruta med vädret uppe till höger (16° / 7°). Vädret är inringat.](calendar-day-weather)
+![Dagens ruta med vädret timme för timme under datumet, med början på Nu. Raden med timmarna är inringad.](calendar-day-weather)
 
 ![Veckorutan på startskärmen med dagens väder timme för timme, ovanför dagens händelser. Vädret timme för timme är inringat.](start-week-weather)
 
 **Väder i daglig sammanfattning** (**Kalenderinställningar** → **Daglig sammanfattning**) lägger till vädret i din morgon- och kvällssammanfattning. daili sparar då en ungefärlig plats (cirka 10 km) tills du stänger av det.
 
-> Note: Din plats är ungefärlig och används bara för vädret. Mer i integritetspolicyn på daili.app.
+> Note: Din plats är ungefärlig och används bara för vädret.

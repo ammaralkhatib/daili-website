@@ -17,12 +17,12 @@ Ana ekranda üstteki hava durumuna ya da **Hava durumu** kutucuğuna dokun. İlk
 
 **Bugün** ekranında hava durumu satırı da onu açar. Bugün ekranında hava durumunu gizlemek için: burada **⋯** → **Bugün ekranında hava durumunu gizle** ya da **Ayarlar** içinde **Bugün ekranında hava durumu**.
 
-**Takvim** ekranında bugünün ya da yaklaşan bir günün paneli hava durumunu saat saat gösterir. Ana ekranda saatlik hava durumu için hafta kartındaki etkinliklere dokun.
+**Takvim** ekranında bugünün ya da yaklaşan bir günün paneli (ya da tabletteki gün paneli) saatlik hava durumunu tarihin altında gösterir, bugün için **Şimdi** ile başlar. Ana ekranda saatlik hava durumu için hafta kartındaki etkinliklere dokun.
 
-![Sağ üstte hava durumuyla (16° / 7°) bugünün gün paneli. Hava durumu daire içine alınmış.](calendar-day-weather)
+![Tarihin altında, Şimdi ile başlayan saat saat hava durumuyla bugünün gün paneli. Saatler satırı daire içine alınmış.](calendar-day-weather)
 
 ![Bugünün etkinliklerinin üstünde, bugünün saat saat hava durumunu gösteren ana ekran hafta penceresi. Saatlik hava durumu daire içine alınmış.](start-week-weather)
 
 **Günlük özette hava durumu** (**Takvim ayarları** → **Günlük özet**) sabah ve akşam özetine hava durumunu ekler. daili, sen kapatana kadar yaklaşık bir yeri (10 km kadar) saklar.
 
-> Note: Konumun yaklaşıktır ve yalnızca hava durumu için kullanılır. Daha fazlası daili.app'teki gizlilik politikasında.
+> Note: Konumun yaklaşıktır ve yalnızca hava durumu için kullanılır.

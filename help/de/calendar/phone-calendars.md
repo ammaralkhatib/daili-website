@@ -1,17 +1,17 @@
 ---
 id: calendar-phone-calendars
-title: Weitere Kalender hinzufügen: Handy, Google, Links und Dateien
-summary: Zeig die Kalender deines Handys oder Google Kalender neben den Familienterminen, folge einem Schulkalender oder importiere eine Datei.
-keywords: handy-kalender, google kalender, kalender hinzufügen, abonnieren, link, schulkalender, arbeitskalender, nur ich, in daili bearbeiten, verknüpft, aktualisieren, farbe
+title: Weitere Kalender hinzufügen: Handy, Google, Outlook, Links und Dateien
+summary: Zeig die Kalender deines Handys, Google oder Outlook neben den Familienterminen, folge einem Schulkalender oder importiere eine Datei.
+keywords: handy-kalender, google kalender, outlook, kalender hinzufügen, abonnieren, link, schulkalender, arbeitskalender, nur ich, in daili bearbeiten, verknüpft, farbe
 tipTitle: Die Kalender deines Handys in daili
 tipBody: Arbeits-, Schul- oder Sportkalender können neben den Familienterminen erscheinen.
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-29
 ---
-1. Öffne den **Kalender**, tippe auf das Zahnrad und dann unter **Andere Kalender** auf **Kalender hinzufügen**.
-2. **Apple Kalender** (iPhone) oder **Handy-Kalender** (Android).
-3. **Google Kalender**: Tippe auf **Verbinden**, melde dich an und wähle dann Kalender aus. **Nur ich** hält einen davon privat.
+1. Öffne den **Kalender**, tippe auf das Zahnrad, unter **Andere Kalender** auf **Kalender hinzufügen**.
+2. **Kalender auf diesem iPhone** oder **Handy-Kalender** (Android).
+3. **Google Kalender** oder **Outlook**: Tippe auf **Verbinden**, melde dich an, wähle Kalender aus. Bis zu 3 Konten je Anbieter. **Nur ich** hält einen davon privat.
 4. **Per Link abonnieren**: ein Schul- oder Arbeitskalender, für alle (Admins) oder **Nur ich**.
-5. **Datei importieren (.ics)**: kopiert die Termine einmalig hinein.
+5. **Datei importieren (.ics)**: kopiert Termine einmalig hinein.
 
 ![Kalender hinzufügen (Link) mit Name, Adresse und Farbe. Der Schalter Nur ich ist eingekreist.](calendar-link-only-me)
 
@@ -21,6 +21,6 @@ Bei einem Kalender legt **Gehört zu** seine Farbe und seine Person in **Filter*
 
 ![Ein synchronisierter Schulausflug aus dem verknüpften Kalender Schule. In Daili bearbeiten ist eingekreist.](calendar-linked-event)
 
-Tippe auf einen Termin → **In Daili bearbeiten**, um Personen, Erinnerungen oder Notizen hinzuzufügen. Er bleibt verknüpft: Änderungen kommen von selbst. Auch selbst geändert? **Übernehmen** oder **Meins behalten**. Dort gelöscht? **Löschen** oder **Behalten**. Aus einem Kalender mit **Nur ich** ist er privat, außer du wählst Personen aus.
+Tippe auf einen Termin → **In Daili bearbeiten**, um Personen, Erinnerungen, Notizen hinzuzufügen. Er bleibt verknüpft. Auch selbst geändert? **Übernehmen** oder **Meins behalten**. Dort gelöscht? **Löschen** oder **Behalten**. Aus einem Kalender mit **Nur ich** ist er privat, außer du wählst Personen aus.
 
 > Note: Handy-Kalender bleiben auf diesem Handy. **In Daili bearbeiten** blendet den Handy-Termin hier aus, bis du deinen löschst. Aktualisierungen gibt es dabei nicht.

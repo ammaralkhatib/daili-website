@@ -17,12 +17,12 @@ Nella schermata iniziale, tocca il meteo in alto o il riquadro **Meteo**. La pri
 
 Anche su **Oggi** la riga del meteo la apre. Per nascondere il meteo su Oggi: **⋯** → **Nascondi il meteo su Oggi** qui, oppure **Meteo su Oggi** in **Impostazioni**.
 
-In **Calendario**, il pannello di oggi o di un giorno futuro mostra il meteo ora per ora. Nella schermata iniziale, tocca gli eventi della scheda della settimana per il meteo ora per ora.
+In **Calendario**, il pannello di oggi o di un giorno futuro (o il pannello del giorno sul tablet) mostra il meteo ora per ora sotto la data, oggi a partire da **Ora**. Nella schermata iniziale, tocca gli eventi della scheda della settimana per il meteo ora per ora.
 
-![Il pannello di oggi con il meteo in alto a destra (16° / 7°). Il meteo è cerchiato.](calendar-day-weather)
+![Il pannello di oggi con il meteo ora per ora sotto la data, a partire da Ora. La riga delle ore è cerchiata.](calendar-day-weather)
 
 ![Il popup della settimana nella schermata iniziale con il meteo di oggi ora per ora, sopra gli eventi di oggi. Il meteo ora per ora è cerchiato.](start-week-weather)
 
 **Meteo nel riepilogo giornaliero** (**Impostazioni del calendario** → **Riepilogo giornaliero**) aggiunge il meteo al riepilogo del mattino e della sera. daili tiene un luogo approssimativo (circa 10 km) finché non lo disattivi.
 
-> Note: La tua posizione è approssimativa e serve solo per il meteo. Di più nell'informativa sulla privacy su daili.app.
+> Note: La tua posizione è approssimativa e serve solo per il meteo.

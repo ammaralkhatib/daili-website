@@ -676,22 +676,22 @@ Help impact: account-delete: the account can now also be deleted on the web (Pro
 
 ### List items
 
-#### [ ] #257 Event island
+#### [x] #257 Event island — done (007): calendar-reminders + notifications-choose (switch **Next event on lock screen & Dynamic Island**); the code limits it to a reminder up to 1 hour before a timed event (api EventIslands::MAX_MINUTES_BEFORE = 60), so the help says that; the row only shows with iOS 17.2+ and Live Activities on
 calendar-reminders + notifications: On iPhone (iOS 17.2+), the next event shows on the Dynamic Island and the lock
 screen at its reminder, instead of the banner. Switch: Settings → Notifications → "Next event on lock screen &
 Dynamic Island". Live Activities must be allowed for Daili in iPhone Settings, else the normal banner comes.
 
-#### [ ] #298 Shift plan (article already open, `e22b4968`)
+#### [x] #298 Shift plan (article already open, `e22b4968`) — done (007): calendar-shift-plan step 2 (tick ready shifts + the add button, or Make your own shift) and "New shift offers the ready shifts you don't have yet"; calendar-views gets the Shift plan line + `related: calendar-shift-plan` (e22b4968 had linked it from calendar-add-event only)
 Step 2 "tap + on a ready shift" is wrong after #303 — now: tick ready shifts and tap Add, or Make your own shift;
 New shift offers the ready shifts you do not have yet. Add `calendar-shift-plan` to `related:` of calendar-views
 (en) + one body line in all 25 (views.md is near the word cap — cut elsewhere). Check `e22b4968` first: it added a
 related link from calendar-add-event.
 
-#### [ ] #335 Meal times (article already open) — the calendar part
+#### [x] #335 Meal times (article already open) — the calendar part — done (007): calendar-views "**Meals at their time** shows meals at their hour" + `related: meals-meal-times`; "Pull down on any view to reload it" cut for room
 The website report `claude-reports/2026-11-24/003-help-meal-times.md` section "Release sync" names lines for
 meal-settings, plan-week (part 008) and calendar-views (here). Each is near the word cap — cut elsewhere.
 
-#### [ ] #47 (calendar part)
+#### [x] #47 (calendar part) — done (007): up to 3 Google + 3 Outlook accounts (read) in calendar-phone-calendars; day sheet weather row in start-weather (+ new alt text of calendar-day-weather, picture owed); Save to **Make default** / **Default** in calendar-two-way; birthdays-add (Date row with wheels, Share as calendar file / Share all); categories ↔ google-colours already linked in e22b4968; Year view lanes (web) left out — a layout detail, views.md is at the cap
 - calendar-linked-event · up to 3 Google and 3 Outlook accounts per person (connect = read; two-way only Google) ·
   calendar-views: Year view lanes (web) · day sheet weather: the weather is now the hour-by-hour row under the date
   (phone day sheet + tablet side panel) — `start/weather` + the alt text of picture `calendar-day-weather` are not
@@ -699,14 +699,14 @@ meal-settings, plan-week (part 008) and calendar-views (here). Each is near the 
   `e22b4968`, done?) · Save to: "Default" pill + "Make default" (calendar-two-way / add-event; WEB: "· Default" +
   "Make default") · birthdays: one "Date" row with wheels; share as a calendar file.
 
-#### [ ] #446 (calendar part)
+#### [x] #446 (calendar part) — done (007): start-weather (hourly row, today from **Now**); calendar-views "This phone keeps your filters per family"; calendar-import step 3 (**For all events**: one **Category** and who they're **For**); the birthdays "Next up" cake skipped — no article names that card; "more space" needs no help line
 calendar-day (weather "Now" chip, more space) · birthdays ("Next up" card has a cake icon — only if the help names
 the card) · calendar-filter (People and Category filters are remembered on this phone) · calendar-import step 3
 (.ics: pick one category and people for all its events).
 
 ### Hints from "none" parts
 
-#### [ ] api 2026-11-16/004 — "up to 3 Google / Outlook accounts" plus the known limits (same as the #47 line)
+#### [x] api 2026-11-16/004 — "up to 3 Google / Outlook accounts" plus the known limits (same as the #47 line) — done (007): calendar-phone-calendars "Up to 3 accounts each" (api ConnectedAccount::MAX_PER_PROVIDER = 3); the 10-calendars-per-account limit left out (word cap)
 
 ### Hidden — do NOT open, do NOT link
 
@@ -715,11 +715,11 @@ mark them `[-] skipped: hidden feature` unless a line is about something already
 
 ### Report parts
 
-#### [ ] app `claude-reports/claude-reports/2026-11-16/077-multi-account-list-connect.md`
+#### [x] app `claude-reports/claude-reports/2026-11-16/077-multi-account-list-connect.md` — done (007): calendar-phone-calendars step 3 (Google Calendar or Outlook, up to 3 accounts each); "Add another Google account", per-account Refresh/Remove left out (word cap; the row says it)
 
 `calendar connect articles` (Google / Outlook connect help): a person can connect up to 3 Google and 3 Outlook accounts. Each shows as its own row (email) with its own Refresh / Remove. "Add a calendar" says "Add another Google account". Remove removes only that account; nothing is deleted at Google. The 10-calendar limit is per account. Old app versions (≤ 1.17.0) show only the oldest account per provider (plan §9).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-16/078-multi-account-two-way.md`
+#### [x] app `claude-reports/claude-reports/2026-11-16/078-multi-account-two-way.md` — done (007): calendar-two-way step 3 "allow it once for that account"; "You signed in with …", email in Save to, "Now: …" and per-account "Access expired" left out (word cap)
 
 `calendar-linked-event` / two-way help: two-way works **per Google account**.
 - The write permission is asked for each account separately.
@@ -728,34 +728,34 @@ mark them `[-] skipped: hidden feature` unless a line is about something already
 - Only one "New events save to" default exists across all accounts. The picker shows "Now: …" when it is in another account.
 - "Access expired" shows only on the account that lost access.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/011-birthday-date-wheel-sheet-meal-quick-chips-row.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/011-birthday-date-wheel-sheet-meal-quick-chips-row.md` — done (007): birthdays-add steps 3–4 (tap **Date**, turn the wheels; **Show year**, then **Date** again for the year)
 
 `birthdays`: the date on the birthday form is now one "Date" row; a tap opens wheels for
 month and day (and year when "Show year" is on) with Done — no more month / day / year
 boxes. Meals: none.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/019-celebrations-share-as-calendar-file.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/019-celebrations-share-as-calendar-file.md` — done (007): birthdays-add (**Share as calendar file** in a birthday's menu, **Share all as calendar file** via the gear on Birthdays)
 
 `birthdays/add` (or a new short line in the Birthdays help): "⋯ → Share as calendar file, and ⚙ → Share all as calendar file, put birthdays into any calendar app" — in all help languages at the release help sync.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-22/012-event-island-look.md`
+#### [-] app `claude-reports/claude-reports/2026-11-22/012-event-island-look.md` — skipped (007): "later, with the gate" — the gate-open report 2026-11-23/001 carries the help line (done)
 
 Later, with the gate (prompt 013 / the switch-on prompt). Nothing reaches a user yet.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-23/001-event-island-gate-open.md`
+#### [x] app `claude-reports/claude-reports/2026-11-23/001-event-island-gate-open.md` — done (007): calendar-reminders + notifications-choose (see #257)
 
 `calendar-reminders` + `notifications`: "On iPhone (iOS 17.2+), the next event shows on the Dynamic
 Island and the lock screen at its reminder, instead of the banner. Switch: Settings → Notifications
 → Next event on lock screen & Dynamic Island. Live Activities must be allowed for Daili in iPhone
 Settings, else the normal banner comes." For the release help sync. The website was not edited.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-23/018-shift-types-data-and-my-shifts.md`
+#### [=] app `claude-reports/claude-reports/2026-11-23/018-shift-types-data-and-my-shifts.md` — already true: the article calendar-shift-plan (57496cea, opened in e22b4968)
 
 New help article owed (the website prompt of this run): saving shift types ("My shifts", ready
 shifts, short label, night shift "+1 day", reminder, "changes apply to new days only"). New screen
 `/calendar/shifts/types` (no way in until 019).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-23/019-shift-plan-month-screen.md`
+#### [=] app `claude-reports/claude-reports/2026-11-23/019-shift-plan-month-screen.md` — already true: calendar-shift-plan (57496cea); the View-menu line in calendar-views added in 007
 
 New screen `/calendar/shifts` (Calendar → View → Shift plan), with `/calendar/shifts/types` ("My
 shifts") behind its pencil. A new help article is owed by the website prompt of this run. It should
@@ -763,25 +763,25 @@ cover: the View-menu row, picking a shift and tapping days, "Off", the Save butt
 "Leave without saving?", and that removing a planned day deletes that event even if someone else
 edited it.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/005-shift-ready-pick-several.md`
+#### [x] app `claude-reports/claude-reports/2026-11-24/005-shift-ready-pick-several.md` — done (007): calendar-shift-plan step 2 + New shift line (see #298)
 
 `calendar-shift-plan`: step 2 changes — "tick ready shifts and tap Add, or Make your own shift";
 "New shift" offers the ready shifts you don't have yet (help sync #298).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/010-outlook-two-way-app.md`
+#### [-] app `claude-reports/claude-reports/2026-11-24/010-outlook-two-way-app.md` — skipped: hidden feature (Outlook two-way, calendar-two-way-outlook stays since 99.0.0)
 
 `calendar-phone-calendars` / the new two-way article (website 2026-11-24/001): Outlook calendars
 can be switched to two-way like Google ones. The permission step says "Continue to Microsoft".
 Outlook keeps the days you changed one by one when you change the whole series' title. A day of
 an Outlook series cannot be moved past the day before or after it.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/018-google-colours-app.md`
+#### [=] app `claude-reports/claude-reports/2026-11-24/018-google-colours-app.md` — already true: calendar-google-colours (9138ad23, opened in e22b4968, linked from calendar-categories)
 
 new screen `/family/event-categories/google-colors`; `calendar-categories` gets a "Google colors" part (Google events
 keep their own colour; a Google colour can get a category; reached from Event categories and Calendar settings → Other
 calendars). The website prompt of this run writes it.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/021-meal-times-calendar.md`
+#### [x] app `claude-reports/claude-reports/2026-11-24/021-meal-times-calendar.md` — done (007): calendar-views (Meals at their time); the meal-times article itself is 0535fe01
 
 - `calendar-views`: in the Day, 3-day and Week view a planned meal is a block with a dashed edge at its
   time (its slot emoji + name; the time under it or at the right), next to the events; tap = the meal plan.
@@ -789,7 +789,7 @@ calendars). The website prompt of this run writes it.
   meals as blocks at their hour. Off: at the top of the day." In the day sheet, the list view and the Home
   week list, each meal shows its time in front and sits among the events by time.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/022-day-sheet-weather-hours.md`
+#### [x] app `claude-reports/claude-reports/2026-11-24/022-day-sheet-weather-hours.md` — done (007): start-weather (hourly row under the date, tablet day panel, today from Now) + alt text of calendar-day-weather; the picture itself is owed
 
 `start/weather` (all languages): the sentence "In **Calendar**, the sheet of today or a coming day shows the
 weather top right" and the alt text of the picture `calendar-day-weather` ("… weather at the top right
@@ -797,71 +797,71 @@ weather top right" and the alt text of the picture `calendar-day-weather` ("… 
 day sheet and in the tablet's day panel. The picture `calendar-day-weather` needs a new capture (same
 key `help.calendar.dayWeather`, now on the row).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-25/020-save-to-make-default.md`
+#### [x] app `claude-reports/claude-reports/2026-11-25/020-save-to-make-default.md` — done (007): calendar-two-way step 4 (**Make default** sets the **Default** calendar)
 
 `calendar/two-way`: the "Save to" sheet on a new event now has "Make default" on each row and a "Default" pill; the
 default can be changed there as well as in Settings → Calendars.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-25/093-private-event-shared-calendar-ask.md`
+#### [=] app `claude-reports/claude-reports/2026-11-25/093-private-event-shared-calendar-ask.md` — already true: calendar-two-way (e22b4968); 007 only made the last sentence clearer ("your family sees it")
 
 `calendar-new-event` / `calendar-two-way`: a private event saved to a Google or Outlook calendar the family can see
 now asks first — "Save in Daili (private)" keeps it private in Daili; "Save to <calendar>" puts it in that calendar
 where the family sees it.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/038-icloud-texts.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/038-icloud-texts.md` — done (007): calendar-phone-calendars step 2 now says **Calendars on this iPhone** (a live rename); the iCloud parts skipped: hidden feature
 
 `calendar-phone-calendars`: the iPhone tile, its Settings row and its remove dialog are now "Calendars on
 this iPhone" (was "Apple Calendar"), with the line "Only on this iPhone and only for you. You can look, not
 change. Nothing is uploaded." Website prompt 2026-11-26/005 prepares the article. Everything else: none
 until 039 / 040.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/039-icloud-connect-app.md`
+#### [-] app `claude-reports/claude-reports/2026-11-26/039-icloud-connect-app.md` — skipped: hidden feature (calendar-connect-icloud stays since 99.0.0); the iPhone tile rename is done under 038
 
 - **New article "Connect your Apple calendar"** (website 2026-11-26/005): it covers the tile "Apple Calendar (iCloud)" in Add a calendar, the connect screen with steps 1–5, the app-specific password, "Access expired — reconnect", and two-way for iCloud.
 - **`calendar-phone-calendars`:** the iPhone tile is now "Calendars on this iPhone" (sheet, Settings row, remove question).
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/040-icloud-shows-twice-sheet.md`
+#### [-] app `claude-reports/claude-reports/2026-11-26/040-icloud-shows-twice-sheet.md` — skipped: hidden feature (iCloud)
 
 - `calendar-connect-icloud` (the new article "Connect your Apple calendar", website 2026-11-26/005) may name this sheet. On an iPhone, after you pick iCloud calendars that are also on as phone calendars, Daili asks "So events don't show twice". "Turn off N phone calendars" turns them off in Daili only (nothing is deleted), and "Keep both" keeps them and does not ask again. You can turn them on again in Settings → "Calendars on this iPhone".
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/045-group-a-fast-tap-note-draft-calendar-filter.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/045-group-a-fast-tap-note-draft-calendar-filter.md` — done (007): calendar-views "This phone keeps your filters per family"
 
 `calendar-filter: People and Category filters are now remembered on this phone`
 
-#### [ ] app `claude-reports/claude-reports/2026-11-26/071-ics-import-category-people.md`
+#### [x] app `claude-reports/claude-reports/2026-11-26/071-ics-import-category-people.md` — done (007): calendar-import step 3 (For all events)
 
 `calendar-import: step 3 — you can pick one category and people for all events before you add them`
 
-#### [ ] api `claude-reports/claude-reports/2026-11-22/013-event-island-in-reminders.md`
+#### [x] api `claude-reports/claude-reports/2026-11-22/013-event-island-in-reminders.md` — done (007): calendar-reminders (see #257)
 
 later — one line in the reminders help ("the iPhone shows the next event on the Dynamic Island at its
 reminder"), with the app gate.
 
-#### [ ] api `claude-reports/claude-reports/2026-11-23/012-shift-types-and-shift-days.md`
+#### [=] api `claude-reports/claude-reports/2026-11-23/012-shift-types-and-shift-days.md` — already true: calendar-shift-plan (57496cea) says "Removing a day here deletes its event, even an edited one"
 
 New help article owed (the website prompt of this run): saving shift types and planning shift days
 in a month. Note for it: removing a planned day deletes that event even if someone edited it.
 
-#### [ ] api `claude-reports/claude-reports/2026-11-24/013-outlook-wire-and-guards.md`
+#### [-] api `claude-reports/claude-reports/2026-11-24/013-outlook-wire-and-guards.md` — skipped: hidden feature (Outlook two-way)
 
 Outlook two-way: help article + privacy (website 2026-11-24/001 in this run). Nothing changes for users of today's
 apps (old clients see Outlook exactly as before).
 
-#### [ ] api `claude-reports/claude-reports/2026-11-26/013-icloud-wire-and-guards.md`
+#### [-] api `claude-reports/claude-reports/2026-11-26/013-icloud-wire-and-guards.md` — skipped: hidden feature (iCloud)
 
 Apple Calendar (iCloud): help article + privacy (website 2026-11-26/005 in this run). Nothing changes for users of
 today's apps: old clients see iCloud as view-only, and iCloud itself is off on prod.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-16/001-multi-account-google-cards.md`
+#### [-] web `claude-reports/claude-reports/2026-11-16/001-multi-account-google-cards.md` — skipped: its help impact is none (the web adds no new door); the "up to 3" line is in calendar-phone-calendars
 
 Help impact: none — the help sync for "up to 3 Google accounts" is planned separately (plan §8 step 5); the web adds no new door.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-20/006-board-untick-year-view-lanes.md`
+#### [-] web `claude-reports/claude-reports/2026-11-20/006-board-untick-year-view-lanes.md` — skipped: Year view lanes are a layout detail and calendar-views is at the word cap; the wall-display line is wall/en.json, outside this prompt
 
 - wall-display: put a bought item back from "N done"
 - calendar-views: Year view shows up to four lanes on bigger screens
 
-#### [ ] web `claude-reports/claude-reports/2026-11-23/006-weather-place-clear-276.md`
+#### [-] web `claude-reports/claude-reports/2026-11-23/006-weather-place-clear-276.md` — skipped: its help impact is none
 
 none. I searched `src/` and `../daili-website/` for "Set your place", "Ort festlegen", "Needs a
 place", "Braucht einen Ort" and for help about the Weather card being hidden without a place.
@@ -870,43 +870,43 @@ events, not weather. `help/<lang>/start/weather.md` describes the phone app ("At
 Today, tap Use my location or Choose a city"), so it is still true. Nothing was changed outside
 this repo.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-23/008-shift-types-data-and-dialog.md`
+#### [=] web `claude-reports/claude-reports/2026-11-23/008-shift-types-data-and-dialog.md` — already true: calendar-shift-plan (57496cea) "Shift plan is on app.daili.app too"
 
 New article owed (the website prompt of this run): saving shift types and planning shift days. For
 the web, one line in that article is enough.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-23/009-shift-plan-page.md`
+#### [=] web `claude-reports/claude-reports/2026-11-23/009-shift-plan-page.md` — already true: calendar-shift-plan (57496cea)
 
 New web page `/calendar/shifts` (Calendar → View → Shift plan). The website article of this run
 covers it.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-24/002-shift-ready-pick-several.md`
+#### [x] web `claude-reports/claude-reports/2026-11-24/002-shift-ready-pick-several.md` — done (007): calendar-shift-plan step 2 (daili-web ShiftsFirstTime.tsx has the same tick + add flow)
 
 `calendar-shift-plan`: step 2 changes — tick ready shifts and add them; "New shift" offers the
 ready shifts you don't have yet (help sync #298).
 
-#### [ ] web `claude-reports/claude-reports/2026-11-24/005-outlook-two-way-web.md`
+#### [-] web `claude-reports/claude-reports/2026-11-24/005-outlook-two-way-web.md` — skipped: hidden feature (Outlook two-way)
 
 The new two-way help article (website 2026-11-24/001): the web works the same as the phone. Outlook calendars can be
 switched to two-way like Google ones; the permission step says "Continue to Microsoft"; Outlook keeps the days you
 changed one by one; a day of an Outlook series cannot be moved past the day before or after it.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-24/007-google-colours-web.md`
+#### [=] web `claude-reports/claude-reports/2026-11-24/007-google-colours-web.md` — already true: calendar-google-colours (9138ad23) "On app.daili.app you see the colours and categories. You match them in the phone app."
 
 `google-colours` (the help part the website prompt of this run writes): the web shows the Google colours and the
 matched categories; the matching itself is set up only in the phone app.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-25/001-web-connect-buttons.md`
+#### [-] web `claude-reports/claude-reports/2026-11-25/001-web-connect-buttons.md` — skipped: the web button explains it itself, and calendar-phone-calendars is at the word cap
 
 - Web calendars help: on the web you now see "Connect Google Calendar" and "Connect Outlook" (Family page → Calendars,
   and the calendar's gear → Other calendars). For now, connecting is done in the Daili app on your phone (Calendar
   settings → Add a calendar). The web button explains this.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-25/020-save-to-make-default.md`
+#### [x] web `claude-reports/claude-reports/2026-11-25/020-save-to-make-default.md` — done (007): calendar-two-way step 4 (the web has the same Make default / Default, en.ts saveToMakeDefault)
 
 `calendar/two-way`: on the web, "Save to" on a new event marks the default and has "Make default".
 
-#### [ ] web `claude-reports/claude-reports/2026-11-26/004-icloud-two-way-web.md`
+#### [-] web `claude-reports/claude-reports/2026-11-26/004-icloud-two-way-web.md` — skipped: hidden feature (iCloud)
 
 The new article "Connect your Apple calendar" (website 2026-11-26/005): the web shows and edits iCloud calendars
 and switches them to two-way; connecting (and reconnecting after "Access expired") is on the phone only.

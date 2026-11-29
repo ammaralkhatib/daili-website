@@ -17,12 +17,12 @@ Tippe auf dem Startbildschirm oben auf das Wetter oder auf die Kachel **Wetter**
 
 Auf **Heute** öffnet ihn auch die Wetterzeile. Um das Wetter auf Heute auszublenden: hier **⋯** → **Wetter auf Heute ausblenden**, oder **Wetter auf Heute** in den **Einstellungen**.
 
-Im **Kalender** zeigt das Fenster für heute oder einen kommenden Tag das Wetter Stunde für Stunde. Tippe auf dem Startbildschirm in der Wochenkarte auf die Termine, um das Wetter Stunde für Stunde zu sehen.
+Im **Kalender** zeigt das Fenster für heute oder einen kommenden Tag (oder die Tagesspalte auf dem Tablet) das Wetter Stunde für Stunde unter dem Datum, heute ab **Jetzt**. Tippe auf dem Startbildschirm in der Wochenkarte auf die Termine, um das Wetter Stunde für Stunde zu sehen.
 
-![Das Fenster für heute mit dem Wetter oben rechts (16° / 7°). Das Wetter ist eingekreist.](calendar-day-weather)
+![Das Fenster für heute mit dem Wetter Stunde für Stunde unter dem Datum, beginnend mit Jetzt. Die Zeile mit den Stunden ist eingekreist.](calendar-day-weather)
 
 ![Das Wochen-Popup auf dem Startbildschirm mit dem Wetter von heute Stunde für Stunde, über den heutigen Terminen. Das stündliche Wetter ist eingekreist.](start-week-weather)
 
 **Wetter in der Tageszusammenfassung** (**Kalendereinstellungen** → **Tägliche Zusammenfassung**) fügt deiner Zusammenfassung am Morgen und am Abend das Wetter hinzu. daili speichert dafür einen ungefähren Ort (etwa 10 km), bis du es ausschaltest.
 
-> Note: Dein Standort ist nur ungefähr und wird nur für das Wetter genutzt. Mehr dazu in der Datenschutzerklärung auf daili.app.
+> Note: Dein Standort ist nur ungefähr und wird nur für das Wetter genutzt.

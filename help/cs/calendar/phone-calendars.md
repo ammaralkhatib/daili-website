@@ -1,15 +1,15 @@
 ---
 id: calendar-phone-calendars
-title: Přidat další kalendáře: z telefonu, Google, odkazy a soubory
-summary: Zobraz kalendáře z telefonu nebo Google Kalendář vedle rodinných událostí, sleduj školní kalendář nebo importuj soubor.
-keywords: kalendář v telefonu, google kalendář, přidat kalendář, odebírat, odkaz, školní kalendář, pracovní kalendář, jen já, upravit v daili, propojený, obnovit, barva
+title: Přidat další kalendáře: z telefonu, Google, Outlook, odkazy a soubory
+summary: Zobraz kalendáře z telefonu, Google nebo Outlook vedle rodinných událostí, sleduj školní kalendář nebo importuj soubor.
+keywords: kalendář v telefonu, google kalendář, outlook, přidat kalendář, odebírat, odkaz, školní kalendář, pracovní kalendář, jen já, upravit v daili, propojený, barva
 tipTitle: Kalendáře z telefonu v daili
 tipBody: Pracovní, školní nebo sportovní kalendáře se můžou zobrazovat vedle rodinných událostí.
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-29
 ---
-1. Otevři **Kalendář**, klepni na ozubené kolečko a pak v sekci **Další kalendáře** na **Přidat kalendář**.
-2. **Apple Kalendář** (iPhone) nebo **Kalendáře telefonu** (Android).
-3. **Google Kalendář**: klepni na **Připojit**, přihlas se a vyber kalendáře. Přepínač **Jen já** nechá kalendář soukromý.
+1. Otevři **Kalendář**, klepni na ozubené kolečko, v sekci **Další kalendáře** na **Přidat kalendář**.
+2. **Kalendáře v tomto iPhonu** nebo **Kalendáře telefonu** (Android).
+3. **Google Kalendář** nebo **Outlook**: klepni na **Připojit**, přihlas se, vyber kalendáře. Od každého až 3 účty. Přepínač **Jen já** nechá kalendář soukromý.
 4. **Odebírat přes odkaz**: kalendář školy nebo práce, pro všechny (správci) nebo **Jen já**.
 5. **Importovat soubor (.ics)**: jednou zkopíruje události do daili.
 
@@ -21,6 +21,6 @@ U kalendáře nastaví **Komu patří** jeho barvu a osobu, podle které ho tř�
 
 ![Synchronizovaný Školní výlet z propojeného kalendáře Škola. Zakroužkované je Upravit v Daili.](calendar-linked-event)
 
-Klepni na událost → **Upravit v Daili** a přidej lidi, připomenutí nebo poznámky. Zůstane propojená: změny přijdou samy. Taky tam máš svou změnu? **Použít** nebo **Nechat moje**. Smazaná ve zdroji? **Smazat** nebo **Nechat**. Z kalendáře **Jen já** je soukromá, pokud nevybereš lidi.
+Klepni na událost → **Upravit v Daili** a přidej lidi, připomenutí, poznámky. Zůstane propojená. Taky tam máš svou změnu? **Použít** nebo **Nechat moje**. Smazaná ve zdroji? **Smazat** nebo **Nechat**. Z kalendáře **Jen já** je soukromá, pokud nevybereš lidi.
 
 > Note: Kalendáře z telefonu zůstávají v tomto telefonu. **Upravit v Daili** tady skryje událost z telefonu, dokud tu svou nesmažeš. Bez aktualizací.

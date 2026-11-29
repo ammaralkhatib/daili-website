@@ -3,11 +3,11 @@ id: birthdays-add
 topic: birthdays
 title: Add a birthday or anniversary
 summary: Keep the family's birthdays, anniversaries and yearly celebrations in one list, with a countdown to each.
-keywords: birthday, anniversary, celebration, add birthday, date, age, wedding, grandma, remember, yearly
+keywords: birthday, anniversary, celebration, add birthday, date, age, wedding, grandma, remember, yearly, share, calendar file
 routes: /celebrations, /celebrations/new, /celebrations/:id, /celebrations/:id/edit
 tryIt: /celebrations
 since: 1.0.0
-updated: 2026-09-24
+updated: 2026-11-29
 media: birthdays-add
 order: 1
 related: birthdays-reminders, birthdays-import, birthdays-comments
@@ -18,10 +18,12 @@ Never miss a birthday again. Everyone in your family sees the same list, with th
 
 1. On Home, tap **Birthdays**, then **+**.
 2. Pick **Birthday**, **Anniversary** or **Celebration**.
-3. Type the **Name** and pick the **Month** and **Day**.
-4. Know the year? Turn on **Show year** and pick the **Year**. daili then shows how old they turn.
+3. Type the **Name**. Tap **Date** and turn the wheels to the month and day.
+4. Know the year? Turn on **Show year**, then tap **Date** again for the year. daili then shows how old they turn.
 5. Tap **Create**.
 
 To change or delete one, open it and tap the menu button at the top.
+
+Want birthdays in another calendar app? In a birthday's menu, tap **Share as calendar file**. For all of them: the gear on **Birthdays** → **Share all as calendar file**.
 
 > Note: A new birthday already has one reminder, on the day itself. Change it or add more before you tap **Create**.

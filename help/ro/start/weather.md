@@ -17,12 +17,12 @@ Pe ecranul principal, apasă pe vremea din partea de sus sau pe dala **Vremea**.
 
 Pe **Azi**, rândul cu vremea îl deschide și el. Ca să ascunzi vremea din Azi: **⋯** → **Ascunde vremea din Azi** aici, sau **Vremea pe Azi** în **Setări**.
 
-În **Calendar**, fișa zilei de azi sau a unei zile care urmează arată vremea oră cu oră. Pe ecranul principal, apasă pe evenimentele din cardul săptămânii ca să vezi vremea pe ore.
+În **Calendar**, fișa zilei de azi sau a unei zile care urmează (ori panoul zilei pe tabletă) arată vremea pe ore sub dată, azi de la **Acum**. Pe ecranul principal, apasă pe evenimentele din cardul săptămânii ca să vezi vremea pe ore.
 
-![Fișa zilei de azi cu vremea în dreapta sus (16° / 7°). Vremea este încercuită.](calendar-day-weather)
+![Fișa zilei de azi cu vremea oră cu oră sub dată, începând cu Acum. Rândul cu orele este încercuit.](calendar-day-weather)
 
 ![Fereastra săptămânii de pe ecranul principal cu vremea de azi oră cu oră, deasupra evenimentelor de azi. Vremea pe ore este încercuită.](start-week-weather)
 
 **Vremea în rezumatul zilnic** (**Setările calendarului** → **Rezumat zilnic**) adaugă vremea în rezumatul de dimineață și de seară. daili păstrează un loc aproximativ (cam 10 km) până când oprești opțiunea.
 
-> Note: Locația ta e aproximativă și e folosită doar pentru vreme. Mai multe găsești în politica de confidențialitate de pe daili.app.
+> Note: Locația ta e aproximativă și e folosită doar pentru vreme.

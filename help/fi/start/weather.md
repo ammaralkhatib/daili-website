@@ -17,12 +17,12 @@ Napauta aloitusnäytöllä yläreunan säätä tai ruutua **Sää**. Valitse ens
 
 Myös näkymän **Tänään** säärivi avaa sen. Piilota sää Tänään-näkymästä: **⋯** → **Piilota sää Tänään-näkymästä** tässä näkymässä, tai **Sää Tänään-näkymässä** kohdassa **Asetukset**.
 
-Näkymässä **Kalenteri** tämän tai tulevan päivän paneeli näyttää sään tunneittain. Napauta aloitusnäytöllä viikkokortin tapahtumia, niin näet sään tunneittain.
+Näkymässä **Kalenteri** tämän tai tulevan päivän paneeli (tai tabletin päiväpaneeli) näyttää sään tunneittain päivämäärän alla, tänään alkaen kohdasta **Nyt**. Napauta aloitusnäytöllä viikkokortin tapahtumia, niin näet sään tunneittain.
 
-![Tämän päivän paneeli, jonka oikeassa yläkulmassa on sää (16° / 7°). Sää on ympyröity.](calendar-day-weather)
+![Tämän päivän paneeli, jossa sää näkyy tunneittain päivämäärän alla alkaen kohdasta Nyt. Tuntirivi on ympyröity.](calendar-day-weather)
 
 ![Aloitusnäytön viikkoikkuna, jossa on tämän päivän sää tunneittain päivän tapahtumien yläpuolella. Tunneittainen sää on ympyröity.](start-week-weather)
 
 **Sää päivän yhteenvedossa** (**Kalenterin asetukset** → **Päivän kooste**) lisää sään aamun ja illan koosteeseen. daili säilyttää likimääräisen paikan (noin 10 km), kunnes laitat sen pois päältä.
 
-> Note: Sijaintisi on likimääräinen, ja sitä käytetään vain säähän. Lisää tietoa daili.app-sivuston tietosuojakäytännössä.
+> Note: Sijaintisi on likimääräinen, ja sitä käytetään vain säähän.

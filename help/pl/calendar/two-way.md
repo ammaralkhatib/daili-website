@@ -2,17 +2,17 @@
 id: calendar-two-way
 title: Zmieniaj wydarzenia Google w daili
 summary: Przełącz kalendarz Google na synchronizację dwukierunkową. Wtedy to, co dodasz, zmienisz albo usuniesz w daili, zapisze się też w Google.
-keywords: dwukierunkowa, dwukierunkowa synchronizacja, synchronizacja, edytuj wydarzenie google, zmień wydarzenie google, kalendarz google, kalendarz gmail, zapisz w
-translatedFrom: 2026-11-26
+keywords: dwukierunkowa, dwukierunkowa synchronizacja, synchronizacja, edytuj wydarzenie google, zmień wydarzenie google, kalendarz google, kalendarz gmail, zapisz w, ustaw domyślny
+translatedFrom: 2026-11-29
 ---
 1. Otwórz **Kalendarz**, dotknij zębatki, a potem swojego konta Google w sekcji **Inne kalendarze**.
 2. Przy kalendarzu ustaw w polu **Synchronizacja** opcję **Dwukierunkowa**.
-3. Dotknij **Przejdź do Google**, zezwól raz, a potem dotknij **Zapisz**.
-4. Edytuj, usuwaj albo dodawaj jego wydarzenia. W nowym wydarzeniu kalendarz wybierasz w polu **Zapisz w**.
+3. Dotknij **Przejdź do Google**, zezwól raz dla tego konta, a potem dotknij **Zapisz**.
+4. Edytuj, usuwaj albo dodawaj jego wydarzenia. W nowym wydarzeniu kalendarz wybierasz w polu **Zapisz w**. **Ustaw domyślny** ustawia kalendarz jako **Domyślny**.
 
 Tylko ty możesz je zmieniać. Twoja rodzina nadal może użyć przycisku **Edytuj w Daili**.
 
-Nowe **Prywatne wydarzenie** w kalendarzu Google, który widzi twoja rodzina? daili najpierw zapyta: **Zapisz w Daili (prywatnie)** zostawia je prywatnym. **Zapisz w:** z nazwą kalendarza zapisuje je w Google, gdzie twoja rodzina je widzi.
+Nowe **Prywatne wydarzenie** w kalendarzu Google, który widzi twoja rodzina? daili zapyta: **Zapisz w Daili (prywatnie)** zostawia je prywatnym. **Zapisz w:** z nazwą kalendarza: twoja rodzina je widzi.
 
 Powtarza się? Wybierz **Tylko ten dzień** albo **Cała seria**. **Cała seria** zmienia tytuł, miejsce i notatki, ale nie godzinę.
 

@@ -2,17 +2,17 @@
 id: calendar-two-way
 title: Ändra Google-händelser i daili
 summary: Ställ in en Google-kalender på tvåvägs. Det du sedan lägger till, ändrar eller tar bort i daili sparas i Google också.
-keywords: tvåvägs, tvåvägssynk, synkronisering, synk, redigera google-händelse, ändra google-händelse, google kalender, gmail kalender, skriva tillbaka, spara i
-translatedFrom: 2026-11-26
+keywords: tvåvägs, tvåvägssynk, synkronisering, synk, redigera google-händelse, ändra google-händelse, google kalender, gmail kalender, skriva tillbaka, spara i, gör till standard
+translatedFrom: 2026-11-29
 ---
 1. Öppna **Kalender**, tryck på kugghjulet och sedan på ditt Google-konto under **Andra kalendrar**.
 2. Vid en kalender ställer du **Synkronisering** på **Tvåvägs**.
-3. Tryck på **Fortsätt till Google**, ge lov en gång och tryck sedan på **Spara**.
-4. Redigera, ta bort eller lägg till dess händelser. I en ny händelse väljer **Spara i** kalendern.
+3. Tryck på **Fortsätt till Google**, ge lov en gång för det kontot och tryck sedan på **Spara**.
+4. Redigera, ta bort eller lägg till dess händelser. I en ny händelse väljer **Spara i** kalendern. **Gör till standard** gör den till **Standard**-kalendern.
 
 Bara du kan ändra dem. Din familj kan fortfarande använda **Redigera i Daili**.
 
-En ny **Privat händelse** i en Google-kalender som din familj ser? daili frågar först: **Spara i Daili (privat)** håller den privat. **Spara i** med kalenderns namn lägger den i Google, där din familj ser den.
+En ny **Privat händelse** i en Google-kalender som din familj ser? daili frågar: **Spara i Daili (privat)** håller den privat. **Spara i** med kalenderns namn: din familj ser den.
 
 Återkommande? Välj **Bara den här dagen** eller **Hela serien**. **Hela serien** ändrar titel, plats och anteckningar, inte tiden.
 

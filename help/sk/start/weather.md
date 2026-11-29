@@ -17,12 +17,12 @@ Na domovskej obrazovke ťukni na počasie navrchu alebo na dlaždicu **Počasie*
 
 Na obrazovke **Dnes** ju otvorí aj riadok s počasím. Ak chceš počasie v Dnes skryť: tu **⋯** → **Skryť počasie v Dnes**, alebo v **Nastavenia** vypni **Počasie v Dnes**.
 
-V **Kalendár** ukazuje panel dneška alebo niektorého z ďalších dní počasie po hodinách. Na domovskej obrazovke ťukni na udalosti na karte týždňa a uvidíš počasie po hodinách.
+V **Kalendár** ukazuje panel dneška alebo niektorého z ďalších dní (alebo panel dňa na tablete) počasie po hodinách pod dátumom, dnes od **Teraz**. Na domovskej obrazovke ťukni na udalosti na karte týždňa a uvidíš počasie po hodinách.
 
-![Panel dneška s počasím vpravo hore (16° / 7°). Zakrúžkované je počasie.](calendar-day-weather)
+![Panel dneška s počasím po hodinách pod dátumom, od Teraz. Zakrúžkovaný je riadok s hodinami.](calendar-day-weather)
 
 ![Okno týždňa na domovskej obrazovke s dnešným počasím po hodinách, nad dnešnými udalosťami. Zakrúžkované je počasie po hodinách.](start-week-weather)
 
 **Počasie v dennom súhrne** (**Nastavenia kalendára** → **Denný prehľad**) pridá počasie do ranného a večerného prehľadu. daili si uchová približné miesto (asi 10 km), kým to nevypneš.
 
-> Note: Tvoja poloha je približná a použije sa len na počasie. Viac nájdeš v zásadách ochrany súkromia na daili.app.
+> Note: Tvoja poloha je približná a použije sa len na počasie.

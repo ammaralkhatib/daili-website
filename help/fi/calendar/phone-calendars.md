@@ -1,15 +1,15 @@
 ---
 id: calendar-phone-calendars
-title: Lisää muita kalentereita: puhelin, Google, linkit ja tiedostot
-summary: Näytä puhelimen kalenterit tai Google-kalenteri perheen tapahtumien vieressä, seuraa koulun kalenteria tai tuo tiedosto.
-keywords: puhelimen kalenteri, google-kalenteri, lisää kalenteri, tilaa, linkki, koulun kalenteri, työkalenteri, vain minä, muokkaa dailissa, linkitetty, päivitä, väri
+title: Lisää muita kalentereita: puhelin, Google, Outlook, linkit ja tiedostot
+summary: Näytä puhelimen kalenterit, Google tai Outlook perheen tapahtumien vieressä, seuraa koulun kalenteria tai tuo tiedosto.
+keywords: puhelimen kalenteri, google-kalenteri, outlook, lisää kalenteri, tilaa, linkki, koulun kalenteri, työkalenteri, vain minä, muokkaa dailissa, linkitetty, väri
 tipTitle: Näe puhelimen kalenterit dailissa
 tipBody: Työ-, koulu- tai harrastuskalenterit voivat näkyä perheen tapahtumien vieressä.
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-29
 ---
-1. Avaa **Kalenteri**, napauta ratasta ja sitten kohdan **Muut kalenterit** alla **Lisää kalenteri**.
-2. **Apple Kalenteri** (iPhone) tai **Puhelimen kalenterit** (Android).
-3. **Google-kalenteri**: napauta **Yhdistä**, kirjaudu sisään ja valitse sitten kalenterit. **Vain minä** pitää kalenterin yksityisenä.
+1. Avaa **Kalenteri**, napauta ratasta, kohdan **Muut kalenterit** alla **Lisää kalenteri**.
+2. **Tämän iPhonen kalenterit** tai **Puhelimen kalenterit** (Android).
+3. **Google-kalenteri** tai **Outlook**: napauta **Yhdistä**, kirjaudu sisään, valitse kalenterit. Enintään 3 tiliä kumpaakin. **Vain minä** pitää kalenterin yksityisenä.
 4. **Tilaa linkillä**: koulun tai työn kalenteri, kaikille (ylläpitäjät) tai **Vain minä**.
 5. **Tuo tiedosto (.ics)**: kopioi tapahtumat kerran.
 
@@ -21,6 +21,6 @@ Kalenterin kohta **Kenelle kuuluu** määrää sen värin ja henkilön valinnass
 
 ![Synkronoitu Luokkaretki linkitetystä Koulu-kalenterista. Muokkaa Dailissa on ympyröity.](calendar-linked-event)
 
-Napauta tapahtumaa → **Muokkaa Dailissa**, niin voit lisätä henkilöitä, muistutuksia tai muistiinpanoja. Se pysyy linkitettynä: muutokset päivittyvät itsestään. Muutitko sitä myös itse? **Käytä** tai **Pidä omani**. Poistettiinko se lähteestä? **Poista** tai **Pidä**. Jos se tulee **Vain minä** -kalenterista, se on yksityinen, ellet valitse henkilöitä.
+Napauta tapahtumaa → **Muokkaa Dailissa**, niin voit lisätä henkilöitä, muistutuksia, muistiinpanoja. Se pysyy linkitettynä. Muutitko sitä myös itse? **Käytä** tai **Pidä omani**. Poistettiinko se lähteestä? **Poista** tai **Pidä**. Jos se tulee **Vain minä** -kalenterista, se on yksityinen, ellet valitse henkilöitä.
 
 > Note: Puhelimen kalenterit pysyvät tässä puhelimessa. **Muokkaa Dailissa** piilottaa puhelimen tapahtuman täällä, kunnes poistat omasi. Ei päivityksiä.

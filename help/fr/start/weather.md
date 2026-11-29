@@ -17,12 +17,12 @@ Sur l'écran d'accueil, touche la météo en haut ou la tuile **Météo**. La pr
 
 Sur **Aujourd'hui**, la ligne météo l'ouvre aussi. Pour masquer la météo sur Aujourd'hui : **⋯** → **Masquer la météo sur Aujourd'hui** ici, ou **Météo sur Aujourd'hui** dans les **Paramètres**.
 
-Dans l'**Agenda**, la fiche d'aujourd'hui ou d'un jour à venir affiche la météo heure par heure. Sur l'écran d'accueil, touche les événements de la carte de la semaine pour la météo heure par heure.
+Dans l'**Agenda**, la fiche d'aujourd'hui ou d'un jour à venir (ou le panneau du jour sur tablette) affiche la météo heure par heure sous la date, aujourd'hui à partir de **Maintenant**. Sur l'écran d'accueil, touche les événements de la carte de la semaine pour la météo heure par heure.
 
-![La fiche d'aujourd'hui avec la météo en haut à droite (16° / 7°). La météo est entourée.](calendar-day-weather)
+![La fiche d'aujourd'hui avec la météo heure par heure sous la date, en commençant par Maintenant. La ligne des heures est entourée.](calendar-day-weather)
 
 ![La fenêtre de la semaine sur l'accueil avec la météo d'aujourd'hui heure par heure, au-dessus des événements du jour. La météo heure par heure est entourée.](start-week-weather)
 
 **Météo dans le résumé du jour** (**Réglages de l'agenda** → **Résumé quotidien**) ajoute la météo à ton résumé du matin et du soir. daili garde un lieu approximatif (environ 10 km) jusqu'à ce que tu le désactives.
 
-> Note: Ta position est approximative et sert seulement à la météo. Plus d'infos dans la politique de confidentialité sur daili.app.
+> Note: Ta position est approximative et sert seulement à la météo.

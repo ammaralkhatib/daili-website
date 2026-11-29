@@ -17,12 +17,12 @@ Na tela inicial, toque no tempo no alto ou no bloco **Tempo**. Na primeira vez, 
 
 Em **Hoje**, a linha do tempo também abre essa tela. Para ocultar o tempo em Hoje: **⋯** → **Ocultar o tempo em Hoje** aqui, ou **Tempo em Hoje** em **Configurações**.
 
-No **Calendário**, a janela de hoje ou de um dos próximos dias mostra o tempo hora a hora. Na tela inicial, toque nos eventos do cartão da semana para ver o tempo hora a hora.
+No **Calendário**, a janela de hoje ou de um dos próximos dias (ou o painel do dia no tablet) mostra o tempo hora a hora abaixo da data, hoje a partir de **Agora**. Na tela inicial, toque nos eventos do cartão da semana para ver o tempo hora a hora.
 
-![A janela de hoje com o tempo no canto superior direito (16° / 7°). O tempo está circulado.](calendar-day-weather)
+![A janela de hoje com o tempo hora a hora abaixo da data, começando por Agora. A linha das horas está circulada.](calendar-day-weather)
 
 ![A janela da semana na tela inicial com o tempo de hoje hora a hora, acima dos eventos de hoje. O tempo hora a hora está circulado.](start-week-weather)
 
 **Tempo no resumo diário** (**Configurações do calendário** → **Resumo do dia**) adiciona o tempo ao seu resumo da manhã e da noite. O daili guarda um local aproximado (cerca de 10 km) até você desligar.
 
-> Note: Sua localização é aproximada e só é usada para o tempo. Mais detalhes na política de privacidade em daili.app.
+> Note: Sua localização é aproximada e só é usada para o tempo.

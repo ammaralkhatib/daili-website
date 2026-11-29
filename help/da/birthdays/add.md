@@ -2,8 +2,8 @@
 id: birthdays-add
 title: Tilføj en fødselsdag eller mærkedag
 summary: Saml familiens fødselsdage, mærkedage og årlige fejringer i én liste, med en nedtælling til hver.
-keywords: fødselsdag, mærkedag, jubilæum, bryllupsdag, fejring, tilføj fødselsdag, dato, alder, mormor, husk
-translatedFrom: 2026-09-24
+keywords: fødselsdag, mærkedag, jubilæum, bryllupsdag, fejring, tilføj fødselsdag, dato, alder, mormor, husk, del, kalenderfil
+translatedFrom: 2026-11-29
 ---
 Glem aldrig en fødselsdag igen. Alle i familien ser den samme liste, med den næste øverst.
 
@@ -11,10 +11,12 @@ Glem aldrig en fødselsdag igen. Alle i familien ser den samme liste, med den n�
 
 1. Tryk på **Fødselsdage** på startskærmen og så på **+**.
 2. Vælg **Fødselsdag**, **Mærkedag** eller **Fejring**.
-3. Skriv **Navn**, og vælg **Måned** og **Dag**.
-4. Kender du året? Slå **Vis år** til, og vælg **År**. Så viser daili, hvor gammel personen bliver.
+3. Skriv **Navn**. Tryk på **Dato**, og drej hjulene til måned og dag.
+4. Kender du året? Slå **Vis år** til, og tryk så på **Dato** igen for året. Så viser daili, hvor gammel personen bliver.
 5. Tryk på **Opret**.
 
 Vil du ændre eller slette en, så åbn den, og tryk på menuknappen øverst.
+
+Vil du have fødselsdage i en anden kalenderapp? Tryk på **Del som kalenderfil** i en fødselsdags menu. For dem alle: tandhjulet på **Fødselsdage** → **Del alle som kalenderfil**.
 
 > Note: En ny fødselsdag har allerede én påmindelse, på selve dagen. Ændr den, eller tilføj flere, før du trykker på **Opret**.

@@ -1,17 +1,17 @@
 ---
 id: calendar-phone-calendars
-title: Legg til andre kalendere: telefonen, Google, lenker og filer
-summary: Vis telefonens kalendere eller Google Kalender ved siden av familiens hendelser, følg en skolekalender, eller importer en fil.
-keywords: telefonkalender, google kalender, legg til kalender, abonner, lenke, skolekalender, jobbkalender, bare meg, rediger i daili, tilknyttet, oppdater, farge
+title: Legg til andre kalendere: telefonen, Google, Outlook, lenker og filer
+summary: Vis telefonens kalendere, Google eller Outlook ved siden av familiens hendelser, følg en skolekalender, eller importer en fil.
+keywords: telefonkalender, google kalender, outlook, legg til kalender, abonner, lenke, skolekalender, jobbkalender, bare meg, rediger i daili, tilknyttet, farge
 tipTitle: Se telefonens kalendere i daili
 tipBody: Jobb-, skole- eller idrettskalendere kan vises ved siden av familiens hendelser.
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-29
 ---
-1. Åpne **Kalender**, trykk på tannhjulet, og så på **Legg til en kalender** under **Andre kalendere**.
-2. **Apple Kalender** (iPhone) eller **Telefonens kalendere** (Android).
-3. **Google Kalender**: trykk på **Koble til**, logg inn, og velg så kalendere. **Bare meg** holder en kalender privat.
+1. Åpne **Kalender**, trykk på tannhjulet, **Legg til en kalender** under **Andre kalendere**.
+2. **Kalendere på denne iPhone-en** eller **Telefonens kalendere** (Android).
+3. **Google Kalender** eller **Outlook**: trykk på **Koble til**, logg inn, velg kalendere. Opptil 3 kontoer hver. **Bare meg** holder en kalender privat.
 4. **Abonner med en lenke**: en skole- eller jobbkalender, for alle (administratorer) eller **Bare meg**.
-5. **Importer en fil (.ics)**: kopierer hendelsene inn én gang.
+5. **Importer en fil (.ics)**: kopierer hendelser inn én gang.
 
 ![Legg til kalender (lenke) med navn, adresse og farge. Bryteren Bare meg er ringet inn.](calendar-link-only-me)
 
@@ -21,6 +21,6 @@ For en kalender bestemmer **Tilhører** fargen og personen i **Filter**. En tele
 
 ![En synkronisert Skoletur fra den tilknyttede kalenderen Skole. Rediger i Daili er ringet inn.](calendar-linked-event)
 
-Trykk på en hendelse → **Rediger i Daili** for å legge til personer, påminnelser eller notater. Den forblir koblet: endringer kommer av seg selv. Har du også endret den? **Bruk den** eller **Behold min**. Slettet i kilden? **Slett** eller **Behold**. Fra en kalender med **Bare meg** blir den privat, med mindre du velger personer.
+Trykk på en hendelse → **Rediger i Daili** for å legge til personer, påminnelser, notater. Den forblir koblet. Har du også endret den? **Bruk den** eller **Behold min**. Slettet i kilden? **Slett** eller **Behold**. Fra en kalender med **Bare meg** blir den privat, med mindre du velger personer.
 
 > Note: Telefonens kalendere blir på denne telefonen. **Rediger i Daili** skjuler telefonhendelsen her til du sletter din egen. Ingen oppdateringer.

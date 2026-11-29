@@ -17,12 +17,12 @@ Tryk på vejret øverst på startskærmen eller på feltet **Vejr**. Første gan
 
 På **I dag** åbner vejrlinjen den også. Sådan skjuler du vejret på I dag: **⋯** → **Skjul vejret på I dag** her, eller **Vejr på I dag** i **Indstillinger**.
 
-I **Kalender** viser arket for i dag eller en kommende dag vejret time for time. På startskærmen trykker du på ugekortets begivenheder for at se vejret time for time.
+I **Kalender** viser arket for i dag eller en kommende dag (eller dagspanelet på en tablet) vejret time for time under datoen, i dag fra **Nu**. På startskærmen trykker du på ugekortets begivenheder for at se vejret time for time.
 
-![Dagens ark med vejret øverst til højre (16° / 7°). Vejret er markeret med en cirkel.](calendar-day-weather)
+![Dagens ark med vejret time for time under datoen, startende med Nu. Rækken med timerne er markeret med en cirkel.](calendar-day-weather)
 
 ![Ugevinduet på startskærmen med dagens vejr time for time over dagens begivenheder. Vejret time for time er markeret med en cirkel.](start-week-weather)
 
 **Vejret i daglig oversigt** (**Kalenderindstillinger** → **Daglig oversigt**) føjer vejret til din morgen- og aftenoversigt. daili gemmer så en omtrentlig placering (ca. 10 km), indtil du slår det fra.
 
-> Note: Din placering er omtrentlig og bruges kun til vejret. Mere i privatlivspolitikken på daili.app.
+> Note: Din placering er omtrentlig og bruges kun til vejret.

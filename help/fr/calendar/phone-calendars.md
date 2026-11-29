@@ -1,15 +1,15 @@
 ---
 id: calendar-phone-calendars
-title: Ajouter d'autres calendriers : ton téléphone, Google, liens et fichiers
-summary: Affiche les calendriers de ton téléphone ou Google Agenda à côté des événements de la famille, suis le calendrier de l'école ou importe un fichier.
-keywords: calendrier du téléphone, google agenda, ajouter un calendrier, s'abonner, lien, calendrier scolaire, agenda pro, moi seul, modifier dans daili, lié, actualiser, couleur
+title: Ajouter d'autres calendriers : ton téléphone, Google, Outlook, liens et fichiers
+summary: Affiche les calendriers de ton téléphone, Google ou Outlook à côté des événements de la famille, suis le calendrier de l'école ou importe un fichier.
+keywords: calendrier du téléphone, google agenda, outlook, ajouter un calendrier, s'abonner, lien, calendrier scolaire, agenda pro, moi seul, modifier dans daili, lié, couleur
 tipTitle: Vois les agendas de ton téléphone dans daili
 tipBody: Les agendas du travail, de l'école ou du sport peuvent s'afficher à côté des événements de la famille.
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-29
 ---
-1. Ouvre l'**Agenda**, touche la roue dentée, puis **Ajouter un calendrier** sous **Autres calendriers**.
-2. **Calendrier Apple** (iPhone) ou **Calendriers du téléphone** (Android).
-3. **Google Agenda** : touche **Connecter**, connecte-toi, puis choisis des calendriers. **Moi seul** en garde un privé.
+1. Ouvre l'**Agenda**, touche la roue dentée, **Ajouter un calendrier** sous **Autres calendriers**.
+2. **Calendriers sur cet iPhone** ou **Calendriers du téléphone** (Android).
+3. **Google Agenda** ou **Outlook** : touche **Connecter**, connecte-toi, choisis des calendriers. Jusqu'à 3 comptes chacun. **Moi seul** en garde un privé.
 4. **S'abonner avec un lien** : un calendrier d'école ou de travail, pour tout le monde (admins) ou **Moi seul**.
 5. **Importer un fichier (.ics)** : copie les événements une seule fois.
 
@@ -21,6 +21,6 @@ Le réglage **Appartient à** d'un calendrier fixe sa couleur et sa personne dan
 
 ![Une Sortie scolaire synchronisée depuis le calendrier lié École. Modifier dans Daili est entouré.](calendar-linked-event)
 
-Touche un événement → **Modifier dans Daili** pour ajouter des personnes, des rappels ou des notes. Il reste lié : les changements arrivent tout seuls. Tu l'as modifié toi aussi ? **Utiliser** ou **Garder le mien**. Supprimé à la source ? **Supprimer** ou **Garder**. Venu d'un calendrier **Moi seul**, il est privé, sauf si tu choisis des personnes.
+Touche un événement → **Modifier dans Daili** pour ajouter des personnes, des rappels, des notes. Il reste lié. Tu l'as modifié toi aussi ? **Utiliser** ou **Garder le mien**. Supprimé à la source ? **Supprimer** ou **Garder**. Venu d'un calendrier **Moi seul**, il est privé, sauf si tu choisis des personnes.
 
 > Note: Les calendriers du téléphone restent sur ce téléphone. **Modifier dans Daili** masque ici l'événement du téléphone jusqu'à ce que tu supprimes le tien. Pas de mises à jour.

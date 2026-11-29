@@ -17,12 +17,12 @@ Tik op het startscherm bovenaan op het weer of op de tegel **Weer**. De eerste k
 
 Op **Vandaag** opent de weerregel het ook. Het weer op Vandaag verbergen: hier **⋯** → **Weer op Vandaag verbergen**, of **Weer op Vandaag** in **Instellingen**.
 
-In de **Agenda** toont het venster van vandaag of een komende dag het weer per uur. Tik op het startscherm in de weekkaart op de afspraken voor het weer per uur.
+In de **Agenda** toont het venster van vandaag of een komende dag (of het dagpaneel op de tablet) het weer per uur onder de datum, vandaag vanaf **Nu**. Tik op het startscherm in de weekkaart op de afspraken voor het weer per uur.
 
-![Het venster van vandaag met het weer rechtsboven (16° / 7°). Het weer is omcirkeld.](calendar-day-weather)
+![Het venster van vandaag met het weer per uur onder de datum, te beginnen met Nu. De rij met de uren is omcirkeld.](calendar-day-weather)
 
 ![De weekpop-up op het startscherm met het weer van vandaag per uur, boven de afspraken van vandaag. Het weer per uur is omcirkeld.](start-week-weather)
 
 **Weer in dagoverzicht** (**Agenda-instellingen** → **Dagelijkse samenvatting**) zet het weer in je ochtend- en avondsamenvatting. daili bewaart daarvoor een globale plek (ongeveer 10 km), tot je het uitzet.
 
-> Note: Je locatie is bij benadering en wordt alleen voor het weer gebruikt. Meer in het privacybeleid op daili.app.
+> Note: Je locatie is bij benadering en wordt alleen voor het weer gebruikt.

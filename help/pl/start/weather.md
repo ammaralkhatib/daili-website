@@ -17,12 +17,12 @@ Na ekranie głównym dotknij pogody na górze albo kafelka **Pogoda**. Za pierws
 
 Na ekranie **Dziś** otwiera go też wiersz pogody. Żeby ukryć pogodę w Dziś: tutaj **⋯** → **Ukryj pogodę w Dziś** albo **Pogoda w Dziś** na ekranie **Ustawienia**.
 
-W **Kalendarz** panel dzisiejszego albo nadchodzącego dnia pokazuje pogodę godzina po godzinie. Na ekranie głównym dotknij wydarzeń na karcie tygodnia, żeby zobaczyć pogodę godzinową.
+W **Kalendarz** panel dzisiejszego albo nadchodzącego dnia (albo panel dnia na tablecie) pokazuje pod datą pogodę godzinową, dziś od **Teraz**. Na ekranie głównym dotknij wydarzeń na karcie tygodnia, żeby zobaczyć pogodę godzinową.
 
-![Panel dzisiejszego dnia z pogodą w prawym górnym rogu (16° / 7°). Zakreślona jest pogoda.](calendar-day-weather)
+![Panel dzisiejszego dnia z pogodą godzina po godzinie pod datą, zaczynając od Teraz. Zakreślony jest wiersz godzin.](calendar-day-weather)
 
 ![Okienko tygodnia na ekranie głównym z dzisiejszą pogodą godzina po godzinie, nad dzisiejszymi wydarzeniami. Zakreślona jest pogoda godzinowa.](start-week-weather)
 
 Opcja **Pogoda w dziennym podsumowaniu** (**Ustawienia kalendarza** → **Codzienne podsumowanie**) dodaje pogodę do porannego i wieczornego podsumowania. daili zapamiętuje przybliżone miejsce (około 10 km), dopóki tego nie wyłączysz.
 
-> Note: Twoja lokalizacja jest przybliżona i służy tylko do pogody. Więcej w polityce prywatności na daili.app.
+> Note: Twoja lokalizacja jest przybliżona i służy tylko do pogody.

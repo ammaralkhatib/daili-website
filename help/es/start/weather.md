@@ -17,12 +17,12 @@ En la pantalla de inicio, toca el tiempo de arriba o el mosaico **Tiempo**. La p
 
 En **Hoy**, la línea del tiempo también la abre. Para ocultar el tiempo en Hoy: **⋯** → **Ocultar el tiempo en Hoy** aquí, o **El tiempo en Hoy** en **Ajustes**.
 
-En **Calendario**, la hoja de hoy o de un día próximo muestra el tiempo hora a hora. En la pantalla de inicio, toca los eventos de la tarjeta de la semana para ver el tiempo por horas.
+En **Calendario**, la hoja de hoy o de un día próximo (o el panel del día en la tableta) muestra el tiempo por horas debajo de la fecha, hoy desde **Ahora**. En la pantalla de inicio, toca los eventos de la tarjeta de la semana para ver el tiempo por horas.
 
-![La hoja de hoy con el tiempo arriba a la derecha (16° / 7°). El tiempo está marcado con un círculo.](calendar-day-weather)
+![La hoja de hoy con el tiempo hora a hora debajo de la fecha, empezando por Ahora. La fila de las horas está marcada con un círculo.](calendar-day-weather)
 
 ![La ventana de la semana en la pantalla de inicio con el tiempo de hoy hora a hora, encima de los eventos de hoy. El tiempo por horas está marcado con un círculo.](start-week-weather)
 
 **El tiempo en el resumen diario** (**Ajustes del calendario** → **Resumen diario**) añade el tiempo a tu resumen de la mañana y de la noche. daili guarda una ubicación aproximada (unos 10 km) hasta que lo desactives.
 
-> Note: Tu ubicación es aproximada y solo se usa para el tiempo. Más información en la política de privacidad en daili.app.
+> Note: Tu ubicación es aproximada y solo se usa para el tiempo.
