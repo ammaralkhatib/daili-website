@@ -203,6 +203,15 @@ const FOCUS_MOVE_MUST_CONTAIN = { terms: [], privacy: ['id="focus-move-media"'] 
 const FOCUS_MOVE_WHY = 'Focus and Move videos and music from our Hetzner storage are in every locale — see claude-prompts/2026-11-22/001';
 
 /**
+ * Habits buddy clips (app 1.18.0, #422): the list `habits.json` and a buddy's
+ * clips load from the same Hetzner storage as Focus and Move. The anchor is a
+ * <span> that must sit INSIDE the <p id="focus-move-media"> paragraph.
+ */
+const HABITS_CLIPS_PARAGRAPH = 'id="focus-move-media"';
+const HABITS_CLIPS_MUST_CONTAIN = { terms: [], privacy: ['<span id="habits-buddy-clips">'] };
+const HABITS_CLIPS_WHY = 'the Habits buddy clips from our Hetzner storage are named in the Focus and Move paragraph in every locale — see claude-prompts/2026-11-29/003';
+
+/**
  * Deleting the account: the optional "why are you leaving?" answers and the
  * "Email me once when this gets better" yes that outlives the account. The
  * anchor is on a <p>, invisible to the <h2> id comparison below.
@@ -311,6 +320,15 @@ for (const id of LEGAL_IDS) {
 
     for (const must of FOCUS_MOVE_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${FOCUS_MOVE_WHY}`);
+    }
+
+    if (HABITS_CLIPS_MUST_CONTAIN[id].length) {
+      const start = src.indexOf(`<p ${HABITS_CLIPS_PARAGRAPH}>`);
+      const end = start === -1 ? -1 : src.indexOf('</p>', start);
+      const paragraph = end === -1 ? '' : src.slice(start, end);
+      for (const must of HABITS_CLIPS_MUST_CONTAIN[id]) {
+        if (!paragraph.includes(must)) fail(rel, `does not contain ${must} inside <p ${HABITS_CLIPS_PARAGRAPH}> — ${HABITS_CLIPS_WHY}`);
+      }
     }
 
     for (const must of LEAVING_MUST_CONTAIN[id]) {
