@@ -212,6 +212,14 @@ const HABITS_CLIPS_MUST_CONTAIN = { terms: [], privacy: ['<span id="habits-buddy
 const HABITS_CLIPS_WHY = 'the Habits buddy clips from our Hetzner storage are named in the Focus and Move paragraph in every locale — see claude-prompts/2026-11-29/003';
 
 /**
+ * Wall screen buddy clips (#508 phase 4): the web app's board (app.daili.app/board,
+ * Habits tab) loads the same `habits.json` and clips from Hetzner. The anchor is a
+ * <span> that must sit INSIDE the <p id="focus-move-media"> paragraph.
+ */
+const WALL_CLIPS_MUST_CONTAIN = { terms: [], privacy: ['<span id="wall-buddy-clips">'] };
+const WALL_CLIPS_WHY = 'the wall screen of the web app loads the Habits buddy clips from our Hetzner storage too, named in the Focus and Move paragraph in every locale — see claude-prompts/2026-11-30/002';
+
+/**
  * Deleting the account: the optional "why are you leaving?" answers and the
  * "Email me once when this gets better" yes that outlives the account. The
  * anchor is on a <p>, invisible to the <h2> id comparison below.
@@ -328,6 +336,15 @@ for (const id of LEGAL_IDS) {
       const paragraph = end === -1 ? '' : src.slice(start, end);
       for (const must of HABITS_CLIPS_MUST_CONTAIN[id]) {
         if (!paragraph.includes(must)) fail(rel, `does not contain ${must} inside <p ${HABITS_CLIPS_PARAGRAPH}> — ${HABITS_CLIPS_WHY}`);
+      }
+    }
+
+    if (WALL_CLIPS_MUST_CONTAIN[id].length) {
+      const start = src.indexOf(`<p ${HABITS_CLIPS_PARAGRAPH}>`);
+      const end = start === -1 ? -1 : src.indexOf('</p>', start);
+      const paragraph = end === -1 ? '' : src.slice(start, end);
+      for (const must of WALL_CLIPS_MUST_CONTAIN[id]) {
+        if (!paragraph.includes(must)) fail(rel, `does not contain ${must} inside <p ${HABITS_CLIPS_PARAGRAPH}> — ${WALL_CLIPS_WHY}`);
       }
     }
 
