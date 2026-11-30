@@ -3,17 +3,17 @@ id: meals-instagram
 title: Guardar una receta desde Instagram
 summary: Comparte o pega una publicación pública de Instagram, y daili lee la receta del texto de la publicación, con su imagen.
 keywords: instagram, reel, publicación, descripción, receta, compartir, guardar receta, ia, importar, capturas de pantalla
-translatedFrom: 2026-11-23
+translatedFrom: 2026-11-30
 ---
 ¿Has encontrado una receta en Instagram? daili la guarda por ti, en iPhone y Android.
 
-![La pantalla Recetas con el menú + abierto. Desde YouTube o Instagram está marcado con un círculo.](meals-instagram)
+![La pantalla Recetas con el menú + abierto. Desde YouTube, Instagram o TikTok está marcado con un círculo.](meals-instagram)
 
 1. En Instagram, toca Compartir en la publicación, luego **daili** y luego **Continuar**. En el iPhone, la primera vez daili está en **Más**.
-2. O copia el enlace de la publicación. En la pantalla de inicio, toca **Recetas**, luego **+** y luego **Desde YouTube o Instagram**. Pega el enlace y toca **Leer**.
+2. O copia el enlace de la publicación. En la pantalla de inicio, toca **Recetas**, luego **+** y luego **Desde YouTube, Instagram o TikTok**. Pega el enlace y toca **Leer**.
 3. Revisa la receta y la imagen de la publicación, y luego toca **Crear**.
 
-daili solo lee el texto de la publicación, no sus imágenes ni su vídeo. ¿No hay receta escrita, o sale **No se pudo leer esta publicación** (por ejemplo, sin conexión)? Toca **Elegir capturas de pantalla** y elige capturas de la receta.
+daili solo lee el texto de la publicación, no sus imágenes ni su vídeo. ¿No hay receta escrita, o sale **No se pudo leer esta publicación** (por ejemplo, sin conexión)? Toca **Elegir capturas de pantalla** o **Pegar texto**.
 
 Tu teléfono abre la publicación. Solo su texto va a la IA de Google, que no guarda nada.
 

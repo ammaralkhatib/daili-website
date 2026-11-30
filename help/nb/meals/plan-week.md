@@ -3,10 +3,8 @@ id: meals-plan-week
 title: Planlegg ukens måltider
 summary: Legg familiens måltider inn i uken med ett eller to trykk, fra nylige måltider, oppskriftene dine eller et nytt navn.
 keywords: matplan, måltidsplan, ukemeny, middag, hva blir det til middag, travel kveld, hvem lager mat, porsjoner, bytt, flytt, lag dobbelt
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Bestem én gang hva det blir til middag, så ser hele familien det.
-
 ![Fanen Plan med ett kort per dag med planlagte måltider, en rad for Fotballtrening på fredag og linjen nederst med I dag, KI-plan, Ønsker, Handle og Kopier uke. Knappen + på mandag er ringet inn.](meals-plan-week)
 
 1. Trykk på **Matplan** på startskjermen. **Måltider** åpnes på **Plan**, ved siden av **Oppskrifter**.
@@ -20,8 +18,10 @@ Bestem én gang hva det blir til middag, så ser hele familien det.
 
 Under **Hvem spiser med** trykker du på dem som ikke spiser med. En lenke i notatet blir en knapp.
 
+Hver dag viser måltidene sine etter tid. I et måltid viser **Tidspunkt** **Vanlig tidspunkt** eller **Eget tidspunkt**.
+
 Sveip et måltid til venstre for å fjerne det, eller hold fingeren på det for å dra det til en annen dag. Rester kan ikke komme før måltidet de kommer fra, så **Flytt/bytt** gråer ut de dagene.
 
-En rad med en klokke viser en hendelse rundt middagstid, fra en hvilken som helst kalender daili viser. Den dagen setter arket for å legge til raske retter først.
+En rad med en klokke viser en hendelse rundt middagstid. Den dagen setter arket for å legge til raske retter først.
 
 Ikonet med glidebrytere øverst åpner **Innstillinger for måltider**.

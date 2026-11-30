@@ -3,7 +3,7 @@ id: notes-others-edit
 title: Låt andra redigera en anteckning
 summary: Låt dem du delar en anteckning med ändra texten också, och se vem som ändrade den senast.
 keywords: redigera tillsammans, delad anteckning, andra får redigera, samarbeta, ändrad av, familjeanteckning, dela anteckning, konflikt
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 En delad anteckning kan ändras av andra också, om du låter dem.
 
@@ -20,5 +20,7 @@ När någon annan ändrade anteckningen senast står det **Ändrad av** med namn
 ![Anteckningen Mormors besök med raden Ändrad av Marco · I dag under titeln. Raden är inringad.](notes-edited-by)
 
 Har någon sparat medan du redigerade? daili frågar: **Använd deras version**, eller **Spara min som ny anteckning** (en privat kopia).
+
+På app.daili.app kan du slå på **Andra får redigera** och redigera också.
 
 > Note: Sätter du tillbaka anteckningen till **Bara jag** stängs **Andra får redigera** av. Ingen får någon avisering om en ändring.

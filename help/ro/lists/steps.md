@@ -3,14 +3,14 @@ id: lists-steps
 title: Pași într-o sarcină
 summary: Împarte o sarcină mare în pași mici și bifează-i unul câte unul.
 keywords: pași, subsarcini, subsarcină, listă de verificare, într-o sarcină, împarte, pași mici, progres, bifează, listă de bagaje
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 Împarte o sarcină mare, cum ar fi „Fă bagajele pentru excursie”, în pași mici. Bifează-i unul câte unul.
 
 1. Deschide o listă de sarcini și apasă pe o sarcină.
 2. Sub **Nume**, apasă pe **Adaugă un pas**.
 3. Scrie un pas, cum ar fi „Pașaport”, și apasă Enter. Se deschide un rând nou pentru următorul.
-4. Pașii se salvează imediat. Într-o sarcină nouă (săgeata în sus, **Adaugă cu detalii**), se salvează cu **Salvează**.
+4. Pașii se salvează imediat. Într-o sarcină nouă (săgeata mică, **Adaugă cu detalii**), se salvează cu **Salvează**.
 
 În listă, rândul arată cât ai avansat, de exemplu 2/5. Apasă pe săgeata rotundă ca să vezi și să bifezi pașii chiar acolo.
 

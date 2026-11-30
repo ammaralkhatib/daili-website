@@ -3,7 +3,7 @@ id: notes-others-edit
 title: La andre redigere et notat
 summary: La dem du deler et notat med, endre teksten også, og se hvem som endret det sist.
 keywords: rediger sammen, delt notat, andre kan redigere, samarbeid, endret av, familienotat, del notat, konflikt
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 Et delt notat kan endres av andre også, hvis du lar dem.
 
@@ -20,5 +20,7 @@ Når noen andre endret notatet sist, står det **Endret av** med navnet og tidsp
 ![Notatet Bestemors besøk med linjen Endret av Marco · I dag under tittelen. Linjen er ringet inn.](notes-edited-by)
 
 Har noen lagret mens du redigerte? daili spør: **Bruk deres versjon**, eller **Behold min som nytt notat** (en privat kopi).
+
+På app.daili.app kan du slå på **Andre kan redigere** og redigere selv også.
 
 > Note: Setter du notatet tilbake til **Bare meg**, slås **Andre kan redigere** av. Ingen får varsel om en endring.

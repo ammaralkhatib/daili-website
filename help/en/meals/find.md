@@ -3,22 +3,22 @@ id: meals-find
 topic: meals
 title: Find recipes: search, sort and your own tags
 summary: Search recipes by title or ingredient, sort the list, and group recipes with your family's own tags.
-keywords: search, find, ingredient, tags, label, filter, sort, newest, quickest, gluten-free, favourite, manage tags
+keywords: search, find, ingredient, tags, recently cooked, filter, sort, newest, quickest, gluten-free, favourite, manage tags
 routes: /recipes
 tryIt: /recipes
 since: 1.9.0
-updated: 2026-11-26
+updated: 2026-11-30
 media: meals-tags
 order: 1
 related: meals-add-recipe, meals-plan-week, meals-cook-with
 ---
-On **Recipes**, tap the magnifier and type a word. Search looks in the title and in every ingredient, so "pumpkin" finds every recipe that uses pumpkin.
+On **Recipes**, tap the magnifier and type a word. Search looks in the title and in every ingredient, so "pumpkin" finds every recipe with pumpkin.
 
 ![A search for pumpkin. The vegetable curry shows Contains: 1 small pumpkin.](meals-search-ingredient)
 
 A recipe found by an ingredient shows **Contains: …**. The meal plan's recipe picker searches the same way.
 
-Newest recipes come first. The arrows at the top switch to **Name A–Z** or **Quickest first**, and your phone remembers.
+The arrows at the top sort by **Newest first**, **Name A–Z**, **Quickest first**, **Recently cooked** or **Most cooked**. Your phone remembers.
 
 Tags are your family's own labels, like Party or Gluten-free. The whole family shares up to 50.
 

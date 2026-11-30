@@ -2,8 +2,8 @@
 id: meals-find
 title: Find opskrifter: søgning, sortering og jeres egne tags
 summary: Søg i opskrifter efter titel eller ingrediens, sortér listen, og saml opskrifter med familiens egne tags.
-keywords: søg, find, ingrediens, tags, mærkat, filter, sortér, nyeste, hurtigste, glutenfri, favorit, administrer tags
-translatedFrom: 2026-11-26
+keywords: søg, find, ingrediens, tags, senest lavet, filter, sortér, nyeste, hurtigste, glutenfri, favorit, administrer tags
+translatedFrom: 2026-11-30
 ---
 Tryk på forstørrelsesglasset i **Opskrifter**, og skriv et ord. Søgningen kigger i titlen og i hver ingrediens, så "græskar" finder alle opskrifter med græskar.
 
@@ -11,7 +11,7 @@ Tryk på forstørrelsesglasset i **Opskrifter**, og skriv et ord. Søgningen kig
 
 En opskrift, der er fundet via en ingrediens, viser **Indeholder: …**. Når du vælger en opskrift i madplanen, søges der på samme måde.
 
-De nyeste opskrifter kommer først. Pilene øverst skifter til **Navn A–Å** eller **Hurtigste først**, og telefonen husker valget.
+Pilene øverst sorterer efter **Nyeste først**, **Navn A–Å**, **Hurtigste først**, **Senest lavet** eller **Oftest lavet**. Telefonen husker valget.
 
 Tags er familiens egne mærkater, fx Fest eller Glutenfri. Hele familien deler op til 50.
 

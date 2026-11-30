@@ -3,14 +3,14 @@ id: lists-steps
 title: Passaggi dentro un'attività
 summary: Dividi un'attività grande in piccoli passaggi e spuntali uno alla volta.
 keywords: passaggi, sottoattività, sotto-attività, checklist, lista di controllo, dentro un'attività, suddividere, piccoli passaggi, avanzamento, spuntare, lista valigia
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 Dividi un'attività grande, come «Fare le valigie», in piccoli passaggi. Spuntali uno alla volta.
 
 1. Apri una lista di attività e tocca un'attività.
 2. Sotto **Nome**, tocca **Aggiungi un passaggio**.
 3. Scrivi un passaggio, come «Passaporto», e premi Invio. Si apre una nuova riga per il prossimo.
-4. I passaggi vengono salvati subito. In una nuova attività (la freccia in su, **Aggiungi con dettagli**), vengono salvati quando tocchi **Salva**.
+4. I passaggi vengono salvati subito. In una nuova attività (la piccola freccia, **Aggiungi con dettagli**), vengono salvati quando tocchi **Salva**.
 
 Nella lista, la riga dell'attività mostra a che punto sei, per esempio 2/5. Tocca la freccia tonda per vedere e spuntare i passaggi lì.
 

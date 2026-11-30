@@ -1,19 +1,19 @@
 ---
 id: notes-find
 title: Etsi, suodata ja palauta muistiinpanoja
-summary: Hae muistiinpanoistasi, suodata niitä tyypin tai tunnisteen mukaan ja palauta poistamasi muistiinpano.
-keywords: etsi, haku, suodata, tunniste, kiinnitetyt, jaettu kanssani, äskettäin poistetut, palauta, kumoa, roskakori, ilman verkkoa, luettelonäkymä
-translatedFrom: 2026-11-10
+summary: Hae muistiinpanoistasi, suodata ne yksityisiin tai jaettuihin, tyypin tai tunnisteen mukaan ja palauta poistamasi muistiinpano.
+keywords: etsi, haku, suodata, tunniste, kiinnitetyt, yksityiset, jaetut, jaettu kanssani, äskettäin poistetut, palauta, roskakori, luettelonäkymä
+translatedFrom: 2026-11-30
 ---
-Muistiinpanoissa on kaksi välilehteä: **Omat** ja **Jaettu kanssani**.
+Kaikki muistiinpanot ovat yhdessä listassa.
 
-1. Kirjoita kenttään **Hae muistiinpanoista**. Haun aikana kentän alla näkyy tyyppi- ja tunnistemerkintöjä.
-2. Tai napauta hakukentän sisällä olevaa suodatinpainiketta: **Tyyppi**, **Tunnisteet**, **Vain kiinnitetyt**. **Uusi tunniste** luo tunnisteen saman tien.
+1. Kirjoita kenttään **Hae muistiinpanoista**. Haun aikana kentän alla näkyy näytä-, tyyppi- ja tunnistemerkintöjä.
+2. Tai napauta hakukentän sisällä olevaa suodatinpainiketta. **Näytä** valitsee **Kaikki**, **Yksityiset** tai **Jaetut**: jakamasi muistiinpanot ja sinulle jaetut. Sitten **Tyyppi**, tunnisteet ja **Vain kiinnitetyt**. **Uusi tunniste** luo tunnisteen saman tien.
 3. Napauta **Valmis**. Jokainen käytössä oleva suodatin näkyy merkintänä. Poista se napauttamalla sen ✕-merkkiä.
 
-![Paneeli Suodata: Tyyppi, Tunnisteet ja Uusi tunniste sekä Vain kiinnitetyt.](notes-filter)
+![Paneeli Suodata: Näytä, Tyyppi, tunnisteet ja Uusi tunniste sekä Vain kiinnitetyt.](notes-filter)
 
-Muistiinpanot avautuvat ruudukkona. **⋯** → **Luettelonäkymä** vaihtaa luetteloon. Siellä kortissa näkyy otsikko, päivämäärä, ensimmäinen liite tai yksi rivi tekstiä, tunnisteiden väripisteet, muistutus ja pienet kuvakkeet sille, mitä muistiinpanossa on. Yläosa piiloutuu, kun vierität.
+Muistiinpanot avautuvat ruudukkona. **⋯** → **Luettelonäkymä** vaihtaa luetteloon. Siellä kortissa näkyy otsikko, päivämäärä, ensimmäinen liite tai rivi tekstiä, tunnistepisteet ja pienet kuvakkeet.
 
 Ilman verkkoa Muistiinpanot näyttää tallennetut muistiinpanosi. Haku ja suodattimet toimivat silti, mutta muistiinpanon muuttaminen vaatii yhteyden.
 

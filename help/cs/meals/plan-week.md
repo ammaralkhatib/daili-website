@@ -3,10 +3,8 @@ id: meals-plan-week
 title: Naplánovat jídla na týden
 summary: Dej rodinná jídla do týdne jedním nebo dvěma klepnutími, z nedávných jídel, z tvých receptů nebo pod novým názvem.
 keywords: jídelníček, plánovač jídel, týdenní menu, večeře, co bude k večeři, rušný večer, kdo vaří, porce, prohodit, přesunout, uvařit dvojnásob
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Rozhodni jednou, co bude k večeři, a celá rodina to uvidí.
-
 ![Záložka Plán s kartou naplánovaných jídel pro každý den, řádkem s fotbalovým tréninkem v pátek a lištou dole s Dnes, Plán AI, Přání, Nákup a Kopírovat týden. Zakroužkované je + u pondělí.](meals-plan-week)
 
 1. Na domovské obrazovce klepni na **Jídelníček**. Obrazovka **Jídlo** se otevře na záložce **Plán**, vedle **Recepty**.
@@ -20,8 +18,10 @@ Rozhodni jednou, co bude k večeři, a celá rodina to uvidí.
 
 V části **Kdo jí** klepni na každého, kdo nejí. Odkaz v poznámce se změní v tlačítko.
 
+Každý den řadí svá jídla podle času. V jídle ukazuje **Čas** buď **Obvyklý čas**, nebo **Vlastní čas**.
+
 Přejetím jídla doleva ho odebereš, podržením prstu ho přetáhneš na jiný den. Zbytky nemůžou být před jídlem, ze kterého jsou, proto **Přesunout/prohodit** ty dny zašedí.
 
-Řádek s hodinami ukazuje událost kolem večeře, z kteréhokoli kalendáře, který daili zobrazuje. Ten den panel pro přidání dá rychlá jídla na začátek.
+Řádek s hodinami ukazuje událost kolem večeře. Ten den panel pro přidání dá rychlá jídla na začátek.
 
 Ikona s posuvníky nahoře otevře **Nastavení jídel**.

@@ -7,7 +7,7 @@ keywords: steps, subtasks, sub-task, checklist, inside a task, break down, small
 routes: /lists/:id
 tryIt: /lists/todos
 since: 1.18.0
-updated: 2026-11-26
+updated: 2026-11-30
 mediaPending: the to-do sheet's Steps block under Name; a row with 2/5 and the round arrow
 order: 5
 related: lists-todos, lists-repeating, lists-assign
@@ -17,7 +17,7 @@ Break a big to-do, like "Pack for the trip", into small steps. Tick them one by 
 1. Open a to-do list and tap a to-do.
 2. Under **Name**, tap **Add a step**.
 3. Type a step, like "Passport", and press Enter. A new line opens for the next one.
-4. Steps save right away. In a new task (the up arrow, **Add with details**), they save with **Save**.
+4. Steps save right away. In a new task (the small arrow, **Add with details**), they save with **Save**.
 
 In the list, the row shows how far you are, like 2/5. Tap the round arrow to see and tick the steps there.
 

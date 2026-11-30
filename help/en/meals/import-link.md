@@ -7,7 +7,7 @@ keywords: import, link, url, website, recipe, save recipe, blog, paste link, web
 routes: /recipes, /recipes/:id/edit
 tryIt: /recipes
 since: 1.4.0
-updated: 2026-11-26
+updated: 2026-11-30
 media: meals-import-link
 order: 3
 related: meals-share-sheet, meals-paste, meals-youtube, meals-instagram, meals-search-online, meals-add-recipe, meals-import-file
@@ -29,4 +29,4 @@ If a page has no recipe data, daili still saves the title and photo. Add the ing
 
 Faster: in your browser or the YouTube app, share the page to **daili** and pick **Recipe**.
 
-> Note: TikTok and Facebook links don't contain recipe data. Copy the recipe text instead, and use **Paste recipe text**. For YouTube or Instagram, use **From YouTube or Instagram**.
+> Note: Facebook links don't contain recipe data. Copy the recipe text instead, and use **Paste recipe text**. A YouTube, Instagram or TikTok link is read as in **From YouTube, Instagram or TikTok**.

@@ -3,14 +3,14 @@ id: lists-steps
 title: Kroky v úlohe
 summary: Rozdeľ veľkú úlohu na malé kroky a odškrtávaj ich jeden po druhom.
 keywords: kroky, podúlohy, podúloha, kontrolný zoznam, v úlohe, rozdeliť, malé kroky, pokrok, odškrtnúť, zoznam na balenie
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 Rozdeľ veľkú úlohu, napríklad „Zbaliť sa na výlet“, na malé kroky. Odškrtávaj ich jeden po druhom.
 
 1. Otvor zoznam úloh a ťukni na úlohu.
 2. Pod **Názov** ťukni na **Pridať krok**.
 3. Napíš krok, napríklad „Pas“, a stlač Enter. Otvorí sa nový riadok na ďalší krok.
-4. Kroky sa ukladajú hneď. V novej úlohe (šípka hore, **Pridať s podrobnosťami**) sa uložia cez **Uložiť**.
+4. Kroky sa ukladajú hneď. V novej úlohe (malá šípka, **Pridať s podrobnosťami**) sa uložia cez **Uložiť**.
 
 V zozname riadok ukazuje, ako ďaleko si, napríklad 2/5. Ťukni na okrúhlu šípku a kroky uvidíš a odškrtneš priamo tam.
 

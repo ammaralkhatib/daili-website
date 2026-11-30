@@ -3,7 +3,7 @@ id: vault-photos
 title: Foto e album
 summary: Crea album, aggiungi foto dal rullino o dalla fotocamera, e vedi tutte le foto in un solo posto.
 keywords: foto, immagini, album, rullino, galleria, scattare una foto, tutte le foto, condividere foto, fotocamera, mostra in
-translatedFrom: 2026-10-30
+translatedFrom: 2026-11-30
 ---
 Tieni le foto di famiglia ordinate in album.
 
@@ -12,7 +12,7 @@ Tieni le foto di famiglia ordinate in album.
 1. Nella schermata iniziale, tocca **Foto**, poi tocca un album.
 2. Per un nuovo album, tocca il pulsante in basso a destra (**Nuovo album**). Inserisci un **Nome dell'album** e tocca **Salva**.
 3. In un album, tocca **+** e scegli **Dal rullino** o **Scatta una foto**.
-4. Tocca una foto per vederla in grande. Scorri per vedere la successiva. I pulsanti in alto servono a **Condividi** ed **Elimina**.
+4. Tocca una foto per vederla in grande, e scorri per la successiva. In alto: **Invia a un'altra app** o **Elimina**.
 5. **Tutte le foto** mostra insieme le foto di tutti gli album.
 
 Per modificare o eliminare un album, tocca il suo **⋮**, poi **Modifica** o **Elimina**.

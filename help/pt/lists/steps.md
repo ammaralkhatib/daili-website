@@ -3,14 +3,14 @@ id: lists-steps
 title: Etapas dentro de uma tarefa
 summary: Divida uma tarefa grande em etapas pequenas e marque uma por uma.
 keywords: etapas, subtarefas, subtarefa, checklist, dentro da tarefa, dividir, passos, etapas pequenas, progresso, marcar, lista de bagagem, fazer as malas
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 Divida uma tarefa grande, como “Fazer as malas para a viagem”, em etapas pequenas. Marque uma por uma.
 
 1. Abra uma lista de tarefas e toque em uma tarefa.
 2. Embaixo de **Nome**, toque em **Adicionar uma etapa**.
 3. Digite uma etapa, como “Passaporte”, e aperte Enter. Uma linha nova se abre para a próxima.
-4. As etapas são salvas na hora. Em uma tarefa nova (a seta para cima, **Adicionar com detalhes**), elas são salvas quando você toca em **Salvar**.
+4. As etapas são salvas na hora. Em uma tarefa nova (a setinha, **Adicionar com detalhes**), elas são salvas quando você toca em **Salvar**.
 
 Na lista, a linha da tarefa mostra quanto já foi feito, como 2/5. Toque na seta redonda para ver e marcar as etapas ali mesmo.
 

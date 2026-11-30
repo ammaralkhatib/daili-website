@@ -2,16 +2,16 @@
 id: meals-find
 title: Etsi reseptejä: haku, järjestys ja omat tunnisteet
 summary: Hae reseptejä otsikon tai ainesosan mukaan, järjestä lista ja ryhmittele reseptit perheen omilla tunnisteilla.
-keywords: haku, etsi, ainesosa, tunnisteet, merkintä, suodata, järjestä, uusimmat, nopeimmat, gluteeniton, suosikki, hallitse tunnisteita
-translatedFrom: 2026-11-26
+keywords: haku, etsi, ainesosa, tunnisteet, viimeksi tehdyt, suodata, järjestä, uusimmat, nopeimmat, gluteeniton, suosikki, hallitse tunnisteita
+translatedFrom: 2026-11-30
 ---
-Napauta näkymässä **Reseptit** suurennuslasia ja kirjoita sana. Haku katsoo otsikosta ja jokaisesta ainesosasta, joten ”kurpitsa” löytää kaikki reseptit, joissa on kurpitsaa.
+Napauta näkymässä **Reseptit** suurennuslasia ja kirjoita sana. Haku katsoo otsikosta ja jokaisesta ainesosasta, joten ”kurpitsa” löytää kaikki kurpitsareseptit.
 
 ![Haku sanalla kurpitsa. Kasviscurryn kohdalla lukee Sisältää: 1 pieni kurpitsa.](meals-search-ingredient)
 
 Ainesosan perusteella löytyneessä reseptissä näkyy **Sisältää: …**. Ruokalistan reseptivalitsin hakee samalla tavalla.
 
-Uusimmat reseptit tulevat ensin. Yläreunan nuolilla vaihdat järjestykseksi **Nimi A–Ö** tai **Nopeimmat ensin**, ja puhelimesi muistaa valinnan.
+Yläreunan nuolilla järjestät: **Uusimmat ensin**, **Nimi A–Ö**, **Nopeimmat ensin**, **Viimeksi tehdyt** tai **Useimmin tehdyt**. Puhelimesi muistaa valinnan.
 
 Tunnisteet ovat perheen omia merkintöjä, kuten Juhlat tai Gluteeniton. Koko perhe jakaa enintään 50 tunnistetta.
 

@@ -3,7 +3,7 @@ id: notes-others-edit
 title: Pozwól innym edytować notatkę
 summary: Pozwól osobom, którym udostępniasz notatkę, też zmieniać jej tekst i zobacz, kto zmienił ją ostatni.
 keywords: wspólna edycja, udostępniona notatka, inni mogą edytować, współpraca, edytowano, notatka rodzinna, udostępnij notatkę, konflikt
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 Udostępnioną notatkę mogą zmieniać też inni, jeśli im na to pozwolisz.
 
@@ -20,5 +20,7 @@ Gdy notatkę ostatnio zmienił ktoś inny, widać **Edytowano:** z imieniem tej 
 ![Notatka Wizyta babci z wierszem Edytowano: Marco · Dzisiaj pod tytułem. Zakreślony jest ten wiersz.](notes-edited-by)
 
 Ktoś zapisał notatkę w trakcie twojej edycji? daili zapyta: **Użyj ich wersji** albo **Zachowaj moją jako nową notatkę** (prywatna kopia).
+
+W app.daili.app możesz włączyć **Inni mogą edytować** i też edytować.
 
 > Note: Gdy ustawisz notatkę z powrotem na **Tylko ja**, **Inni mogą edytować** się wyłączy. Nikt nie dostaje powiadomień o edycjach.

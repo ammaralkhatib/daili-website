@@ -3,10 +3,8 @@ id: meals-plan-week
 title: Suunnittele viikon ateriat
 summary: Lisää perheen ateriat viikkoon yhdellä tai kahdella napautuksella: viimeisimmistä aterioista, resepteistäsi tai uudella nimellä.
 keywords: ruokalista, ateriasuunnitelma, viikon menu, päivällinen, mitä syödään, kiireinen ilta, kuka kokkaa, annokset, vaihda, siirrä, tee tuplasti
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Päätä kerran, mitä syödään, niin koko perhe näkee sen.
-
 ![Suunnitelma-välilehti, jossa on kortti kullekin päivälle suunniteltuine aterioineen, perjantaina Jalkapallotreenit-rivi ja alapalkissa Tänään, Tekoäly, Toiveet, Ostokset ja Kopioi viikko. Maanantain + on ympyröity.](meals-plan-week)
 
 1. Napauta aloitusnäytöllä **Ruokalista**. Näkymä **Ateriat** avautuu välilehdelle **Suunnitelma**, ja vieressä on **Reseptit**.
@@ -20,8 +18,10 @@ Päätä kerran, mitä syödään, niin koko perhe näkee sen.
 
 Napauta kohdassa **Kuka syö** jokaista, joka ei syö. Muistiinpanossa oleva linkki muuttuu painikkeeksi.
 
+Jokainen päivä näyttää ateriansa ajan mukaan. Aterian kohdassa **Aika** näkyy **Tavallinen aika** tai **Oma aika**.
+
 Pyyhkäise ateriaa vasemmalle, niin se poistuu, tai paina sitä pitkään ja vedä se toiseen päivään. Tähteet eivät voi tulla ennen ateriaa, josta ne ovat, joten **Siirrä tai vaihda** näyttää ne päivät harmaina.
 
-Kellorivi näyttää tapahtuman päivällisajan tienoilla, mistä tahansa dailin näyttämästä kalenterista. Sinä päivänä lisäyspaneeli näyttää nopeat ruoat ensin.
+Kellorivi näyttää tapahtuman päivällisajan tienoilla. Sinä päivänä lisäyspaneeli näyttää nopeat ruoat ensin.
 
 Yläreunan säätökuvake avaa näkymän **Ateria-asetukset**.

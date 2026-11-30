@@ -3,14 +3,14 @@ id: lists-steps
 title: Schritte in einer Aufgabe
 summary: Teile eine große Aufgabe in kleine Schritte und hake sie einzeln ab.
 keywords: schritte, unteraufgaben, teilaufgaben, checkliste, aufgabe aufteilen, kleine schritte, fortschritt, abhaken, packliste, zwischenschritte
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 Teile eine große Aufgabe wie „Für die Reise packen“ in kleine Schritte. Hake sie einzeln ab.
 
 1. Öffne eine Aufgabenliste und tippe auf eine Aufgabe.
 2. Tippe unter **Name** auf **Schritt hinzufügen**.
 3. Gib einen Schritt ein, zum Beispiel „Reisepass“, und drück Enter. Eine neue Zeile für den nächsten Schritt erscheint.
-4. Schritte werden sofort gespeichert. Bei einer neuen Aufgabe (der Pfeil nach oben, **Mit Details hinzufügen**) werden sie mit **Speichern** gespeichert.
+4. Schritte werden sofort gespeichert. Bei einer neuen Aufgabe (der kleine Pfeil, **Mit Details hinzufügen**) werden sie mit **Speichern** gespeichert.
 
 In der Liste zeigt die Zeile, wie weit du bist, zum Beispiel 2/5. Tippe auf den runden Pfeil, um die Schritte dort zu sehen und abzuhaken.
 

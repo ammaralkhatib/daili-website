@@ -3,10 +3,8 @@ id: meals-plan-week
 title: Zaplanuj posiłki na tydzień
 summary: Wpisz posiłki rodziny na tydzień jednym lub dwoma dotknięciami: z ostatnich posiłków, z przepisów albo pod nową nazwą.
 keywords: jadłospis, planer posiłków, menu na tydzień, kolacja, co na obiad, pracowity wieczór, kto gotuje, porcje, zamień, przenieś, ugotuj podwójnie
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Zdecyduj raz, co będzie na kolację, a cała rodzina to widzi.
-
 ![Zakładka Plan z kartą zaplanowanych posiłków na każdy dzień, wierszem z treningiem piłki nożnej w piątek i paskiem na dole z Dziś, Plan AI, Życzenia, Zakupy i Kopiuj tydzień. Zakreślony jest + przy poniedziałku.](meals-plan-week)
 
 1. Na ekranie głównym dotknij **Jadłospis**. Ekran **Posiłki** otwiera się na zakładce **Plan**, obok **Przepisy**.
@@ -20,8 +18,10 @@ Zdecyduj raz, co będzie na kolację, a cała rodzina to widzi.
 
 W sekcji **Kto je** dotknij każdego, kto nie je. Link w notatce staje się przyciskiem.
 
+Każdy dzień pokazuje posiłki według godziny. W posiłku pole **Godzina** pokazuje **Zwykła godzina** albo **Własna godzina**.
+
 Przesuń posiłek w lewo, żeby go usunąć, albo przytrzymaj go i przeciągnij na inny dzień. Resztki nie mogą wypaść przed posiłkiem, z którego pochodzą, więc **Przenieś/zamień** wyszarza te dni.
 
-Wiersz z zegarem pokazuje wydarzenie w porze kolacji, z każdego kalendarza, który pokazuje daili. Tego dnia okno dodawania pokazuje najpierw szybkie dania.
+Wiersz z zegarem pokazuje wydarzenie w porze kolacji. Tego dnia okno dodawania pokazuje najpierw szybkie dania.
 
 Ikona z suwakami na górze otwiera **Ustawienia posiłków**.

@@ -2,8 +2,8 @@
 id: meals-find
 title: Znajdź przepisy: wyszukiwanie, sortowanie i własne tagi
 summary: Szukaj przepisów po tytule lub składniku, sortuj listę i grupuj przepisy własnymi tagami twojej rodziny.
-keywords: szukaj, znajdź, składnik, tagi, etykieta, filtr, sortuj, najnowsze, najszybsze, bez glutenu, ulubione, zarządzaj tagami
-translatedFrom: 2026-11-26
+keywords: szukaj, znajdź, składnik, tagi, ostatnio gotowane, filtr, sortuj, najnowsze, najszybsze, bez glutenu, ulubione, zarządzaj tagami
+translatedFrom: 2026-11-30
 ---
 Na ekranie **Przepisy** dotknij lupy i wpisz słowo. Wyszukiwanie sprawdza tytuł i każdy składnik, więc „dynia” znajdzie każdy przepis z dynią.
 
@@ -11,7 +11,7 @@ Na ekranie **Przepisy** dotknij lupy i wpisz słowo. Wyszukiwanie sprawdza tytu�
 
 Przepis znaleziony po składniku pokazuje **Zawiera: …**. Wybór przepisu w jadłospisie wyszukuje tak samo.
 
-Najnowsze przepisy są na początku. Strzałki na górze przełączają na **Nazwa A–Z** albo **Najszybsze najpierw**, a telefon to zapamiętuje.
+Strzałki na górze sortują według: **Najnowsze najpierw**, **Nazwa A–Z**, **Najszybsze najpierw**, **Ostatnio gotowane** albo **Najczęściej gotowane**. Telefon to zapamiętuje.
 
 Tagi to własne etykiety twojej rodziny, na przykład Impreza albo Bez glutenu. Cała rodzina ma wspólnie do 50 tagów.
 

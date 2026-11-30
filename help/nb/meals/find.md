@@ -2,8 +2,8 @@
 id: meals-find
 title: Finn oppskrifter: søk, sortering og egne tagger
 summary: Søk i oppskrifter etter tittel eller ingrediens, sorter listen, og grupper oppskrifter med familiens egne tagger.
-keywords: søk, finn, ingrediens, tagger, merkelapp, filter, sorter, nyeste, raskeste, glutenfri, favoritt, administrer tagger
-translatedFrom: 2026-11-26
+keywords: søk, finn, ingrediens, tagger, sist laget, filter, sorter, nyeste, raskeste, glutenfri, favoritt, administrer tagger
+translatedFrom: 2026-11-30
 ---
 På **Oppskrifter** trykker du på forstørrelsesglasset og skriver et ord. Søket ser i tittelen og i alle ingrediensene, så «gresskar» finner alle oppskrifter med gresskar.
 
@@ -11,7 +11,7 @@ På **Oppskrifter** trykker du på forstørrelsesglasset og skriver et ord. Søk
 
 En oppskrift som blir funnet via en ingrediens, viser **Inneholder: …**. Oppskriftsvelgeren i matplanen søker på samme måte.
 
-De nyeste oppskriftene kommer først. Pilene øverst bytter til **Navn A–Å** eller **Raskeste først**, og telefonen husker valget.
+Pilene øverst sorterer etter **Nyeste først**, **Navn A–Å**, **Raskeste først**, **Sist laget** eller **Oftest laget**. Telefonen husker valget.
 
 Tagger er familiens egne merkelapper, for eksempel Fest eller Glutenfri. Hele familien deler opptil 50.
 

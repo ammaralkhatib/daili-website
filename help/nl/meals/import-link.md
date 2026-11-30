@@ -5,7 +5,7 @@ summary: Plak een link naar een receptpagina, en daili vult de ingrediënten, st
 keywords: importeren, link, url, website, recept, recept bewaren, blog, link plakken, web, recept kopiëren
 tipTitle: Bewaar recepten van elke website
 tipBody: Plak een link naar een receptpagina, en daili vult de ingrediënten en stappen voor je in.
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 Online een lekker recept gevonden? Bewaar het zonder het over te typen.
 
@@ -20,4 +20,4 @@ Heeft een pagina geen receptgegevens, dan bewaart daili toch de titel en de foto
 
 Sneller: deel de pagina in je browser of de YouTube-app met **daili** en kies **Recept**.
 
-> Note: Links van TikTok en Facebook bevatten geen receptgegevens. Kopieer in plaats daarvan de recepttekst en gebruik **Recepttekst plakken**. Gebruik voor YouTube of Instagram **Uit YouTube of Instagram**.
+> Note: Links van Facebook bevatten geen receptgegevens. Kopieer in plaats daarvan de recepttekst en gebruik **Recepttekst plakken**. Een link van YouTube, Instagram of TikTok wordt gelezen zoals bij **Uit YouTube, Instagram of TikTok**.

@@ -3,7 +3,7 @@ id: vault-photos
 title: Photos et albums
 summary: Crée des albums, ajoute des photos depuis ta pellicule ou l'appareil photo, et vois toutes tes photos au même endroit.
 keywords: photos, images, album, albums, pellicule, galerie, prendre une photo, toutes les photos, partager une photo, afficher dans
-translatedFrom: 2026-10-30
+translatedFrom: 2026-11-30
 ---
 Garde les photos de famille rangées dans des albums.
 
@@ -12,7 +12,7 @@ Garde les photos de famille rangées dans des albums.
 1. Sur l'écran d'accueil, touche **Photos**, puis touche un album.
 2. Pour un nouvel album, touche le bouton en bas à droite (**Nouvel album**). Saisis un **Nom de l'album** et touche **Enregistrer**.
 3. Dans un album, touche **+** et choisis **Depuis la pellicule** ou **Prendre une photo**.
-4. Touche une photo pour la voir en grand. Balaie pour voir la suivante. Les boutons en haut permettent de la **Partager** ou de la **Supprimer**.
+4. Touche une photo pour la voir en grand, et balaie pour la suivante. En haut : **Envoyer vers une autre app** ou **Supprimer**.
 5. **Toutes les photos** montre ensemble les photos de tous les albums.
 
 Pour modifier ou supprimer un album, touche son **⋮**, puis **Modifier** ou **Supprimer**.

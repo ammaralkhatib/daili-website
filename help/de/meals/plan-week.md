@@ -3,10 +3,8 @@ id: meals-plan-week
 title: Das Essen der Woche planen
 summary: Trag das Essen der Familie mit ein, zwei Tipps in die Woche ein: aus den letzten Gerichten, deinen Rezepten oder mit einem neuen Namen.
 keywords: essensplan, essensplaner, wochenmenü, abendessen, was gibt es heute, voller abend, wer kocht, portionen, tauschen, verschieben, doppelt kochen
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Leg einmal fest, was es zum Abendessen gibt, und die ganze Familie sieht es.
-
 ![Der Tab Plan mit einer Karte pro Tag mit geplanten Gerichten, einer Zeile Fußballtraining am Freitag und der Leiste unten mit Heute, KI-Plan, Wünsche, Einkaufen und Woche kopieren. Das + bei Montag ist eingekreist.](meals-plan-week)
 
 1. Tippe auf dem Startbildschirm auf **Essensplan**. **Essen** öffnet sich auf **Plan**, neben **Rezepte**.
@@ -20,8 +18,10 @@ Leg einmal fest, was es zum Abendessen gibt, und die ganze Familie sieht es.
 
 Unter **Wer isst mit** tippst du alle an, die nicht mitessen. Ein Link in der Notiz wird zu einem Button.
 
+Jeder Tag zeigt seine Gerichte nach Uhrzeit. In einem Gericht zeigt **Uhrzeit** entweder **Übliche Zeit** oder **Eigene Zeit**.
+
 Wische ein Gericht nach links, um es zu entfernen, oder halte es gedrückt und zieh es auf einen anderen Tag. Reste können nicht vor dem Gericht liegen, aus dem sie stammen, deshalb graut **Verschieben/Tauschen** diese Tage aus.
 
-Eine Zeile mit Uhr zeigt einen Termin rund ums Abendessen, aus jedem Kalender, den daili zeigt. An diesem Tag stellt das Fenster zum Hinzufügen schnelle Gerichte nach vorn.
+Eine Zeile mit Uhr zeigt einen Termin rund ums Abendessen. An diesem Tag stellt das Fenster zum Hinzufügen schnelle Gerichte nach vorn.
 
 Das Regler-Symbol oben öffnet die **Essenseinstellungen**.

@@ -2,16 +2,16 @@
 id: meals-find
 title: Hľadanie receptov: vyhľadávanie, triedenie a vlastné štítky
 summary: Hľadaj recepty podľa názvu alebo suroviny, zoraď zoznam a zoskup recepty vlastnými štítkami vašej rodiny.
-keywords: hľadať, nájsť, surovina, štítky, označenie, filter, zoradiť, najnovšie, najrýchlejšie, bez lepku, obľúbené, spravovať štítky
-translatedFrom: 2026-11-26
+keywords: hľadať, nájsť, surovina, štítky, naposledy varené, filter, zoradiť, najnovšie, najrýchlejšie, bez lepku, obľúbené, spravovať štítky
+translatedFrom: 2026-11-30
 ---
-Na obrazovke **Recepty** ťukni na lupu a napíš slovo. Vyhľadávanie prechádza názov aj každú surovinu, takže „tekvica“ nájde každý recept, v ktorom je tekvica.
+Na obrazovke **Recepty** ťukni na lupu a napíš slovo. Vyhľadávanie prechádza názov aj každú surovinu, takže „tekvica“ nájde každý recept s tekvicou.
 
 ![Hľadanie „tekvica“. Zeleninové karí ukazuje Obsahuje: 1 malá tekvica.](meals-search-ingredient)
 
 Recept nájdený podľa suroviny ukazuje **Obsahuje: …**. Rovnako hľadá aj výber receptu v jedálničku.
 
-Najnovšie recepty sú prvé. Šípky hore prepnú na **Názov A–Z** alebo **Najrýchlejšie prvé** a telefón si to zapamätá.
+Šípkami hore zoradíš recepty: **Najnovšie prvé**, **Názov A–Z**, **Najrýchlejšie prvé**, **Naposledy varené** alebo **Najčastejšie varené**. Telefón si to zapamätá.
 
 Štítky sú vlastné označenia vašej rodiny, napríklad Oslava alebo Bez lepku. Celá rodina zdieľa najviac 50 štítkov.
 

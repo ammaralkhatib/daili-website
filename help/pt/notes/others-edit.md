@@ -3,7 +3,7 @@ id: notes-others-edit
 title: Deixar outras pessoas editarem uma nota
 summary: Deixe as pessoas com quem você compartilha uma nota mudarem o texto também, e veja quem mudou por último.
 keywords: editar juntos, nota compartilhada, outros podem editar, coeditar, colaborar, editada por, nota da família, compartilhar nota, conflito
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 Uma nota compartilhada também pode ser mudada por outras pessoas, se você deixar.
 
@@ -20,5 +20,7 @@ Quando outra pessoa mudou a nota por último, ela mostra **Editada por** com o n
 ![A nota Visita da avó com a linha Editada por Marco · Hoje embaixo do título. A linha está circulada.](notes-edited-by)
 
 Alguém salvou enquanto você editava? O daili pergunta: **Usar a versão deles** ou **Manter a minha como nota nova** (uma cópia privada).
+
+No app.daili.app, você pode ligar **Outros podem editar** e editar também.
 
 > Note: Voltar a nota para **Só eu** desliga **Outros podem editar**. Ninguém recebe notificação de uma edição.

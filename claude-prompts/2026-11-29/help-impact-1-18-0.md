@@ -917,20 +917,20 @@ and switches them to two-way; connecting (and reconnecting after "Access expired
 
 ### List items
 
-#### [ ] #284 "Share" is now "Send to another app"
+#### [x] #284 "Share" is now "Send to another app" — done (008): vault-documents (step 4, the **Send to another app** paragraph, summary) + vault-photos (step 4: **Send to another app** or **Delete** at the top), ARB documentsFileShare / photosPhotoShare; nothing about sharing with the family
 vault-documents, vault-photos (all languages): the file action is now **Send to another app** (app 2026-11-23/011,
 for everyone). Vault SHARING stays hidden — do not open `vault-sharing`.
 
-#### [ ] #335 Meal times — the meals part
+#### [x] #335 Meal times — the meals part — done (008): meal-settings (title/summary "times", step 4 "Tap the time next to a meal", new alt text — the Dinner time row is gone) + plan-week ("Each day lists its meals by time. In a meal, **Time** shows **Usual time** or **Own time**." + `related: meals-meal-times`); the snack lines and Just this meal / This and future stay in meals-meal-times (0535fe01)
 Lines for meal-settings and plan-week from website report `claude-reports/2026-11-24/003-help-meal-times.md`
 "Release sync" (calendar-views is part 007). Near the word cap — cut elsewhere.
 
-#### [ ] TikTok article — open it
+#### [x] TikTok article — open it — done (008): `since: 1.18.0`; checked against app 644f100f: step 3 **Create** (**Save** for a website recipe), "Your phone reads the public post" (it never opens the video), "Recipe only in the video?"; one `related: meals-tiktok` from meals-instagram
 `help/en/meals/tiktok.md` (`meals-tiktok`, hidden with `since: 99.0.0` by `64b88951` on 2026-11-29). TikTok ships
 ON in 1.18.0 → `since: 1.18.0`. Check the text against the app at HEAD (app 2026-11-28/021–024). One `related:`
 link from `meals-instagram` or `meals-import-link` if it clearly helps.
 
-#### [ ] #47 (lists / notes / meals / budget part)
+#### [x] #47 (lists / notes / meals / budget part) — done (008): lists-todos (due-dated first, hold only undated, steps in step 3, small arrow + alt text), lists-shopping (small arrow, web line), lists-archive-templates (**Make a copy**), lists-edit-list (new list icon follows the name), lists-categories (web, 30 per family), lists-steps (small arrow), notes-find (one list, **Show**), notes-others-edit (web), meals-find (5 sorts), meals-instagram (**Paste text**), budget-bills (**No amount yet**, **How much was it?**, web), notifications-family (**Someone is going shopping**), anywhere-wall-tick ("3 done" put back). Already true: Add with details / Edit in ⋯ / categories per list (1.17), notes autosave + others can edit (1.17), scaled shopping in meals-to-shopping, lists-todos `related: lists-steps` (e22b4968). No "move to another list" sentence for steps. The 2 extra Notes articles skipped: no true detail is missing that needs its own article
 - lists-shopping, lists-todos: Add with details, Edit list in the ⋯ menu, categories per list (1.17.0 — check) ·
   lists-todos: to-dos with a due date stand first in every view (overdue, then by date); press and hold moves only
   to-dos without a date · lists-todos: one body line + `related:` to lists-steps (check `e22b4968`, done?) ·
@@ -952,38 +952,38 @@ link from `meals-instagram` or `meals-import-link` if it clearly helps.
 
 ### Report parts
 
-#### [ ] app `claude-reports/claude-reports/2026-11-19/006-recipe-file-import-screens.md`
+#### [=] app `claude-reports/claude-reports/2026-11-19/006-recipe-file-import-screens.md` — already true: meals-import-file (d168c3d0, opened e22b4968) step 1 names **From another app**; meals-import-link links it; picture still owed
 
 - `meals-import-file`: new article needed (+ the chooser picture; its line is in
   `tool/help-shots.json`, and Ammar makes the picture later).
 - `meals-add-recipe`: the "+" menu has a new entry, "From another app".
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/016-recipes-sort-last-cooked-most-planned.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/016-recipes-sort-last-cooked-most-planned.md` — done (008): meals-find lists **Newest first**, **Name A–Z**, **Quickest first**, **Recently cooked**, **Most cooked** (app recipe_sort.dart); the web has no sort
 
 `meals/find`: the sort list now has two more orders, "Recently cooked" and "Most cooked" (daili-website
 `help/en/meals/find.md` lists only "Newest first / Name A–Z / Quickest first").
 
-#### [ ] app `claude-reports/claude-reports/2026-11-20/018-lists-duplicate.md`
+#### [x] app `claude-reports/claude-reports/2026-11-20/018-lists-duplicate.md` — done (008): lists-archive-templates "Inside a list, **⋯** → **Make a copy** copies the list with its open items, without ticks, people or dates." (only in the in-list ⋯, to-do and shopping lists)
 
 `lists/archive-templates` (or `lists/edit-list`): add one line — "⋯ → Make a copy makes a new list with the same settings and the open items; ticks, people and dates are not copied." — in all help languages at the release help sync.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-21/003-item-steps-sheet.md`
+#### [=] app `claude-reports/claude-reports/2026-11-21/003-item-steps-sheet.md` — already true: lists-steps (8f80fac6); 008 only changed "the up arrow" to "the small arrow" (the send button is an up arrow too)
 
 new article lists-steps: the Steps block in the to-do sheet, the move question
 
-#### [ ] app `claude-reports/claude-reports/2026-11-21/004-item-steps-row-popup.md`
+#### [=] app `claude-reports/claude-reports/2026-11-21/004-item-steps-row-popup.md` — already true: lists-steps (8f80fac6) "the row shows how far you are, like 2/5"
 
 new article lists-steps: the count and the arrow on the to-do row; Home popup shows the count
 
-#### [ ] app `claude-reports/claude-reports/2026-11-21/005-budget-no-amount-editor-paid.md`
+#### [x] app `claude-reports/claude-reports/2026-11-21/005-budget-no-amount-editor-paid.md` — done (008): budget-bills (**No amount yet** under the amount, **Mark paid** asks **How much was it?**)
 
 budget bills article: "No amount yet" in the editor, "How much was it?" on Mark paid
 
-#### [ ] app `claude-reports/claude-reports/2026-11-21/006-budget-no-amount-everywhere.md`
+#### [x] app `claude-reports/claude-reports/2026-11-21/006-budget-no-amount-everywhere.md` — done (008): budget-bills; the list of places (lists, calendar Bills layer, Repeating, header "2 bills have no amount yet") left out — word cap
 
 budget bills article: "No amount yet" in lists and the calendar
 
-#### [ ] app `claude-reports/claude-reports/2026-11-21/009-todos-due-first-sort.md`
+#### [x] app `claude-reports/claude-reports/2026-11-21/009-todos-due-first-sort.md` — done (008): lists-todos "To-dos with a due date stand first, earliest first … Press and hold one without a date to move it."; the optional lists-due-reminders line skipped (word cap)
 
 - `lists-todos`: "press and hold to move it" is now true only for to-dos WITHOUT a due
   date. To-dos with a due date always stand first, in date order, in every Group by view
@@ -991,26 +991,26 @@ budget bills article: "No amount yet" in lists and the calendar
 - `lists-due-reminders`: could say that to-dos with a due date stand at the top of the
   list. Optional.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-22/007-cook-with-sheet-and-results.md`
+#### [=] app `claude-reports/claude-reports/2026-11-22/007-cook-with-sheet-and-results.md` — already true: meals-cook-with (393b8810)
 
 `new article meals-cook-with (website prompt in this run)` — new screen `/recipes/cook`, the green card on Recipes and the "What do you have?" sheet.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-22/008-cook-with-photo-and-ai-ideas.md`
+#### [=] app `claude-reports/claude-reports/2026-11-22/008-cook-with-photo-and-ai-ideas.md` — already true: meals-cook-with (393b8810)
 
 new article meals-cook-with (website prompt in this run); consent sheet has one more line
 
-#### [ ] app `claude-reports/claude-reports/2026-11-23/011-vault-sharing-words.md`
+#### [x] app `claude-reports/claude-reports/2026-11-23/011-vault-sharing-words.md` — done (008): see #284 (vault-documents, vault-photos)
 
 `vault-documents`, `vault-photos`: the file/photo action is now "Send to another app" (was "Share").
 
-#### [ ] app `claude-reports/claude-reports/2026-11-23/014-vault-sharing-documents-share-on-off.md`
+#### [-] app `claude-reports/claude-reports/2026-11-23/014-vault-sharing-documents-share-on-off.md` — skipped: hidden feature (Vault sharing, switch `vault_sharing` off; vault-sharing stays since 99.0.0)
 
 - New article "Share folders and albums with your family": the share steps (⋮ → "Share with {family}", or the
   "Share with family" switch in the folder sheet → the confirm sheet → "Share with family"; stop the same way).
 - `vault-documents`: the "Share with family" switch in the folder sheet, the new ⋮ row ("Share with {family}" /
   "Stop sharing"), the people icon / "Shared" tag, and the new privacy line.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-23/015-vault-sharing-documents-inside-waiting.md`
+#### [-] app `claude-reports/claude-reports/2026-11-23/015-vault-sharing-documents-inside-waiting.md` — skipped: hidden feature (Vault sharing, switch `vault_sharing` off; vault-sharing stays since 99.0.0)
 
 New article "Share folders and albums with your family", section "Where are the files?". It needs:
 - the green / honey card on top of a shared folder and what each status line means;
@@ -1023,7 +1023,7 @@ New article "Share folders and albums with your family", section "Where are the 
 
 `vault-documents`: a shared folder's file rows say who added each file ("· you").
 
-#### [ ] app `claude-reports/claude-reports/2026-11-23/016-vault-sharing-documents-deleted-leave-tip.md`
+#### [-] app `claude-reports/claude-reports/2026-11-23/016-vault-sharing-documents-deleted-leave-tip.md` — skipped: hidden feature (Vault sharing, switch `vault_sharing` off; vault-sharing stays since 99.0.0); with the switch off a private delete is permanent, so "Recently deleted" does not show
 
 - New article "Recently deleted and leaving the family": the "Recently deleted · n" row under the folders, the
   screen (30 days on every family phone, "Put back", a folder comes back with its files), what happens to shared
@@ -1034,7 +1034,7 @@ New article "Share folders and albums with your family", section "Where are the 
   someone shared with you.
 - New screen `/documents/deleted`.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-23/017-vault-sharing-photos-albums.md`
+#### [-] app `claude-reports/claude-reports/2026-11-23/017-vault-sharing-photos-albums.md` — skipped: hidden feature (Vault sharing, switch `vault_sharing` off; vault-sharing stays since 99.0.0); its "Send to another app in the big photo view" line is done under #284
 
 - New article "Share folders and albums with your family": the album steps ("Share with {family}" in the
   album's ⋮ menu, or the "Share with family" switch in the album sheet). It also needs the album words for:
@@ -1050,7 +1050,7 @@ New article "Share folders and albums with your family", section "Where are the 
   - "Send to another app" in the big photo view.
 - New screen `/photos/deleted`.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/003-vault-phone-approval-sync.md`
+#### [-] app `claude-reports/claude-reports/2026-11-24/003-vault-phone-approval-sync.md` — skipped: hidden feature (Vault sharing, switch `vault_sharing` off; vault-sharing stays since 99.0.0)
 
 `vault-documents` + `vault-photos` (and the hidden "Share folders and albums" article):
 - a new phone needs a yes on your other phone or from a family member;
@@ -1058,7 +1058,7 @@ New article "Share folders and albums with your family", section "Where are the 
 
 The switch is off, so the help sync waits for the release.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/004-vault-merge-and-small-fixes.md`
+#### [-] app `claude-reports/claude-reports/2026-11-24/004-vault-merge-and-small-fixes.md` — skipped: hidden feature (Vault sharing, switch `vault_sharing` off; vault-sharing stays since 99.0.0)
 
 `vault-documents` / `vault-photos`:
 - the "changed at the same time" question now also asks when you deleted a file someone renamed;
@@ -1067,12 +1067,12 @@ The switch is off, so the help sync waits for the release.
 
 The switch is off, so the help sync waits for the release.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/006-vault-trust-fixes.md`
+#### [-] app `claude-reports/claude-reports/2026-11-24/006-vault-trust-fixes.md` — skipped: hidden feature (Vault sharing, switch `vault_sharing` off; vault-sharing stays since 99.0.0)
 
 `vault-documents` / `vault-photos`: a new phone whose person has no other phone can ask the family right away
 ("I don't have my other phone" on the "This phone is new here" card) — switch off, help sync with the release.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/013-vault-round4-screens.md`
+#### [-] app `claude-reports/claude-reports/2026-11-24/013-vault-round4-screens.md` — skipped: hidden feature (Vault sharing, switch `vault_sharing` off; vault-sharing stays since 99.0.0)
 
 none now (the switch `vault_sharing` is off). The German privacy-line word ("Handy") changes no help article.
 
@@ -1080,7 +1080,7 @@ Lines the Documents/Photos sharing help article needs at switch-on:
 - **Home card:** "When a new phone of yours, or of someone in your family, asks for your shared folders, Home shows a small card: "Is this your new phone?" or "{name} has a new phone". Tap it to open Documents, then say yes or no there. You also get a notification."
 - **Comeback question:** "If a folder or album is shared again while your phone has files in it that the family does not have, Daili asks first: "Send {n} files to the family?". "Send" shares them; "Keep only here" moves them to a new private folder "{folder} (only on this phone)". Nothing is sent before you answer."
 
-#### [ ] app `claude-reports/claude-reports/2026-11-24/020-meal-times-meals.md`
+#### [x] app `claude-reports/claude-reports/2026-11-24/020-meal-times-meals.md` — done (008): meal-settings + plan-week (see #335); the add-sheet and snack lines stay in meals-meal-times (0535fe01)
 
 - `meals-meal-settings`: each planned meal shows its usual time next to its switch ("Breakfast time",
   "Lunch time", "Dinner time", "Snack time" on the wheel); the separate "Dinner time" row is gone; new line
@@ -1092,7 +1092,7 @@ Lines the Documents/Photos sharing help article needs at switch-on:
   the add sheet's "Time" row says "usual" / "own time", and "There is already a snack at 15:30 this
   day." / "There are already 2 snacks this day."; every week row shows its time first, meals sorted by time.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-25/040-ai-apps-steps-per-app.md`
+#### [=] app `claude-reports/claude-reports/2026-11-25/040-ai-apps-steps-per-app.md` — already true: anywhere-ai-apps (checked again in 008: Connected AI apps, Disconnect, the ChatGPT/Claude steps); the Open buttons left out on purpose
 
 `anywhere-ai-apps`: the screen now shows one card per app (ChatGPT, Claude, Other AI apps), each with an
 open button for ChatGPT and Claude, and with apps connected a folded "Connect another app" row instead of
@@ -1101,22 +1101,22 @@ ChatGPT line, the three Claude steps, "Other AI apps that support MCP use the sa
 pick the family or group and press Allow" and "To stop, tap Disconnect in Settings → Connected AI apps"
 all still match. The article does not mention the open buttons; that is optional.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-25/092-paprika-photos-links-memory.md`
+#### [=] app `claude-reports/claude-reports/2026-11-25/092-paprika-photos-links-memory.md` — already true: meals-import-file (e22b4968) has the import-again sentence
 
 `meals-import-file` (hidden article): it should gain one sentence: "If some photos were not added (for example after Stop or no internet), import the same file again later — Daili adds the missing photos and skips the recipes you already have." Nothing else in the article changes.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-27/083-notes-one-list-show-filter.md`
+#### [x] app `claude-reports/claude-reports/2026-11-27/083-notes-one-list-show-filter.md` — done (008): notes-find "All notes are in one list." + **Show** picks **All**, **Private** or **Shared** (notes you shared and notes shared with you); summary, keywords, alt text of notes-filter
 
 - `notes-list`: no Mine / Shared tabs any more — one list, "Show: All · Private · Shared" in the filter
 - `notes-filter`: new "Show" part
 
-#### [ ] app `claude-reports/claude-reports/2026-11-28/021-post-sheet-paste-text-button.md`
+#### [x] app `claude-reports/claude-reports/2026-11-28/021-post-sheet-paste-text-button.md` — done (008): meals-instagram "Tap **Choose screenshots** or **Paste text**."
 
 Instagram recipe import article: the "No written recipe found" / "Couldn't read this post" sheet now
 offers "Paste text" next to "Choose screenshots"; Paste text opens the Paste recipe text screen and
 the recipe keeps the post as its source.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-28/022-tiktok-recipe-flow.md`
+#### [x] app `claude-reports/claude-reports/2026-11-28/022-tiktok-recipe-flow.md` — done (008): meals-tiktok opened; meals-share-sheet "From an Instagram or TikTok post"; meals-import-link note (a TikTok link is read there too); the "TikTok" source pill left out
 
 meals/social-video (and the share article): TikTok post links (and short links) are read now. Paste
 them into "From YouTube or Instagram", or share them from the TikTok app → Recipe. No recipe in the
@@ -1124,13 +1124,13 @@ text → the sheet "No written recipe found" / "Couldn't read this post" with th
 creators only say it in the video"), Choose screenshots and Paste text. The recipe screen's source
 pill reads "TikTok".
 
-#### [ ] app `claude-reports/claude-reports/2026-11-28/023-tiktok-website-link-first.md`
+#### [=] app `claude-reports/claude-reports/2026-11-28/023-tiktok-website-link-first.md` — already true: meals-tiktok (64b88951) "If the text links to a recipe website, daili reads it first, for free"
 
 meals/social-video: when a TikTok text links to a recipe website, Daili reads that website first.
 It is free (no AI action), and the recipe opens like any imported link. If the website has no
 recipe, the text is read with AI as before.
 
-#### [ ] app `claude-reports/claude-reports/2026-11-28/024-tiktok-words-and-final-check.md`
+#### [x] app `claude-reports/claude-reports/2026-11-28/024-tiktok-words-and-final-check.md` — done (008): **From YouTube, Instagram or TikTok** in meals-instagram, meals-youtube, meals-import-link, meals-tiktok; field **YouTube, Instagram or TikTok link** in meals-youtube; alt texts; the privacy-page twin is website 2026-11-29/001 (not this prompt)
 
 - meals/social-video (and the website help): TikTok is read now. The chooser row is "From YouTube,
   Instagram or TikTok" and the import sheet title is "Import from YouTube, Instagram or TikTok". The
@@ -1138,64 +1138,64 @@ recipe, the text is read with AI as before.
 - Website privacy page: needs a TikTok twin of its paragraph "Instagram recipes" (website repo, not this
   one).
 
-#### [ ] api `claude-reports/claude-reports/2026-11-21/002-item-steps-rules-move-duplicate.md`
+#### [x] api `claude-reports/claude-reports/2026-11-21/002-item-steps-rules-move-duplicate.md` — done (008): lists-todos step 3 now ends "a **Note** or steps" (the article lists-steps is 8f80fac6, the link e22b4968)
 
 new article lists-steps (steps inside a to-do); lists-todos: one line + link at the release.
 
-#### [ ] api `claude-reports/claude-reports/2026-11-21/003-budget-bill-no-amount.md`
+#### [x] api `claude-reports/claude-reports/2026-11-21/003-budget-bill-no-amount.md` — done (008): budget-bills
 
 budget bills article: a bill can wait for its amount (one line, at the release)
 
-#### [ ] api `claude-reports/claude-reports/2026-11-23/005-plus-ai-actions-50.md`
+#### [=] api `claude-reports/claude-reports/2026-11-23/005-plus-ai-actions-50.md` — already true: f5fc118f (50 AI actions everywhere)
 
 The help articles on daili.app say "Daili Plus gives 30" AI actions — the website
 prompt `daili-website 2026-11-23/001` changes them to 50.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-20/003-categories-per-list.md`
+#### [x] web `claude-reports/claude-reports/2026-11-20/003-categories-per-list.md` — done (008): lists-categories "app.daili.app has them in **⋯** too."
 
 lists-shopping: categories per list now also on the web (⋯ → Categories…)
 
-#### [ ] web `claude-reports/claude-reports/2026-11-20/004-shopping-2-look.md`
+#### [x] web `claude-reports/claude-reports/2026-11-20/004-shopping-2-look.md` — done (008): lists-shopping "**Recently bought**, urgent and **I'm going shopping** are on app.daili.app too."; the web switch: notifications-family (settings "or on app.daili.app" + the new going-shopping line), notifications-choose has the switch (006)
 
 - lists-shopping: Recently bought, urgent and "I'm going shopping" now also on the web
 - settings-notifications: new switch on the web
 
-#### [ ] web `claude-reports/claude-reports/2026-11-20/005-edit-shared-notes-member-colours.md`
+#### [x] web `claude-reports/claude-reports/2026-11-20/005-edit-shared-notes-member-colours.md` — done (008): notes-others-edit "On app.daili.app, you can switch on **Others can edit** and edit too."
 
 - notes: "Let others edit" now also on the web
 - colours: none
 
-#### [ ] web `claude-reports/claude-reports/2026-11-21/001-item-steps-data-row.md`
+#### [=] web `claude-reports/claude-reports/2026-11-21/001-item-steps-data-row.md` — already true: lists-steps (8f80fac6) "On app.daili.app, you can add steps to to-dos you already have."
 
 Help impact: new article lists-steps — the web shows the count and opens steps in the row
 
-#### [ ] web `claude-reports/claude-reports/2026-11-21/002-item-steps-panel-move.md`
+#### [-] web `claude-reports/claude-reports/2026-11-21/002-item-steps-panel-move.md` — skipped: the web question only comes when a to-do with steps goes to a shopping list, and the web (like the app) moves to-dos only to to-do lists (daili-web ItemEditForm.tsx:258-264), so it cannot show; no "move" sentence for steps (Ammar 2026-11-25)
 
 Help impact: new article lists-steps — the web panel has the Steps block and asks before moving a to-do with steps to a shopping list
 
-#### [ ] web `claude-reports/claude-reports/2026-11-21/003-budget-bill-no-amount.md`
+#### [x] web `claude-reports/claude-reports/2026-11-21/003-budget-bill-no-amount.md` — done (008): budget-bills "Same on app.daili.app."
 
 Help impact: budget bills article — on the web too: "No amount yet" and "How much was it?" on Mark paid
 
-#### [ ] web `claude-reports/claude-reports/2026-11-22/002-cook-with-window-and-results.md`
+#### [=] web `claude-reports/claude-reports/2026-11-22/002-cook-with-window-and-results.md` — already true: meals-cook-with (393b8810) "app.daili.app has it on Recipes too"
 
 Help impact: new page /recipes/cook (help article meals-cook-with comes from the website prompt)
 
-#### [ ] web `claude-reports/claude-reports/2026-11-22/003-web-ai-gate.md`
+#### [-] web `claude-reports/claude-reports/2026-11-22/003-web-ai-gate.md` — skipped: its help impact is none
 
 Help impact: none yet (004 brings the first AI button; help article meals-cook-with)
 
-#### [ ] web `claude-reports/claude-reports/2026-11-22/004-cook-with-photo-and-ai-ideas.md`
+#### [=] web `claude-reports/claude-reports/2026-11-22/004-cook-with-photo-and-ai-ideas.md` — already true: meals-cook-with (393b8810)
 
 Help impact: new page /recipes/cook — help article meals-cook-with (website prompt in this run)
 
-#### [ ] web `claude-reports/claude-reports/2026-11-23/001-cook-with-mic-and-small-fixes-262.md`
+#### [=] web `claude-reports/claude-reports/2026-11-23/001-cook-with-mic-and-small-fixes-262.md` — already true: meals-cook-with says "Chrome, Safari, Edge, not Firefox"
 
 `meals-cook-with: "Say it" — no tile in Firefox; works in Chrome, Edge and Safari`. I checked
 `daili-website/help/en/meals/cook-with.md:27`: it already says "Chrome, Safari, Edge, not Firefox",
 so the text is now true again and needs no change.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-24/008-meal-times-web.md`
+#### [=] web `claude-reports/claude-reports/2026-11-24/008-meal-times-web.md` — already true: meals-meal-times (0535fe01) "On app.daili.app, you set the times in the same places", meal-settings has the web ⋯ line; the calendar part is 007
 
 `meals-meal-times` (and the meal settings, plan-week and calendar-views articles at the release help sync). The web
 lines are:
@@ -1209,7 +1209,7 @@ lines are:
 - Calendar ⚙ → "Meals at their time" (under Meals, on by default): off = meals sit at the top of the day as before.
   The List view and the day panel always show each meal's time.
 
-#### [ ] web `claude-reports/claude-reports/2026-11-25/040-ai-apps-steps-per-app.md`
+#### [=] web `claude-reports/claude-reports/2026-11-25/040-ai-apps-steps-per-app.md` — already true: anywhere-ai-apps (the web card has the same steps)
 
 `anywhere-ai-apps`: the web card now shows one block per app (ChatGPT, Claude, Other AI apps), each with an open
 button for ChatGPT and Claude, and a "Connect another app" summary once something is connected. The article stays
@@ -1223,8 +1223,8 @@ not need to.
 
 ## Final check (prompt 008 fills it)
 
-- [ ] No `#### [ ]` left in this file (count per part).
-- [ ] Every 1.18.0 article has a page only when `LIVE_APP_VERSION` >= 1.18.0, and `dist/help/<loc>.json` carries it.
-- [ ] The three hidden ones (`vault-sharing`, `calendar-two-way-outlook`, `calendar-connect-icloud`) still have `since: 99.0.0` and no `related:` link points to them.
-- [ ] `help/routes-allowlist.json` has no `pending` route left for /move…, /focus, /habits/archived.
-- [ ] `npm run check:help` and `npm run build` green; 25 languages complete; no "older than English" warning.
+- [x] No `#### [ ]` left in this file (count per part). — 008: 0 open; part 004 16 headings, 005 27, 006 47, 007 41, 008 46; all ticked
+- [x] Every 1.18.0 article has a page only when `LIVE_APP_VERSION` >= 1.18.0, and `dist/help/<loc>.json` carries it. — 008: 12 articles, 25/25 json each; 0 pages at 1.17.0 (115 of 130 on pages), 25/25 pages each in a test build at 1.18.0 (127 of 130, +300 pages, 0 broken help links), then undone
+- [x] The three hidden ones (`vault-sharing`, `calendar-two-way-outlook`, `calendar-connect-icloud`) still have `since: 99.0.0` and no `related:` link points to them. — 008: checked, no page folder either (also not at 1.18.0)
+- [x] `help/routes-allowlist.json` has no `pending` route left for /move…, /focus, /habits/archived. — 008: `pending` is empty
+- [x] `npm run check:help` and `npm run build` green; 25 languages complete; no "older than English" warning. — 008: help OK · 130 articles · 25 locales; build OK · 3759 pages

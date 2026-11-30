@@ -2,16 +2,16 @@
 id: meals-find
 title: Temukan resep: pencarian, urutan, dan tag Anda sendiri
 summary: Cari resep menurut judul atau bahan, urutkan daftarnya, dan kelompokkan resep dengan tag milik keluarga Anda sendiri.
-keywords: cari, pencarian, bahan, tag, label, filter, urutkan, terbaru, tercepat, bebas gluten, favorit, kelola tag
-translatedFrom: 2026-11-26
+keywords: cari, pencarian, bahan, tag, terakhir dimasak, filter, urutkan, terbaru, tercepat, bebas gluten, favorit, kelola tag
+translatedFrom: 2026-11-30
 ---
-Di **Resep**, ketuk kaca pembesar lalu ketik sebuah kata. Pencarian melihat judul dan setiap bahan, jadi "labu" menemukan semua resep yang memakai labu.
+Di **Resep**, ketuk kaca pembesar lalu ketik sebuah kata. Pencarian melihat judul dan setiap bahan, jadi "labu" menemukan semua resep dengan labu.
 
 ![Pencarian labu. Kari sayur menampilkan Mengandung: 1 labu kuning kecil.](meals-search-ingredient)
 
 Resep yang ditemukan lewat bahan menampilkan **Mengandung: …**. Pemilih resep di rencana makan mencari dengan cara yang sama.
 
-Resep terbaru tampil paling atas. Panah di atas beralih ke **Nama A–Z** atau **Tercepat dulu**, dan ponsel Anda mengingatnya.
+Panah di atas mengurutkan menurut **Terbaru dulu**, **Nama A–Z**, **Tercepat dulu**, **Terakhir dimasak**, atau **Paling sering dimasak**. Ponsel Anda mengingatnya.
 
 Tag adalah label milik keluarga Anda sendiri, seperti Pesta atau Bebas gluten. Seluruh keluarga berbagi hingga 50 tag.
 

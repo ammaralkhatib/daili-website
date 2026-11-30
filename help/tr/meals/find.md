@@ -2,16 +2,16 @@
 id: meals-find
 title: Tarif bul: arama, sıralama ve kendi etiketlerin
 summary: Tarifleri başlığa ya da malzemeye göre ara, listeyi sırala ve tarifleri ailenin kendi etiketleriyle grupla.
-keywords: ara, arama, bul, malzeme, etiketler, filtre, sırala, en yeni, en hızlı, glutensiz, favori, etiketleri yönet
-translatedFrom: 2026-11-26
+keywords: ara, bul, malzeme, etiketler, son pişirilenler, filtre, sırala, en yeni, en hızlı, glutensiz, favori, etiketleri yönet
+translatedFrom: 2026-11-30
 ---
-**Tarifler** ekranında büyütece dokun ve bir kelime yaz. Arama başlığa ve her malzemeye bakar, yani "balkabağı" balkabağı içeren her tarifi bulur.
+**Tarifler** ekranında büyütece dokun ve bir kelime yaz. Arama başlığa ve her malzemeye bakar, yani "balkabağı" balkabaklı her tarifi bulur.
 
 ![Balkabağı araması. Sebzeli köri, İçerir: 1 küçük balkabağı satırını gösteriyor.](meals-search-ingredient)
 
 Malzemeyle bulunan bir tarifte **İçerir: …** görünür. Yemek planındaki tarif seçici de aynı şekilde arar.
 
-En yeni tarifler önce gelir. Üstteki oklar **Ad A–Z** ya da **Önce en hızlı** sıralamasına geçer ve telefonun bunu hatırlar.
+Üstteki oklar **Önce en yeni**, **Ad A–Z**, **Önce en hızlı**, **Son pişirilenler** ya da **En çok pişirilenler** sırasına göre sıralar. Telefonun bunu hatırlar.
 
 Etiketler ailenin kendi adlarıdır, örneğin Parti ya da Glutensiz. Tüm aile en fazla 50 etiketi paylaşır.
 

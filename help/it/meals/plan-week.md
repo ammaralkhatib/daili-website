@@ -3,10 +3,8 @@ id: meals-plan-week
 title: Pianificare i pasti della settimana
 summary: Metti i pasti della famiglia nella settimana con uno o due tocchi, dai pasti recenti, dalle tue ricette o con un nome nuovo.
 keywords: menu, menu settimanale, pianificare pasti, cena, cosa si mangia, cosa cucino stasera, serata piena, chi cucina, porzioni, scambiare, spostare, cucinare doppio
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Decidi una volta cosa si mangia a cena, e tutta la famiglia lo vede.
-
 ![La scheda Programma con una scheda per giorno con i pasti pianificati, una riga Allenamento di calcio venerdì e la barra in basso con Oggi, Piano IA, Desideri, Spesa e Copia settimana. Il + di lunedì è cerchiato.](meals-plan-week)
 
 1. Nella schermata iniziale, tocca **Menu**. **Pasti** si apre su **Programma**, accanto a **Ricette**.
@@ -20,8 +18,10 @@ Decidi una volta cosa si mangia a cena, e tutta la famiglia lo vede.
 
 Sotto **Chi mangia**, tocca chi non mangia. Un link nella nota diventa un pulsante.
 
+Ogni giorno elenca i suoi pasti per orario. In un pasto, **Orario** mostra **Orario abituale** o **Orario personale**.
+
 Scorri un pasto verso sinistra per toglierlo, oppure tienilo premuto per trascinarlo su un altro giorno. Gli avanzi non possono andare prima del pasto da cui vengono, quindi **Sposta o scambia** mette in grigio quei giorni.
 
-Una riga con l'orologio mostra un evento intorno all'ora di cena, da qualsiasi calendario che daili mostra. Quel giorno, il pannello per aggiungere mette prima i piatti veloci.
+Una riga con l'orologio mostra un evento intorno all'ora di cena. Quel giorno, il pannello per aggiungere mette prima i piatti veloci.
 
 L'icona dei cursori in alto apre **Impostazioni pasti**.

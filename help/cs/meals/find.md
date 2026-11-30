@@ -2,16 +2,16 @@
 id: meals-find
 title: Hledání receptů: vyhledávání, řazení a vlastní štítky
 summary: Hledej recepty podle názvu nebo suroviny, seřaď seznam a seskup recepty vlastními štítky vaší rodiny.
-keywords: hledat, najít, surovina, štítky, označení, filtr, řadit, nejnovější, nejrychlejší, bez lepku, oblíbené, spravovat štítky
-translatedFrom: 2026-11-26
+keywords: hledat, najít, surovina, štítky, naposledy vařené, filtr, řadit, nejnovější, nejrychlejší, bez lepku, oblíbené, spravovat štítky
+translatedFrom: 2026-11-30
 ---
-Na obrazovce **Recepty** klepni na lupu a napiš slovo. Hledání prochází název i každou surovinu, takže „dýně“ najde každý recept, ve kterém je dýně.
+Na obrazovce **Recepty** klepni na lupu a napiš slovo. Hledání prochází název i každou surovinu, takže „dýně“ najde každý recept s dýní.
 
 ![Hledání „dýně“. Zeleninové kari ukazuje Obsahuje: 1 malá dýně.](meals-search-ingredient)
 
 Recept nalezený podle suroviny ukazuje **Obsahuje: …**. Stejně hledá i výběr receptu v jídelníčku.
 
-Nejnovější recepty jsou první. Šipky nahoře přepnou na **Název A–Z** nebo **Nejrychlejší první** a telefon si to zapamatuje.
+Šipky nahoře řadí podle: **Nejnovější první**, **Název A–Z**, **Nejrychlejší první**, **Naposledy vařené** nebo **Nejčastěji vařené**. Telefon si to zapamatuje.
 
 Štítky jsou vlastní označení vaší rodiny, třeba Oslava nebo Bez lepku. Celá rodina sdílí až 50 štítků.
 

@@ -3,18 +3,18 @@ id: notifications-family
 title: Cosa vede la tua famiglia e di cosa viene avvisata
 summary: Quali dei tuoi inserimenti vede la tua famiglia, quando riceve una notifica e cosa resta privato.
 keywords: chi vede, la famiglia vede, la mia famiglia lo sa, notifica, avvisare la famiglia, cosa riceve la mia famiglia, privato, solo io, bilancio privato, novità, desideri per i pasti, premi
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
 La tua famiglia vede tutto ciò che non è privato: calendario, spesa, attività, compleanni, ricette, menu e abitudini.
 
-Quando aggiungi, cambi o elimini qualcosa di condiviso, gli altri ricevono una notifica con il tuo nome e il suo titolo: **Calendario**, **Spesa**, **Attività**, **Compleanni e ricorrenze**, **Ricette** o **Menu**. **Famiglia**: i nuovi membri. **Novità sulle abitudini**: nuove abitudini condivise, traguardi, incoraggiamenti e premi raggiunti. Le modifiche rapide successive arrivano raggruppate.
+Quando aggiungi, cambi o elimini qualcosa di condiviso, gli altri ricevono una notifica con il tuo nome: **Calendario**, **Spesa**, **Attività**, **Compleanni e ricorrenze**, **Ricette** o **Menu**. **Famiglia**: i nuovi membri. **Novità sulle abitudini**: nuove abitudini condivise, traguardi, incoraggiamenti e premi raggiunti.
 
-Se pianifichi il desiderio di qualcuno per un pasto, quella persona viene avvisata (**I tuoi desideri per i pasti**).
+Se pianifichi il desiderio di qualcuno per un pasto, quella persona viene avvisata (**I tuoi desideri per i pasti**). Tocca **Vado a fare la spesa** per avvisare gli altri (**Qualcuno va a fare la spesa**).
 
 Ognuno sceglie le sue sotto **Impostazioni** → **Notifiche**, o su app.daili.app, e può impostare **Ore di silenzio**.
 
-Un evento per persone scelte con un proprio account avvisa solo loro. Un'attività assegnata a qualcuno avvisa anche quella persona.
+Un evento per persone scelte con un proprio account avvisa solo loro. Un'attività assegnata avvisa anche la sua persona.
 
 Una nota condivisa compare sotto la campanella nella schermata iniziale, senza notifica.
 
-> Note: Mai inviati alla tua famiglia: elementi **Solo io**, **Ciclo**, **Documenti**, **Foto** e voci di **Bilancio**. **Promemoria delle bollette** e **Avvisi del bilancio** vanno solo a chi può vedere quel bilancio.
+> Note: Mai inviati alla tua famiglia: elementi **Solo io**, **Ciclo**, **Documenti**, **Foto** e voci di **Bilancio**. **Promemoria delle bollette** e **Avvisi del bilancio** vanno solo a chi vede quel bilancio.

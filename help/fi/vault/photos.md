@@ -3,7 +3,7 @@ id: vault-photos
 title: Kuvat ja albumit
 summary: Tee albumeja, lisää kuvia kuvagalleriasta tai kameralla ja näe kaikki kuvat yhdessä paikassa.
 keywords: kuvat, valokuvat, albumi, albumit, kuvagalleria, galleria, ota kuva, kaikki kuvat, jaa kuva, näkyy
-translatedFrom: 2026-10-30
+translatedFrom: 2026-11-30
 ---
 Pidä perheen kuvat albumeissa järjestyksessä.
 
@@ -12,7 +12,7 @@ Pidä perheen kuvat albumeissa järjestyksessä.
 1. Napauta aloitusnäytöllä **Kuvat** ja sitten albumia.
 2. Jos haluat uuden albumin, napauta oikean alakulman painiketta (**Uusi albumi**). Kirjoita **Albumin nimi** ja napauta **Tallenna**.
 3. Napauta albumissa **+** ja valitse **Kuvista** tai **Ota kuva**.
-4. Näet kuvan isona napauttamalla sitä. Pyyhkäise, niin näet seuraavan. Yläreunan painikkeet ovat **Jaa** ja **Poista**.
+4. Näet kuvan isona napauttamalla sitä ja seuraavan pyyhkäisemällä. Yläreunassa: **Lähetä toiseen sovellukseen** tai **Poista**.
 5. **Kaikki kuvat** näyttää kaikkien albumien kuvat yhdessä.
 
 Jos haluat muuttaa tai poistaa albumin, napauta sen **⋮** ja sitten **Muokkaa** tai **Poista**.

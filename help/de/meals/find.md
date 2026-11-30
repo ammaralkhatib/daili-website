@@ -2,8 +2,8 @@
 id: meals-find
 title: Rezepte finden: Suche, Sortierung und eigene Tags
 summary: Such Rezepte nach Titel oder Zutat, sortiere die Liste und ordne Rezepte mit den eigenen Tags deiner Familie.
-keywords: suchen, finden, zutat, tags, label, filter, sortieren, neueste, schnellste, glutenfrei, favorit, tags verwalten
-translatedFrom: 2026-11-26
+keywords: suchen, finden, zutat, tags, zuletzt gekocht, filter, sortieren, neueste, schnellste, glutenfrei, favorit, tags verwalten
+translatedFrom: 2026-11-30
 ---
 Tippe auf dem Bildschirm **Rezepte** auf die Lupe und gib ein Wort ein. Die Suche schaut im Titel und in jeder Zutat. So findet „Kürbis“ jedes Rezept mit Kürbis.
 
@@ -11,7 +11,7 @@ Tippe auf dem Bildschirm **Rezepte** auf die Lupe und gib ein Wort ein. Die Such
 
 Ein Rezept, das über eine Zutat gefunden wurde, zeigt **Enthält: …**. Die Rezeptauswahl im Essensplan sucht genauso.
 
-Die neuesten Rezepte stehen oben. Die Pfeile oben wechseln zu **Name A–Z** oder **Schnellste zuerst**, und dein Handy merkt es sich.
+Die Pfeile oben sortieren nach **Neueste zuerst**, **Name A–Z**, **Schnellste zuerst**, **Zuletzt gekocht** oder **Am häufigsten gekocht**. Dein Handy merkt es sich.
 
 Tags sind die eigenen Labels deiner Familie, zum Beispiel Party oder Glutenfrei. Die ganze Familie teilt sich bis zu 50.
 

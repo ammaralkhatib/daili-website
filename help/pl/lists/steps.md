@@ -3,14 +3,14 @@ id: lists-steps
 title: Kroki w zadaniu
 summary: Podziel duże zadanie na małe kroki i odhaczaj je po kolei.
 keywords: kroki, podzadania, podzadanie, checklista, w zadaniu, podziel zadanie, małe kroki, postęp, odhacz, lista do spakowania, pakowanie
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 Podziel duże zadanie, np. „Spakuj się na wyjazd”, na małe kroki. Odhaczaj je po kolei.
 
 1. Otwórz listę zadań i dotknij zadania.
 2. Pod polem **Nazwa** dotknij **Dodaj krok**.
 3. Wpisz krok, np. „Paszport”, i naciśnij Enter. Otworzy się nowa linia na kolejny.
-4. Kroki zapisują się od razu. W nowym zadaniu (strzałka w górę, **Dodaj ze szczegółami**) zapiszą się, gdy dotkniesz **Zapisz**.
+4. Kroki zapisują się od razu. W nowym zadaniu (mała strzałka, **Dodaj ze szczegółami**) zapiszą się, gdy dotkniesz **Zapisz**.
 
 Na liście wiersz zadania pokazuje postęp, np. 2/5. Dotknij okrągłej strzałki, żeby zobaczyć i odhaczyć kroki od razu tam.
 

@@ -3,10 +3,8 @@ id: meals-plan-week
 title: Planifică mesele săptămânii
 summary: Pune mesele familiei în săptămână din una sau două atingeri, din mesele recente, din rețetele tale sau cu un nume nou.
 keywords: meniu, plan de mese, planificator de mese, meniul săptămânii, cină, ce mâncăm, seară aglomerată, cine gătește, porții, schimbă, mută, gătește dublu
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Hotărăște o dată ce mâncați la cină și toată familia vede.
-
 ![Fila Plan cu câte un card pe zi cu mesele planificate, un rând Antrenament de fotbal vineri și bara de jos cu Azi, Plan AI, Dorințe, Cumpărături și Copiază săptămâna. Butonul + de la luni este încercuit.](meals-plan-week)
 
 1. Pe ecranul principal, apasă pe **Meniu**. **Mese** se deschide la **Plan**, lângă **Rețete**.
@@ -20,8 +18,10 @@ Hotărăște o dată ce mâncați la cină și toată familia vede.
 
 La **Cine mănâncă**, apasă pe oricine nu mănâncă. Un link din notă devine un buton.
 
+Fiecare zi își arată mesele după oră. Într-o masă, **Ora** arată **Ora obișnuită** sau **Oră proprie**.
+
 Glisează o masă spre stânga ca s-o elimini sau ține-o apăsată ca s-o tragi în altă zi. Resturile nu pot veni înaintea mesei din care provin, așa că **Mută sau schimbă** face gri acele zile.
 
-Un rând cu un ceas arată un eveniment în jurul orei cinei, din orice calendar afișat de daili. În ziua aceea, panoul de adăugare pune mesele rapide primele.
+Un rând cu un ceas arată un eveniment în jurul orei cinei. În ziua aceea, panoul de adăugare pune mesele rapide primele.
 
 Pictograma cu glisoare de sus deschide **Setări pentru mese**.

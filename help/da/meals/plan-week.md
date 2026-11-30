@@ -3,10 +3,8 @@ id: meals-plan-week
 title: Planlæg ugens mad
 summary: Sæt familiens måltider på ugen med et eller to tryk, fra seneste måltider, dine opskrifter eller et nyt navn.
 keywords: madplan, madplanlægning, ugemenu, aftensmad, hvad skal vi spise, travl aften, hvem laver mad, portioner, byt, flyt, lav dobbelt
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Bestem én gang, hvad der er til aftensmad, så ser hele familien det.
-
 ![Fanen Plan med ét kort pr. dag med planlagte måltider, en række med Fodboldtræning om fredagen og bjælken forneden med I dag, AI-plan, Ønsker, Handl og Kopiér uge. Knappen + ved mandag er markeret med en cirkel.](meals-plan-week)
 
 1. Tryk på **Madplan** på startskærmen. **Måltider** åbner på **Plan**, ved siden af **Opskrifter**.
@@ -20,8 +18,10 @@ Bestem én gang, hvad der er til aftensmad, så ser hele familien det.
 
 Under **Hvem spiser med** trykker du på dem, der ikke spiser med. Et link i noten bliver til en knap.
 
+Hver dag viser sine måltider efter tidspunkt. I et måltid viser **Tidspunkt** enten **Sædvanligt tidspunkt** eller **Eget tidspunkt**.
+
 Stryg et måltid til venstre for at fjerne det, eller hold fingeren på det for at trække det til en anden dag. Rester kan ikke komme før det måltid, de stammer fra, så **Flyt/byt** gør de dage grå.
 
-En række med et ur viser en begivenhed omkring aftensmaden, fra en hvilken som helst kalender, daili viser. Den dag sætter arket til at tilføje hurtige retter først.
+En række med et ur viser en begivenhed omkring aftensmaden. Den dag sætter arket til at tilføje hurtige retter først.
 
 Ikonet med skydeknapper øverst åbner **Indstillinger for måltider**.

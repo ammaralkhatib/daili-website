@@ -2,19 +2,19 @@
 id: budget-bills
 title: Faturalar, hatırlatıcılar ve bütçe uyarıları
 summary: Faturanın son ödeme gününden önce hatırlatma al, faturaları takvimde gör ve bütçe neredeyse bittiğinde haberin olsun.
-keywords: fatura, faturalar, son ödeme, gecikmiş, hatırlatıcı, kira, uyarı, limit, yaklaşan, takvim, bildirim
-translatedFrom: 2026-11-13
+keywords: fatura, faturalar, son ödeme, gecikmiş, hatırlatıcı, kira, uyarı, limit, yaklaşan, takvim, henüz tutar yok, ne kadar
+translatedFrom: 2026-11-30
 ---
-Fatura, kira gibi henüz ödemen gereken bir giderdir.
-
 1. Bir bütçede **Gider ekle** düğmesine dokun ve en üstte son ödeme gününü seç.
 2. **Daha fazla: tekrar, fatura, not, kart veya nakit** altında **Bu bir fatura** seçeneğini aç ve bir **Hatırlatıcı** seç.
 
-Hatırlatıcı ödeyene gider; ödeyen **Kimse** ise bütçeyi gören herkese gider. Ödenecek faturalar **Yaklaşan** altındadır; gecikmiş olanlar en üstte durur. Ödedikten sonra **Ödendi olarak işaretle** seçeneğine dokun.
+Hatırlatıcı ödeyene gider; **Kimse** seçiliyse bütçeyi gören herkese gider. Ödenecek faturalar **Yaklaşan** altındadır, gecikmişler en üstte. Ödedin mi? **Ödendi olarak işaretle** seçeneğine dokun.
 
-Faturalar takvimde de görünür. Gizlemek için **Takvim ayarları** içinde **Faturalar** seçeneğini kapat.
+Tutar henüz belli değil mi? Altındaki **Henüz tutar yok** seçeneğine dokun. **Ödendi olarak işaretle** sonra **Ne kadar tuttu?** diye sorar. Tekrarlanan bir faturada eklediğin tutar yalnızca o tarih için geçerlidir. app.daili.app'te de aynı.
 
-Bütçe uyarıları, geçen aydan aktarılan para da sayılarak limitin %80'inde ve %100'ünde gelir.
+**Takvim ayarları** içinde **Faturalar** seçeneğini kapatmadıkça faturalar takvimde de görünür.
+
+Bütçe uyarıları limitin %80'inde ve %100'ünde gelir.
 
 ![Bildirimler ekranı; en üstte, Aile değişiklikleri bölümünün üstünde Bütçe uyarıları anahtarı.](notifications-choose)
 
@@ -22,4 +22,4 @@ Bunları **Ayarlar** → **Bildirimler** içinden kapatabilirsin: **Fatura hatı
 
 Bir alışveriş listesinden: **⋯** → **Bütçeye ekle**.
 
-> Note: Fatura hatırlatıcıları sessiz saatlerde de gelir. Bütçe uyarıları sessiz saatler bitene kadar bekler.
+> Note: Fatura hatırlatıcıları sessiz saatlerde de gelir; bütçe uyarıları bekler.

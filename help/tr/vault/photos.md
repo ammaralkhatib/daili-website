@@ -3,7 +3,7 @@ id: vault-photos
 title: Fotoğraflar ve albümler
 summary: Albüm oluştur, galeriden ya da kameradan resim ekle ve tüm fotoğrafları tek yerde gör.
 keywords: fotoğraflar, resimler, albüm, albümler, galeri, fotoğraf çek, tüm fotoğraflar, fotoğraf paylaş, nerede görünsün
-translatedFrom: 2026-10-30
+translatedFrom: 2026-11-30
 ---
 Aile fotoğraflarını albümlerde düzenli tut.
 
@@ -12,7 +12,7 @@ Aile fotoğraflarını albümlerde düzenli tut.
 1. Ana ekranda **Fotoğraflar** kutucuğuna, sonra bir albüme dokun.
 2. Yeni bir albüm için sağ alttaki düğmeye (**Yeni albüm**) dokun. **Albüm adı** alanına bir ad yaz ve **Kaydet** düğmesine dokun.
 3. Bir albümde **+** simgesine dokun ve **Galeriden** ya da **Fotoğraf çek** seçeneğini seç.
-4. Büyük görmek için bir fotoğrafa dokun. Sonrakini görmek için kaydır. Üstteki **Paylaş** ve **Sil** düğmeleriyle onu paylaşır ya da silersin.
+4. Büyük görmek için bir fotoğrafa dokun, sonraki için kaydır. Üstte: **Başka uygulamaya gönder** ya da **Sil**.
 5. **Tüm fotoğraflar** tüm albümlerdeki fotoğrafları bir arada gösterir.
 
 Bir albümü değiştirmek ya da silmek için üzerindeki **⋮** simgesine, sonra **Düzenle** ya da **Sil** seçeneğine dokun.

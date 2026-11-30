@@ -3,7 +3,7 @@ id: vault-photos
 title: Fotos y álbumes
 summary: Crea álbumes, añade fotos de la galería o de la cámara, y ve todas las fotos en un solo sitio.
 keywords: fotos, imágenes, álbum, álbumes, galería, carrete, tomar una foto, todas las fotos, compartir foto, mostrar en
-translatedFrom: 2026-10-30
+translatedFrom: 2026-11-30
 ---
 Guarda las fotos de la familia ordenadas en álbumes.
 
@@ -12,7 +12,7 @@ Guarda las fotos de la familia ordenadas en álbumes.
 1. En la pantalla de inicio, toca **Fotos** y luego un álbum.
 2. Para un álbum nuevo, toca el botón de abajo a la derecha (**Álbum nuevo**). Escribe un **Nombre del álbum** y toca **Guardar**.
 3. En un álbum, toca **+** y elige **De la galería** o **Tomar una foto**.
-4. Toca una foto para verla en grande. Desliza para ver la siguiente. Los botones de arriba sirven para **Compartir** o **Eliminar**.
+4. Toca una foto para verla en grande, y desliza para la siguiente. Arriba: **Enviar a otra app** o **Eliminar**.
 5. **Todas las fotos** muestra juntas las fotos de todos los álbumes.
 
 Para cambiar o eliminar un álbum, toca su **⋮** y luego **Editar** o **Eliminar**.

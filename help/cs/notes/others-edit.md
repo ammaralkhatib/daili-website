@@ -3,7 +3,7 @@ id: notes-others-edit
 title: Nech ostatní upravovat poznámku
 summary: Dovol lidem, se kterými poznámku sdílíš, měnit i její text a uvidíš, kdo ji naposledy změnil.
 keywords: upravovat společně, sdílená poznámka, ostatní můžou upravovat, spolupráce, upravil, rodinná poznámka, sdílet poznámku, konflikt
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 Sdílenou poznámku můžou měnit i ostatní, když jim to dovolíš.
 
@@ -20,5 +20,7 @@ Když poznámku naposledy změnil někdo jiný, je v ní **Upravil(a)** s jeho j
 ![Poznámka Návštěva babičky s řádkem Upravil(a) Marco · Dnes pod názvem. Řádek je zakroužkovaný.](notes-edited-by)
 
 Někdo poznámku uložil, zatímco jsi ji upravoval? daili se zeptá: **Použít jejich verzi**, nebo **Nechat mou jako novou poznámku** (soukromá kopie).
+
+Na app.daili.app můžeš zapnout **Ostatní můžou upravovat** a upravovat taky.
 
 > Note: Když poznámku vrátíš na **Jen já**, vypne se **Ostatní můžou upravovat**. O úpravách nikdo nedostane oznámení.

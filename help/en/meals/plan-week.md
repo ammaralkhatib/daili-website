@@ -7,12 +7,11 @@ keywords: meal plan, meal planner, weekly menu, dinner, what's for dinner, busy 
 routes: /meal-plan
 tryIt: /meal-plan
 since: 1.0.0
-updated: 2026-11-10
+updated: 2026-11-30
 media: meals-plan-week
 order: 8
-related: meals-leftovers-and-eating-out, meals-meal-settings, meals-suggest, meals-wishes, meals-to-shopping, meals-copy-week
+related: meals-leftovers-and-eating-out, meals-meal-settings, meals-meal-times, meals-suggest, meals-wishes, meals-to-shopping, meals-copy-week
 ---
-Decide once what's for dinner, and the whole family sees it.
 
 ![The Plan tab with one card per day of planned meals, a Soccer practice row on Friday, and the bar at the bottom with Today, AI plan, Wishes, Shop and Copy week. The + on Monday is circled.](meals-plan-week)
 
@@ -27,8 +26,10 @@ Decide once what's for dinner, and the whole family sees it.
 
 Under **Who's eating**, tap anyone who isn't eating. A link in the note becomes a button.
 
+Each day lists its meals by time. In a meal, **Time** shows **Usual time** or **Own time**.
+
 Swipe a meal left to remove it, or press and hold to drag it to another day. Leftovers can't go before the meal they come from, so **Move or swap** greys out those days.
 
-A clock row shows an event around dinner time, from any calendar daili shows. That day, the add sheet puts quick meals first.
+A clock row shows an event around dinner time. That day, the add sheet puts quick meals first.
 
 The tune icon at the top opens **Meal settings**.

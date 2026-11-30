@@ -5,7 +5,7 @@ summary: Lipește linkul unei pagini cu rețetă, iar daili completează pentru 
 keywords: import, link, url, site, rețetă, salvează rețeta, blog, lipește linkul, web, copiază rețeta
 tipTitle: Salvează rețete de pe orice site
 tipBody: Lipește linkul unei pagini cu rețetă, iar daili completează pentru tine ingredientele și pașii.
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 Ai găsit o rețetă bună online? Salveaz-o fără s-o scrii de mână.
 
@@ -20,4 +20,4 @@ Dacă o pagină nu are date de rețetă, daili salvează totuși titlul și poza
 
 Mai rapid: în browser sau în aplicația YouTube, distribuie pagina către **daili** și alege **Rețetă**.
 
-> Note: Linkurile de pe TikTok și Facebook nu conțin date de rețetă. Copiază mai bine textul rețetei și folosește **Lipește textul rețetei**. Pentru YouTube sau Instagram, folosește **Din YouTube sau Instagram**.
+> Note: Linkurile de pe Facebook nu conțin date de rețetă. Copiază mai bine textul rețetei și folosește **Lipește textul rețetei**. Un link YouTube, Instagram sau TikTok e citit ca la **Din YouTube, Instagram sau TikTok**.

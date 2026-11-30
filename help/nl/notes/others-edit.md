@@ -3,7 +3,7 @@ id: notes-others-edit
 title: Anderen een notitie laten bewerken
 summary: Laat de mensen met wie je een notitie deelt ook de tekst wijzigen, en zie wie hem het laatst heeft gewijzigd.
 keywords: samen bewerken, gedeelde notitie, anderen mogen bewerken, samenwerken, bewerkt door, gezinsnotitie, notitie delen, conflict
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 Een gedeelde notitie kunnen anderen ook wijzigen, als jij dat toestaat.
 
@@ -20,5 +20,7 @@ Heeft iemand anders de notitie het laatst gewijzigd, dan staat er **Bewerkt door
 ![De notitie Oma op bezoek met de regel Bewerkt door Marco · Vandaag onder de titel. De regel is omcirkeld.](notes-edited-by)
 
 Heeft iemand opgeslagen terwijl jij aan het bewerken was? daili vraagt: **Hun versie gebruiken**, of **Mijn versie als nieuwe notitie bewaren** (een privékopie).
+
+Op app.daili.app kun je **Anderen mogen bewerken** aanzetten en ook bewerken.
 
 > Note: Zet je de notitie terug op **Alleen ik**, dan gaat **Anderen mogen bewerken** uit. Niemand krijgt een melding over een wijziging.

@@ -7,7 +7,7 @@ keywords: edit together, shared note, others can edit, co-edit, collaborate, edi
 routes: /notes
 tryIt: /notes
 since: 1.17.0
-updated: 2026-11-16
+updated: 2026-11-30
 media: notes-others-edit
 order: 2
 related: notes-notes, notes-files, account-plus
@@ -27,5 +27,7 @@ When someone else changed the note last, it says **Edited by** with their name a
 ![The note Grandma's visit with the line Edited by Marco · Today under the title. The line is circled.](notes-edited-by)
 
 Someone saved while you were editing? daili asks: **Use their version**, or **Keep mine as a new note** (a private copy).
+
+On app.daili.app, you can switch on **Others can edit** and edit too.
 
 > Note: Setting the note back to **Only me** switches **Others can edit** off. Nobody gets a notification about an edit.

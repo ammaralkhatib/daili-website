@@ -3,14 +3,14 @@ id: lists-steps
 title: Kroky v úkolu
 summary: Rozděl velký úkol na malé kroky a odškrtávej je jeden po druhém.
 keywords: kroky, podúkoly, podúkol, checklist, uvnitř úkolu, rozdělit úkol, malé kroky, postup, odškrtnout, seznam na balení, balení
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 Rozděl velký úkol, třeba „Sbalit se na výlet“, na malé kroky. Odškrtávej je jeden po druhém.
 
 1. Otevři seznam úkolů a klepni na úkol.
 2. Pod polem **Název** klepni na **Přidat krok**.
 3. Napiš krok, třeba „Pas“, a stiskni Enter. Otevře se nový řádek pro další.
-4. Kroky se ukládají hned. U nového úkolu (šipka nahoru, **Přidat s podrobnostmi**) se uloží, až klepneš na **Uložit**.
+4. Kroky se ukládají hned. U nového úkolu (malá šipka, **Přidat s podrobnostmi**) se uloží, až klepneš na **Uložit**.
 
 V seznamu ukazuje řádek úkolu, jak daleko jsi, třeba 2/5. Klepni na kulatou šipku a kroky uvidíš a odškrtneš přímo tam.
 

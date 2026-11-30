@@ -3,17 +3,17 @@ id: meals-instagram
 title: Lagre en oppskrift fra Instagram
 summary: Del eller lim inn et offentlig Instagram-innlegg, så leser daili oppskriften fra teksten i innlegget, med bildet.
 keywords: instagram, reel, innlegg, bildetekst, oppskrift, del, lagre oppskrift, ai, importer, skjermbilder
-translatedFrom: 2026-11-23
+translatedFrom: 2026-11-30
 ---
 Har du funnet en oppskrift på Instagram? daili lagrer den for deg, på iPhone og Android.
 
-![Skjermen Oppskrifter med menyen + åpen. Fra YouTube eller Instagram er ringet inn.](meals-instagram)
+![Skjermen Oppskrifter med menyen + åpen. Fra YouTube, Instagram eller TikTok er ringet inn.](meals-instagram)
 
 1. I Instagram trykker du på Del på innlegget, så på **daili** og så på **Fortsett**. På iPhone ligger daili under **Mer** første gang.
-2. Eller kopier lenken til innlegget. Trykk på **Oppskrifter** på startskjermen, så på **+** og så på **Fra YouTube eller Instagram**. Lim inn lenken, og trykk på **Les**.
+2. Eller kopier lenken til innlegget. Trykk på **Oppskrifter** på startskjermen, så på **+** og så på **Fra YouTube, Instagram eller TikTok**. Lim inn lenken, og trykk på **Les**.
 3. Sjekk oppskriften og bildet fra innlegget, og trykk så på **Opprett**.
 
-daili leser bare teksten i innlegget, ikke bildene eller videoen. Står ikke oppskriften skrevet, eller ser du **Kunne ikke lese innlegget** (for eksempel uten nett)? Trykk på **Velg skjermbilder**, og velg skjermbilder av oppskriften.
+daili leser bare teksten i innlegget, ikke bildene eller videoen. Står ikke oppskriften skrevet, eller ser du **Kunne ikke lese innlegget** (for eksempel uten nett)? Trykk på **Velg skjermbilder** eller **Lim inn tekst**.
 
 Telefonen din åpner innlegget. Bare teksten sendes til Googles KI, som ikke lagrer noe.
 

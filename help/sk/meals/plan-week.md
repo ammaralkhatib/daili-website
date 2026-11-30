@@ -3,10 +3,8 @@ id: meals-plan-week
 title: Naplánuj jedlá na týždeň
 summary: Daj rodinné jedlá do týždňa jedným či dvoma ťuknutiami, z nedávnych jedál, z tvojich receptov alebo pod novým názvom.
 keywords: jedálniček, plánovač jedál, týždenné menu, večera, čo bude na večeru, rušný večer, kto varí, porcie, vymeniť, presunúť, dvojitá dávka
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Rozhodni raz, čo bude na večeru, a celá rodina to vidí.
-
 ![Karta Plán s kartou na každý deň s naplánovanými jedlami, riadkom Tréning futbalu v piatok a lištou dole s Dnes, Plán AI, Priania, Nákup a Kopírovať týždeň. Zakrúžkované je + pri pondelku.](meals-plan-week)
 
 1. Na domovskej obrazovke ťukni na **Jedálniček**. **Jedlo** sa otvorí na karte **Plán**, vedľa karty **Recepty**.
@@ -20,8 +18,10 @@ Rozhodni raz, čo bude na večeru, a celá rodina to vidí.
 
 V časti **Kto je** ťukni na každého, kto nebude jesť. Odkaz v poznámke sa zmení na tlačidlo.
 
+Každý deň má jedlá zoradené podľa času. V jedle ukazuje **Čas** buď **Obvyklý čas**, alebo **Vlastný čas**.
+
 Potiahnutím jedla doľava ho odstrániš, podržaním ho presunieš na iný deň. Zvyšky nemôžu byť pred jedlom, z ktorého sú, preto **Presunúť či vymeniť** také dni zosivie.
 
-Riadok s hodinami ukazuje udalosť okolo času večere, z ktoréhokoľvek kalendára, ktorý daili zobrazuje. V ten deň dá panel pridania rýchle jedlá na prvé miesto.
+Riadok s hodinami ukazuje udalosť okolo času večere. V ten deň dá panel pridania rýchle jedlá na prvé miesto.
 
 Ikona s posuvníkmi hore otvorí **Nastavenia jedál**.

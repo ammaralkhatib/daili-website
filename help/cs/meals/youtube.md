@@ -5,15 +5,15 @@ summary: Vlož odkaz na video s vařením a daili za tebe sepíše suroviny a po
 keywords: youtube, video, videorecept, video s vařením, import videa, odkaz, ai, uložit recept, shorts
 tipTitle: Udělej z videa na YouTube recept
 tipBody: Vlož odkaz na video s vařením a daili za tebe sepíše suroviny a postup.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-11-30
 ---
 Na YouTube tě zaujalo jídlo? daili sepíše recept.
 
-![Obrazovka Recepty s otevřenou nabídkou +. Zakroužkovaná je volba Z YouTube nebo Instagramu.](meals-youtube)
+![Obrazovka Recepty s otevřenou nabídkou +. Zakroužkovaná je volba Z YouTube, Instagramu nebo TikToku.](meals-youtube)
 
-1. Zkopíruj odkaz na video v aplikaci YouTube (Sdílet → Kopírovat odkaz).
-2. Na domovské obrazovce klepni na **Recepty**, pak na **+** a pak na **Z YouTube nebo Instagramu**.
-3. Vlož odkaz do pole **Odkaz na YouTube nebo Instagram**, nebo klepni na **Vložit**. Pak klepni na **Přečíst**.
+1. V aplikaci YouTube klepni na Sdílet → Kopírovat odkaz.
+2. Na domovské obrazovce klepni na **Recepty**, pak na **+** a pak na **Z YouTube, Instagramu nebo TikToku**.
+3. Vlož odkaz do pole **Odkaz na YouTube, Instagram nebo TikTok**, nebo klepni na **Vložit**. Pak klepni na **Přečíst**.
 4. Zkontroluj, co daili našlo, a pak klepni na **Uložit**.
 
 Recept bude v jazyce daili. Bez vlastní fotky se nahoře ukáže obrázek z videa. Klepnutím na ▶ si video pustíš na YouTube. Chceš-li obrázek zachovat, přidej vlastní fotku.

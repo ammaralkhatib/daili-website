@@ -5,7 +5,7 @@ summary: レシピページのリンクを貼り付けると、dailiが材料、
 keywords: 取り込み, インポート, リンク, url, サイト, レシピ, レシピを保存, ブログ, リンクを貼り付け, ウェブ
 tipTitle: どのサイトのレシピも保存しよう
 tipBody: レシピページのリンクを貼り付けると、dailiが材料と手順を入れてくれます。
-translatedFrom: 2026-11-26
+translatedFrom: 2026-11-30
 ---
 ネットでいいレシピを見つけましたか？書き写さずに保存しましょう。
 
@@ -20,4 +20,4 @@ translatedFrom: 2026-11-26
 
 もっと速く：ブラウザやYouTubeアプリで、ページを**daili**に共有して**レシピ**を選びます。
 
-> Note: TikTokとFacebookのリンクにはレシピのデータがありません。代わりにレシピの文章をコピーして、**レシピの文章を貼り付ける**を使ってください。YouTubeやInstagramの場合は**YouTubeまたはInstagramから**を使ってください。
+> Note: Facebookのリンクにはレシピのデータがありません。代わりにレシピの文章をコピーして、**レシピの文章を貼り付ける**を使ってください。YouTube、Instagram、TikTokのリンクは、**YouTube、Instagram、TikTokから**と同じように読み取られます。

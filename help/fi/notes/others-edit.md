@@ -3,7 +3,7 @@ id: notes-others-edit
 title: Anna muiden muokata muistiinpanoa
 summary: Anna niiden, joille jaat muistiinpanon, muuttaa myös sen tekstiä, ja näe, kuka muutti sitä viimeksi.
 keywords: muokkaa yhdessä, jaettu muistiinpano, muut voivat muokata, yhteismuokkaus, yhteistyö, muokkaaja, perheen muistiinpano, jaa muistiinpano, ristiriita
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 Jaettua muistiinpanoa voivat muuttaa myös muut, jos annat luvan.
 
@@ -20,5 +20,7 @@ Kun joku muu on muuttanut muistiinpanoa viimeksi, siinä lukee **Muokkaaja:** se
 ![Muistiinpano Mummon vierailu, jonka otsikon alla on rivi Muokkaaja: Marco · Tänään. Rivi on ympyröity.](notes-edited-by)
 
 Tallensiko joku, kun muokkasit? daili kysyy: **Käytä heidän versiotaan** tai **Säilytä omani uutena muistiinpanona** (yksityinen kopio).
+
+Osoitteessa app.daili.app voit laittaa **Muut voivat muokata** päälle ja muokata myös itse.
 
 > Note: Kun muutat muistiinpanon takaisin tilaan **Vain minä**, **Muut voivat muokata** menee pois päältä. Kukaan ei saa ilmoitusta muokkauksesta.

@@ -3,7 +3,7 @@ id: notes-others-edit
 title: Andere eine Notiz bearbeiten lassen
 summary: Lass die Personen, mit denen du eine Notiz teilst, auch ihren Text ändern, und sieh, wer sie zuletzt geändert hat.
 keywords: gemeinsam bearbeiten, geteilte notiz, andere dürfen bearbeiten, zusammenarbeiten, bearbeitet von, familiennotiz, notiz teilen, konflikt
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 Eine geteilte Notiz können auch andere ändern, wenn du es erlaubst.
 
@@ -20,5 +20,7 @@ Hat zuletzt jemand anderes die Notiz geändert, steht dort **Bearbeitet von** mi
 ![Die Notiz Omas Besuch mit der Zeile Bearbeitet von Marco · Heute unter dem Titel. Die Zeile ist eingekreist.](notes-edited-by)
 
 Hat jemand gespeichert, während du bearbeitet hast? daili fragt: **Die andere Version nehmen** oder **Meine als neue Notiz behalten** (eine private Kopie).
+
+Auf app.daili.app kannst du **Andere dürfen bearbeiten** einschalten und auch bearbeiten.
 
 > Note: Stellst du die Notiz wieder auf **Nur ich**, wird **Andere dürfen bearbeiten** ausgeschaltet. Bei einer Änderung bekommt niemand eine Benachrichtigung.

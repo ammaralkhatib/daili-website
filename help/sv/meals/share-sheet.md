@@ -2,8 +2,8 @@
 id: meals-share-sheet
 title: Dela till daili: en anteckning, ett recept eller en händelse
 summary: Dela en länk, ett foto eller ett meddelande från en annan app och spara det som en anteckning, ett recept eller en kalenderhändelse.
-keywords: dela, spara i daili, delningsmeny, whatsapp, signal, skärmbild, meddelande, receptlänk, webbläsare, youtube, instagram, händelse
-translatedFrom: 2026-11-10
+keywords: dela, spara i daili, delningsmeny, whatsapp, tiktok, skärmbild, meddelande, receptlänk, webbläsare, youtube, instagram, händelse
+translatedFrom: 2026-11-30
 ---
 Hittat något i en annan app? Skicka det till daili.
 
@@ -13,7 +13,7 @@ Hittat något i en annan app? Skicka det till daili.
 2. I **Spara i daili** väljer du **Anteckning**, **Recept** eller **Händelse**.
 3. Tryck på **Spara** för en anteckning, eller på **Fortsätt** för ett recept eller en händelse.
 
-**Recept**: daili läser en länk från en receptsajt, din webbläsare eller YouTube. Från ett Instagram-inlägg läser den inläggets text (1 AI-åtgärd). Text sorteras i ingredienser och steg. Upp till 5 bilder läses av AI som ett enda recept (1 AI-åtgärd).
+**Recept**: daili läser en länk från en receptsajt, din webbläsare eller YouTube. Från ett Instagram- eller TikTok-inlägg läser den inläggets text (1 AI-åtgärd). Text sorteras i ingredienser och steg. Upp till 5 bilder läses av AI som ett enda recept (1 AI-åtgärd).
 
 **Händelse**: dailis AI läser ett meddelande, till exempel från WhatsApp eller Signal, eller den första skärmbilden, och föreslår händelsen (1 AI-åtgärd). Hittade den flera? Bocka ur dem du inte behöver.
 

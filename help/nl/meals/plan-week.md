@@ -3,10 +3,8 @@ id: meals-plan-week
 title: De maaltijden van de week plannen
 summary: Zet de maaltijden van het gezin met een of twee tikken in de week, uit recente maaltijden, je recepten of met een nieuwe naam.
 keywords: menuplanner, maaltijdplanner, weekmenu, avondeten, wat eten we, drukke avond, wie kookt, porties, ruilen, verplaatsen, dubbel koken
-translatedFrom: 2026-11-10
+translatedFrom: 2026-11-30
 ---
-Beslis één keer wat de pot schaft, en het hele gezin ziet het.
-
 ![Het tabblad Planning met één kaart per dag met geplande maaltijden, een regel Voetbaltraining op vrijdag en de balk onderaan met Vandaag, AI-plan, Wensen, Boodschappen en Week kopiëren. De + bij maandag is omcirkeld.](meals-plan-week)
 
 1. Tik op het startscherm op **Menuplanner**. **Maaltijden** opent op **Planning**, naast **Recepten**.
@@ -20,8 +18,10 @@ Beslis één keer wat de pot schaft, en het hele gezin ziet het.
 
 Tik onder **Wie eet er mee** op iedereen die niet mee-eet. Een link in de notitie wordt een knop.
 
+Elke dag toont zijn maaltijden op tijd. In een maaltijd toont **Tijd** de **Gebruikelijke tijd** of een **Eigen tijd**.
+
 Veeg een maaltijd naar links om hem te verwijderen, of houd hem ingedrukt en sleep hem naar een andere dag. Restjes kunnen niet vóór de maaltijd komen waar ze van zijn, dus maakt **Verplaatsen/ruilen** die dagen grijs.
 
-Een regel met een klokje toont een afspraak rond etenstijd, uit elke agenda die daili toont. Die dag zet het venster om toe te voegen snelle gerechten bovenaan.
+Een regel met een klokje toont een afspraak rond etenstijd. Die dag zet het venster om toe te voegen snelle gerechten bovenaan.
 
 Het schuifregelaar-icoon bovenaan opent **Maaltijdinstellingen**.

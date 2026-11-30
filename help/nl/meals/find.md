@@ -2,8 +2,8 @@
 id: meals-find
 title: Recepten vinden: zoeken, sorteren en je eigen tags
 summary: Zoek recepten op titel of ingrediënt, sorteer de lijst, en groepeer recepten met de eigen tags van je gezin.
-keywords: zoeken, vinden, ingrediënt, tags, label, filter, sorteren, nieuwste, snelste, glutenvrij, favoriet, tags beheren
-translatedFrom: 2026-11-26
+keywords: zoeken, vinden, ingrediënt, tags, laatst gekookt, filter, sorteren, nieuwste, snelste, glutenvrij, favoriet, tags beheren
+translatedFrom: 2026-11-30
 ---
 Tik in **Recepten** op het vergrootglas en typ een woord. Er wordt gezocht in de titel en in elk ingrediënt, dus „pompoen” vindt elk recept met pompoen.
 
@@ -11,7 +11,7 @@ Tik in **Recepten** op het vergrootglas en typ een woord. Er wordt gezocht in de
 
 Een recept dat via een ingrediënt is gevonden, toont **Bevat: …**. Het kiezen van een recept in de menuplanner zoekt op dezelfde manier.
 
-De nieuwste recepten staan bovenaan. Met de pijlen bovenaan wissel je naar **Naam A–Z** of **Snelste eerst**, en je telefoon onthoudt het.
+De pijlen bovenaan sorteren op **Nieuwste eerst**, **Naam A–Z**, **Snelste eerst**, **Laatst gekookt** of **Vaakst gekookt**. Je telefoon onthoudt het.
 
 Tags zijn de eigen labels van je gezin, zoals Feestje of Glutenvrij. Het hele gezin deelt er maximaal 50.
 

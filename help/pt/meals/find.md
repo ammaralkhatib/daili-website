@@ -2,16 +2,16 @@
 id: meals-find
 title: Encontrar receitas: busca, ordem e etiquetas próprias
 summary: Pesquise receitas por título ou ingrediente, ordene a lista e agrupe as receitas com as etiquetas da sua família.
-keywords: buscar, pesquisar, ingrediente, etiquetas, filtro, ordenar, mais novas, mais rápidas, sem glúten, favorita, gerenciar etiquetas
-translatedFrom: 2026-11-26
+keywords: buscar, pesquisar, ingrediente, etiquetas, feitas recentemente, filtro, ordenar, mais novas, mais rápidas, sem glúten, favorita, gerenciar etiquetas
+translatedFrom: 2026-11-30
 ---
-Em **Receitas**, toque na lupa e digite uma palavra. A busca olha o título e cada ingrediente, então “abóbora” encontra todas as receitas que levam abóbora.
+Em **Receitas**, toque na lupa e digite uma palavra. A busca olha o título e cada ingrediente, então “abóbora” encontra todas as receitas com abóbora.
 
 ![Uma busca por abóbora. O curry de legumes mostra Contém: 1 abóbora pequena.](meals-search-ingredient)
 
 Uma receita encontrada por um ingrediente mostra **Contém: …**. O seletor de receitas do cardápio busca do mesmo jeito.
 
-As receitas mais novas aparecem primeiro. As setas lá em cima mudam para **Nome A–Z** ou **Mais rápidas primeiro**, e o celular lembra.
+As setas lá em cima ordenam por **Mais recentes primeiro**, **Nome A–Z**, **Mais rápidas primeiro**, **Feitas recentemente** ou **Mais feitas**. O celular lembra.
 
 Etiquetas são nomes criados pela sua família, como Festa ou Sem glúten. A família toda compartilha até 50.
 

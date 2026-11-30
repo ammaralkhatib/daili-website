@@ -3,7 +3,7 @@ id: notes-others-edit
 title: Izinkan orang lain mengedit catatan
 summary: Biarkan orang yang Anda ajak berbagi catatan ikut mengubah teksnya, dan lihat siapa yang terakhir mengubahnya.
 keywords: edit bersama, catatan bersama, orang lain bisa mengedit, kolaborasi, diedit oleh, catatan keluarga, bagikan catatan, konflik, ubah catatan
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 Catatan yang dibagikan juga bisa diubah orang lain, kalau Anda izinkan.
 
@@ -20,5 +20,7 @@ Jika orang lain yang terakhir mengubah catatan, tertulis **Diedit oleh** dengan 
 ![Catatan Kunjungan Nenek dengan baris Diedit oleh Andi · Hari ini di bawah judul. Barisnya dilingkari.](notes-edited-by)
 
 Ada yang menyimpan saat Anda sedang mengedit? daili bertanya: **Pakai versi mereka**, atau **Simpan versi saya sebagai catatan baru** (salinan pribadi).
+
+Di app.daili.app, Anda bisa menyalakan **Orang lain bisa mengedit** dan juga mengedit.
 
 > Note: Mengembalikan catatan ke **Hanya saya** mematikan **Orang lain bisa mengedit**. Tidak ada yang mendapat notifikasi tentang suntingan.

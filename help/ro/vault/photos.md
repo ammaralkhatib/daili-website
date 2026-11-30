@@ -3,7 +3,7 @@ id: vault-photos
 title: Poze și albume
 summary: Fă albume, adaugă imagini din galerie sau de la cameră și vezi toate pozele într-un singur loc.
 keywords: poze, fotografii, imagini, album, albume, galerie, fă o poză, toate pozele, distribuie poza, arată în
-translatedFrom: 2026-10-30
+translatedFrom: 2026-11-30
 ---
 Ține pozele familiei sortate în albume.
 
@@ -12,7 +12,7 @@ translatedFrom: 2026-10-30
 1. Pe ecranul principal, apasă pe **Poze**, apoi pe un album.
 2. Pentru un album nou, apasă pe butonul din dreapta jos (**Album nou**). Scrie un nume la **Numele albumului** și apasă pe **Salvează**.
 3. Într-un album, apasă pe **+** și alege **Din galerie** sau **Fă o poză**.
-4. Apasă pe o poză ca s-o vezi mare. Glisează ca s-o vezi pe următoarea. Butoanele de sus sunt **Partajează** și **Șterge**.
+4. Apasă pe o poză ca s-o vezi mare și glisează pentru următoarea. Sus: **Trimite în altă aplicație** sau **Șterge**.
 5. **Toate pozele** arată împreună pozele din toate albumele.
 
 Ca să modifici sau să ștergi un album, apasă pe **⋮** de pe el, apoi pe **Editează** sau **Șterge**.

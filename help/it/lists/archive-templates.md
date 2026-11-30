@@ -2,14 +2,12 @@
 id: lists-archive-templates
 title: Archiviare una lista o salvarla come modello
 summary: Metti via una lista finita e riprendila più tardi, oppure salva una lista come modello da cui partire per nuove liste.
-keywords: archiviare, archiviata, ripristinare, modello, modelli, riutilizzare, lista per la valigia, lista finita, mettere via, copiare lista
-translatedFrom: 2026-11-10
+keywords: archiviare, archiviata, ripristinare, modello, modelli, riutilizzare, lista per la valigia, lista finita, mettere via, copiare lista, crea una copia, duplicare
+translatedFrom: 2026-11-30
 ---
-Hai finito una lista ma vuoi tenerla? Archiviala invece di eliminarla.
-
 ![La schermata Liste archiviate con due liste. Ripristina nel menu di una lista è cerchiato.](lists-archive)
 
-1. Sulla scheda di una lista, tocca **⋯** → **Archivia**. Dentro una lista lo trovi anche sotto **⋯**. **Annulla** la riporta subito indietro.
+1. Sulla scheda di una lista o dentro la lista, tocca **⋯** → **Archivia**. **Annulla** la riporta subito indietro.
 2. Le liste archiviate aspettano sotto **Archiviate · N**, in fondo alle tue liste. Toccane una per leggerla. Non si può modificare.
 3. Per riprenderne una, tocca **⋯** accanto → **Ripristina**. **Elimina** la toglie per sempre.
 4. Per riusare una lista, aprila e tocca **⋯** → **Salva come modello**.
@@ -19,5 +17,7 @@ Hai finito una lista ma vuoi tenerla? Archiviala invece di eliminarla.
 ![La schermata Nuova lista con Scegli un modello aperto e due modelli. L'elenco dei modelli è cerchiato.](lists-templates)
 
 Un modello tiene gli elementi, senza spunte, date o persone. La tua famiglia condivide i modelli. Uno creato da una lista con **Solo io** resta tuo.
+
+Dentro una lista, **⋯** → **Crea una copia** copia la lista con i suoi elementi aperti, senza spunte, persone o date.
 
 > Note: Una lista archiviata non manda promemoria.

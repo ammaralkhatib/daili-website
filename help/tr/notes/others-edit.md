@@ -3,7 +3,7 @@ id: notes-others-edit
 title: Bir notu başkalarının da düzenlemesine izin ver
 summary: Notu paylaştığın kişiler metnini de değiştirebilsin ve en son kimin değiştirdiğini gör.
 keywords: birlikte düzenle, paylaşılan not, başkaları düzenleyebilir, ortak düzenleme, iş birliği, düzenleyen, aile notu, notu paylaş, çakışma
-translatedFrom: 2026-11-16
+translatedFrom: 2026-11-30
 ---
 Paylaşılan bir notu, izin verirsen başkaları da değiştirebilir.
 
@@ -20,5 +20,7 @@ Notu en son başka biri değiştirdiyse, adı ve saatiyle birlikte **Düzenleyen
 ![Başlığın altında Düzenleyen: Marco · Bugün satırı olan Büyükanne geliyor notu. Satır daire içine alınmış.](notes-edited-by)
 
 Sen düzenlerken başka biri mi kaydetti? daili sorar: **Onların sürümünü kullan** ya da **Benimkini yeni not olarak sakla** (özel bir kopya).
+
+app.daili.app'te de **Başkaları düzenleyebilir** seçeneğini açabilir ve düzenleyebilirsin.
 
 > Note: Notu yeniden **Yalnızca ben** yapmak **Başkaları düzenleyebilir** seçeneğini kapatır. Bir düzenleme için kimseye bildirim gitmez.
