@@ -7,7 +7,7 @@ keywords: stars, star, buddy, animal, pick your buddy, game look, party, moving 
 routes: /habits, /habits/rewards
 tryIt: /habits
 since: 1.17.0
-updated: 2026-11-29
+updated: 2026-11-30
 media: habits-buddy
 order: 6
 related: habits-rewards, habits-create, habits-chores, habits-tick
@@ -24,7 +24,7 @@ A buddy animal cheers with you. On **Rewards**, tap **Your buddy**. Pick one of 
 
 With **Game look** on (top of that sheet), your buddy stands by **+** and hops when you tick. All done for today? A party opens. Off, it sits by **Today**; **All done for today!** shows instead.
 
-With **Load moving clips** there, your buddy moves when you tap it, tick and party. They load once per phone; on mobile data, daili asks first.
+Your buddy moves on taps, ticks and parties. On Wi-Fi, its clips load by themselves; on mobile data, tap **Load moving clips** there (daili asks first).
 
 ![The All done for today! card with the bunny, 4 done · +2 stars today and Yay!](habits-all-done)
 

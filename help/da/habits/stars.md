@@ -3,7 +3,7 @@ id: habits-stars
 title: Stjerner og din makker
 summary: Sådan giver vaner og pligter stjerner, og dyremakkeren, der hepper med dig, når du tjener dem.
 keywords: stjerner, stjerne, makker, dyr, vælg din makker, spil-look, fest, levende klip, tjen stjerner, børn, motivation, belønninger
-translatedFrom: 2026-11-29
+translatedFrom: 2026-11-30
 ---
 En fuldført vanedag eller pligt giver de stjerner, en forælder har valgt.
 
@@ -17,7 +17,7 @@ En dyremakker hepper med dig. Tryk på **Din makker** i **Belønninger**. Vælg 
 
 Med **Spil-look** slået til (øverst på arket) står din makker ved **+** og hopper, når du sætter flueben. Alt klaret for i dag? Så starter en fest. Slået fra sidder den ved **I dag**, og **Alt klaret for i dag!** vises i stedet.
 
-Med **Hent levende klip** samme sted bevæger din makker sig, når du trykker på den, sætter flueben og fester. Klippene hentes én gang pr. telefon; på mobildata spørger daili først.
+Din makker bevæger sig, når du trykker på den, sætter flueben og fester. På wifi hentes dens klip af sig selv; på mobildata trykker du på **Hent levende klip** samme sted (daili spørger først).
 
 ![Kortet Alt klaret for i dag! med kaninen, 4 klaret · +2 stjerner i dag og Hurra!](habits-all-done)
 

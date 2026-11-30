@@ -3,7 +3,7 @@ id: habits-stars
 title: Le stelle e il tuo compagno
 summary: Come abitudini e faccende fanno guadagnare stelle, e il compagno animale che fa il tifo per te quando le guadagni.
 keywords: stelle, stella, compagno, animale, scegli il tuo compagno, modalità gioco, festa, clip animate, guadagnare stelle, bambini, motivazione, premi
-translatedFrom: 2026-11-29
+translatedFrom: 2026-11-30
 ---
 Un giorno di abitudine completato o una faccenda fatta fa guadagnare le stelle scelte da un genitore.
 
@@ -17,7 +17,7 @@ Un compagno animale fa il tifo per te. In **Premi**, tocca **Il tuo compagno**. 
 
 Con **Modalità gioco** attiva (in cima a quel pannello), il tuo compagno sta accanto al **+** e salta quando spunti. Tutto fatto per oggi? Parte una festa. Se è disattivata, sta accanto a **Oggi**; al posto della festa compare **Tutto fatto per oggi!**
 
-Con **Carica le clip animate**, sempre lì, il tuo compagno si muove quando lo tocchi, quando spunti e durante la festa. Le clip si caricano una volta per telefono; con i dati mobili, daili chiede prima.
+Il tuo compagno si muove quando lo tocchi, quando spunti e durante la festa. Con il Wi-Fi le sue clip si caricano da sole; con i dati mobili, tocca **Carica le clip animate**, sempre lì (daili chiede prima).
 
 ![La scheda Tutto fatto per oggi! con il coniglietto, 4 fatti · +2 stelle oggi ed Evviva!](habits-all-done)
 

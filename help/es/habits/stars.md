@@ -3,7 +3,7 @@ id: habits-stars
 title: Las estrellas y tu compañero
 summary: Cómo los hábitos y los quehaceres dan estrellas, y el animal compañero que te anima cuando las ganas.
 keywords: estrellas, estrella, compañero, animal, elige tu compañero, modo juego, fiesta, clips animados, ganar estrellas, niños, motivación, premios
-translatedFrom: 2026-11-29
+translatedFrom: 2026-11-30
 ---
 Un día de hábito cumplido o un quehacer hecho da las estrellas que fijó un padre o una madre.
 
@@ -17,7 +17,7 @@ Un animal compañero te anima. En **Premios**, toca **Tu compañero**. Elige uno
 
 Con **Modo juego** activado (arriba en esa hoja), tu compañero está junto al **+** y salta cuando marcas. ¿Todo hecho por hoy? Empieza una fiesta. Si está desactivado, se queda junto a **Hoy**; en su lugar aparece **¡Todo hecho por hoy!**
 
-Con **Cargar clips animados**, también ahí, tu compañero se mueve cuando lo tocas, cuando marcas y en la fiesta. Los clips se cargan una vez por teléfono; con datos móviles, daili pregunta antes.
+Tu compañero se mueve cuando lo tocas, cuando marcas y en la fiesta. Con wifi, sus clips se cargan solos; con datos móviles, toca **Cargar clips animados**, también ahí (daili pregunta antes).
 
 ![La tarjeta ¡Todo hecho por hoy! con el conejito, 4 hechos · +2 estrellas hoy y ¡Bien!](habits-all-done)
 

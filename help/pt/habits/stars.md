@@ -3,7 +3,7 @@ id: habits-stars
 title: Estrelas e seu companheiro
 summary: Como hábitos e afazeres ganham estrelas, e o bichinho companheiro que comemora com você quando você ganha.
 keywords: estrelas, estrela, companheiro, bichinho, escolha seu companheiro, modo jogo, festa, clipes animados, ganhar estrelas, crianças, motivação, recompensas
-translatedFrom: 2026-11-29
+translatedFrom: 2026-11-30
 ---
 Um dia de hábito cumprido ou um afazer ganha as estrelas que um dos pais definiu.
 
@@ -17,7 +17,7 @@ O companheiro é um bichinho que comemora com você. Em **Recompensas**, toque e
 
 Com **Modo jogo** ligado (no alto dessa janela), seu companheiro fica ao lado do **+** e pula quando você marca. Tudo feito por hoje? Começa uma festa. Desligado, ele fica ao lado de **Hoje**; em vez da festa, aparece **Tudo feito por hoje!**.
 
-Com **Carregar clipes animados** ali, seu companheiro se mexe quando você toca nele, quando marca e na festa. Os clipes são carregados uma vez por celular; nos dados móveis, o daili pergunta antes.
+Seu companheiro se mexe quando você toca nele, quando marca e na festa. No Wi-Fi, os clipes dele carregam sozinhos; nos dados móveis, toque em **Carregar clipes animados** ali (o daili pergunta antes).
 
 ![O cartão Tudo feito por hoje! com o coelhinho, 4 feitos · +2 estrelas hoje e Oba!](habits-all-done)
 

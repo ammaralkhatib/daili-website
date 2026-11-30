@@ -3,7 +3,7 @@ id: habits-stars
 title: Stjärnor och din kompis
 summary: Hur vanor och sysslor ger stjärnor, och kompisdjuret som hejar med dig när du tjänar dem.
 keywords: stjärnor, stjärna, kompis, djur, välj din kompis, spelläge, fest, rörliga klipp, tjäna stjärnor, barn, motivation, belöningar
-translatedFrom: 2026-11-29
+translatedFrom: 2026-11-30
 ---
 En klar vanedag eller syssla ger de stjärnor som en förälder har ställt in.
 
@@ -17,7 +17,7 @@ Ett kompisdjur hejar med dig. Tryck på **Din kompis** i **Belöningar**. Välj 
 
 Med **Spelläge** på (högst upp i den rutan) står din kompis vid **+** och hoppar när du bockar av. Allt klart för i dag? Då börjar en fest. Är det av sitter kompisen vid **I dag**, och **Allt klart för idag!** visas i stället.
 
-Med **Ladda rörliga klipp** där rör sig din kompis när du trycker på den, bockar av och festar. Klippen laddas en gång per telefon; med mobildata frågar daili först.
+Din kompis rör sig när du trycker på den, bockar av och festar. På wifi laddas klippen av sig själva; med mobildata trycker du på **Ladda rörliga klipp** där (daili frågar först).
 
 ![Kortet Allt klart för idag! med kaninen, 4 klara · +2 stjärnor i dag och Hurra!](habits-all-done)
 
