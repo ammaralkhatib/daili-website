@@ -220,6 +220,15 @@ const WALL_CLIPS_MUST_CONTAIN = { terms: [], privacy: ['<span id="wall-buddy-cli
 const WALL_CLIPS_WHY = 'the wall screen of the web app loads the Habits buddy clips from our Hetzner storage too, named in the Focus and Move paragraph in every locale — see claude-prompts/2026-11-30/002';
 
 /**
+ * Wall screen Focus videos (#508 phase 5): the board's Focus tab loads the Focus
+ * list `manifest.json` and the picked buddy's two videos from Hetzner, and keeps
+ * the buddy pick, the timer numbers and a started timer in local storage. The
+ * anchor is a <span> that must sit INSIDE the <p id="focus-move-media"> paragraph.
+ */
+const WALL_FOCUS_MUST_CONTAIN = { terms: [], privacy: ['<span id="wall-focus-videos">'] };
+const WALL_FOCUS_WHY = 'the wall screen\'s Focus tab loads the Focus buddy videos from our Hetzner storage too, named in the Focus and Move paragraph in every locale — see claude-prompts/2026-12-01/001';
+
+/**
  * Deleting the account: the optional "why are you leaving?" answers and the
  * "Email me once when this gets better" yes that outlives the account. The
  * anchor is on a <p>, invisible to the <h2> id comparison below.
@@ -345,6 +354,15 @@ for (const id of LEGAL_IDS) {
       const paragraph = end === -1 ? '' : src.slice(start, end);
       for (const must of WALL_CLIPS_MUST_CONTAIN[id]) {
         if (!paragraph.includes(must)) fail(rel, `does not contain ${must} inside <p ${HABITS_CLIPS_PARAGRAPH}> — ${WALL_CLIPS_WHY}`);
+      }
+    }
+
+    if (WALL_FOCUS_MUST_CONTAIN[id].length) {
+      const start = src.indexOf(`<p ${HABITS_CLIPS_PARAGRAPH}>`);
+      const end = start === -1 ? -1 : src.indexOf('</p>', start);
+      const paragraph = end === -1 ? '' : src.slice(start, end);
+      for (const must of WALL_FOCUS_MUST_CONTAIN[id]) {
+        if (!paragraph.includes(must)) fail(rel, `does not contain ${must} inside <p ${HABITS_CLIPS_PARAGRAPH}> — ${WALL_FOCUS_WHY}`);
       }
     }
 
