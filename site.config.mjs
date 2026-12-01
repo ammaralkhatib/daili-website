@@ -1349,7 +1349,7 @@ export const HELP_PUBLIC = true;
  * anywhere-wall comes in its own prompt.
  */
 export const WALL_GUIDE_PUBLIC = true;
-export const LIVE_APP_VERSION = '1.17.0';
+export const LIVE_APP_VERSION = '1.18.0';
 
 /**
  * The topic icons, a fixed vocabulary: the app maps each name to its own icon
