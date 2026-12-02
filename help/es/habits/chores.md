@@ -2,8 +2,8 @@
 id: habits-chores
 title: Quehaceres: repartir las tareas de casa
 summary: Los padres añaden quehaceres como fregar los platos. Lo hacen todos, por turnos o quien llegue primero, y los quehaceres dan estrellas.
-keywords: quehaceres, quehacer, tareas de casa, tareas del hogar, fregar los platos, por turnos, quien llegue primero, turnos, niños, estrellas, archivar
-translatedFrom: 2026-11-29
+keywords: quehaceres, quehacer, tareas de casa, tareas del hogar, fregar los platos, por turnos, quien llegue primero, turnos, niños, estrellas, archivar, pantalla de pared
+translatedFrom: 2026-12-02
 ---
 Los quehaceres aparecen en **Hábitos** debajo de los hábitos. Solo los padres los añaden y los cambian.
 
@@ -26,4 +26,4 @@ Los quehaceres aparecen en **Hábitos** debajo de los hábitos. Solo los padres 
 
 Un quehacer semanal **Quien llegue primero** se da por hecho para todos cuando ya se hizo las veces previstas de la semana. Abre un quehacer: **Este mes** muestra quién lo hizo. Su lápiz abre **Editar quehacer**, con **Archivar** y **Eliminar** en el menú.
 
-> Note: Cada persona marca lo suyo; con **Por turnos**, a quien le toca. Un padre o una madre puede tocar el quehacer hecho de un niño y luego **No hecho**; se le quitan sus estrellas. Los quehaceres también funcionan en la web.
+> Note: Cada persona marca lo suyo; con **Por turnos**, a quien le toca. Un padre o una madre puede tocar el quehacer hecho de un niño y luego **No hecho**; se le quitan sus estrellas. Los quehaceres también funcionan en la web. En una pantalla de pared familiar, los niños marcan sus quehaceres en su propia columna y reciben las estrellas.

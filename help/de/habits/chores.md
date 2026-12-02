@@ -2,8 +2,8 @@
 id: habits-chores
 title: Aufgaben: Arbeiten im Haushalt teilen
 summary: Eltern legen Aufgaben wie Abwaschen an. Alle machen es, abwechselnd oder wer zuerst kommt – und Aufgaben bringen Sterne.
-keywords: aufgaben, aufgabe, hausarbeit, haushalt, abwaschen, abwechselnd, wer zuerst kommt, putzplan, kinder, sterne, archivieren
-translatedFrom: 2026-11-29
+keywords: aufgaben, aufgabe, hausarbeit, haushalt, abwaschen, abwechselnd, wer zuerst kommt, putzplan, kinder, sterne, archivieren, wandbildschirm
+translatedFrom: 2026-12-02
 ---
 Aufgaben stehen in **Gewohnheiten** unter den Gewohnheiten. Nur Eltern legen sie an und ändern sie.
 
@@ -26,4 +26,4 @@ Aufgaben stehen in **Gewohnheiten** unter den Gewohnheiten. Nur Eltern legen sie
 
 Eine wöchentliche Aufgabe mit **Wer zuerst kommt** ist vergeben, sobald sie in der Woche oft genug erledigt wurde. Öffne eine Aufgabe: **Diesen Monat** zeigt, wer sie gemacht hat. Ihr Stift öffnet **Aufgabe bearbeiten**, mit **Archivieren** und **Löschen** im Menü.
 
-> Note: Jede Person hakt ihre eigene ab; bei **Abwechselnd**, wer gerade dran ist. Ein Elternteil kann auf die erledigte Aufgabe eines Kindes tippen und dann auf **Nicht erledigt**; ihre Sterne werden zurückgenommen. Aufgaben funktionieren auch im Web.
+> Note: Jede Person hakt ihre eigene ab; bei **Abwechselnd**, wer gerade dran ist. Ein Elternteil kann auf die erledigte Aufgabe eines Kindes tippen und dann auf **Nicht erledigt**; ihre Sterne werden zurückgenommen. Aufgaben funktionieren auch im Web. Auf einem Familien-Wandbildschirm haken Kinder ihre Aufgaben in ihrer eigenen Spalte ab und bekommen die Sterne.

@@ -2,8 +2,8 @@
 id: habits-chores
 title: Domáce práce: rozdeľte si úlohy doma
 summary: Rodičia pridávajú domáce práce, napríklad umývanie riadu. Robí to každý, striedate sa alebo kto prv príde, a domáce práce prinášajú hviezdy.
-keywords: domáce práce, domáca práca, povinnosti, upratovanie, riad, striedať sa, kto prv príde, rozpis, deti, hviezdy, archivovať
-translatedFrom: 2026-11-29
+keywords: domáce práce, domáca práca, povinnosti, upratovanie, riad, striedať sa, kto prv príde, rozpis, deti, hviezdy, archivovať, nástenný displej
+translatedFrom: 2026-12-02
 ---
 Domáce práce sa zobrazia na obrazovke **Návyky** pod návykmi. Pridávať a meniť ich môžu len rodičia.
 
@@ -26,4 +26,4 @@ Domáce práce sa zobrazia na obrazovke **Návyky** pod návykmi. Pridávať a m
 
 Týždenná domáca práca **Kto prv príde** je obsadená, keď sa v ten týždeň splní toľkokrát, koľko treba. Otvor domácu prácu: **Tento mesiac** ukazuje, kto ju urobil. Jej ceruzka otvorí **Upraviť domácu prácu** a v ponuke sú **Archivovať** a **Zmazať**.
 
-> Note: Každý odškrtáva za seba; pri **Striedať sa** ten, kto je na rade. Rodič môže ťuknúť na hotovú domácu prácu dieťaťa a potom na **Nehotové**; hviezdy za ňu sa odoberú. Domáce práce fungujú aj na webe.
+> Note: Každý odškrtáva za seba; pri **Striedať sa** ten, kto je na rade. Rodič môže ťuknúť na hotovú domácu prácu dieťaťa a potom na **Nehotové**; hviezdy za ňu sa odoberú. Domáce práce fungujú aj na webe. Na rodinnom nástennom displeji deti odškrtávajú svoje domáce práce vo vlastnom stĺpci a dostanú hviezdy.

@@ -2,8 +2,8 @@
 id: habits-chores
 title: Domácí práce: rozdělte si práci doma
 summary: Rodiče přidávají domácí práce, třeba nádobí. Dělá to každý, střídáte se, nebo kdo dřív přijde, a za domácí práce jsou hvězdy.
-keywords: domácí práce, povinnosti, úklid, nádobí, střídat se, kdo dřív přijde, rozpis, děti, hvězdy, archivovat
-translatedFrom: 2026-11-29
+keywords: domácí práce, povinnosti, úklid, nádobí, střídat se, kdo dřív přijde, rozpis, děti, hvězdy, archivovat, nástěnný displej
+translatedFrom: 2026-12-02
 ---
 Domácí práce jsou na obrazovce **Návyky** pod návyky. Přidávat a měnit je můžou jen rodiče.
 
@@ -26,4 +26,4 @@ Domácí práce jsou na obrazovce **Návyky** pod návyky. Přidávat a měnit j
 
 Týdenní domácí práce **Kdo dřív přijde** je zabraná, jakmile byla ten týden udělaná tolikrát, kolikrát měla. Otevři domácí práci: **Tento měsíc** ukazuje, kdo ji udělal. Její tužka otevře **Upravit domácí práci**, v nabídce je **Archivovat** a **Smazat**.
 
-> Note: Každý odškrtává sám za sebe; u **Střídat se** ten, kdo je na řadě. Rodič může klepnout na hotovou domácí práci dítěte a pak na **Nehotové**; hvězdy za ni se odeberou. Domácí práce fungují i na webu.
+> Note: Každý odškrtává sám za sebe; u **Střídat se** ten, kdo je na řadě. Rodič může klepnout na hotovou domácí práci dítěte a pak na **Nehotové**; hvězdy za ni se odeberou. Domácí práce fungují i na webu. Na rodinném nástěnném displeji děti odškrtávají svoje domácí práce ve svém sloupci a dostanou hvězdy.

@@ -2,8 +2,8 @@
 id: habits-chores
 title: Husarbeid: del på jobbene hjemme
 summary: Foreldre legger til husoppgaver som oppvasken. Alle gjør det, dere tar det etter tur eller først til mølla, og husarbeid gir stjerner.
-keywords: husarbeid, husoppgave, husoppgaver, oppvask, etter tur, først til mølla, vaktliste, barn, stjerner, arkiver
-translatedFrom: 2026-11-29
+keywords: husarbeid, husoppgave, husoppgaver, oppvask, etter tur, først til mølla, vaktliste, barn, stjerner, arkiver, veggskjerm
+translatedFrom: 2026-12-02
 ---
 Husoppgaver vises i **Vaner** under vanene. Bare foreldre legger dem til og endrer dem.
 
@@ -26,4 +26,4 @@ Husoppgaver vises i **Vaner** under vanene. Bare foreldre legger dem til og endr
 
 En ukentlig husoppgave med **Først til mølla** er tatt når den er gjort nok ganger den uken. Åpne en husoppgave: **Denne måneden** viser hvem som gjorde den. Blyanten åpner **Rediger husoppgave**, med **Arkiver** og **Slett** i menyen.
 
-> Note: Alle haker av sin egen; med **Etter tur** den som står for tur. En forelder kan trykke på en gjort husoppgave hos et barn og så på **Ikke gjort**; stjernene trekkes tilbake. Husarbeid virker også på nettet.
+> Note: Alle haker av sin egen; med **Etter tur** den som står for tur. En forelder kan trykke på en gjort husoppgave hos et barn og så på **Ikke gjort**; stjernene trekkes tilbake. Husarbeid virker også på nettet. På en familieveggskjerm huker barna av husoppgavene sine i sin egen kolonne og får stjernene.

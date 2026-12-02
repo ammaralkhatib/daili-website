@@ -1,11 +1,13 @@
 ---
 id: anywhere-wall-tick
 title: Bocka av och lägg till saker på väggskärmen
-summary: Tryck på en uppgift, en inköpsvara eller en vana på familjeskärmen, så räknas den till rätt person. Lägg till saker och njut av belöningar där också.
+summary: Tryck på en uppgift, en inköpsvara, en vana eller en syssla på familjeskärmen, så räknas den till rätt person. Lägg till saker och njut av belöningar där också.
 keywords: vägg, väggskärm, familjeskärm, surfplatta, bocka av, vem gjorde det, ångra, lägg till, belöningar, barn, sysslor
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-02
 ---
-Tryck på en uppgift, inköpsvara eller vana på en familjeskärm för att bocka av den åt personen den hör till. Inköpsvaror, uppgifter för ingen eller för flera och vanor ni gör tillsammans frågar **Vem gjorde det?** Barn utan inloggning får vanor tillgodoräknade.
+Tryck på en uppgift, inköpsvara, vana eller syssla på en familjeskärm för att bocka av den åt personen den hör till. Inköpsvaror, uppgifter för ingen eller för flera och vanor ni gör tillsammans frågar **Vem gjorde det?** Barn utan inloggning får vanor och sysslor tillgodoräknade.
+
+Sysslor visas i varje persons kolumn under **Sysslor**. **Turas om** visas bara för den som står på tur i dag. **Först till kvarn** visas för alla tills någon bockar av den; om någon var snabbare visar raden vem som fick den.
 
 **Ångra** visas i 5 sekunder (inte för återkommande uppgifter). Lägg tillbaka köpta varor med ”3 klara” på inköpskortet.
 

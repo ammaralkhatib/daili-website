@@ -2,8 +2,8 @@
 id: habits-chores
 title: Sysslor: dela på jobben hemma
 summary: Föräldrar lägger till sysslor som disken. Alla gör det, ni turas om eller först till kvarn, och sysslor ger stjärnor.
-keywords: sysslor, syssla, hushållsarbete, hemsysslor, disk, turas om, först till kvarn, schema, barn, stjärnor, arkivera
-translatedFrom: 2026-11-29
+keywords: sysslor, syssla, hushållsarbete, hemsysslor, disk, turas om, först till kvarn, schema, barn, stjärnor, arkivera, väggskärm
+translatedFrom: 2026-12-02
 ---
 Sysslor visas i **Vanor** under vanorna. Bara föräldrar lägger till och ändrar dem.
 
@@ -26,4 +26,4 @@ Sysslor visas i **Vanor** under vanorna. Bara föräldrar lägger till och ändr
 
 En veckosyssla med **Först till kvarn** är tagen när den har gjorts tillräckligt många gånger den veckan. Öppna en syssla: **Den här månaden** visar vem som gjorde den. Dess penna öppnar **Redigera syssla**, med **Arkivera** och **Ta bort** i menyn.
 
-> Note: Var och en bockar av sin egen; med **Turas om** den som står på tur. En förälder kan trycka på ett barns gjorda syssla och sedan på **Inte gjord**; stjärnorna tas tillbaka. Sysslor fungerar också på webben.
+> Note: Var och en bockar av sin egen; med **Turas om** den som står på tur. En förälder kan trycka på ett barns gjorda syssla och sedan på **Inte gjord**; stjärnorna tas tillbaka. Sysslor fungerar också på webben. På en familjeskärm på väggen bockar barn av sina sysslor i sin egen kolumn och får stjärnorna.

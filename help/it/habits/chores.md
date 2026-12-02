@@ -2,8 +2,8 @@
 id: habits-chores
 title: Faccende: dividersi i lavori di casa
 summary: I genitori aggiungono faccende come lavare i piatti. Lo fanno tutti, a turno o chi arriva prima, e le faccende fanno guadagnare stelle.
-keywords: faccende, faccenda, lavori di casa, pulizie, piatti, a turno, chi arriva prima, turni, bambini, stelle, archivia
-translatedFrom: 2026-11-29
+keywords: faccende, faccenda, lavori di casa, pulizie, piatti, a turno, chi arriva prima, turni, bambini, stelle, archivia, schermo a parete
+translatedFrom: 2026-12-02
 ---
 Le faccende compaiono in **Abitudini** sotto le abitudini. Solo i genitori le aggiungono e le modificano.
 
@@ -26,4 +26,4 @@ Le faccende compaiono in **Abitudini** sotto le abitudini. Solo i genitori le ag
 
 Una faccenda settimanale **Chi arriva prima** risulta presa quando è stata fatta abbastanza volte nella settimana. Apri una faccenda: **Questo mese** mostra chi l'ha fatta. La sua matita apre **Modifica faccenda**, con **Archivia** ed **Elimina** nel menu.
 
-> Note: Ognuno spunta la propria; con **A turno**, chi ha il turno. Un genitore può toccare la faccenda fatta da un bambino, poi **Non fatto**; le stelle gli vengono tolte. Le faccende funzionano anche sul web.
+> Note: Ognuno spunta la propria; con **A turno**, chi ha il turno. Un genitore può toccare la faccenda fatta da un bambino, poi **Non fatto**; le stelle gli vengono tolte. Le faccende funzionano anche sul web. Su uno schermo a parete di famiglia, i bambini spuntano le loro faccende nella propria colonna e ricevono le stelle.

@@ -2,8 +2,8 @@
 id: habits-chores
 title: Treburi: împărțiți treburile casei
 summary: Părinții adaugă treburi, ca spălatul vaselor. Toată lumea o face, pe rând sau primul care ajunge, iar treburile aduc stele.
-keywords: treburi, treabă, treburile casei, gospodărie, vase, pe rând, primul care ajunge, program, copii, stele, arhivează
-translatedFrom: 2026-11-29
+keywords: treburi, treabă, treburile casei, gospodărie, vase, pe rând, primul care ajunge, program, copii, stele, arhivează, ecran de perete
+translatedFrom: 2026-12-02
 ---
 Treburile apar la **Obiceiuri**, sub obiceiuri. Doar părinții le adaugă și le modifică.
 
@@ -26,4 +26,4 @@ Treburile apar la **Obiceiuri**, sub obiceiuri. Doar părinții le adaugă și l
 
 O treabă săptămânală **Primul care ajunge** e luată după ce a fost făcută de câte ori trebuie în săptămâna aceea. Deschide o treabă: **Luna aceasta** arată cine a făcut-o. Creionul ei deschide **Editează treaba**, cu **Arhivează** și **Șterge** în meniu.
 
-> Note: Fiecare își bifează propria treabă; la **Pe rând**, cel care e la rând. Un părinte poate apăsa pe treaba făcută a unui copil, apoi pe **Nefăcut**; stelele ei se retrag. Treburile merg și pe web.
+> Note: Fiecare își bifează propria treabă; la **Pe rând**, cel care e la rând. Un părinte poate apăsa pe treaba făcută a unui copil, apoi pe **Nefăcut**; stelele ei se retrag. Treburile merg și pe web. Pe un ecran de perete al familiei, copiii își bifează treburile în propria coloană și primesc stelele.

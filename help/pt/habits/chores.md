@@ -2,8 +2,8 @@
 id: habits-chores
 title: Afazeres: dividam as tarefas de casa
 summary: Os pais adicionam afazeres, como lavar a louça. Todos fazem, revezamento ou quem fizer primeiro, e os afazeres dão estrelas.
-keywords: afazeres, afazer, tarefas de casa, trabalho doméstico, louça, revezamento, quem fizer primeiro, escala, crianças, estrelas, arquivar
-translatedFrom: 2026-11-29
+keywords: afazeres, afazer, tarefas de casa, trabalho doméstico, louça, revezamento, quem fizer primeiro, escala, crianças, estrelas, arquivar, tela de parede
+translatedFrom: 2026-12-02
 ---
 Os afazeres aparecem em **Hábitos**, embaixo dos hábitos. Só os pais adicionam e mudam afazeres.
 
@@ -26,4 +26,4 @@ Os afazeres aparecem em **Hábitos**, embaixo dos hábitos. Só os pais adiciona
 
 Um afazer semanal **Quem fizer primeiro** fica como já pego quando foi feito as vezes previstas naquela semana. Abra um afazer: **Este mês** mostra quem fez. O lápis dele abre **Editar afazer**, com **Arquivar** e **Excluir** no menu.
 
-> Note: Cada pessoa marca o seu; com **Revezamento**, quem está na vez. Um dos pais pode tocar num afazer feito de uma criança e depois em **Não feito**; as estrelas dele são retiradas. Os afazeres também funcionam na web.
+> Note: Cada pessoa marca o seu; com **Revezamento**, quem está na vez. Um dos pais pode tocar num afazer feito de uma criança e depois em **Não feito**; as estrelas dele são retiradas. Os afazeres também funcionam na web. Numa tela de parede da família, as crianças marcam os afazeres na própria coluna e ganham as estrelas.

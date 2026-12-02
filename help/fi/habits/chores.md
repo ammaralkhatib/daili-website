@@ -2,8 +2,8 @@
 id: habits-chores
 title: Kotityöt: jakakaa kodin työt
 summary: Vanhemmat lisäävät kotitöitä, kuten tiskauksen. Kaikki tekevät, vuorotellen tai kuka ehtii ensin, ja kotityöt tuovat tähtiä.
-keywords: kotityöt, kotityö, kotiaskareet, tiskaus, vuorotellen, kuka ehtii ensin, vuorolista, lapset, tähdet, arkistoi
-translatedFrom: 2026-11-29
+keywords: kotityöt, kotityö, kotiaskareet, tiskaus, vuorotellen, kuka ehtii ensin, vuorolista, lapset, tähdet, arkistoi, seinänäyttö
+translatedFrom: 2026-12-02
 ---
 Kotityöt näkyvät näkymässä **Tavat** tapojen alla. Vain vanhemmat lisäävät ja muuttavat niitä.
 
@@ -26,4 +26,4 @@ Kotityöt näkyvät näkymässä **Tavat** tapojen alla. Vain vanhemmat lisääv
 
 Viikoittainen **Kuka ehtii ensin** -kotityö on varattu, kun se on tehty sillä viikolla tarpeeksi monta kertaa. Avaa kotityö: **Tämä kuukausi** näyttää, kuka sen teki. Sen kynä avaa näkymän **Muokkaa kotityötä**, jonka valikossa ovat **Arkistoi** ja **Poista**.
 
-> Note: Jokainen merkitsee omansa; valinnalla **Vuorotellen** se, jonka vuoro on. Vanhempi voi napauttaa lapsen tehtyä kotityötä ja sitten **Ei tehty**; sen tähdet otetaan takaisin. Kotityöt toimivat myös verkossa.
+> Note: Jokainen merkitsee omansa; valinnalla **Vuorotellen** se, jonka vuoro on. Vanhempi voi napauttaa lapsen tehtyä kotityötä ja sitten **Ei tehty**; sen tähdet otetaan takaisin. Kotityöt toimivat myös verkossa. Perheen seinänäytöllä lapset merkitsevät kotityönsä omassa sarakkeessaan ja saavat tähdet.

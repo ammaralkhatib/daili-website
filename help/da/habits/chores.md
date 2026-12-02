@@ -2,8 +2,8 @@
 id: habits-chores
 title: Pligter: del opgaverne derhjemme
 summary: Forældre tilføjer pligter som opvasken. Alle gør det, på skift eller først til mølle, og pligter giver stjerner.
-keywords: pligter, pligt, husarbejde, opgaver, opvask, på skift, først til mølle, pligtplan, børn, stjerner, arkivér
-translatedFrom: 2026-11-29
+keywords: pligter, pligt, husarbejde, opgaver, opvask, på skift, først til mølle, pligtplan, børn, stjerner, arkivér, vægskærm
+translatedFrom: 2026-12-02
 ---
 Pligter vises i **Vaner** under vanerne. Kun forældre tilføjer og ændrer dem.
 
@@ -26,4 +26,4 @@ Pligter vises i **Vaner** under vanerne. Kun forældre tilføjer og ændrer dem.
 
 En ugentlig pligt med **Først til mølle** er taget, når den er gjort nok gange den uge. Åbn en pligt: **Denne måned** viser, hvem der gjorde den. Dens blyant åbner **Rediger pligt** med **Arkivér** og **Slet** i menuen.
 
-> Note: Alle sætter selv flueben; ved **På skift** den, der står for tur. En forælder kan trykke på et barns klarede pligt og så på **Ikke gjort**; stjernerne bliver taget tilbage. Pligter virker også på nettet.
+> Note: Alle sætter selv flueben; ved **På skift** den, der står for tur. En forælder kan trykke på et barns klarede pligt og så på **Ikke gjort**; stjernerne bliver taget tilbage. Pligter virker også på nettet. På en familievægskærm sætter børnene flueben ved deres pligter i deres egen kolonne og får stjernerne.

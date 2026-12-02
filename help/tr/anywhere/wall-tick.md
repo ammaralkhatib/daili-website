@@ -1,11 +1,13 @@
 ---
 id: anywhere-wall-tick
 title: Duvar ekranında işleri işaretle ve yeni şeyler ekle
-summary: Aile ekranında bir göreve, alışveriş ürününe ya da alışkanlığa dokun; doğru kişinin hanesine yazılsın. Orada bir şeyler ekleyebilir ve ödüllerin tadını çıkarabilirsin.
+summary: Aile ekranında bir göreve, alışveriş ürününe, alışkanlığa ya da ev işine dokun; doğru kişinin hanesine yazılsın. Orada bir şeyler ekleyebilir ve ödüllerin tadını çıkarabilirsin.
 keywords: duvar, duvar ekranı, aile ekranı, tablet, işaretle, tamamlandı, kim yaptı, geri al, ekle, ödüller, çocuklar, ev işleri
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-02
 ---
-Bir aile ekranında bir göreve, alışveriş ürününe ya da alışkanlığa dokunarak onu kişisi adına işaretle. Alışveriş ürünleri, kimseye ya da birden fazla kişiye ait görevler ve birlikte alışkanlıkları şunu sorar: **Kim yaptı?** Hesabı olmayan çocukların alışkanlıkları kendi adlarına sayılır.
+Bir aile ekranında bir göreve, alışveriş ürününe, alışkanlığa ya da ev işine dokunarak onu kişisi adına işaretle. Alışveriş ürünleri, kimseye ya da birden fazla kişiye ait görevler ve birlikte alışkanlıkları şunu sorar: **Kim yaptı?** Hesabı olmayan çocukların alışkanlıkları ve ev işleri kendi adlarına sayılır.
+
+Ev işleri, her kişinin sütununda **Ev işleri** altında görünür. **Sırayla** yalnızca bugün sırası gelen kişide görünür. **İlk yapan alır** biri işaretleyene kadar herkeste görünür; biri daha hızlıysa satır, işi kimin aldığını gösterir.
 
 **Geri al** 5 saniye görünür (tekrarlanan görevlerde görünmez). Satın alınan ürünleri alışveriş kartındaki "3 tamam" ile geri getir.
 

@@ -2,8 +2,8 @@
 id: habits-chores
 title: Ev işleri: evdeki işleri paylaşın
 summary: Ebeveynler bulaşık gibi ev işleri ekler. Herkes yapar, sırayla ya da ilk yapan alır; ev işleri de yıldız kazandırır.
-keywords: ev işleri, ev işi, temizlik, bulaşık, sırayla, ilk yapan alır, nöbet, çocuklar, yıldızlar, arşiv
-translatedFrom: 2026-11-29
+keywords: ev işleri, ev işi, temizlik, bulaşık, sırayla, ilk yapan alır, nöbet, çocuklar, yıldızlar, arşiv, duvar ekranı
+translatedFrom: 2026-12-02
 ---
 Ev işleri **Alışkanlıklar** ekranında alışkanlıkların altında görünür. Onları yalnızca ebeveynler ekler ve değiştirir.
 
@@ -26,4 +26,4 @@ Ev işleri **Alışkanlıklar** ekranında alışkanlıkların altında görün�
 
 Haftalık bir **İlk yapan alır** ev işi, o hafta gerektiği kadar yapılınca alınmış sayılır. Bir ev işini aç: **Bu ay** kimin yaptığını gösterir. Kalemi **Ev işini düzenle** ekranını açar; menüde **Arşivle** ve **Sil** vardır.
 
-> Note: Herkes kendi işaretini koyar; **Sırayla** seçiliyse sırası gelen kişi. Bir ebeveyn, bir çocuğun yapılmış ev işine dokunup **Yapılmadı** seçebilir; o işin yıldızları geri alınır. Ev işleri web'de de çalışır.
+> Note: Herkes kendi işaretini koyar; **Sırayla** seçiliyse sırası gelen kişi. Bir ebeveyn, bir çocuğun yapılmış ev işine dokunup **Yapılmadı** seçebilir; o işin yıldızları geri alınır. Ev işleri web'de de çalışır. Aile duvar ekranında çocuklar ev işlerini kendi sütunlarında işaretler ve yıldızları alır.

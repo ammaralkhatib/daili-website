@@ -1,11 +1,13 @@
 ---
 id: anywhere-wall-tick
 title: Merkitse ja lisää asioita seinänäytöllä
-summary: Napauta tehtävää, ostosta tai tapaa perhenäytöllä, niin se kirjataan oikealle henkilölle. Lisää asioita ja nauti palkinnoista myös siellä.
+summary: Napauta tehtävää, ostosta, tapaa tai kotityötä perhenäytöllä, niin se kirjataan oikealle henkilölle. Lisää asioita ja nauti palkinnoista myös siellä.
 keywords: seinä, seinänäyttö, perhenäyttö, tabletti, merkitse, rasti, kuka teki, kumoa, lisää, palkinnot, lapset, kotityöt
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-02
 ---
-Napauta perhenäytöllä tehtävää, ostosta tai tapaa, niin se merkitään tehdyksi henkilölleen. Ostokset, ilman tekijää olevat tai usealle annetut tehtävät sekä yhdessä tehtävät tavat kysyvät **Kuka sen teki?** Lapset, joilla ei ole kirjautumista, saavat merkinnät tavoista.
+Napauta perhenäytöllä tehtävää, ostosta, tapaa tai kotityötä, niin se merkitään tehdyksi henkilölleen. Ostokset, ilman tekijää olevat tai usealle annetut tehtävät sekä yhdessä tehtävät tavat kysyvät **Kuka sen teki?** Lapset, joilla ei ole kirjautumista, saavat merkinnät tavoista ja kotitöistä.
+
+Kotityöt näkyvät kunkin henkilön sarakkeessa kohdassa **Kotityöt**. **Vuorotellen** näkyy vain sille, jonka vuoro on tänään. **Kuka ehtii ensin** näkyy kaikille, kunnes joku merkitsee sen; jos joku ehti ensin, rivillä näkyy, kuka sen sai.
 
 **Kumoa** näkyy 5 sekuntia (ei toistuvissa tehtävissä). Palauta ostetut takaisin ostoskortin kohdasta ”3 tehty”.
 

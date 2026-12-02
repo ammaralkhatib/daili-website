@@ -3,16 +3,16 @@ id: habits-chores
 topic: habits
 title: Chores: share jobs at home
 summary: Parents add chores like the dishes. Everyone does it, take turns, or first one gets it, and chores earn stars.
-keywords: chores, chore, jobs, housework, dishes, take turns, first one gets it, rota, kids, stars, archive
+keywords: chores, chore, jobs, housework, dishes, take turns, first one gets it, rota, kids, stars, archive, wall screen
 routes: /habits/chores/new, /habits/:id/chore
 tryIt: /habits
 since: 1.17.0
-updated: 2026-11-29
+updated: 2026-12-02
 media: habits-chores
 order: 3
-related: habits-what, habits-stars, habits-rewards, family-roles, habits-archived
+related: habits-what, habits-stars, habits-rewards, family-roles, habits-archived, anywhere-wall-tick
 ---
-Chores show on **Habits** below the habits. Only parents add and change them.
+Chores show on **Habits** below the habits. Parents add them.
 
 ![Emma's Habits page with the Chores section: Do the dishes (Emma's turn today), Take out the trash (first one gets it), Tidy your room. The Chores heading is circled.](habits-chores)
 
@@ -33,4 +33,4 @@ Chores show on **Habits** below the habits. Only parents add and change them.
 
 A weekly **First one gets it** chore is taken once done enough that week. Open a chore: **This month** shows who did it. Its pencil opens **Edit chore**, with **Archive** and **Delete** in the menu.
 
-> Note: Everyone ticks their own; with **Take turns**, whoever's turn it is. A parent can tap a child's done chore, then **Not done**; its stars are taken back. Chores work on the web too.
+> Note: Everyone ticks their own; with **Take turns**, whoever's turn it is. A parent can tap a child's done chore, then **Not done**; its stars are taken back. On a wall screen, kids tick chores for stars.

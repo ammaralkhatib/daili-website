@@ -2,8 +2,8 @@
 id: habits-chores
 title: Corvées : se partager les tâches de la maison
 summary: Les parents ajoutent des corvées comme la vaisselle. Tout le monde le fait, chacun son tour, ou premier arrivé, premier servi, et les corvées rapportent des étoiles.
-keywords: corvées, corvée, tâches ménagères, ménage, vaisselle, chacun son tour, premier arrivé premier servi, planning, enfants, étoiles, archiver
-translatedFrom: 2026-11-29
+keywords: corvées, corvée, tâches ménagères, ménage, vaisselle, chacun son tour, premier arrivé premier servi, planning, enfants, étoiles, archiver, écran mural
+translatedFrom: 2026-12-02
 ---
 Les corvées s'affichent dans **Habitudes** sous les habitudes. Seuls les parents les ajoutent et les modifient.
 
@@ -26,4 +26,4 @@ Les corvées s'affichent dans **Habitudes** sous les habitudes. Seuls les parent
 
 Une corvée hebdomadaire **Premier arrivé, premier servi** est prise dès qu'elle a été faite assez de fois dans la semaine. Ouvre une corvée : **Ce mois-ci** montre qui l'a faite. Son crayon ouvre **Modifier la corvée**, avec **Archiver** et **Supprimer** dans le menu.
 
-> Note: Chacun coche pour soi ; avec **Chacun son tour**, la personne dont c'est le tour. Un parent peut toucher la corvée faite d'un enfant, puis **Non fait** ; ses étoiles lui sont retirées. Les corvées fonctionnent aussi sur le web.
+> Note: Chacun coche pour soi ; avec **Chacun son tour**, la personne dont c'est le tour. Un parent peut toucher la corvée faite d'un enfant, puis **Non fait** ; ses étoiles lui sont retirées. Les corvées fonctionnent aussi sur le web. Sur un écran mural familial, les enfants cochent leurs corvées dans leur propre colonne et reçoivent les étoiles.

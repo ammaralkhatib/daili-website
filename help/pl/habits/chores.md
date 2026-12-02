@@ -2,8 +2,8 @@
 id: habits-chores
 title: Obowiązki: dzielcie się pracami w domu
 summary: Rodzice dodają obowiązki, np. zmywanie. Każdy to robi, na zmianę albo kto pierwszy, ten lepszy, a obowiązki dają gwiazdki.
-keywords: obowiązki, obowiązek, prace domowe, sprzątanie, zmywanie, na zmianę, kto pierwszy, grafik, dzieci, gwiazdki, archiwizuj
-translatedFrom: 2026-11-29
+keywords: obowiązki, obowiązek, prace domowe, sprzątanie, zmywanie, na zmianę, kto pierwszy, grafik, dzieci, gwiazdki, archiwizuj, ekran ścienny
+translatedFrom: 2026-12-02
 ---
 Obowiązki są na ekranie **Nawyki** pod nawykami. Dodawać i zmieniać je mogą tylko rodzice.
 
@@ -26,4 +26,4 @@ Obowiązki są na ekranie **Nawyki** pod nawykami. Dodawać i zmieniać je mogą
 
 Tygodniowy obowiązek **Kto pierwszy, ten lepszy** jest zajęty, gdy w danym tygodniu zrobiono go już tyle razy, ile trzeba. Otwórz obowiązek: **Ten miesiąc** pokazuje, kto go zrobił. Jego ołówek otwiera **Edytuj obowiązek**, a w menu są **Archiwizuj** i **Usuń**.
 
-> Note: Każdy odhacza swoje; przy **Na zmianę** osoba, której jest kolej. Rodzic może dotknąć zrobionego obowiązku dziecka, a potem **Niezrobione**; gwiazdki za niego zostają odebrane. Obowiązki działają też w przeglądarce.
+> Note: Każdy odhacza swoje; przy **Na zmianę** osoba, której jest kolej. Rodzic może dotknąć zrobionego obowiązku dziecka, a potem **Niezrobione**; gwiazdki za niego zostają odebrane. Obowiązki działają też w przeglądarce. Na rodzinnym ekranie ściennym dzieci odhaczają swoje obowiązki we własnej kolumnie i dostają gwiazdki.
