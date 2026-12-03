@@ -6,7 +6,7 @@ summary: Plan on your computer, with the same family, calendar and lists as on y
 keywords: web, browser, computer, laptop, desktop, pc, mac, website, online, app.daili.app, big screen
 routes: /
 since: 1.1.0
-updated: 2026-11-22
+updated: 2026-12-03
 order: 3
 mediaPending: hand-made screenshot of daili in a computer browser
 related: anywhere-wall, anywhere-widgets, notes-notes, anywhere-ai-apps
@@ -19,7 +19,7 @@ On a computer, you can use daili in your browser. Same account, same family: eve
 
 Notes work here too: write, filter, tag, pin, share, set a reminder (it shows on the calendar) and restore recently deleted ones. Home's quick capture can make a note. Daili Plus families can add pictures.
 
-To delete your account, click your name, then **Delete account** under **Account**.
+Click your name for **Daili Plus** (buy it here too) and **Delete account**.
 
 Documents, Photos, recording voice and the notes' AI helpers stay in the phone app.
 

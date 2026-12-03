@@ -2,19 +2,21 @@
 id: account-plus
 title: Daili Plus: fler AI-åtgärder och Daili-molnet
 summary: Ett årsabonnemang för hela familjen: 50 AI-åtgärder i månaden och 5 GB i Daili-molnet. Allt annat förblir gratis.
-keywords: hur mycket, priser, avgift, betala, betald, premium, köpa, uppgradera, pengar, prenumerera, förnya, dyrt
-translatedFrom: 2026-11-23
+keywords: hur mycket, priser, betala, premium, köpa, prenumerera, fakturering, stripe, webb, säga upp, återbetalning, faktura
+translatedFrom: 2026-12-03
 ---
-Varje familj får 3 AI-åtgärder i månaden gratis. Daili Plus ger 50, som hela familjen delar på, och 5 GB i Daili-molnet. Månader är kalendermånader.
+Familjer utan Plus får 3 AI-åtgärder per kalendermånad gratis. Plus ger familjen 50, och 5 GB i Daili-molnet.
 
 ![Rutan Daili Plus: vad du får, årspriset och knappen Skaffa Plus.](plus-sheet)
 
-1. Öppna **Inställningar** och tryck på **Daili Plus**. Rutan öppnas också när månadens gratis åtgärder är slut.
-2. Tryck på **Skaffa Plus**. Plus kostar €9.99 per år i euroområdet; appen visar priset i din butiks valuta. Ingen provperiod.
-3. På en ny telefon trycker du på **Återställ köp**.
+1. Öppna **Inställningar** och tryck på **Daili Plus**. Rutan öppnas också när gratisåtgärderna är slut.
+2. Tryck på **Skaffa Plus**: €9.99 per år i euroområdet, visat i din valuta. Ingen provperiod.
+3. Ny telefon? Tryck på **Återställ köp**.
 
-Plus tillhör familjen som är öppen när du köper; ett abonnemang per butikskonto. I inställningarna står **Aktivt** eller **Köpt av en familjemedlem**, och hur många AI-åtgärder som är kvar.
+På app.daili.app klickar du på ditt namn och sedan på **Daili Plus**. Stripe tar betalningen; kvitton kommer via mejl.
 
-Säg upp bland dina abonnemang i App Store eller Google Play; att radera appen eller ditt konto säger inte upp det. När Plus tar slut raderas ingenting: filer i molnet går fortfarande att läsa, nya väntar tills Plus är tillbaka.
+Plus tillhör familjen som är öppen när du köper. Bara ett abonnemang per person, även med flera familjer.
 
-> Note: Familjer med **Founder** har Plus gratis (rimlig användning: 50 AI-åtgärder i månaden). Detaljer: Användarvillkor på daili.app.
+Säg upp i App Store eller Google Play, eller på webben under **Hantera fakturering** (även kort och fakturor). Att radera ditt konto säger inte upp det. Köpt på webben? Full återbetalning inom 14 dagar: skriv till support@daili.app. När Plus tar slut raderas ingenting; nya molnfiler väntar tills Plus är tillbaka.
+
+> Note: Familjer med **Founder** har Plus gratis (rimlig användning: 50 AI-åtgärder i månaden).

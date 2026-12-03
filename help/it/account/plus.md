@@ -2,19 +2,21 @@
 id: account-plus
 title: Daili Plus: più azioni IA e Cloud Daili
 summary: Un solo abbonamento annuale per tutta la famiglia: 50 azioni IA al mese e 5 GB di Cloud Daili. Tutto il resto resta gratis.
-keywords: quanto, prezzi, tariffa, pagare, pagamento, premium, acquistare, upgrade, soldi, abbonarsi, rinnovo, costoso
-translatedFrom: 2026-11-23
+keywords: quanto, prezzi, pagare, pagamento, premium, abbonarsi, fatturazione, stripe, web, disdire, rimborso, fattura
+translatedFrom: 2026-12-03
 ---
-Ogni famiglia ha 3 azioni IA gratis al mese. Daili Plus ne dà 50, condivise da tutta la famiglia, e 5 GB di Cloud Daili. I mesi sono mesi di calendario.
+Le famiglie gratis hanno 3 azioni IA per mese di calendario. Daili Plus ne dà 50 alla famiglia, e 5 GB di Cloud Daili.
 
 ![Il pannello Daili Plus: cosa ottieni, il prezzo annuale e il pulsante Passa a Plus.](plus-sheet)
 
-1. Apri **Impostazioni** e tocca **Daili Plus**. Il pannello si apre anche quando le azioni gratis del mese sono finite.
-2. Tocca **Passa a Plus**. Plus costa €9.99 all'anno nell'area euro; l'app mostra il prezzo nella valuta del tuo store. Nessun periodo di prova.
-3. Su un nuovo telefono, tocca **Ripristina acquisti**.
+1. Apri **Impostazioni** e tocca **Daili Plus**. Il pannello si apre anche quando le azioni gratis sono finite.
+2. Tocca **Passa a Plus**: €9.99 all'anno nell'area euro, mostrato nella tua valuta. Nessun periodo di prova.
+3. Nuovo telefono? Tocca **Ripristina acquisti**.
 
-Plus appartiene alla famiglia aperta al momento dell'acquisto; un solo abbonamento per account App Store o Google Play. Le impostazioni mostrano **Attivo** o **Acquistato da un membro della famiglia**, e le azioni IA rimaste.
+Su app.daili.app, fai clic sul tuo nome, poi su **Daili Plus**. Stripe incassa il pagamento; le ricevute arrivano via e-mail.
 
-Disdici tra i tuoi abbonamenti di App Store o Google Play; eliminare l'app o l'account non disdice nulla. Quando Plus finisce, non viene eliminato niente: i file nel cloud restano leggibili, quelli nuovi aspettano il ritorno di Plus.
+Plus appartiene alla famiglia aperta al momento dell'acquisto. Un solo abbonamento per persona, anche con più famiglie.
 
-> Note: Le famiglie **Founder** hanno Plus gratis (uso ragionevole: 50 azioni IA al mese). Dettagli: Termini d'uso su daili.app.
+Disdici nell'App Store o su Google Play, oppure sul web in **Gestisci fatturazione** (anche carta e fatture). Eliminare l'account non disdice nulla. Acquistato sul web? Rimborso completo entro 14 giorni: scrivi a support@daili.app. Quando Plus finisce, non viene eliminato niente; i nuovi file nel cloud aspettano il suo ritorno.
+
+> Note: Le famiglie **Founder** hanno Plus gratis (uso ragionevole: 50 azioni IA al mese).

@@ -2,19 +2,21 @@
 id: account-plus
 title: Daili Plus: flere KI-handlinger og Daili-skyen
 summary: Ett årsabonnement for hele familien: 50 KI-handlinger i måneden og 5 GB i Daili-skyen. Alt annet er fortsatt gratis.
-keywords: hvor mye, priser, gebyr, betale, betalt, premium, utgift, oppgrader, penger, abonnere, fornye, dyrt
-translatedFrom: 2026-11-23
+keywords: hvor mye, priser, premium, oppgrader, abonnere, betaling, stripe, nett, si opp, refusjon, faktura, penger
+translatedFrom: 2026-12-03
 ---
-Hver familie får 3 KI-handlinger i måneden gratis. Daili Plus gir 50, delt av hele familien, og 5 GB i Daili-skyen. Månedene er kalendermåneder.
+Gratisfamilier får 3 KI-handlinger per kalendermåned. Plus gir familien 50 og 5 GB i Daili-skyen.
 
 ![Arket Daili Plus: det du får, årsprisen og knappen Få Plus.](plus-sheet)
 
-1. Åpne **Innstillinger**, og trykk på **Daili Plus**. Arket åpnes også når månedens gratis handlinger er brukt opp.
-2. Trykk på **Få Plus**. Plus koster €9.99 i året i euroområdet; appen viser prisen i valutaen til appbutikken din. Ingen prøveperiode.
-3. På en ny telefon trykker du på **Gjenopprett kjøp**.
+1. Åpne **Innstillinger**, og trykk på **Daili Plus**. Arket åpnes også når de gratis handlingene er brukt opp.
+2. Trykk på **Få Plus**: €9.99 i året i euroområdet, vist i din valuta. Ingen prøveperiode.
+3. Ny telefon? Trykk på **Gjenopprett kjøp**.
 
-Plus hører til familien som er åpen når du kjøper; ett abonnement per butikkonto. I innstillingene står det **Aktivt** eller **Kjøpt av et familiemedlem**, og hvor mange KI-handlinger som er igjen.
+På app.daili.app klikker du på navnet ditt og så på **Daili Plus**. Stripe tar betalingen; kvitteringer kommer på e-post.
 
-Si opp under abonnementene dine i App Store eller Google Play; abonnementet sies ikke opp når du sletter appen eller kontoen din. Når Plus tar slutt, slettes ingenting: filer i skyen kan fortsatt åpnes, og nye venter til Plus er tilbake.
+Plus hører til familien som er åpen når du kjøper. Bare ett abonnement per person, også med flere familier.
 
-> Note: **Founder**-familier har Plus gratis (rimelig bruk: 50 KI-handlinger i måneden). Detaljer: Vilkår for bruk på daili.app.
+Si opp i App Store eller Google Play, eller på nett under **Administrer betaling** (også kort og fakturaer). Abonnementet sies ikke opp når du sletter kontoen. Kjøpt på nett? Full refusjon innen 14 dager: skriv til support@daili.app. Når Plus tar slutt, slettes ingenting; nye filer i skyen venter til Plus er tilbake.
+
+> Note: **Founder**-familier har Plus gratis (rimelig bruk: 50 KI-handlinger i måneden).

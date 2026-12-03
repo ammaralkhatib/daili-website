@@ -2,19 +2,21 @@
 id: account-plus
 title: Daili Plus: viac akcií AI a Cloud Daili
 summary: Jeden ročný plán pre celú rodinu: 50 akcií AI mesačne a 5 GB úložiska Cloud Daili. Všetko ostatné zostáva zadarmo.
-keywords: koľko, cenník, poplatok, platba, platené, prémium, kúpiť, upgrade, peniaze, predplatiť, predĺžiť, drahé
-translatedFrom: 2026-11-23
+keywords: koľko, cenník, platba, prémium, upgrade, predplatiť, fakturácia, stripe, web, zrušiť, vrátenie peňazí, faktúra
+translatedFrom: 2026-12-03
 ---
-Každá rodina má mesačne 3 akcie AI zadarmo. Daili Plus dáva 50, spolu pre celú rodinu, a 5 GB úložiska Cloud Daili. Mesiace sú kalendárne.
+Rodiny bez Plus majú 3 akcie AI za kalendárny mesiac. Plus dá rodine 50 a 5 GB úložiska Cloud Daili.
 
 ![Panel Daili Plus: čo získaš, ročná cena a tlačidlo Získať Plus.](plus-sheet)
 
-1. Otvor **Nastavenia** a ťukni na **Daili Plus**. Panel sa otvorí aj vtedy, keď sa minú bezplatné akcie na daný mesiac.
-2. Ťukni na **Získať Plus**. Plus stojí €9.99 ročne v eurozóne; aplikácia ukáže cenu v mene, ktorú používa tvoj obchod. Bez skúšobnej doby.
-3. V novom telefóne ťukni na **Obnoviť nákupy**.
+1. Otvor **Nastavenia** a ťukni na **Daili Plus**. Otvorí sa aj vtedy, keď sa minú bezplatné akcie.
+2. Ťukni na **Získať Plus**: €9.99 ročne v eurozóne, zobrazené v tvojej mene. Bez skúšobnej doby.
+3. Nový telefón? Ťukni na **Obnoviť nákupy**.
 
-Plus patrí rodine, ktorá je otvorená pri nákupe; jedno predplatné na jeden účet v obchode. Nastavenia ukazujú **Aktívne** alebo **Kúpil ho člen rodiny** a zostávajúce akcie AI.
+Na app.daili.app klikni na svoje meno a potom na **Daili Plus**. Platbu prijíma Stripe; potvrdenia prídu e-mailom.
 
-Zruš ho v predplatných v App Store alebo Google Play; vymazaním aplikácie ani účtu sa nezruší. Keď Plus skončí, nič sa nevymaže: súbory v cloude sa dajú ďalej čítať, nové počkajú, kým sa Plus vráti.
+Plus patrí rodine, ktorá je otvorená pri nákupe. Len jedno predplatné na osobu, aj keď máš viac rodín.
 
-> Note: Rodiny so značkou **Founder** majú Plus zadarmo (primerané používanie: 50 akcií AI mesačne). Podrobnosti: Podmienky používania na daili.app.
+Zruš ho v App Store alebo Google Play, alebo na webe cez **Spravovať fakturáciu** (aj karta a faktúry). Vymazaním účtu sa nezruší. Kúpené na webe? Do 14 dní ti vrátime celú sumu: napíš na support@daili.app. Keď Plus skončí, nič sa nevymaže; nové súbory v cloude počkajú, kým sa vráti.
+
+> Note: Rodiny so značkou **Founder** majú Plus zadarmo (primerané používanie: 50 akcií AI mesačne).

@@ -3,7 +3,7 @@ id: anywhere-web
 title: daili im Browser nutzen (app.daili.app)
 summary: Plane am Computer, mit derselben Familie, demselben Kalender und denselben Listen wie auf dem Handy.
 keywords: web, browser, computer, laptop, desktop, pc, mac, website, online, app.daili.app, großer bildschirm
-translatedFrom: 2026-11-22
+translatedFrom: 2026-12-03
 ---
 Am Computer kannst du daili im Browser nutzen. Dasselbe Konto, dieselbe Familie: Jede Änderung erscheint auf den Handys aller.
 
@@ -13,7 +13,7 @@ Am Computer kannst du daili im Browser nutzen. Dasselbe Konto, dieselbe Familie:
 
 Auch Notizen gehen hier: schreiben, filtern, taggen, anheften, teilen, eine Erinnerung setzen (sie erscheint im Kalender) und zuletzt gelöschte wiederherstellen. Die Schnellerfassung auf der Startseite kann eine Notiz anlegen. Familien mit Daili Plus können Bilder hinzufügen.
 
-Auch dein Konto kannst du hier löschen: Klick im Menü auf deinen Namen und dann unter **Konto** auf **Konto löschen**.
+Klick auf deinen Namen für **Daili Plus** (auch hier zu kaufen) und **Konto löschen**.
 
 Dokumente, Fotos, Sprachaufnahmen und die KI-Helfer der Notizen bleiben in der Handy-App.
 

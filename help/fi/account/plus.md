@@ -2,19 +2,21 @@
 id: account-plus
 title: Daili Plus: enemmän tekoälytoimintoja ja Daili-pilvi
 summary: Yksi vuositilaus koko perheelle: 50 tekoälytoimintoa kuukaudessa ja 5 Gt Daili-pilveä. Kaikki muu pysyy ilmaisena.
-keywords: paljonko, hinnat, maksu, veloitus, premium, ostaa, päivitys, raha, tilata, uusiminen, kallis, laskutus
-translatedFrom: 2026-11-23
+keywords: paljonko, hinnat, maksu, premium, päivitys, tilata, laskutus, stripe, verkko, peruutus, hyvitys, lasku
+translatedFrom: 2026-12-03
 ---
-Jokainen perhe saa 3 tekoälytoimintoa kuukaudessa ilmaiseksi. Daili Plus antaa 50, koko perheen yhteiseen käyttöön, ja 5 Gt Daili-pilveä. Kuukaudet ovat kalenterikuukausia.
+Ilmaiset perheet saavat 3 tekoälytoimintoa kalenterikuukaudessa. Plus antaa perheelle 50 sekä 5 Gt Daili-pilveä.
 
 ![Daili Plus -paneeli: mitä saat, vuosihinta ja painike Hanki Plus.](plus-sheet)
 
-1. Avaa **Asetukset** ja napauta **Daili Plus**. Paneeli avautuu myös, kun kuukauden ilmaiset toiminnot on käytetty.
-2. Napauta **Hanki Plus**. Plus maksaa €9.99 vuodessa euroalueella; sovellus näyttää hinnan sovelluskauppasi valuutassa. Ei kokeilujaksoa.
-3. Uudessa puhelimessa napauta **Palauta ostokset**.
+1. Avaa **Asetukset** ja napauta **Daili Plus**. Paneeli avautuu myös, kun ilmaiset toiminnot on käytetty.
+2. Napauta **Hanki Plus**: €9.99 vuodessa euroalueella, näytetään omassa valuutassasi. Ei kokeilujaksoa.
+3. Uusi puhelin? Napauta **Palauta ostokset**.
 
-Plus kuuluu perheelle, joka on auki ostohetkellä; yksi tilaus kauppatiliä kohti. Asetuksissa näkyy **Voimassa** tai **Perheenjäsenen ostama** sekä jäljellä olevat tekoälytoiminnot.
+Osoitteessa app.daili.app napsauta nimeäsi ja sitten **Daili Plus**. Stripe hoitaa maksun; kuitit tulevat sähköpostiin.
 
-Peru tilaus App Storen tai Google Playn tilauksissa; sovelluksen tai tilin poistaminen ei peru sitä. Kun Plus päättyy, mitään ei poisteta: pilven tiedostot pysyvät luettavissa, ja uudet odottavat, kunnes Plus on taas voimassa.
+Plus kuuluu perheelle, joka on auki ostohetkellä. Vain yksi tilaus henkilöä kohti, vaikka perheitä olisi useita.
 
-> Note: **Founder**-perheillä Plus on ilmainen (kohtuullinen käyttö: 50 tekoälytoimintoa kuukaudessa). Lisätiedot: Käyttöehdot osoitteessa daili.app.
+Peru tilaus App Storessa tai Google Playssa tai verkossa kohdassa **Hallitse laskutusta** (myös kortti ja laskut). Tilin poistaminen ei peru tilausta. Ostitko verkossa? Saat koko summan takaisin 14 päivän sisällä: kirjoita osoitteeseen support@daili.app. Kun Plus päättyy, mitään ei poisteta; uudet pilvitiedostot odottavat, kunnes Plus on taas voimassa.
+
+> Note: **Founder**-perheillä Plus on ilmainen (kohtuullinen käyttö: 50 tekoälytoimintoa kuukaudessa).

@@ -3,7 +3,7 @@ id: anywhere-web
 title: daili v prohlížeči (app.daili.app)
 summary: Plánuj na počítači, se stejnou rodinou, kalendářem a seznamy jako v telefonu.
 keywords: web, prohlížeč, počítač, notebook, desktop, pc, mac, webová stránka, online, app.daili.app, velká obrazovka
-translatedFrom: 2026-11-22
+translatedFrom: 2026-12-03
 ---
 Na počítači můžeš používat daili v prohlížeči. Stejný účet, stejná rodina: každá změna se objeví v telefonech všech.
 
@@ -13,7 +13,7 @@ Na počítači můžeš používat daili v prohlížeči. Stejný účet, stejn�
 
 Poznámky fungují i tady: můžeš je psát, filtrovat, štítkovat, připínat, sdílet, nastavit jim připomínku (ukáže se v kalendáři) a obnovit nedávno smazané. Rychlé zadání na domovské obrazovce umí vytvořit poznámku. Rodiny s Daili Plus můžou přidávat obrázky.
 
-Tady můžeš smazat i svůj účet: klikni v nabídce na své jméno a pak v sekci **Účet** na **Smazat účet**.
+Po kliknutí na své jméno najdeš **Daili Plus** (i tady si ho můžeš koupit) a **Smazat účet**.
 
 Dokumenty, Fotky, nahrávání hlasu a pomocníci AI v poznámkách zůstávají v aplikaci v telefonu.
 

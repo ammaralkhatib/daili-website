@@ -2,19 +2,21 @@
 id: account-plus
 title: Daili Plus: mais ações de IA e Nuvem Daili
 summary: Um plano anual para toda a família: 50 ações de IA por mês e 5 GB de Nuvem Daili. Todo o resto continua grátis.
-keywords: quanto, valor, tarifa, preços, pagar, pago, premium, comprar, upgrade, dinheiro, renovar, caro
-translatedFrom: 2026-11-23
+keywords: quanto, preços, pagar, premium, upgrade, renovar, cobrança, stripe, web, cancelar, reembolso, fatura
+translatedFrom: 2026-12-03
 ---
-Toda família ganha 3 ações de IA grátis por mês. O Daili Plus dá 50, compartilhadas por toda a família, e 5 GB de Nuvem Daili. Os meses são meses do calendário.
+Famílias grátis ganham 3 ações de IA por mês do calendário. O Plus dá 50 à família, e 5 GB de Nuvem Daili.
 
 ![A janela Daili Plus: o que você ganha, o preço anual e o botão Assinar o Plus.](plus-sheet)
 
-1. Abra **Configurações** e toque em **Daili Plus**. A janela também abre quando as ações grátis do mês acabam.
-2. Toque em **Assinar o Plus**. O Plus custa €9.99 por ano na zona do euro; o app mostra o preço na moeda da sua loja. Sem período de teste.
-3. Em um celular novo, toque em **Restaurar compras**.
+1. Abra **Configurações** e toque em **Daili Plus**. A janela também abre quando as ações grátis acabam.
+2. Toque em **Assinar o Plus**: €9.99 por ano na zona do euro, mostrado na sua moeda. Sem período de teste.
+3. Celular novo? Toque em **Restaurar compras**.
 
-O Plus é da família que está aberta na hora da compra; uma assinatura por conta da loja. As configurações mostram **Ativo** ou **Comprado por um membro da família**, e as ações de IA restantes.
+No app.daili.app, clique no seu nome e depois em **Daili Plus**. A Stripe faz a cobrança; os recibos chegam por e-mail.
 
-Cancele nas suas assinaturas da App Store ou do Google Play; excluir o app ou a sua conta não cancela. Quando o Plus termina, nada é excluído: os arquivos da nuvem continuam legíveis, e os novos esperam até o Plus voltar.
+O Plus é da família que está aberta na hora da compra. Só uma assinatura por pessoa, mesmo com várias famílias.
 
-> Note: Famílias **Founder** têm o Plus grátis (uso justo: 50 ações de IA por mês). Detalhes: Termos de uso em daili.app.
+Cancele na App Store ou no Google Play, ou na web em **Gerenciar cobrança** (cartão e faturas também). Excluir a sua conta não cancela. Comprou na web? Reembolso total em até 14 dias: escreva para support@daili.app. Quando o Plus termina, nada é excluído; novos arquivos da nuvem esperam até ele voltar.
+
+> Note: Famílias **Founder** têm o Plus grátis (uso justo: 50 ações de IA por mês).

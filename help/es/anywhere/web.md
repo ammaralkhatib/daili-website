@@ -3,7 +3,7 @@ id: anywhere-web
 title: Usar daili en el navegador (app.daili.app)
 summary: Organízate desde el ordenador, con la misma familia, el mismo calendario y las mismas listas que en el teléfono.
 keywords: web, navegador, ordenador, portátil, sobremesa, pc, mac, sitio web, en línea, app.daili.app, pantalla grande
-translatedFrom: 2026-11-22
+translatedFrom: 2026-12-03
 ---
 En un ordenador puedes usar daili en el navegador. Misma cuenta, misma familia: cada cambio aparece en los teléfonos de todos.
 
@@ -13,7 +13,7 @@ En un ordenador puedes usar daili en el navegador. Misma cuenta, misma familia: 
 
 Las notas también funcionan aquí: escribir, filtrar, etiquetar, fijar, compartir, poner un recordatorio (sale en el calendario) y restaurar las eliminadas hace poco. La captura rápida de la pantalla de inicio puede crear una nota. Las familias con Daili Plus pueden añadir imágenes.
 
-También puedes eliminar tu cuenta aquí: haz clic en tu nombre en el menú y luego, en **Cuenta**, en **Eliminar la cuenta**.
+Haz clic en tu nombre para **Daili Plus** (también puedes comprarlo aquí) y **Eliminar la cuenta**.
 
 Los documentos, las fotos, grabar voz y las ayudas de IA de las notas se quedan en la app del teléfono.
 

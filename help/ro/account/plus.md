@@ -2,19 +2,21 @@
 id: account-plus
 title: Daili Plus: mai multe acțiuni AI și Cloud Daili
 summary: Un singur plan anual pentru toată familia: 50 de acțiuni AI pe lună și 5 GB în Cloud Daili. Tot restul rămâne gratuit.
-keywords: prețuri, tarif, taxă, plată, plătit, premium, costuri, upgrade, bani, abonare, reînnoire, scump
-translatedFrom: 2026-11-23
+keywords: prețuri, plată, premium, costuri, upgrade, abonare, facturare, stripe, web, anulare, rambursare, factură
+translatedFrom: 2026-12-03
 ---
-Fiecare familie primește gratuit 3 acțiuni AI pe lună. Daili Plus oferă 50, împărțite de toată familia, și 5 GB în Cloud Daili. Lunile sunt luni calendaristice.
+Familiile gratuite primesc 3 acțiuni AI pe lună calendaristică. Plus îi oferă familiei 50 și 5 GB în Cloud Daili.
 
 ![Panoul Daili Plus: ce primești, prețul anual și butonul Ia Plus.](plus-sheet)
 
-1. Deschide **Setări** și apasă pe **Daili Plus**. Panoul se deschide și când acțiunile gratuite ale lunii s-au terminat.
-2. Apasă pe **Ia Plus**. Plus costă €9.99 pe an în zona euro; aplicația îți arată prețul în moneda magazinului tău. Fără perioadă de probă.
-3. Pe un telefon nou, apasă pe **Restaurează achizițiile**.
+1. Deschide **Setări** și apasă pe **Daili Plus**. Panoul se deschide și când acțiunile gratuite s-au terminat.
+2. Apasă pe **Ia Plus**: €9.99 pe an în zona euro, afișat în moneda ta. Fără perioadă de probă.
+3. Telefon nou? Apasă pe **Restaurează achizițiile**.
 
-Plus aparține familiei deschise în momentul cumpărării; un singur abonament pentru fiecare cont de magazin. În Setări apare **Activ** sau **Cumpărat de un membru al familiei** și acțiunile AI rămase.
+Pe app.daili.app, dă clic pe numele tău, apoi pe **Daili Plus**. Plata o preia Stripe; chitanțele vin pe e-mail.
 
-Anulezi din abonamentele tale din App Store sau Google Play; ștergerea aplicației sau a contului nu anulează abonamentul. Când Plus se încheie, nu se șterge nimic: fișierele din cloud pot fi citite în continuare, iar cele noi așteaptă până revine Plus.
+Plus aparține familiei deschise în momentul cumpărării. Un singur abonament de persoană, chiar dacă ai mai multe familii.
 
-> Note: Familiile **Founder** au Plus gratuit (utilizare rezonabilă: 50 de acțiuni AI pe lună). Detalii: Termeni de utilizare pe daili.app.
+Anulezi din App Store sau Google Play, ori pe web din **Gestionează facturarea** (tot acolo cardul și facturile). Ștergerea contului nu anulează abonamentul. Ai cumpărat pe web? Rambursare integrală în 14 zile: scrie la support@daili.app. Când Plus se încheie, nu se șterge nimic; fișierele noi din cloud așteaptă până revine Plus.
+
+> Note: Familiile **Founder** au Plus gratuit (utilizare rezonabilă: 50 de acțiuni AI pe lună).

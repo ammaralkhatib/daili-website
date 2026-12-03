@@ -3,7 +3,7 @@ id: anywhere-web
 title: Käytä dailia selaimessa (app.daili.app)
 summary: Suunnittele tietokoneella samalla perheellä, kalenterilla ja listoilla kuin puhelimessa.
 keywords: verkko, selain, tietokone, kannettava, pöytäkone, pc, mac, verkkosivu, verkossa, app.daili.app, iso näyttö
-translatedFrom: 2026-11-22
+translatedFrom: 2026-12-03
 ---
 Tietokoneella voit käyttää dailia selaimessa. Sama tili, sama perhe: jokainen muutos näkyy kaikkien puhelimissa.
 
@@ -13,7 +13,7 @@ Tietokoneella voit käyttää dailia selaimessa. Sama tili, sama perhe: jokainen
 
 Muistiinpanot toimivat täälläkin: kirjoita, suodata, lisää tunnisteita, kiinnitä, jaa, aseta muistutus (se näkyy kalenterissa) ja palauta äskettäin poistettuja. Etusivun pikakirjauksella voi tehdä muistiinpanon. Daili Plus -perheet voivat lisätä kuvia.
 
-Voit myös poistaa tilisi täällä: napsauta valikossa nimeäsi ja sitten **Poista tili** kohdassa **Tili**.
+Nimeäsi napsauttamalla löydät kohdat **Daili Plus** (sen voi ostaa myös täällä) ja **Poista tili**.
 
 Asiakirjat, Kuvat, äänittäminen ja muistiinpanojen tekoälyapurit pysyvät puhelinsovelluksessa.
 

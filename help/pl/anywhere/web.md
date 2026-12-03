@@ -3,7 +3,7 @@ id: anywhere-web
 title: daili w przeglądarce (app.daili.app)
 summary: Planuj na komputerze, z tą samą rodziną, tym samym kalendarzem i tymi samymi listami co w telefonie.
 keywords: web, przeglądarka, komputer, laptop, pc, mac, strona, online, app.daili.app, duży ekran
-translatedFrom: 2026-11-22
+translatedFrom: 2026-12-03
 ---
 Na komputerze możesz używać daili w przeglądarce. To samo konto, ta sama rodzina: każda zmiana pojawi się na telefonach wszystkich.
 
@@ -13,7 +13,7 @@ Na komputerze możesz używać daili w przeglądarce. To samo konto, ta sama rod
 
 Notatki też tu działają: pisanie, filtrowanie, tagi, przypinanie, udostępnianie, przypomnienia (widać je w kalendarzu) i przywracanie ostatnio usuniętych. Szybkie dodawanie na ekranie głównym może utworzyć notatkę. Rodziny z Daili Plus mogą dodawać zdjęcia.
 
-Tutaj możesz też usunąć konto: kliknij swoje imię w menu, a potem **Usuń konto** w sekcji **Konto**.
+Kliknij swoje imię, aby otworzyć **Daili Plus** (tu też go kupisz) i **Usuń konto**.
 
 Dokumenty, Zdjęcia, nagrywanie głosu i funkcje AI w notatkach zostają w aplikacji na telefonie.
 

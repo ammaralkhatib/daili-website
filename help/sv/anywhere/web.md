@@ -3,7 +3,7 @@ id: anywhere-web
 title: Använd daili i webbläsaren (app.daili.app)
 summary: Planera på datorn, med samma familj, kalender och listor som på telefonen.
 keywords: webb, webbläsare, dator, laptop, bärbar dator, pc, mac, webbplats, online, app.daili.app, stor skärm
-translatedFrom: 2026-11-22
+translatedFrom: 2026-12-03
 ---
 På en dator kan du använda daili i webbläsaren. Samma konto, samma familj: varje ändring syns på allas telefoner.
 
@@ -13,7 +13,7 @@ På en dator kan du använda daili i webbläsaren. Samma konto, samma familj: va
 
 Anteckningar fungerar här också: skriva, filtrera, tagga, fästa, dela, ställa in en påminnelse (den visas i kalendern) och återställa nyligen raderade. Snabbinmatningen på startsidan kan skapa en anteckning. Familjer med Daili Plus kan lägga till bilder.
 
-Du kan också radera ditt konto här: klicka på ditt namn i menyn och sedan på **Radera konto** under **Konto**.
+Klicka på ditt namn för **Daili Plus** (kan köpas här också) och **Radera konto**.
 
 Dokument, Foton, röstinspelning och anteckningarnas AI-hjälp stannar i telefonappen.
 

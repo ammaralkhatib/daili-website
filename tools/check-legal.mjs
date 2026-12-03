@@ -81,6 +81,15 @@ const PLUS_MUST_CONTAIN = { terms: ['id="plus"'], privacy: ['id="plus"', 'Revenu
 const PLUS_WHY = 'Daili Plus is sold in every locale — see claude-prompts/2026-10-01/001';
 
 /**
+ * Daili Plus can also be bought in the web app (app.daili.app), where Stripe
+ * is the seller (merchant of record). Terms must name Stripe; privacy must
+ * carry the web-purchase paragraph, which is a <p> and invisible to the <h2>
+ * id comparison below.
+ */
+const WEB_PLUS_MUST_CONTAIN = { terms: ['Stripe'], privacy: ['id="web-plus"', 'Stripe'] };
+const WEB_PLUS_WHY = 'Daili Plus bought on the web (Stripe as the seller) is in every locale — see claude-prompts/2026-12-03/002';
+
+/**
  * Notes keep pictures, drawings and recordings — on the phone, or in Daili
  * cloud at Hetzner — and can be spoken, summarised and given link previews.
  * Every reader must find where those files go and who stores them. All three
@@ -295,6 +304,10 @@ for (const id of LEGAL_IDS) {
 
     for (const must of PLUS_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${PLUS_WHY}`);
+    }
+
+    for (const must of WEB_PLUS_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${WEB_PLUS_WHY}`);
     }
 
     for (const must of NOTES_MUST_CONTAIN[id]) {
