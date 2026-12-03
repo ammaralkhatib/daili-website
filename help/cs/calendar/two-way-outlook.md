@@ -3,7 +3,7 @@ id: calendar-two-way-outlook
 title: Změnit události z Outlooku v daili
 summary: Přepni kalendář Outlook na obousměrnou synchronizaci. Co pak v daili přidáš, změníš nebo smažeš, se uloží i v Outlooku.
 keywords: obousměrně, obousměrná synchronizace, synchronizace, upravit událost outlook, změnit událost outlook, outlook, outlook kalendář, microsoft, hotmail, uložit do
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-03
 ---
 1. Otevři **Kalendář**, klepni na ozubené kolečko a pak v sekci **Další kalendáře** na svůj účet Outlook.
 2. U kalendáře nastav **Synchronizace** na **Obousměrně**.
@@ -11,6 +11,8 @@ translatedFrom: 2026-11-26
 4. Upravuj, mazej nebo přidávej jeho události. U nové události vybereš kalendář v **Uložit do**.
 
 Měnit je můžeš jen ty. Tvoje rodina může dál používat **Upravit v Daili**.
+
+Nová **Soukromá událost** v kalendáři Outlook, který vidí tvoje rodina? daili se zeptá: **Uložit do Daili (soukromě)** ji nechá soukromou. **Uložit do:** s názvem kalendáře: tvoje rodina ji uvidí.
 
 Opakuje se? Vyber **Jen tento den** nebo **Celá série**. **Celá série** změní název, místo a poznámky, ale ne čas.
 

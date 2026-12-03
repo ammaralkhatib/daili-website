@@ -3,7 +3,7 @@ id: calendar-two-way-outlook
 title: Muuta Outlook-tapahtumia dailissa
 summary: Vaihda Outlook-kalenteri kaksisuuntaiseksi. Silloin se, mitä lisäät, muutat tai poistat dailissa, tallentuu myös Outlookiin.
 keywords: kaksisuuntainen, synkronointi, sync, muokkaa outlook-tapahtumaa, muuta outlook-tapahtumaa, outlook, outlook-kalenteri, microsoft, hotmail, kirjoita takaisin, tallenna kalenteriin
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-03
 ---
 1. Avaa **Kalenteri**, napauta ratasta ja sitten Outlook-tiliäsi kohdan **Muut kalenterit** alla.
 2. Aseta kalenterin kohdalla **Synkronointi** tilaan **Kaksisuuntainen**.
@@ -11,6 +11,8 @@ translatedFrom: 2026-11-26
 4. Muokkaa, poista tai lisää sen tapahtumia. Uudessa tapahtumassa **Tallenna kalenteriin** valitsee kalenterin.
 
 Vain sinä voit muuttaa niitä. Perheesi voi edelleen käyttää toimintoa **Muokkaa Dailissa**.
+
+Uusi **Yksityinen tapahtuma** Outlook-kalenteriin, jonka perheesi näkee? daili kysyy: **Tallenna Dailiin (yksityinen)** pitää sen yksityisenä. **Tallenna kalenteriin** ja kalenterin nimi: perheesi näkee sen.
 
 Toistuva? Valitse **Vain tämä päivä** tai **Koko sarja**. **Koko sarja** muuttaa otsikon, paikan ja muistiinpanot, mutta ei aikaa.
 

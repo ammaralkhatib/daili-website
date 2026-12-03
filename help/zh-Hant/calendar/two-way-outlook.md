@@ -3,7 +3,7 @@ id: calendar-two-way-outlook
 title: 在 daili 中修改 Outlook 行程
 summary: 把 Outlook 行事曆設為雙向。之後你在 daili 中新增、修改或刪除的內容，也會儲存到 Outlook。
 keywords: 雙向, 雙向同步, 同步, 編輯 outlook 行程, 修改 outlook 行程, outlook, outlook 行事曆, 微軟, hotmail, 寫回, 儲存到
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-03
 ---
 1. 打開**行事曆**，點齒輪，再點**其他行事曆**下面你的 Outlook 帳號。
 2. 在某個行事曆上，把**同步**設為**雙向**。
@@ -11,6 +11,8 @@ translatedFrom: 2026-11-26
 4. 編輯、刪除或新增它的行程。在新行程裡，用**儲存到**選擇行事曆。
 
 只有你能修改它們。家人仍然可以用**在 Daili 中編輯**。
+
+要在家人看得到的 Outlook 行事曆裡新增**私密行程**？daili 會問你：**儲存到Daili（私密）**會讓它保持私密。**儲存到**加上行事曆名稱：家人就看得到。
 
 重複的行程？選**僅這一天**或**整個系列**。**整個系列**會修改標題、地點和備註，但不改時間。
 

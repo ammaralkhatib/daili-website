@@ -10,7 +10,7 @@ since: 1.18.0
 updated: 2026-11-29
 mediaPending: the picker with the Two-way switch; a Google event open for editing
 order: 12
-related: calendar-phone-calendars, calendar-repeating, calendar-add-event
+related: calendar-phone-calendars, calendar-repeating, calendar-add-event, calendar-two-way-outlook
 ---
 1. Open **Calendar**, tap the gear, then your Google account under **Other calendars**.
 2. At a calendar, set **Sync** to **Two-way**.

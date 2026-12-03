@@ -3,7 +3,7 @@ id: calendar-two-way-outlook
 title: 在 daili 里修改 Outlook 日程
 summary: 把 Outlook 日历设为双向。之后你在 daili 里添加、修改或删除的内容，也会保存到 Outlook。
 keywords: 双向, 双向同步, 同步, 编辑outlook日程, 修改outlook日程, outlook, outlook 日历, 微软, hotmail, 写回, 保存到
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-03
 ---
 1. 打开**日历**，点齿轮，再点**其他日历**下面你的 Outlook 账号。
 2. 在某个日历上，把**同步**设为**双向**。
@@ -11,6 +11,8 @@ translatedFrom: 2026-11-26
 4. 编辑、删除或添加它的日程。在新日程里，用**保存到**选择日历。
 
 只有你能修改它们。家人仍然可以用**在 Daili 中编辑**。
+
+要在家人能看到的 Outlook 日历里新建**私密日程**？daili 会问你：**保存到Daili（私密）**会让它保持私密。**保存到**加上日历名称：家人就能看到。
 
 重复日程？选**仅这一天**或**整个系列**。**整个系列**会修改标题、地点和备注，但不改时间。
 

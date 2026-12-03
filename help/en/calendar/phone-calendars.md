@@ -9,7 +9,7 @@ tryIt: /calendar/settings
 since: 1.3.0
 updated: 2026-11-29
 media: calendar-other-calendars
-related: calendar-import, calendar-private, calendar-views, calendar-two-way
+related: calendar-import, calendar-private, calendar-views, calendar-two-way, calendar-two-way-outlook
 tipTitle: See your phone's calendars in daili
 tipBody: Work, school or sports calendars can show up next to family events.
 tipSkipIf: hasPhoneCalendars

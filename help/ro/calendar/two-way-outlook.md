@@ -3,7 +3,7 @@ id: calendar-two-way-outlook
 title: Modifică evenimentele Outlook în daili
 summary: Trece un calendar Outlook pe bidirecțional. Apoi ce adaugi, modifici sau ștergi în daili se salvează și în Outlook.
 keywords: bidirecțional, sincronizare, sync, editare eveniment outlook, modificare eveniment outlook, outlook, calendar outlook, microsoft, hotmail, scriere înapoi, salvează în
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-03
 ---
 1. Deschide **Calendar**, apasă pe rotiță, apoi pe contul tău Outlook la **Alte calendare**.
 2. La un calendar, pune **Sincronizare** pe **Bidirecțional**.
@@ -11,6 +11,8 @@ translatedFrom: 2026-11-26
 4. Editează, șterge sau adaugă evenimentele lui. Într-un eveniment nou, alegi calendarul la **Salvează în**.
 
 Doar tu le poți modifica. Familia ta poate folosi în continuare **Editează în Daili**.
+
+Un **Eveniment privat** nou într-un calendar Outlook pe care îl vede familia ta? daili te întreabă: **Salvează în Daili (privat)** îl păstrează privat. **Salvează în** cu numele calendarului: familia ta îl vede.
 
 Se repetă? Alege **Doar această zi** sau **Toată seria**. **Toată seria** modifică titlul, locul și notițele, nu și ora.
 

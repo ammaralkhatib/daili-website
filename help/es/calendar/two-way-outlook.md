@@ -3,7 +3,7 @@ id: calendar-two-way-outlook
 title: Cambiar eventos de Outlook en daili
 summary: Pon un calendario de Outlook en bidireccional. Así lo que añades, cambias o eliminas en daili también se guarda en Outlook.
 keywords: bidireccional, sincronización, sync, editar evento outlook, cambiar evento outlook, outlook, calendario de outlook, microsoft, hotmail, guardar en
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-03
 ---
 1. Abre **Calendario**, toca el engranaje y luego tu cuenta de Outlook en **Otros calendarios**.
 2. En un calendario, pon **Sincronización** en **Bidireccional**.
@@ -11,6 +11,8 @@ translatedFrom: 2026-11-26
 4. Edita, elimina o añade sus eventos. En un evento nuevo, **Guardar en** elige el calendario.
 
 Solo tú puedes cambiarlos. Tu familia puede seguir usando **Editar en Daili**.
+
+¿Un nuevo **Evento privado** en un calendario de Outlook que ve tu familia? daili te pregunta: **Guardar en Daili (privado)** lo mantiene privado. **Guardar en** con el nombre del calendario: tu familia lo ve.
 
 ¿Se repite? Elige **Solo este día** o **Toda la serie**. **Toda la serie** cambia el título, el lugar y las notas, no la hora.
 

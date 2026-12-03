@@ -3,7 +3,7 @@ id: calendar-two-way-outlook
 title: Modificare eventi Outlook in daili
 summary: Imposta un calendario Outlook su bidirezionale. Così ciò che aggiungi, modifichi o elimini in daili viene salvato anche in Outlook.
 keywords: bidirezionale, sincronizzazione, sync, modificare evento outlook, cambiare evento outlook, outlook, calendario outlook, microsoft, hotmail, salva in
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-03
 ---
 1. Apri **Calendario**, tocca l'ingranaggio, poi il tuo account Outlook sotto **Altri calendari**.
 2. In un calendario, imposta **Sincronizzazione** su **Bidirezionale**.
@@ -11,6 +11,8 @@ translatedFrom: 2026-11-26
 4. Modifica, elimina o aggiungi i suoi eventi. In un nuovo evento, **Salva in** sceglie il calendario.
 
 Solo tu puoi modificarli. La tua famiglia può comunque usare **Modifica in Daili**.
+
+Un nuovo **Evento privato** in un calendario Outlook che vede la tua famiglia? daili te lo chiede: **Salva in Daili (privato)** lo tiene privato. **Salva in** con il nome del calendario: la tua famiglia lo vede.
 
 Ricorrente? Scegli **Solo questo giorno** o **Tutta la serie**. **Tutta la serie** cambia titolo, luogo e note, non l'orario.
 
