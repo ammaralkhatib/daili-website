@@ -35,6 +35,7 @@
     "notes": { "title": "Note", "summary": "Salva un pensiero o un link con due tocchi, da ovunque — privato di base." },
     "budget": { "title": "Bilancio", "summary": "Pianifica i soldi di famiglia, dividi le spese comuni e non dimenticare mai una bolletta." },
     "birthdays": { "title": "Compleanni", "summary": "Compleanni e ricorrenze, con un promemoria prima di ognuno." },
+    "contacts": { "title": "Contatti", "summary": "I numeri che servono alla tua famiglia: medico, scuola, babysitter." },
     "habits": { "title": "Abitudini e premi", "summary": "Costruite abitudini insieme e raccogliete stelle per i premi di famiglia." },
     "cycle": { "title": "Ciclo", "summary": "Tieni traccia delle mestruazioni in privato: i dati restano sul tuo telefono." },
     "vault": { "title": "Documenti e foto", "summary": "Documenti e foto sul tuo telefono, ordinati in cartelle e album." },

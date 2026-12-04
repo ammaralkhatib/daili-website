@@ -35,6 +35,7 @@
     "notes": { "title": "Notițe", "summary": "Salvează un gând sau un link din două atingeri, de oriunde — privat implicit." },
     "budget": { "title": "Buget", "summary": "Planifică banii familiei, împarte cheltuielile comune și nu rata nicio factură." },
     "birthdays": { "title": "Zile de naștere", "summary": "Zile de naștere și aniversări, cu un memento înainte de fiecare." },
+    "contacts": { "title": "Contacte", "summary": "Numerele de care are nevoie familia ta: medic, școală, bonă." },
     "habits": { "title": "Obiceiuri și recompense", "summary": "Construiți obiceiuri împreună și strângeți stele pentru recompensele familiei." },
     "cycle": { "title": "Ciclu", "summary": "Urmărește-ți menstruația în privat. Datele rămân pe telefonul tău." },
     "vault": { "title": "Documente și poze", "summary": "Acte și poze pe telefonul tău, sortate în dosare și albume." },

@@ -34,6 +34,7 @@
     "notes": { "title": "Noter", "summary": "Gem en tanke eller et link med to tryk, hvor du end er – privat som standard." },
     "budget": { "title": "Husholdningsbudget", "summary": "Planlæg familiens penge, del fælles udgifter, og glem aldrig en regning." },
     "birthdays": { "title": "Fødselsdage", "summary": "Fødselsdage og mærkedage, med en påmindelse før hver af dem." },
+    "contacts": { "title": "Kontakter", "summary": "De numre, familien har brug for: læge, skole, babysitter." },
     "habits": { "title": "Vaner & belønninger", "summary": "Byg vaner op sammen, og saml stjerner til belønninger for hele familien." },
     "cycle": { "title": "Cyklus", "summary": "Følg din menstruation privat – alt bliver på din telefon." },
     "vault": { "title": "Dokumenter & billeder", "summary": "Gem papirer og billeder på din telefon, sorteret i mapper og album." },

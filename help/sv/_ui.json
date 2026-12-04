@@ -34,6 +34,7 @@
     "notes": { "title": "Anteckningar", "summary": "Spara en tanke eller en länk med två tryck, var du än är – privat som standard." },
     "budget": { "title": "Hushållsbudget", "summary": "Planera familjens pengar, dela gemensamma kostnader och missa aldrig en räkning." },
     "birthdays": { "title": "Födelsedagar", "summary": "Födelsedagar och firanden, med en påminnelse inför varje." },
+    "contacts": { "title": "Kontakter", "summary": "Numren familjen behöver: läkare, skola, barnvakt." },
     "habits": { "title": "Vanor & belöningar", "summary": "Bygg vanor tillsammans och samla stjärnor till belöningar för hela familjen." },
     "cycle": { "title": "Menscykel", "summary": "Håll koll på din mens privat – allt stannar på din telefon." },
     "vault": { "title": "Dokument & foton", "summary": "Papper och foton på din telefon, sorterade i mappar och album." },

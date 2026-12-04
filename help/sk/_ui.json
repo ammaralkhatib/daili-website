@@ -36,6 +36,7 @@
     "notes": { "title": "Poznámky", "summary": "Ulož myšlienku alebo odkaz dvoma ťuknutiami, odkiaľkoľvek — predvolene súkromne." },
     "budget": { "title": "Rozpočet", "summary": "Plánuj rodinné peniaze, deľ spoločné výdavky a nezabudni na žiadny účet." },
     "birthdays": { "title": "Narodeniny", "summary": "Narodeniny a oslavy, s pripomienkou pred každou z nich." },
+    "contacts": { "title": "Kontakty", "summary": "Čísla, ktoré tvoja rodina potrebuje: lekár, škola, opatrovateľka." },
     "habits": { "title": "Návyky a odmeny", "summary": "Budujte návyky spoločne a zbierajte hviezdy na rodinné odmeny." },
     "cycle": { "title": "Cyklus", "summary": "Sleduj svoju menštruáciu v súkromí. Zostáva v tvojom telefóne." },
     "vault": { "title": "Dokumenty a fotky", "summary": "Papiere a fotky v telefóne, roztriedené do priečinkov a albumov." },

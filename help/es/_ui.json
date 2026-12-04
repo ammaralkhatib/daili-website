@@ -35,6 +35,7 @@
     "notes": { "title": "Notas", "summary": "Guarda una idea o un enlace en dos toques, desde cualquier sitio — privado por defecto." },
     "budget": { "title": "Presupuesto", "summary": "Planifica el dinero de la familia, divide los gastos compartidos y no olvides ninguna factura." },
     "birthdays": { "title": "Cumpleaños", "summary": "Cumpleaños y celebraciones, con un recordatorio antes de cada uno." },
+    "contacts": { "title": "Contactos", "summary": "Los números que necesita tu familia: médico, colegio, canguro." },
     "habits": { "title": "Hábitos y premios", "summary": "Cread hábitos juntos y reunid estrellas para premios en familia." },
     "cycle": { "title": "Ciclo", "summary": "Sigue tu periodo en privado: se queda en tu teléfono." },
     "vault": { "title": "Documentos y fotos", "summary": "Tus papeles y fotos en el teléfono, ordenados en carpetas y álbumes." },

@@ -208,6 +208,15 @@ const TWO_WAY_WHY = 'two-way sync (Google calendar.events, Outlook Calendars.Rea
 const TIKTOK_MUST_CONTAIN = { terms: [], privacy: ['id="tiktok-recipes"'] };
 const TIKTOK_WHY = 'recipes from TikTok (the phone reads the post, the twin of Instagram recipes) are in every locale — see claude-prompts/2026-11-29/001';
 
+/**
+ * Contacts (#385, app 1.19.0): the family address book keeps names, phone
+ * numbers and addresses of third persons on our server. It must be in every
+ * locale before any user can save one. The anchor is on a <p>, invisible to
+ * the <h2> id comparison below.
+ */
+const CONTACTS_MUST_CONTAIN = { terms: [], privacy: ['id="contacts-you-save"'] };
+const CONTACTS_WHY = 'contacts you save (the family address book, third persons\' names, numbers and addresses on our server) are in every locale — see claude-prompts/2026-11-26/003';
+
 const FOCUS_MOVE_MUST_CONTAIN = { terms: [], privacy: ['id="focus-move-media"'] };
 const FOCUS_MOVE_WHY = 'Focus and Move videos and music from our Hetzner storage are in every locale — see claude-prompts/2026-11-22/001';
 
@@ -356,6 +365,10 @@ for (const id of LEGAL_IDS) {
 
     for (const must of TIKTOK_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${TIKTOK_WHY}`);
+    }
+
+    for (const must of CONTACTS_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${CONTACTS_WHY}`);
     }
 
     for (const must of FOCUS_MOVE_MUST_CONTAIN[id]) {

@@ -36,6 +36,7 @@
     "notes": { "title": "Notatki", "summary": "Zapisz myśl albo link dwoma dotknięciami, skądkolwiek — domyślnie prywatnie." },
     "budget": { "title": "Budżet", "summary": "Planuj rodzinne pieniądze, dziel wspólne koszty i nie przegap żadnego rachunku." },
     "birthdays": { "title": "Urodziny", "summary": "Urodziny i inne okazje, z przypomnieniem przed każdą z nich." },
+    "contacts": { "title": "Kontakty", "summary": "Numery, których potrzebuje twoja rodzina: lekarz, szkoła, opiekunka." },
     "habits": { "title": "Nawyki i nagrody", "summary": "Budujcie nawyki razem i zbierajcie gwiazdki na rodzinne nagrody." },
     "cycle": { "title": "Cykl", "summary": "Śledź swój okres prywatnie — dane zostają w twoim telefonie." },
     "vault": { "title": "Dokumenty i zdjęcia", "summary": "Papiery i zdjęcia w telefonie, poukładane w folderach i albumach." },
