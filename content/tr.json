@@ -363,7 +363,7 @@
       },
       {
         "q": "İnternetsiz çalışıyor mu?",
-        "a": "Takviminizi, listelerinizi ve görevlerinizi bağlantı olmadan okuyabilirsiniz; değişiklikler yeniden çevrimiçi olur olmaz eşitlenir. Kasadaki fotoğraflar ve belgeler her zaman çevrimdışıdır — yalnızca telefonunuzda dururlar."
+        "a": "Takviminizi, listelerinizi ve görevlerinizi bağlantı olmadan okuyabilirsiniz; değişiklikler yeniden çevrimiçi olur olmaz eşitlenir. Kasadaki fotoğraflar ve belgeler her zaman çevrimdışıdır — telefonunuzda dururlar."
       },
       {
         "q": "Şu anki takvimimi getirebilir miyim?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Verilerim nerede tutuluyor?",
-        "a": "Takviminiz, listeleriniz ve ailenizin verileri Almanya'daki (AB) sunucularımızda. Kasadaki fotoğraflar ve belgeler telefonunuzdan asla çıkmaz. Notlardaki resimler ve kayıtlar da telefonunuzda kalır; Daili bulutunu (Daili Plus'ın bir parçası) seçerseniz onlar da Almanya'da saklanır. Ayrıntılar <a href=\"/privacy.html\">gizlilik politikasında</a>."
+        "a": "Takviminiz, listeleriniz ve ailenizin verileri Almanya'daki (AB) sunucularımızda. Kasadaki fotoğraflar ve belgeler, ailenizle bir klasör veya albüm paylaşmadığınız sürece telefonunuzda kalır — paylaşırsanız uçtan uca şifreli olarak gönderilir ve sunucumuzda en fazla 30 gün bekler. Notlardaki resimler ve kayıtlar da telefonunuzda kalır; Daili bulutunu (Daili Plus'ın bir parçası) seçerseniz onlar da Almanya'da saklanır. Ayrıntılar <a href=\"/privacy.html\">gizlilik politikasında</a>."
       },
       {
         "q": "Hesabımı nasıl silerim?",
@@ -405,7 +405,7 @@
       "<strong>Web'de:</strong> app.daili.app'te adınıza tıklayın &rarr; Hesap &rarr; Hesabı sil.",
       "<strong>E-postayla:</strong> hesabınızın e-posta adresinden <a href=\"mailto:support@daili.app?subject=Hesab%C4%B1m%C4%B1%20sil\"><strong>support@daili.app</strong></a> adresine «Hesabımı sil» konusuyla yazın."
     ],
-    "deleteWhat": "Sonrasında ne oluyor: hesabınız hemen devre dışı bırakılır ve size iptal bağlantısı içeren bir e-posta gelir. 30 günlük süre dolduktan sonra hesabınız ve ona bağlı veriler (profil ile oluşturduğunuz etkinlikler, listeler, tarifler ve fotoğraflar) sunucularımızdan kalıcı olarak silinir. O 30 gün içinde fikrinizi değiştirirseniz e-postadaki bağlantı her şeyi geri getirir. Çevrimdışı kasadaki dosyalar yalnızca telefonunuzdadır ve hesap o cihazda silindiğinde kaldırılır. Daili Plus'ınız varsa önce App Store veya Google Play'den iptal edin — hesabınızı silmek aboneliği iptal etmez."
+    "deleteWhat": "Sonrasında ne oluyor: hesabınız hemen devre dışı bırakılır ve size iptal bağlantısı içeren bir e-posta gelir. 30 günlük süre dolduktan sonra hesabınız ve ona bağlı veriler (profil ile oluşturduğunuz etkinlikler, listeler, tarifler ve fotoğraflar) sunucularımızdan kalıcı olarak silinir. O 30 gün içinde fikrinizi değiştirirseniz e-postadaki bağlantı her şeyi geri getirir. Çevrimdışı kasadaki dosyalar telefonunuzdadır ve hesap o cihazda silindiğinde kaldırılır. Daili Plus'ınız varsa önce App Store veya Google Play'den iptal edin — hesabınızı silmek aboneliği iptal etmez."
   },
 
   "notfound": {

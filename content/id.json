@@ -363,7 +363,7 @@
       },
       {
         "q": "Bisa dipakai tanpa internet?",
-        "a": "Kalender, daftar, dan tugas bisa kamu baca tanpa koneksi, dan perubahannya tersinkron begitu kamu online lagi. Foto dan dokumen di brankas selalu offline — semuanya hanya ada di ponselmu."
+        "a": "Kalender, daftar, dan tugas bisa kamu baca tanpa koneksi, dan perubahannya tersinkron begitu kamu online lagi. Foto dan dokumen di brankas selalu offline — semuanya ada di ponselmu."
       },
       {
         "q": "Bisa membawa kalender yang sudah kupakai?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Di mana datanya disimpan?",
-        "a": "Kalender, daftar, dan data keluargamu ada di server kami di Jerman (Uni Eropa). Foto dan dokumen di brankas tidak pernah keluar dari ponselmu. Gambar dan rekaman di catatan juga tetap di ponselmu, kecuali kamu memilih Cloud Daili (bagian dari Daili Plus), yang juga menyimpannya di Jerman. Rinciannya ada di <a href=\"/privacy.html\">kebijakan privasi</a>."
+        "a": "Kalender, daftar, dan data keluargamu ada di server kami di Jerman (Uni Eropa). Foto dan dokumen di brankas tetap di ponselmu, kecuali kamu membagikan folder atau album dengan keluargamu — lalu semuanya dikirim dengan enkripsi end-to-end dan menunggu di server kami paling lama 30 hari. Gambar dan rekaman di catatan juga tetap di ponselmu, kecuali kamu memilih Cloud Daili (bagian dari Daili Plus), yang juga menyimpannya di Jerman. Rinciannya ada di <a href=\"/privacy.html\">kebijakan privasi</a>."
       },
       {
         "q": "Bagaimana cara menghapus akunku?",
@@ -405,7 +405,7 @@
       "<strong>Di web:</strong> di app.daili.app, klik namamu &rarr; Akun &rarr; Hapus akun.",
       "<strong>Lewat email:</strong> tulis ke <a href=\"mailto:support@daili.app?subject=Hapus%20akun%20saya\"><strong>support@daili.app</strong></a> dari alamat email akunmu, dengan subjek \"Hapus akun saya\"."
     ],
-    "deleteWhat": "Apa yang terjadi berikutnya: akunmu langsung dinonaktifkan dan kamu menerima email berisi tautan pembatalan. Setelah masa tenggang 30 hari, akunmu dan data yang terkait dengannya (profil, serta acara, daftar, resep, dan foto yang kamu buat) dihapus permanen dari server kami. Kalau kamu berubah pikiran dalam 30 hari itu, tautan di email akan memulihkan semuanya. Berkas di brankas luring hanya ada di ponselmu dan ikut terhapus saat akun dihapus di perangkat tersebut. Kalau kamu punya Daili Plus, batalkan dulu di App Store atau Google Play — menghapus akun tidak membatalkan langganan."
+    "deleteWhat": "Apa yang terjadi berikutnya: akunmu langsung dinonaktifkan dan kamu menerima email berisi tautan pembatalan. Setelah masa tenggang 30 hari, akunmu dan data yang terkait dengannya (profil, serta acara, daftar, resep, dan foto yang kamu buat) dihapus permanen dari server kami. Kalau kamu berubah pikiran dalam 30 hari itu, tautan di email akan memulihkan semuanya. Berkas di brankas luring ada di ponselmu dan ikut terhapus saat akun dihapus di perangkat tersebut. Kalau kamu punya Daili Plus, batalkan dulu di App Store atau Google Play — menghapus akun tidak membatalkan langganan."
   },
 
   "notfound": {

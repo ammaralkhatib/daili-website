@@ -363,7 +363,7 @@
       },
       {
         "q": "Est-ce que ça marche hors ligne ?",
-        "a": "Vous pouvez consulter votre agenda, vos listes et vos tâches sans connexion, et les modifications se synchronisent dès que vous êtes de nouveau en ligne. Les photos et les documents du coffre sont toujours hors ligne — ils ne quittent jamais votre téléphone."
+        "a": "Vous pouvez consulter votre agenda, vos listes et vos tâches sans connexion, et les modifications se synchronisent dès que vous êtes de nouveau en ligne. Les photos et les documents du coffre sont toujours hors ligne — ils se trouvent sur votre téléphone."
       },
       {
         "q": "Puis-je récupérer mon agenda actuel ?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Où mes données sont-elles stockées ?",
-        "a": "Votre agenda, vos listes et les données de votre famille sont sur nos serveurs en Allemagne (UE). Les photos et les documents du coffre ne quittent jamais votre téléphone. Les images et les enregistrements de vos notes restent eux aussi sur votre téléphone, sauf si vous choisissez le cloud Daili (inclus dans Daili Plus), qui les stocke également en Allemagne. Détails dans la <a href=\"/privacy.html\">politique de confidentialité</a>."
+        "a": "Votre agenda, vos listes et les données de votre famille sont sur nos serveurs en Allemagne (UE). Les photos et les documents du coffre restent sur votre téléphone, sauf si vous partagez un dossier ou un album avec votre famille — ils voyagent alors chiffrés de bout en bout et attendent sur notre serveur 30 jours au maximum. Les images et les enregistrements de vos notes restent eux aussi sur votre téléphone, sauf si vous choisissez le cloud Daili (inclus dans Daili Plus), qui les stocke également en Allemagne. Détails dans la <a href=\"/privacy.html\">politique de confidentialité</a>."
       },
       {
         "q": "Comment supprimer mon compte ?",
@@ -405,7 +405,7 @@
       "<strong>Sur le web :</strong> sur app.daili.app, cliquez sur votre nom &rarr; Compte &rarr; Supprimer le compte.",
       "<strong>Par e-mail :</strong> écrivez à <a href=\"mailto:support@daili.app?subject=Supprimer%20mon%20compte\"><strong>support@daili.app</strong></a> depuis l'adresse e-mail de votre compte, avec pour objet &laquo;&nbsp;Supprimer mon compte&nbsp;&raquo;."
     ],
-    "deleteWhat": "Ce qui se passe ensuite : votre compte est désactivé immédiatement et vous recevez un e-mail contenant un lien d'annulation. Après un délai de 30 jours, votre compte et les données qui y sont liées (profil, ainsi que les événements, listes, recettes et photos que vous avez créés) sont définitivement supprimés de nos serveurs. Si vous changez d'avis pendant ces 30 jours, le lien dans l'e-mail rétablit tout. Les fichiers du coffre hors ligne se trouvent uniquement sur votre téléphone et sont retirés lors de la suppression du compte sur cet appareil. Si vous avez Daili Plus, résiliez-le d'abord dans l'App Store ou sur Google Play — la suppression de votre compte ne résilie pas l'abonnement."
+    "deleteWhat": "Ce qui se passe ensuite : votre compte est désactivé immédiatement et vous recevez un e-mail contenant un lien d'annulation. Après un délai de 30 jours, votre compte et les données qui y sont liées (profil, ainsi que les événements, listes, recettes et photos que vous avez créés) sont définitivement supprimés de nos serveurs. Si vous changez d'avis pendant ces 30 jours, le lien dans l'e-mail rétablit tout. Les fichiers du coffre hors ligne se trouvent sur votre téléphone et sont retirés lors de la suppression du compte sur cet appareil. Si vous avez Daili Plus, résiliez-le d'abord dans l'App Store ou sur Google Play — la suppression de votre compte ne résilie pas l'abonnement."
   },
 
   "notfound": {

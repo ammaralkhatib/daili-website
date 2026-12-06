@@ -363,7 +363,7 @@
       },
       {
         "q": "Virker den uden net?",
-        "a": "Du kan læse kalender, lister og opgaver uden forbindelse, og ændringer synkroniserer, så snart du er online igen. Billeder og dokumenter i boksen er altid offline — de ligger kun på din telefon."
+        "a": "Du kan læse kalender, lister og opgaver uden forbindelse, og ændringer synkroniserer, så snart du er online igen. Billeder og dokumenter i boksen er altid offline — de ligger på din telefon."
       },
       {
         "q": "Kan jeg tage min nuværende kalender med?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Hvor ligger mine data?",
-        "a": "Din kalender, dine lister og familiens data ligger på vores servere i Tyskland (EU). Billeder og dokumenter i boksen forlader aldrig din telefon. Billeder og optagelser i noter bliver også på din telefon, medmindre du vælger Daili-skyen (en del af Daili Plus), som også gemmer dem i Tyskland. Mere i <a href=\"/privacy.html\">privatlivspolitikken</a>."
+        "a": "Din kalender, dine lister og familiens data ligger på vores servere i Tyskland (EU). Billeder og dokumenter i boksen bliver på din telefon, medmindre du deler en mappe eller et album med din familie — så rejser de end-to-end-krypteret og venter højst 30 dage på vores server. Billeder og optagelser i noter bliver også på din telefon, medmindre du vælger Daili-skyen (en del af Daili Plus), som også gemmer dem i Tyskland. Mere i <a href=\"/privacy.html\">privatlivspolitikken</a>."
       },
       {
         "q": "Hvordan sletter jeg min konto?",
@@ -405,7 +405,7 @@
       "<strong>På nettet:</strong> på app.daili.app klikker du på dit navn &rarr; Konto &rarr; Slet konto.",
       "<strong>Via e-mail:</strong> skriv til <a href=\"mailto:support@daili.app?subject=Slet%20min%20konto\"><strong>support@daili.app</strong></a> fra kontoens e-mailadresse, med emnet „Slet min konto“."
     ],
-    "deleteWhat": "Hvad der så sker: din konto bliver lukket med det samme, og du får en e-mail med et link, du kan fortryde med. Efter en frist på 30 dage bliver din konto og de data, der hører til (profilen samt de aftaler, lister, opskrifter og billeder, du har lavet), slettet endeligt fra vores servere. Fortryder du inden for de 30 dage, sætter linket i mailen det hele tilbage. Filer i boksen offline ligger kun på din telefon og bliver fjernet, når kontoen slettes på den enhed. Har du Daili Plus, så opsig det først i App Store eller Google Play — abonnementet bliver ikke opsagt, fordi du sletter din konto."
+    "deleteWhat": "Hvad der så sker: din konto bliver lukket med det samme, og du får en e-mail med et link, du kan fortryde med. Efter en frist på 30 dage bliver din konto og de data, der hører til (profilen samt de aftaler, lister, opskrifter og billeder, du har lavet), slettet endeligt fra vores servere. Fortryder du inden for de 30 dage, sætter linket i mailen det hele tilbage. Filer i boksen offline ligger på din telefon og bliver fjernet, når kontoen slettes på den enhed. Har du Daili Plus, så opsig det først i App Store eller Google Play — abonnementet bliver ikke opsagt, fordi du sletter din konto."
   },
 
   "notfound": {

@@ -265,6 +265,27 @@ const LEAVING_MUST_CONTAIN = { terms: [], privacy: ['id="leaving"', 'href="#leav
 const LEAVING_WHY = 'the "why are you leaving?" answers and the "email me once" yes are in every locale — see claude-prompts/2026-11-22/002';
 
 /**
+ * Vault sharing (#283 #379): a shared Documents folder or Photos album sends
+ * its files, locked, through our Hetzner storage for at most 30 days. The
+ * paragraph must be in every locale. The anchor is on a <p>, invisible to the
+ * <h2> id comparison below.
+ */
+const VAULT_SHARING_MUST_CONTAIN = { terms: [], privacy: ['id="vault-sharing"'] };
+const VAULT_SHARING_WHY = 'shared folders and albums (locked files through our Hetzner storage, at most 30 days) are in every locale — see claude-prompts/2026-12-06/001';
+
+/**
+ * The old vault sentence said every vault file stays on the phone and is
+ * never uploaded. Since vault sharing is live that is false for a shared
+ * folder or album, so the old wording must not come back (English and the
+ * binding German).
+ */
+const VAULT_OLD_SENTENCE = {
+  en: 'They are never uploaded to our servers',
+  de: 'Sie werden nie auf unsere Server hochgeladen',
+};
+const VAULT_OLD_WHY = 'the old vault sentence is false since shared folders and albums are live; say "unless you share a folder or album" — see claude-prompts/2026-12-06/001';
+
+/**
  * 1.15.0 renamed "Copy to Daili" to "Edit in Daili". The old label may appear
  * exactly once, in the sentence about copies made with the EARLIER button
  * (the history phrase below); anywhere else it is a stale label.
@@ -413,6 +434,14 @@ for (const id of LEGAL_IDS) {
 
     for (const must of LEAVING_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${LEAVING_WHY}`);
+    }
+
+    for (const must of VAULT_SHARING_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${VAULT_SHARING_WHY}`);
+    }
+
+    if (id === 'privacy' && VAULT_OLD_SENTENCE[loc] && src.includes(VAULT_OLD_SENTENCE[loc])) {
+      fail(rel, `still says "${VAULT_OLD_SENTENCE[loc]}" — ${VAULT_OLD_WHY}`);
     }
 
     if (id === 'privacy') {

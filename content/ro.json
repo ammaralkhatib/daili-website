@@ -363,7 +363,7 @@
       },
       {
         "q": "Merge fără internet?",
-        "a": "Poți citi calendarul, listele și sarcinile fără conexiune, iar modificările se sincronizează imediat ce revii online. Pozele și documentele din seif sunt mereu offline — stau doar pe telefonul tău."
+        "a": "Poți citi calendarul, listele și sarcinile fără conexiune, iar modificările se sincronizează imediat ce revii online. Pozele și documentele din seif sunt mereu offline — stau pe telefonul tău."
       },
       {
         "q": "Pot să aduc calendarul pe care îl am deja?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Unde îmi sunt stocate datele?",
-        "a": "Calendarul, listele și datele familiei stau pe serverele noastre din Germania (UE). Pozele și documentele din seif nu îți părăsesc niciodată telefonul. Imaginile și înregistrările din notițe rămân și ele pe telefon, cu excepția cazului în care alegi cloud-ul Daili (parte din Daili Plus), care le păstrează tot în Germania. Detalii în <a href=\"/privacy.html\">politica de confidențialitate</a>."
+        "a": "Calendarul, listele și datele familiei stau pe serverele noastre din Germania (UE). Pozele și documentele din seif rămân pe telefonul tău, cu excepția cazului în care partajezi un dosar sau un album cu familia — atunci călătoresc criptate end-to-end și așteaptă pe serverul nostru cel mult 30 de zile. Imaginile și înregistrările din notițe rămân și ele pe telefon, cu excepția cazului în care alegi cloud-ul Daili (parte din Daili Plus), care le păstrează tot în Germania. Detalii în <a href=\"/privacy.html\">politica de confidențialitate</a>."
       },
       {
         "q": "Cum îmi șterg contul?",
@@ -405,7 +405,7 @@
       "<strong>Pe web:</strong> pe app.daili.app, dă clic pe numele tău &rarr; Cont &rarr; Șterge contul.",
       "<strong>Prin e-mail:</strong> scrie la <a href=\"mailto:support@daili.app?subject=%C8%98terge-mi%20contul\"><strong>support@daili.app</strong></a> de pe adresa de e-mail a contului tău, cu subiectul „Șterge-mi contul”."
     ],
-    "deleteWhat": "Ce se întâmplă apoi: contul tău este dezactivat imediat și primești un e-mail cu un link de anulare. După o perioadă de grație de 30 de zile, contul tău și datele legate de el (profilul, precum și evenimentele, listele, rețetele și pozele pe care le-ai creat) sunt șterse definitiv de pe serverele noastre. Dacă te răzgândești în aceste 30 de zile, linkul din e-mail readuce totul. Fișierele din seiful offline stau doar pe telefonul tău și sunt eliminate de pe acel dispozitiv când contul este șters. Dacă ai Daili Plus, anulează-l mai întâi din App Store sau Google Play — ștergerea contului nu anulează abonamentul."
+    "deleteWhat": "Ce se întâmplă apoi: contul tău este dezactivat imediat și primești un e-mail cu un link de anulare. După o perioadă de grație de 30 de zile, contul tău și datele legate de el (profilul, precum și evenimentele, listele, rețetele și pozele pe care le-ai creat) sunt șterse definitiv de pe serverele noastre. Dacă te răzgândești în aceste 30 de zile, linkul din e-mail readuce totul. Fișierele din seiful offline stau pe telefonul tău și sunt eliminate de pe acel dispozitiv când contul este șters. Dacă ai Daili Plus, anulează-l mai întâi din App Store sau Google Play — ștergerea contului nu anulează abonamentul."
   },
 
   "notfound": {

@@ -363,7 +363,7 @@
       },
       {
         "q": "Czy działa bez internetu?",
-        "a": "Kalendarz, listy i zadania możesz przeglądać bez połączenia, a zmiany synchronizują się, gdy tylko wrócisz do sieci. Zdjęcia i dokumenty w sejfie są zawsze offline — leżą wyłącznie na twoim telefonie."
+        "a": "Kalendarz, listy i zadania możesz przeglądać bez połączenia, a zmiany synchronizują się, gdy tylko wrócisz do sieci. Zdjęcia i dokumenty w sejfie są zawsze offline — leżą na twoim telefonie."
       },
       {
         "q": "Czy mogę przenieść swój obecny kalendarz?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Gdzie są przechowywane moje dane?",
-        "a": "Twój kalendarz, listy i dane rodziny są na naszych serwerach w Niemczech (UE). Zdjęcia i dokumenty w sejfie nigdy nie opuszczają twojego telefonu. Zdjęcia i nagrania w notatkach też zostają w telefonie, chyba że wybierzesz chmurę Daili (część Daili Plus), która również przechowuje je w Niemczech. Szczegóły w <a href=\"/privacy.html\">polityce prywatności</a>."
+        "a": "Twój kalendarz, listy i dane rodziny są na naszych serwerach w Niemczech (UE). Zdjęcia i dokumenty w sejfie zostają na twoim telefonie, chyba że udostępnisz folder lub album rodzinie — wtedy podróżują zaszyfrowane end-to-end i czekają na naszym serwerze najwyżej 30 dni. Zdjęcia i nagrania w notatkach też zostają w telefonie, chyba że wybierzesz chmurę Daili (część Daili Plus), która również przechowuje je w Niemczech. Szczegóły w <a href=\"/privacy.html\">polityce prywatności</a>."
       },
       {
         "q": "Jak usunąć konto?",
@@ -405,7 +405,7 @@
       "<strong>W przeglądarce:</strong> na app.daili.app kliknij swoje imię &rarr; Konto &rarr; Usuń konto.",
       "<strong>Mailem:</strong> napisz na <a href=\"mailto:support@daili.app?subject=Usu%C5%84%20moje%20konto\"><strong>support@daili.app</strong></a> z adresu e-mail przypisanego do konta, w temacie wpisując „Usuń moje konto”."
     ],
-    "deleteWhat": "Co dzieje się dalej: konto zostaje natychmiast wyłączone, a ty dostajesz e-mail z linkiem do anulowania. Po 30 dniach karencji twoje konto i powiązane z nim dane (profil oraz utworzone przez ciebie wydarzenia, listy, przepisy i zdjęcia) zostają trwale usunięte z naszych serwerów. Jeśli w ciągu tych 30 dni zmienisz zdanie, link z e-maila przywróci wszystko. Pliki w sejfie offline leżą tylko na twoim telefonie i są usuwane wraz z kontem na tym urządzeniu. Jeśli masz Daili Plus, najpierw anuluj go w App Store lub Google Play — usunięcie konta nie anuluje subskrypcji."
+    "deleteWhat": "Co dzieje się dalej: konto zostaje natychmiast wyłączone, a ty dostajesz e-mail z linkiem do anulowania. Po 30 dniach karencji twoje konto i powiązane z nim dane (profil oraz utworzone przez ciebie wydarzenia, listy, przepisy i zdjęcia) zostają trwale usunięte z naszych serwerów. Jeśli w ciągu tych 30 dni zmienisz zdanie, link z e-maila przywróci wszystko. Pliki w sejfie offline leżą na twoim telefonie i są usuwane wraz z kontem na tym urządzeniu. Jeśli masz Daili Plus, najpierw anuluj go w App Store lub Google Play — usunięcie konta nie anuluje subskrypcji."
   },
 
   "notfound": {

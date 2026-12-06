@@ -6,7 +6,7 @@ summary: Share one Documents folder or Photos album with one family. The files s
 keywords: share, family folder, shared folder, shared album, encrypted, end-to-end, locked, ipad, recently deleted, put back, stop sharing, waiting
 routes: /documents/deleted, /photos/deleted
 tryIt: /documents
-since: 99.0.0
+since: 1.18.0
 updated: 2026-11-23
 mediaPending: a shared folder with the green Shared with card; the Share with family sheet
 order: 4

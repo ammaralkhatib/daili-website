@@ -363,7 +363,7 @@
       },
       {
         "q": "Funciona sem internet?",
-        "a": "Você consegue ver o calendário, as listas e as tarefas sem conexão, e as mudanças sincronizam assim que você volta a ficar online. As fotos e os documentos do cofre estão sempre offline — eles só ficam no seu celular."
+        "a": "Você consegue ver o calendário, as listas e as tarefas sem conexão, e as mudanças sincronizam assim que você volta a ficar online. As fotos e os documentos do cofre estão sempre offline — eles ficam no seu celular."
       },
       {
         "q": "Posso trazer o calendário que já uso?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Onde ficam os meus dados?",
-        "a": "Seu calendário, suas listas e os dados da sua família ficam nos nossos servidores na Alemanha (UE). As fotos e os documentos do cofre nunca saem do seu celular. As imagens e gravações das notas também ficam no seu celular, a não ser que você escolha a nuvem Daili (parte do Daili Plus), que também as guarda na Alemanha. Os detalhes estão na <a href=\"/privacy.html\">política de privacidade</a>."
+        "a": "Seu calendário, suas listas e os dados da sua família ficam nos nossos servidores na Alemanha (UE). As fotos e os documentos do cofre ficam no seu celular, a não ser que você compartilhe uma pasta ou um álbum com a sua família — aí eles viajam criptografados de ponta a ponta e esperam no nosso servidor por no máximo 30 dias. As imagens e gravações das notas também ficam no seu celular, a não ser que você escolha a nuvem Daili (parte do Daili Plus), que também as guarda na Alemanha. Os detalhes estão na <a href=\"/privacy.html\">política de privacidade</a>."
       },
       {
         "q": "Como excluo minha conta?",
@@ -405,7 +405,7 @@
       "<strong>Na web:</strong> no app.daili.app, clique no seu nome &rarr; Conta &rarr; Excluir a conta.",
       "<strong>Por e-mail:</strong> escreva para <a href=\"mailto:support@daili.app?subject=Excluir%20minha%20conta\"><strong>support@daili.app</strong></a> do e-mail da sua conta, com o assunto &ldquo;Excluir minha conta&rdquo;."
     ],
-    "deleteWhat": "O que acontece depois: sua conta é desativada na hora e você recebe um e-mail com um link para cancelar. Passados 30 dias, sua conta e os dados ligados a ela (o perfil e os compromissos, listas, receitas e fotos que você criou) são apagados de vez dos nossos servidores. Se você mudar de ideia dentro desses 30 dias, o link do e-mail restaura tudo. Os arquivos do cofre offline ficam só no seu celular e são removidos quando a conta é excluída naquele aparelho. Se você tem o Daili Plus, cancele antes na App Store ou no Google Play — excluir a conta não cancela a assinatura."
+    "deleteWhat": "O que acontece depois: sua conta é desativada na hora e você recebe um e-mail com um link para cancelar. Passados 30 dias, sua conta e os dados ligados a ela (o perfil e os compromissos, listas, receitas e fotos que você criou) são apagados de vez dos nossos servidores. Se você mudar de ideia dentro desses 30 dias, o link do e-mail restaura tudo. Os arquivos do cofre offline ficam no seu celular e são removidos quando a conta é excluída naquele aparelho. Se você tem o Daili Plus, cancele antes na App Store ou no Google Play — excluir a conta não cancela a assinatura."
   },
 
   "notfound": {

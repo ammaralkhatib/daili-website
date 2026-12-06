@@ -363,7 +363,7 @@
       },
       {
         "q": "Funziona senza connessione?",
-        "a": "Puoi consultare calendario, liste e attività senza connessione, e le modifiche si sincronizzano appena torni online. Le foto e i documenti nella cassaforte sono sempre offline: restano solo sul tuo telefono."
+        "a": "Puoi consultare calendario, liste e attività senza connessione, e le modifiche si sincronizzano appena torni online. Le foto e i documenti nella cassaforte sono sempre offline: restano sul tuo telefono."
       },
       {
         "q": "Posso portare il calendario che uso già?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Dove sono conservati i miei dati?",
-        "a": "Il calendario, le liste e i dati della tua famiglia sono sui nostri server in Germania (UE). Le foto e i documenti nella cassaforte non lasciano mai il telefono. Anche le immagini e le registrazioni delle note restano sul telefono, a meno che tu non scelga il cloud Daili (parte di Daili Plus), che le conserva sempre in Germania. I dettagli nell'<a href=\"/privacy.html\">informativa sulla privacy</a>."
+        "a": "Il calendario, le liste e i dati della tua famiglia sono sui nostri server in Germania (UE). Le foto e i documenti nella cassaforte restano sul telefono, a meno che tu non condivida una cartella o un album con la tua famiglia — in quel caso viaggiano cifrati end-to-end e attendono sul nostro server al massimo 30 giorni. Anche le immagini e le registrazioni delle note restano sul telefono, a meno che tu non scelga il cloud Daili (parte di Daili Plus), che le conserva sempre in Germania. I dettagli nell'<a href=\"/privacy.html\">informativa sulla privacy</a>."
       },
       {
         "q": "Come elimino il mio account?",
@@ -405,7 +405,7 @@
       "<strong>Sul web:</strong> su app.daili.app, fai clic sul tuo nome &rarr; Account &rarr; Elimina l'account.",
       "<strong>Via e-mail:</strong> scrivi a <a href=\"mailto:support@daili.app?subject=Elimina%20il%20mio%20account\"><strong>support@daili.app</strong></a> dall'indirizzo e-mail del tuo account, con oggetto &laquo;Elimina il mio account&raquo;."
     ],
-    "deleteWhat": "Che cosa succede dopo: il tuo account viene disattivato subito e ricevi un'e-mail con un link per annullare. Trascorsi 30 giorni, il tuo account e i dati collegati (il profilo e gli impegni, le liste, le ricette e le foto che hai creato) vengono eliminati definitivamente dai nostri server. Se cambi idea entro quei 30 giorni, il link nell'e-mail ripristina tutto. I file nella cassaforte offline stanno solo sul tuo telefono e vengono rimossi quando l'account viene eliminato su quel dispositivo. Se hai Daili Plus, disdicilo prima nell'App Store o su Google Play: eliminare l'account non annulla l'abbonamento."
+    "deleteWhat": "Che cosa succede dopo: il tuo account viene disattivato subito e ricevi un'e-mail con un link per annullare. Trascorsi 30 giorni, il tuo account e i dati collegati (il profilo e gli impegni, le liste, le ricette e le foto che hai creato) vengono eliminati definitivamente dai nostri server. Se cambi idea entro quei 30 giorni, il link nell'e-mail ripristina tutto. I file nella cassaforte offline stanno sul tuo telefono e vengono rimossi quando l'account viene eliminato su quel dispositivo. Se hai Daili Plus, disdicilo prima nell'App Store o su Google Play: eliminare l'account non annulla l'abbonamento."
   },
 
   "notfound": {

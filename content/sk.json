@@ -363,7 +363,7 @@
       },
       {
         "q": "Funguje bez internetu?",
-        "a": "Kalendár, zoznamy a úlohy si prečítaš aj bez pripojenia a zmeny sa zosynchronizujú, hneď ako budeš zase online. Fotky a dokumenty v trezore sú vždy offline — žijú len v tvojom telefóne."
+        "a": "Kalendár, zoznamy a úlohy si prečítaš aj bez pripojenia a zmeny sa zosynchronizujú, hneď ako budeš zase online. Fotky a dokumenty v trezore sú vždy offline — žijú v tvojom telefóne."
       },
       {
         "q": "Môžem si preniesť kalendár, ktorý už mám?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Kde sú uložené moje údaje?",
-        "a": "Kalendár, zoznamy a rodinné údaje ležia na našich serveroch v Nemecku (EÚ). Fotky a dokumenty v trezore tvoj telefón nikdy neopustia. Obrázky a nahrávky v poznámkach zostávajú tiež v telefóne, pokiaľ si nezvolíš cloud Daili (súčasť Daili Plus), ktorý ich ukladá takisto v Nemecku. Podrobnosti v <a href=\"/privacy.html\">zásadách ochrany osobných údajov</a>."
+        "a": "Kalendár, zoznamy a rodinné údaje ležia na našich serveroch v Nemecku (EÚ). Fotky a dokumenty v trezore zostávajú v tvojom telefóne, pokiaľ nezdieľaš priečinok alebo album s rodinou — vtedy putujú šifrované end-to-end a čakajú na našom serveri najviac 30 dní. Obrázky a nahrávky v poznámkach zostávajú tiež v telefóne, pokiaľ si nezvolíš cloud Daili (súčasť Daili Plus), ktorý ich ukladá takisto v Nemecku. Podrobnosti v <a href=\"/privacy.html\">zásadách ochrany osobných údajov</a>."
       },
       {
         "q": "Ako vymažem svoj účet?",
@@ -405,7 +405,7 @@
       "<strong>Na webe:</strong> na app.daili.app klikni na svoje meno &rarr; Účet &rarr; Vymazať účet.",
       "<strong>E-mailom:</strong> napíš na <a href=\"mailto:support@daili.app?subject=Zmaza%C5%A5%20m%C3%B4j%20%C3%BA%C4%8Det\"><strong>support@daili.app</strong></a> z e-mailovej adresy svojho účtu, s predmetom „Zmazať môj účet“."
     ],
-    "deleteWhat": "Čo bude ďalej: tvoj účet sa okamžite deaktivuje a dostaneš e-mail s odkazom na zrušenie. Po 30-dňovej lehote sa tvoj účet a údaje, ktoré sú s ním spojené (profil a tebou vytvorené termíny, zoznamy, recepty a fotky), natrvalo zmažú z našich serverov. Ak si to počas tých 30 dní rozmyslíš, odkaz v e-maile všetko obnoví. Súbory v offline trezore žijú len v tvojom telefóne a pri zmazaní účtu sa z tohto zariadenia odstránia. Ak máš Daili Plus, zruš ho najprv v App Store alebo na Google Play — zmazaním účtu sa predplatné nezruší."
+    "deleteWhat": "Čo bude ďalej: tvoj účet sa okamžite deaktivuje a dostaneš e-mail s odkazom na zrušenie. Po 30-dňovej lehote sa tvoj účet a údaje, ktoré sú s ním spojené (profil a tebou vytvorené termíny, zoznamy, recepty a fotky), natrvalo zmažú z našich serverov. Ak si to počas tých 30 dní rozmyslíš, odkaz v e-maile všetko obnoví. Súbory v offline trezore žijú v tvojom telefóne a pri zmazaní účtu sa z tohto zariadenia odstránia. Ak máš Daili Plus, zruš ho najprv v App Store alebo na Google Play — zmazaním účtu sa predplatné nezruší."
   },
 
   "notfound": {

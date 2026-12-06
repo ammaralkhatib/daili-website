@@ -363,7 +363,7 @@
       },
       {
         "q": "Toimiiko se ilman verkkoa?",
-        "a": "Kalenterin, listat ja tehtävät voit lukea ilman yhteyttä, ja muutokset synkronoituvat heti kun olet taas verkossa. Holvin kuvat ja asiakirjat ovat aina ilman verkkoa — ne ovat vain sinun puhelimessasi."
+        "a": "Kalenterin, listat ja tehtävät voit lukea ilman yhteyttä, ja muutokset synkronoituvat heti kun olet taas verkossa. Holvin kuvat ja asiakirjat ovat aina ilman verkkoa — ne ovat sinun puhelimessasi."
       },
       {
         "q": "Voinko tuoda nykyisen kalenterini?",
@@ -379,7 +379,7 @@
       },
       {
         "q": "Missä tietoni säilytetään?",
-        "a": "Kalenterisi, listasi ja perheen tiedot ovat palvelimillamme Saksassa (EU). Holvin kuvat ja asiakirjat eivät poistu puhelimestasi koskaan. Myös muistiinpanojen kuvat ja tallenteet pysyvät puhelimessasi, ellet valitse Daili-pilveä (osa Daili Plussaa), joka säilyttää nekin Saksassa. Tarkemmin <a href=\"/privacy.html\">tietosuojaselosteessa</a>."
+        "a": "Kalenterisi, listasi ja perheen tiedot ovat palvelimillamme Saksassa (EU). Holvin kuvat ja asiakirjat pysyvät puhelimessasi, ellet jaa kansiota tai albumia perheesi kanssa — silloin ne kulkevat päästä päähän salattuina ja odottavat palvelimellamme enintään 30 päivää. Myös muistiinpanojen kuvat ja tallenteet pysyvät puhelimessasi, ellet valitse Daili-pilveä (osa Daili Plussaa), joka säilyttää nekin Saksassa. Tarkemmin <a href=\"/privacy.html\">tietosuojaselosteessa</a>."
       },
       {
         "q": "Miten poistan tilini?",
@@ -405,7 +405,7 @@
       "<strong>Verkossa:</strong> osoitteessa app.daili.app napsauta nimeäsi &rarr; Tili &rarr; Poista tili.",
       "<strong>Sähköpostilla:</strong> kirjoita osoitteeseen <a href=\"mailto:support@daili.app?subject=Poista%20tilini\"><strong>support@daili.app</strong></a> tilisi sähköpostiosoitteesta, aiheena ”Poista tilini”."
     ],
-    "deleteWhat": "Mitä sitten tapahtuu: tilisi suljetaan heti ja saat sähköpostin, jossa on peruutuslinkki. Kolmenkymmenen päivän määräajan jälkeen tilisi ja siihen liittyvät tiedot (profiili sekä luomasi menot, listat, reseptit ja kuvat) poistetaan lopullisesti palvelimiltamme. Jos muutat mielesi noiden 30 päivän aikana, sähköpostin linkki palauttaa kaiken. Offline-holvin tiedostot ovat vain puhelimessasi ja poistuvat, kun tili poistetaan siltä laitteelta. Jos sinulla on Daili Plus, peru se ensin App Storessa tai Google Playssa — tilin poistaminen ei peru tilausta."
+    "deleteWhat": "Mitä sitten tapahtuu: tilisi suljetaan heti ja saat sähköpostin, jossa on peruutuslinkki. Kolmenkymmenen päivän määräajan jälkeen tilisi ja siihen liittyvät tiedot (profiili sekä luomasi menot, listat, reseptit ja kuvat) poistetaan lopullisesti palvelimiltamme. Jos muutat mielesi noiden 30 päivän aikana, sähköpostin linkki palauttaa kaiken. Offline-holvin tiedostot ovat puhelimessasi ja poistuvat, kun tili poistetaan siltä laitteelta. Jos sinulla on Daili Plus, peru se ensin App Storessa tai Google Playssa — tilin poistaminen ei peru tilausta."
   },
 
   "notfound": {
