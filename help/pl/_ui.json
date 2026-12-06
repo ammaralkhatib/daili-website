@@ -39,6 +39,7 @@
     "contacts": { "title": "Kontakty", "summary": "Numery, których potrzebuje twoja rodzina: lekarz, szkoła, opiekunka." },
     "habits": { "title": "Nawyki i nagrody", "summary": "Budujcie nawyki razem i zbierajcie gwiazdki na rodzinne nagrody." },
     "cycle": { "title": "Cykl", "summary": "Śledź swój okres prywatnie — dane zostają w twoim telefonie." },
+    "nutrition": { "title": "Odżywianie", "summary": "Prywatny dziennik posiłków dla dorosłych — zostaje na twoim telefonie." },
     "vault": { "title": "Dokumenty i zdjęcia", "summary": "Papiery i zdjęcia w telefonie, poukładane w folderach i albumach." },
     "anywhere": { "title": "Widżety, przeglądarka i ekran na ścianie", "summary": "daili na ekranie głównym telefonu, w przeglądarce i na ekranie na ścianie." },
     "notifications": { "title": "Powiadomienia", "summary": "Wybierz, o czym daili cię powiadamia, i kiedy." },

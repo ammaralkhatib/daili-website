@@ -37,6 +37,7 @@
     "contacts": { "title": "Kontakte", "summary": "Die Nummern, die eure Familie braucht: Arzt, Schule, Babysitter." },
     "habits": { "title": "Gewohnheiten & Belohnungen", "summary": "Baut gemeinsam Gewohnheiten auf und sammelt Sterne für Belohnungen für die ganze Familie." },
     "cycle": { "title": "Zyklus", "summary": "Behalte deine Periode privat im Blick – alles bleibt auf deinem Handy." },
+    "nutrition": { "title": "Ernährung", "summary": "Ein privates Ernährungstagebuch für Erwachsene – es bleibt auf deinem Handy." },
     "vault": { "title": "Dokumente & Fotos", "summary": "Papiere und Fotos auf deinem Handy, sortiert in Ordner und Alben." },
     "anywhere": { "title": "Widgets, Web & Wand", "summary": "daili auf dem Home-Bildschirm, im Browser und an einem Wandbildschirm." },
     "notifications": { "title": "Benachrichtigungen", "summary": "Wähle, worüber dich daili informiert und wann." },

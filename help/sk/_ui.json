@@ -39,6 +39,7 @@
     "contacts": { "title": "Kontakty", "summary": "Čísla, ktoré tvoja rodina potrebuje: lekár, škola, opatrovateľka." },
     "habits": { "title": "Návyky a odmeny", "summary": "Budujte návyky spoločne a zbierajte hviezdy na rodinné odmeny." },
     "cycle": { "title": "Cyklus", "summary": "Sleduj svoju menštruáciu v súkromí. Zostáva v tvojom telefóne." },
+    "nutrition": { "title": "Výživa", "summary": "Súkromný jedálny denník pre dospelých — zostáva v tvojom telefóne." },
     "vault": { "title": "Dokumenty a fotky", "summary": "Papiere a fotky v telefóne, roztriedené do priečinkov a albumov." },
     "anywhere": { "title": "Widgety, web a nástenka", "summary": "daili na ploche telefónu, v prehliadači a na obrazovke na stene." },
     "notifications": { "title": "Upozornenia", "summary": "Vyber si, na čo ťa daili upozorní a kedy." },

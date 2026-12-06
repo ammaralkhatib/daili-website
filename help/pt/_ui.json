@@ -38,6 +38,7 @@
     "contacts": { "title": "Contatos", "summary": "Os números de que sua família precisa: médico, escola, babá." },
     "habits": { "title": "Hábitos e recompensas", "summary": "Criem hábitos juntos e juntem estrelas para recompensas da família." },
     "cycle": { "title": "Ciclo", "summary": "Acompanhe sua menstruação com privacidade — tudo fica no seu celular." },
+    "nutrition": { "title": "Nutrição", "summary": "Um diário alimentar privado para adultos — tudo fica no seu celular." },
     "vault": { "title": "Documentos e fotos", "summary": "Papéis e fotos no seu celular, organizados em pastas e álbuns." },
     "anywhere": { "title": "Widgets, web e tela na parede", "summary": "O daili na tela inicial do celular, no navegador e em uma tela na parede." },
     "notifications": { "title": "Notificações", "summary": "Escolha sobre o que o daili avisa você, e quando." },

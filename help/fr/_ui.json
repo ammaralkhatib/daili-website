@@ -38,6 +38,7 @@
     "contacts": { "title": "Contacts", "summary": "Les numéros dont ta famille a besoin : médecin, école, baby-sitter." },
     "habits": { "title": "Habitudes et récompenses", "summary": "Prenez des habitudes ensemble et gagnez des étoiles pour des récompenses en famille." },
     "cycle": { "title": "Cycle", "summary": "Suis tes règles en privé : tout reste sur ton téléphone." },
+    "nutrition": { "title": "Nutrition", "summary": "Un journal alimentaire privé pour les adultes : il reste sur ton téléphone." },
     "vault": { "title": "Documents et photos", "summary": "Tes papiers et tes photos sur ton téléphone, rangés en dossiers et en albums." },
     "anywhere": { "title": "Widgets, web et écran mural", "summary": "daili sur ton écran d’accueil, dans le navigateur et sur un écran mural." },
     "notifications": { "title": "Notifications", "summary": "Choisis ce que daili te signale, et quand." },

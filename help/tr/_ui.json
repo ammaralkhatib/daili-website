@@ -37,6 +37,7 @@
     "contacts": { "title": "Kişiler", "summary": "Ailenin ihtiyaç duyduğu numaralar: doktor, okul, bebek bakıcısı." },
     "habits": { "title": "Alışkanlıklar ve ödüller", "summary": "Birlikte alışkanlık edinin ve aile ödülleri için yıldız toplayın." },
     "cycle": { "title": "Döngü", "summary": "Reglini gizlice takip et; veriler telefonunda kalır." },
+    "nutrition": { "title": "Beslenme", "summary": "Yetişkinler için özel bir yemek günlüğü — telefonunda kalır." },
     "vault": { "title": "Belgeler ve fotoğraflar", "summary": "Evrakları ve fotoğrafları telefonunda, klasör ve albümlere ayrılmış olarak tut." },
     "anywhere": { "title": "Widget'lar, web ve duvar", "summary": "daili ana ekranında, tarayıcıda ve duvardaki bir ekranda." },
     "notifications": { "title": "Bildirimler", "summary": "daili'nin sana neyi ve ne zaman bildireceğini seç." },

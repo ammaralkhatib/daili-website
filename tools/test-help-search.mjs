@@ -131,6 +131,56 @@ for (const [typed, cut] of CUTS) {
   check('ja: miss sent', p.sent.map((e) => e.subject), ['pricing']);
 }
 
+// ---- ?country=XX on an article: that country's line moves to the top --------
+// The support article (nutrition-support) lists one step per country, each led
+// by the country's name in bold, as Intl.DisplayNames writes it in the page's
+// language. The script runs on a fake article page with that list.
+function countryPage(leads, search, lang = 'en') {
+  const items = leads.map((lead) => {
+    const strong = { tagName: 'STRONG', textContent: lead };
+    return lead === null
+      ? { firstElementChild: null, firstChild: { nodeType: 3 }, text: 'plain step' }
+      : { firstElementChild: strong, firstChild: strong, text: lead };
+  });
+  const ol = {
+    children: items,
+    insertBefore(node, ref) {
+      items.splice(items.indexOf(node), 1);
+      items.splice(items.indexOf(ref), 0, node);
+    },
+  };
+  const document = {
+    documentElement: { getAttribute: (k) => (k === 'lang' ? lang : null) },
+    getElementById: () => null,
+    createElement: () => el(),
+    querySelectorAll: (sel) => (sel === '.help-article ol.help-steps' ? [ol] : []),
+  };
+  const before = globalThis.location;
+  globalThis.location = { search };
+  try {
+    // eslint-disable-next-line no-new-func
+    new Function('document', 'fetch', 'setTimeout', 'clearTimeout', 'localStorage', SRC)
+      (document, () => Promise.resolve(), () => {}, () => {}, null);
+  } finally {
+    if (before === undefined) delete globalThis.location; else globalThis.location = before;
+  }
+  return items.map((it) => it.text);
+}
+{
+  const EN = ['Austria', 'Germany', 'United Kingdom', 'United States'];
+  check('country=GB: UK first', countryPage(EN, '?country=GB'), ['United Kingdom', 'Austria', 'Germany', 'United States']);
+  check('country=us (lower case)', countryPage(EN, '?country=us')[0], 'United States');
+  check('country=AT: already first', countryPage(EN, '?country=AT'), EN);
+  check('country=FR: no line, unchanged', countryPage(EN, '?country=FR'), EN);
+  check('no country: unchanged', countryPage(EN, ''), EN);
+  check('country=ZZZ: ignored', countryPage(EN, '?country=ZZZ'), EN);
+  check('country in a longer query', countryPage(EN, '?x=1&country=DE&y=2')[0], 'Germany');
+  const DE = ['Österreich', 'Deutschland', 'Vereinigtes Königreich', 'Vereinigte Staaten'];
+  check('de: country=DE', countryPage(DE, '?country=DE', 'de')[0], 'Deutschland');
+  check('de page, English lead still matches', countryPage(['Österreich', 'United States'], '?country=US', 'de')[0], 'United States');
+  check('a step without a bold lead is skipped', countryPage(['Austria', null, 'Germany'], '?country=DE'), ['Germany', 'Austria', 'plain step']);
+}
+
 // ---- the built pages: Daili Plus is found ------------------------------------
 const built = [
   ['dist/help/index.html', ['pricing', 'costs', 'how much', 'cost']],

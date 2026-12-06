@@ -37,6 +37,7 @@
     "contacts": { "title": "Kontakter", "summary": "De numre, familien har brug for: læge, skole, babysitter." },
     "habits": { "title": "Vaner & belønninger", "summary": "Byg vaner op sammen, og saml stjerner til belønninger for hele familien." },
     "cycle": { "title": "Cyklus", "summary": "Følg din menstruation privat – alt bliver på din telefon." },
+    "nutrition": { "title": "Kost", "summary": "En privat maddagbog for voksne – den bliver på din telefon." },
     "vault": { "title": "Dokumenter & billeder", "summary": "Gem papirer og billeder på din telefon, sorteret i mapper og album." },
     "anywhere": { "title": "Widgets, web & væg", "summary": "daili på din hjemmeskærm, i browseren og på en skærm på væggen." },
     "notifications": { "title": "Notifikationer", "summary": "Vælg, hvad daili fortæller dig om, og hvornår." },

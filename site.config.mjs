@@ -1374,6 +1374,7 @@ export const HELP_TOPICS = {
   contacts:      { icon: 'people' },
   habits:       { icon: 'paw' },
   cycle:         { icon: 'cycle' },
+  nutrition:     { icon: 'meal' },
   vault:         { icon: 'folder' },
   anywhere:      { icon: 'widget' },
   notifications: { icon: 'bell' },

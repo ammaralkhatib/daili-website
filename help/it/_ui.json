@@ -38,6 +38,7 @@
     "contacts": { "title": "Contatti", "summary": "I numeri che servono alla tua famiglia: medico, scuola, babysitter." },
     "habits": { "title": "Abitudini e premi", "summary": "Costruite abitudini insieme e raccogliete stelle per i premi di famiglia." },
     "cycle": { "title": "Ciclo", "summary": "Tieni traccia delle mestruazioni in privato: i dati restano sul tuo telefono." },
+    "nutrition": { "title": "Nutrizione", "summary": "Un diario alimentare privato per adulti: resta sul tuo telefono." },
     "vault": { "title": "Documenti e foto", "summary": "Documenti e foto sul tuo telefono, ordinati in cartelle e album." },
     "anywhere": { "title": "Widget, web e schermo a parete", "summary": "daili sulla schermata Home, nel browser e su uno schermo a parete." },
     "notifications": { "title": "Notifiche", "summary": "Scegli di cosa ti avvisa daili, e quando." },

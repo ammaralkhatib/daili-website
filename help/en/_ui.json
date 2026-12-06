@@ -37,6 +37,7 @@
     "contacts": { "title": "Contacts", "summary": "The numbers your family needs: doctor, school, babysitter." },
     "habits": { "title": "Habits & rewards", "summary": "Build habits together and collect stars for family rewards." },
     "cycle": { "title": "Cycle", "summary": "Track your period privately — it stays on your phone." },
+    "nutrition": { "title": "Nutrition", "summary": "A private food diary for adults — it stays on your phone." },
     "vault": { "title": "Documents & photos", "summary": "Keep papers and photos on your phone, sorted into folders and albums." },
     "anywhere": { "title": "Widgets, web & wall", "summary": "daili on your home screen, in the browser and on a wall display." },
     "notifications": { "title": "Notifications", "summary": "Choose what daili tells you about, and when." },

@@ -36,6 +36,7 @@
     "contacts": { "title": "聯絡人", "summary": "家裡需要的號碼：醫生、學校、保母。" },
     "habits": { "title": "習慣和獎勵", "summary": "全家一起養成習慣，收集星星換家庭獎勵。" },
     "cycle": { "title": "生理週期", "summary": "私密記錄月經，資料只留在你的手機上。" },
+    "nutrition": { "title": "營養", "summary": "給成年人的私密飲食日記，只存在你的手機上。" },
     "vault": { "title": "文件和相片", "summary": "把文件和相片存在手機上，分好資料夾和相簿。" },
     "anywhere": { "title": "小工具、網頁版和掛牆螢幕", "summary": "在手機主畫面、瀏覽器和掛牆螢幕上使用 daili。" },
     "notifications": { "title": "通知", "summary": "選擇 daili 要通知你什麼，以及什麼時候通知。" },

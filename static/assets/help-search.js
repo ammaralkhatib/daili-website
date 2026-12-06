@@ -78,6 +78,40 @@
     box.hidden = false;
   })();
 
+  // ---- ?country=AT on an article: that country's line first ---------------
+  // The support article lists one line per country, each step starting with
+  // the country's name in bold, written exactly as Intl.DisplayNames names the
+  // region in the page's language ("**Austria**", "**Österreich**"). The app
+  // adds its phone's region (?country=AT); the step whose bold lead names it
+  // (in the page language or in English) moves to the top. Nothing else
+  // changes, and without a match or without Intl.DisplayNames the page stays
+  // as written.
+  (function () {
+    if (typeof location === "undefined" || !document.querySelectorAll) return;
+    var m = /[?&]country=([A-Za-z]{2})(?:&|$)/.exec(location.search || "");
+    if (!m || typeof Intl === "undefined" || !Intl.DisplayNames) return;
+    var code = m[1].toUpperCase();
+    var names = [];
+    try {
+      names.push(new Intl.DisplayNames([LOCALE], { type: "region" }).of(code));
+      names.push(new Intl.DisplayNames(["en"], { type: "region" }).of(code));
+    } catch (e) { return; }
+    names = names.filter(function (n) { return n && n !== code; }).map(function (n) { return n.trim().toLowerCase(); });
+    if (!names.length) return;
+    var lists = document.querySelectorAll(".help-article ol.help-steps");
+    for (var i = 0; i < lists.length; i++) {
+      var items = lists[i].children;
+      for (var j = 1; j < items.length; j++) {
+        var lead = items[j].firstElementChild;
+        if (!lead || lead.tagName !== "STRONG" || items[j].firstChild !== lead) continue;
+        if (names.indexOf(lead.textContent.trim().toLowerCase()) >= 0) {
+          lists[i].insertBefore(items[j], items[0]);
+          return;
+        }
+      }
+    }
+  })();
+
   // ---- search, on /help/ --------------------------------------------------
   var input = document.getElementById("help-q");
   var data = document.getElementById("help-index");

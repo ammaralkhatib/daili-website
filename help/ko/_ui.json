@@ -36,6 +36,7 @@
     "contacts": { "title": "연락처", "summary": "가족에게 필요한 번호: 의사, 학교, 베이비시터." },
     "habits": { "title": "습관과 보상", "summary": "함께 습관을 만들고 별을 모아 가족 보상을 받으세요." },
     "cycle": { "title": "생리 주기", "summary": "생리를 나만 보게 기록해요. 데이터는 휴대폰에만 있어요." },
+    "nutrition": { "title": "영양", "summary": "성인을 위한 나만의 식사 일기. 데이터는 휴대폰에만 남아요." },
     "vault": { "title": "문서와 사진", "summary": "서류와 사진을 휴대폰에 두고 폴더와 앨범으로 정리해요." },
     "anywhere": { "title": "위젯, 웹, 벽걸이 화면", "summary": "홈 화면, 브라우저, 벽걸이 화면에서도 daili를 써요." },
     "notifications": { "title": "알림", "summary": "daili가 무엇을, 언제 알려 줄지 골라요." },
