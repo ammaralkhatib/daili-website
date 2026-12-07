@@ -267,6 +267,8 @@ export const BLOG_CLUSTERS = {
  * same `cluster`. build.mjs throws on a slug that has no page, like
  * it does for an unknown `cluster`.
  *
+ * `storeBadges: true` (optional, default off) → the App Store + Google Play buttons at the end of the CTA box (for posts aimed at people ready to download).
+ *
  * `title` and `h1` are deliberately allowed to differ: the title tag is
  * competing in a search result, the H1 is being read on the page.
  *

@@ -76,13 +76,21 @@ function render(tpl, data, includes, where) {
     });
   }
 
-  // 2. conditionals — {{? path }}…{{/}} keeps the block only if truthy/non-empty
-  tpl = tpl.replace(/\{\{\?\s*([\w.]+)\s*\}\}([\s\S]*?)\{\{\/\}\}/g, (_m, key, inner) => {
-    let v;
-    try { v = lookup(data, key, where); } catch { v = false; }
-    const keep = Array.isArray(v) ? v.length > 0 : Boolean(v);
-    return keep ? inner : '';
-  });
+  // 2. conditionals — {{? path }}…{{/}} keeps the block only if truthy/non-empty.
+  // Innermost first, pass after pass, so a block may hold another one: the
+  // store-badge partial has its own {{? site.* }} blocks, and a blog post wraps
+  // it in {{? post.storeBadges }} (2026-12-03/003). A block that holds no other
+  // matches exactly as before, so pages without nesting render unchanged.
+  const cond = /\{\{\?\s*([\w.]+)\s*\}\}((?:(?!\{\{\?)[\s\S])*?)\{\{\/\}\}/g;
+  for (let prev = null; prev !== tpl;) {
+    prev = tpl;
+    tpl = tpl.replace(cond, (_m, key, inner) => {
+      let v;
+      try { v = lookup(data, key, where); } catch { v = false; }
+      const keep = Array.isArray(v) ? v.length > 0 : Boolean(v);
+      return keep ? inner : '';
+    });
+  }
 
   // 3. loops — {{# path }}…{{/}} with {{ . }} for scalars and {{ .field }} for objects
   tpl = tpl.replace(/\{\{#\s*([\w.]+)\s*\}\}([\s\S]*?)\{\{\/\}\}/g, (_m, key, inner) => {
@@ -263,6 +271,17 @@ const blogPages = BLOG_POSTS.map((post) => {
 for (const post of BLOG_POSTS) {
   if (!(post.cluster in BLOG_CLUSTERS)) {
     throw new Error(`BLOG_POSTS '${post.slug}' has cluster '${post.cluster}', which is not a key in BLOG_CLUSTERS (${Object.keys(BLOG_CLUSTERS).join(', ')})`);
+  }
+}
+
+/**
+ * `storeBadges` is optional and means one thing: `true` puts the store buttons
+ * at the end of the post's CTA box (2026-12-03/003). Anything else that is set
+ * ('yes', 1, false) is a typo or a doubt, so it throws rather than guessing.
+ */
+for (const post of BLOG_POSTS) {
+  if ('storeBadges' in post && post.storeBadges !== true) {
+    throw new Error(`BLOG_POSTS '${post.slug}' has storeBadges ${JSON.stringify(post.storeBadges)}; use storeBadges: true or leave it out`);
   }
 }
 
@@ -1945,6 +1964,9 @@ function build() {
             publishedLabel: formatDate(pg.post.published, loc),
             featureLink: postFeatureLink(pg.post, loc),
             keepReading: postKeepReading(pg.post, loc),
+            // Only the English BLOG_POSTS entry decides, in every language.
+            // The buttons read site.* and store.* from this page's own data.
+            storeBadges: pg.post.storeBadges === true,
           },
         } : {}),
         // A page may carry its own literal meta (blog posts do). Without this

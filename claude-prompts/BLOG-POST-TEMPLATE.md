@@ -25,6 +25,8 @@ requires it.
    It drives the feature page's "From the blog", the CTA line to
    `/features/<primary>/` and "Keep reading" — never hand-write those links;
    the build throws on a missing or unknown slug.
+   `storeBadges: true` when the draft's front-matter says so (store buttons at the end of the
+   CTA box; prompt `2026-12-03/003`).
    Planning Claude adds 2 in-prose links FROM existing posts TO every new post
    in the weekly SEO round; the publish prompt says which, if any — add only
    those.

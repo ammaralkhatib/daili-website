@@ -475,6 +475,19 @@ for (const f of htmlFiles) {
       fail(out, `${tag}: page does not reference its hero image ${post.image}`);
     }
 
+    // 11. the store buttons at the end of the CTA box (2026-12-03/003): a post
+    // with storeBadges: true has exactly one .post-badges in its <article>, in
+    // every language; a post without it has none. The flag lives only on the
+    // English BLOG_POSTS entry, so a translation that loses the buttons — or a
+    // post that grows them unasked — fails here, not in a reader's browser.
+    const artStart = html.indexOf('<article');
+    const article = artStart < 0 ? '' : html.slice(artStart, html.indexOf('</article>', artStart));
+    const badgeDivs = (article.match(/class="post-badges"/g) || []).length;
+    const wantBadges = post.storeBadges === true ? 1 : 0;
+    if (badgeDivs !== wantBadges) {
+      fail(out, `${tag}: has ${badgeDivs} class="post-badges" in its <article>, expected ${wantBadges} (storeBadges is ${post.storeBadges === true ? 'true' : 'not set'})`);
+    }
+
     // 9. in the sitemap — the mirror of check 4: no alternates for a post in
     // English only, exactly its languages + x-default for a translated one
     const at = sitemap.indexOf(`<loc>${wantCanonical}</loc>`);

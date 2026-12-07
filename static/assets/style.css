@@ -690,7 +690,9 @@ footer a:hover{color:var(--forest);text-decoration:underline;text-underline-offs
 .help-stuck a{font-weight:600}
 .help-updated{color:var(--muted);font-size:.9rem;margin-top:22px}
 .help-article .help-updated{color:var(--muted);font-size:.9rem}
-.help-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+/* The store buttons at the end of a help article, and at the end of a blog
+   post's CTA box when the post has storeBadges: true (2026-12-03/003). */
+.help-badges,.post-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 /* "Was this helpful?": outlined pill buttons, like the app's. */
 .help-helpful{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:28px}
 .help-helpful[hidden]{display:none}
