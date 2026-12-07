@@ -1,0 +1,28 @@
+{
+  "title": "Alternativ til Cozi: Dette bør du sjekke før familien bytter",
+  "description": "Vurderer du å forlate Cozi? Hva gratisplanen begrenser i dag, hva Gold og Max legger til, hvordan du tar med deg kalenderen, og hva du bør teste i en ny familieapp.",
+  "h1": "Ser du etter et alternativ til Cozi? Start her",
+  "imageAlt": "En mann i dress som snakker i telefonen og skriver notater ved en kjøkkenbenk, ved siden av en babybilstol",
+  "faq": [
+    {
+      "q": "Finnes det et gratis alternativ til Cozi uten 30-dagersgrensen?",
+      "a": "Ja. Flere familieapper har ingen grense for hvor langt fram du kan planlegge i gratisplanen — daili er en av dem, og det er ikke nøytralt av oss å si det. Uansett hva du velger, test det den første dagen: legg inn en hendelse seks måneder fram i tid og en bursdag for neste år."
+    },
+    {
+      "q": "Kan jeg flytte Cozi-kalenderen min til en annen app?",
+      "a": "Cozi beskriver en kalenderlenke (en \"Cozi URL\") som andre kalenderapper kan abonnere på, og sier at disse koblingene er skrivebeskyttede. En ny app som kan følge en kalenderlenke, kan vise Cozi-hendelsene dine mens du tester den. Lister må flyttes for hånd."
+    },
+    {
+      "q": "Bør jeg heller bare betale for Cozi Gold?",
+      "a": "Hvis Cozi fungerer for familien din og kalendergrensen er det eneste problemet, er Gold til $39 i året (sjekket 3. desember 2026) ofte det enkleste svaret. Bytt når mer enn én ting står i veien, eller når noen i familien ikke vil bruke Cozi."
+    },
+    {
+      "q": "Hvor lenge bør jeg bruke to apper side om side?",
+      "a": "Omtrent to uker. Lenge nok til at hver faste hendelse kommer én gang, kort nok til at ingen blir lei av å sjekke to steder."
+    }
+  ],
+  "cta": {
+    "h2": "Hva daili gjør med dette",
+    "html": "<p>Vi lager en familiekalender, så dette er et partsinnlegg, ikke et nøytralt syn. To ting kan vi si rett ut: daili har ingen grense for hvor langt fram du kan planlegge, og ingen reklame i noen plan.</p>\n<p>Hvis du prøver den, start med de fem testene over — de fungerer på oss også.</p>"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Cozi-Alternative: Was du prüfen solltest, bevor deine Familie wechselt",
+  "description": "Du überlegst, Cozi zu verlassen? Was der kostenlose Tarif heute einschränkt, was Gold und Max bringen, wie du deinen Kalender mitnimmst und was du bei jeder neuen Familien-App testen solltest.",
+  "h1": "Auf der Suche nach einer Cozi-Alternative? Fang hier an",
+  "imageAlt": "Ein Mann im Anzug telefoniert und schreibt Notizen an einer Küchentheke, neben einer Babyschale",
+  "faq": [
+    {
+      "q": "Gibt es eine kostenlose Cozi-Alternative ohne die 30-Tage-Grenze?",
+      "a": "Ja. Mehrere Familien-Apps haben im kostenlosen Tarif keine Grenze dafür, wie weit im Voraus du planen kannst — daili ist eine davon, und das ist von uns keine neutrale Aussage. Was du auch wählst, teste es am ersten Tag: Trag einen Termin in sechs Monaten und einen Geburtstag fürs nächste Jahr ein."
+    },
+    {
+      "q": "Kann ich meinen Cozi-Kalender in eine andere App übertragen?",
+      "a": "Cozi beschreibt einen Kalender-Link (eine \"Cozi URL\"), den andere Kalender-Apps abonnieren können, und sagt, dass diese Verbindungen nur lesend sind. Eine neue App, die einem Kalender-Link folgen kann, kann deine Cozi-Termine anzeigen, während du sie testest. Listen musst du von Hand übertragen."
+    },
+    {
+      "q": "Sollte ich nicht einfach für Cozi Gold bezahlen?",
+      "a": "Wenn Cozi für deine Familie funktioniert und die Kalendergrenze das einzige Problem ist, ist Gold für $39 im Jahr (geprüft am 3. Dezember 2026) oft die einfachere Lösung. Wechsle, wenn dir mehr als eine Sache im Weg steht oder wenn jemand in der Familie Cozi nicht nutzen will."
+    },
+    {
+      "q": "Wie lange sollte ich zwei Apps parallel laufen lassen?",
+      "a": "Etwa zwei Wochen. Lang genug, dass jeder regelmäßige Termin einmal vorkommt, und kurz genug, dass niemand es leid wird, an zwei Stellen nachzusehen."
+    }
+  ],
+  "cta": {
+    "h2": "Was daili daraus macht",
+    "html": "<p>Wir machen einen Familienplaner, das hier ist also die Sicht von Beteiligten, keine neutrale. Zwei Dinge können wir klar sagen: daili hat keine Grenze dafür, wie weit im Voraus du planen kannst, und keine Werbung, in keinem Tarif.</p>\n<p>Wenn du es ausprobierst, fang mit den fünf Tests oben an — sie funktionieren auch bei uns.</p>"
+  }
+}

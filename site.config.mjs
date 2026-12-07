@@ -1269,6 +1269,45 @@ export const BLOG_POSTS = [
 <p class="post-cta-link"><a href="/">See how the family calendar works →</a></p>`,
     },
   },
+  {
+    slug: 'cozi-alternative',
+    cluster: 'cozi',
+    features: ['calendar', 'lists'],
+    title: 'Cozi Alternative: What to Check Before Your Family Switches',
+    description: 'Thinking of leaving Cozi? What its free plan limits today, what Gold and Max add, how to take your calendar with you, and what to test in any new family app.',
+    h1: 'Looking for a Cozi Alternative? Start Here',
+    published: '2026-12-07',
+    updated: '2026-12-07',
+    body: 'cozi-alternative.en.html',
+    image: '/assets/img/blog/cozi-alternative.webp',
+    imageAlt: 'A man in a suit talking on the phone and writing notes at a kitchen counter, next to a baby car seat',
+    imageWidth: 1200,
+    imageHeight: 800,
+    storeBadges: true,
+    faq: [
+      {
+        q: 'Is there a free Cozi alternative without the 30-day limit?',
+        a: 'Yes. Several family apps have no limit on how far ahead you can plan on their free plan — daili is one of them, which is not a neutral thing for us to say. Whatever you pick, test it on day one: add an event six months ahead and a birthday for next year.',
+      },
+      {
+        q: 'Can I move my Cozi calendar to another app?',
+        a: 'Cozi describes a calendar link (a "Cozi URL") that other calendar apps can subscribe to, and says these connections are read-only. A new app that can follow a calendar link can show your Cozi events while you test it. Lists have to be moved by hand.',
+      },
+      {
+        q: 'Should I just pay for Cozi Gold instead?',
+        a: 'If Cozi works for your family and the calendar limit is the only problem, Gold at $39 a year (checked on 3 December 2026) is often the simpler answer. Switch when more than one thing is in your way, or when someone in the family will not use Cozi.',
+      },
+      {
+        q: 'How long should I run two apps side by side?',
+        a: 'About two weeks. Long enough for every regular event to come round once, short enough that nobody gets tired of checking two places.',
+      },
+    ],
+    cta: {
+      h2: 'What daili does with this',
+      html: `<p>We make a family planner, so this is an interested view, not a neutral one. Two things we can say plainly: daili has no limit on how far ahead you can plan, and no ads on any plan.</p>
+<p>If you try it, start with the five tests above — they work on us too.</p>`,
+    },
+  },
 ];
 
 /**

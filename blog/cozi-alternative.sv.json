@@ -1,0 +1,28 @@
+{
+  "title": "Alternativ till Cozi: det här ska du kolla innan familjen byter",
+  "description": "Funderar du på att lämna Cozi? Vad gratisplanen begränsar i dag, vad Gold och Max lägger till, hur du tar med dig kalendern och vad du ska testa i en ny familjeapp.",
+  "h1": "Letar du efter ett alternativ till Cozi? Börja här",
+  "imageAlt": "En man i kostym som pratar i telefon och skriver anteckningar vid en köksbänk, bredvid en babybilstol",
+  "faq": [
+    {
+      "q": "Finns det ett gratis alternativ till Cozi utan 30-dagarsgränsen?",
+      "a": "Ja. Flera familjeappar har ingen gräns för hur långt fram du kan planera i gratisplanen — daili är en av dem, vilket inte är något neutralt för oss att säga. Vad du än väljer, testa det första dagen: lägg in en händelse sex månader fram och en födelsedag för nästa år."
+    },
+    {
+      "q": "Kan jag flytta min Cozi-kalender till en annan app?",
+      "a": "Cozi beskriver en kalenderlänk (en \"Cozi URL\") som andra kalenderappar kan prenumerera på, och säger att de här kopplingarna är skrivskyddade. En ny app som kan följa en kalenderlänk kan visa dina Cozi-händelser medan du testar den. Listor måste flyttas för hand."
+    },
+    {
+      "q": "Borde jag bara betala för Cozi Gold i stället?",
+      "a": "Om Cozi fungerar för din familj och kalendergränsen är det enda problemet är Gold för $39 per år (kontrollerat den 3 december 2026) ofta det enklare svaret. Byt när mer än en sak står i vägen, eller när någon i familjen inte vill använda Cozi."
+    },
+    {
+      "q": "Hur länge ska jag köra två appar parallellt?",
+      "a": "Ungefär två veckor. Tillräckligt länge för att varje återkommande händelse ska hinna komma en gång, och tillräckligt kort för att ingen ska tröttna på att kolla på två ställen."
+    }
+  ],
+  "cta": {
+    "h2": "Vad daili gör med det här",
+    "html": "<p>Vi gör en familjekalender, så det här är en partsinlaga, inte en neutral bedömning. Två saker kan vi säga rakt ut: daili har ingen gräns för hur långt fram du kan planera, och ingen reklam i någon plan.</p>\n<p>Om du provar den, börja med de fem testerna ovan — de fungerar på oss också.</p>"
+  }
+}
