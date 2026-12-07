@@ -1308,6 +1308,45 @@ export const BLOG_POSTS = [
 <p>If you try it, start with the five tests above — they work on us too.</p>`,
     },
   },
+  {
+    slug: 'timetree-alternative',
+    cluster: 'cozi',
+    features: ['calendar', 'lists'],
+    title: 'TimeTree Alternative: More Than a Shared Family Calendar',
+    description: 'Moving on from TimeTree? What its free and Premium plans include, what to check before you switch, and how to keep lists and meals next to the calendar.',
+    h1: 'A TimeTree Alternative for Families Who Plan More Than Dates',
+    published: '2026-12-07',
+    updated: '2026-12-07',
+    body: 'timetree-alternative.en.html',
+    image: '/assets/img/blog/timetree-alternative.webp',
+    imageAlt: 'A couple sitting on a sofa at home, one reading and one looking at a smartphone',
+    imageWidth: 1200,
+    imageHeight: 794,
+    storeBadges: true,
+    faq: [
+      {
+        q: 'Is TimeTree free?',
+        a: 'TimeTree says it is free to start. Its Premium plan was listed at 4.49 USD a month or 44.99 USD a year when we checked on 3 December 2026, and its Premium page lists "no ads" as a Premium feature.',
+      },
+      {
+        q: 'Can TimeTree hold my shopping list and meal plan?',
+        a: 'The TimeTree pages we read on 3 December 2026 describe shared calendars, comments and files, not shopping lists or meal plans. Its help center did not load for us, so check there if you need these.',
+      },
+      {
+        q: 'Can I export my TimeTree calendar?',
+        a: 'We found no export described on TimeTree\'s website. The safe way to switch is to run both apps for about two weeks and move the coming months by hand.',
+      },
+      {
+        q: 'Will my family actually switch?',
+        a: 'Only if the new app saves them effort in the first week. Start with the shopping list — it is the thing everyone opens — and add the calendar once that habit is there.',
+      },
+    ],
+    cta: {
+      h2: 'What daili does with this',
+      html: `<p>We make a family planner, so this is an interested view. What we can say plainly: daili keeps the calendar, the lists, the meal plan and the chores in one app, and there are no ads on any plan.</p>
+<p>Try it for two weeks next to TimeTree before you decide.</p>`,
+    },
+  },
 ];
 
 /**

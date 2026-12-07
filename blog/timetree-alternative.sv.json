@@ -1,0 +1,28 @@
+{
+  "title": "Alternativ till TimeTree: mer än en delad familjekalender",
+  "description": "Funderar du på att lämna TimeTree? Vad gratisversionen och Premium innehåller, vad du ska kontrollera innan du byter och hur du får listor och måltider bredvid kalendern.",
+  "h1": "Ett alternativ till TimeTree för familjer som planerar mer än datum",
+  "imageAlt": "Ett par som sitter i en soffa hemma, den ena läser och den andra tittar på en smartphone",
+  "faq": [
+    {
+      "q": "Är TimeTree gratis?",
+      "a": "TimeTree säger att det är gratis att komma igång. Premium-planen listades för 4.49 USD per månad eller 44.99 USD per år när vi kontrollerade den 3 december 2026, och Premium-sidan listar \"no ads\" som en Premium-funktion."
+    },
+    {
+      "q": "Kan jag ha min inköpslista och matsedel i TimeTree?",
+      "a": "De TimeTree-sidor vi läste den 3 december 2026 beskriver delade kalendrar, kommentarer och filer, inte inköpslistor eller matsedlar. Hjälpcentret laddade inte för oss, så kontrollera där om du behöver det här."
+    },
+    {
+      "q": "Kan jag exportera min TimeTree-kalender?",
+      "a": "Vi hittade ingen export beskriven på TimeTrees webbplats. Det säkra sättet att byta är att köra båda apparna i ungefär två veckor och flytta de kommande månaderna för hand."
+    },
+    {
+      "q": "Kommer familjen verkligen att byta?",
+      "a": "Bara om den nya appen sparar dem arbete redan den första veckan. Börja med inköpslistan — det är den som alla öppnar — och lägg till kalendern när den vanan har satt sig."
+    }
+  ],
+  "cta": {
+    "h2": "Vad daili gör med det här",
+    "html": "<p>Vi gör en familjekalender, så det här är en partsinlaga. Det vi kan säga rakt ut: daili har kalendern, listorna, matsedeln och sysslorna i en och samma app, och det finns ingen reklam i någon plan.</p>\n<p>Prova den i två veckor bredvid TimeTree innan du bestämmer dig.</p>"
+  }
+}

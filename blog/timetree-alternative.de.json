@@ -1,0 +1,28 @@
+{
+  "title": "TimeTree-Alternative: Mehr als ein gemeinsamer Familienkalender",
+  "description": "Du willst weg von TimeTree? Was der kostenlose und der Premium-Tarif enthalten, was du vor dem Wechsel prüfen solltest und wie du Listen und Mahlzeiten neben dem Kalender hast.",
+  "h1": "Eine TimeTree-Alternative für Familien, die mehr planen als Termine",
+  "imageAlt": "Ein Paar sitzt zu Hause auf dem Sofa, eine Person liest, die andere schaut auf ein Smartphone",
+  "faq": [
+    {
+      "q": "Ist TimeTree kostenlos?",
+      "a": "TimeTree sagt, der Einstieg ist kostenlos. Der Premium-Tarif war bei unserer Prüfung am 3. Dezember 2026 mit 4.49 USD im Monat oder 44.99 USD im Jahr angegeben, und die Premium-Seite führt \"no ads\" als Premium-Funktion auf."
+    },
+    {
+      "q": "Kann TimeTree meine Einkaufsliste und meinen Essensplan aufnehmen?",
+      "a": "Die Seiten von TimeTree, die wir am 3. Dezember 2026 gelesen haben, beschreiben gemeinsame Kalender, Kommentare und Dateien, keine Einkaufslisten oder Essenspläne. Das Hilfecenter hat bei uns nicht geladen, prüf es also dort, wenn du das brauchst."
+    },
+    {
+      "q": "Kann ich meinen TimeTree-Kalender exportieren?",
+      "a": "Auf der Website von TimeTree haben wir keinen Export beschrieben gefunden. Der sichere Weg zum Wechsel: Lass beide Apps etwa zwei Wochen lang laufen und übertrag die kommenden Monate von Hand."
+    },
+    {
+      "q": "Wird meine Familie wirklich wechseln?",
+      "a": "Nur wenn die neue App ihr in der ersten Woche Arbeit spart. Fang mit der Einkaufsliste an — die öffnet jeder — und nimm den Kalender dazu, sobald diese Gewohnheit sitzt."
+    }
+  ],
+  "cta": {
+    "h2": "Was daili daraus macht",
+    "html": "<p>Wir machen einen Familienplaner, das hier ist also die Sicht von Beteiligten. Was wir klar sagen können: daili hat den Kalender, die Listen, den Essensplan und die Hausarbeiten in einer App, und es gibt keine Werbung, in keinem Tarif.</p>\n<p>Probier es zwei Wochen lang neben TimeTree aus, bevor du dich entscheidest.</p>"
+  }
+}
