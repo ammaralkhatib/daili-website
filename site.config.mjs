@@ -1347,6 +1347,45 @@ export const BLOG_POSTS = [
 <p>Try it for two weeks next to TimeTree before you decide.</p>`,
     },
   },
+  {
+    slug: 'familywall-alternative',
+    cluster: 'cozi',
+    features: ['family', 'calendar'],
+    title: 'FamilyWall Alternative: What Is Free and What Costs Extra',
+    description: 'Comparing FamilyWall with other family apps? What its free plan includes, what Premium adds, what daili does differently, and what daili does not do at all.',
+    h1: 'Looking for a FamilyWall Alternative? An Honest Comparison',
+    published: '2026-12-07',
+    updated: '2026-12-07',
+    body: 'familywall-alternative.en.html',
+    image: '/assets/img/blog/familywall-alternative.webp',
+    imageAlt: 'A father and his young son coming through the front door of their flat',
+    imageWidth: 1200,
+    imageHeight: 800,
+    storeBadges: true,
+    faq: [
+      {
+        q: 'Is FamilyWall free?',
+        a: 'Yes. Its "Standard" plan is free for the whole family and includes the shared calendar, lists, a messenger, a contact book and a recipe box. Its pricing table lists the free plan as "With ads" (checked on 3 December 2026).',
+      },
+      {
+        q: 'How much is FamilyWall Premium?',
+        a: '$44.99 a year or $7.99 a month in US dollars, with a 30-day free trial, according to FamilyWall\'s pricing page on 3 December 2026. One subscription covers the family.',
+      },
+      {
+        q: 'Is there a FamilyWall alternative with chat and location sharing?',
+        a: 'Not daili — it has neither. If those two features are why you use FamilyWall, keep them, and only look for another app for the parts you would otherwise pay for.',
+      },
+      {
+        q: 'Can I connect Google Calendar for free in another app?',
+        a: 'In daili, yes: connecting a Google calendar is part of the free app, and you can switch it to two-way. In FamilyWall, its help center marks adding a Google calendar as a Premium feature (checked on 3 December 2026).',
+      },
+    ],
+    cta: {
+      h2: 'What daili does with this',
+      html: `<p>We make a family planner, so this is an interested view. What we can say plainly: daili has no ads on any plan, and the calendar connections, the meal plan and the budget do not need a subscription.</p>
+<p>And what it does not have: chat and location sharing. If you need those, keep the app that does them.</p>`,
+    },
+  },
 ];
 
 /**

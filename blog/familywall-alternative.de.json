@@ -1,0 +1,28 @@
+{
+  "title": "FamilyWall-Alternative: Was kostenlos ist und was extra kostet",
+  "description": "Du vergleichst FamilyWall mit anderen Familien-Apps? Was der kostenlose Tarif enthält, was Premium dazubringt, was daili anders macht und was daili gar nicht kann.",
+  "h1": "Auf der Suche nach einer FamilyWall-Alternative? Ein ehrlicher Vergleich",
+  "imageAlt": "Ein Vater und sein kleiner Sohn kommen durch die Eingangstür ihrer Wohnung",
+  "faq": [
+    {
+      "q": "Ist FamilyWall kostenlos?",
+      "a": "Ja. Der Tarif \"Standard\" ist für die ganze Familie kostenlos und enthält den gemeinsamen Kalender, Listen, einen Messenger, ein Adressbuch und eine Rezeptsammlung. Die Preistabelle führt den kostenlosen Tarif als \"With ads\" (geprüft am 3. Dezember 2026)."
+    },
+    {
+      "q": "Was kostet FamilyWall Premium?",
+      "a": "$44.99 im Jahr oder $7.99 im Monat in US-Dollar, mit einer 30-tägigen kostenlosen Testphase, laut der Preisseite von FamilyWall am 3. Dezember 2026. Ein Abo gilt für die ganze Familie."
+    },
+    {
+      "q": "Gibt es eine FamilyWall-Alternative mit Chat und Standortfreigabe?",
+      "a": "daili nicht — es hat keins von beidem. Wenn diese zwei Funktionen der Grund sind, warum du FamilyWall nutzt, behalte sie und such dir eine andere App nur für die Teile, für die du sonst bezahlen würdest."
+    },
+    {
+      "q": "Kann ich in einer anderen App Google Kalender kostenlos verbinden?",
+      "a": "In daili ja: Einen Google-Kalender zu verbinden ist Teil der kostenlosen App, und du kannst ihn auf beidseitigen Abgleich umstellen. Bei FamilyWall kennzeichnet das Hilfecenter das Hinzufügen eines Google-Kalenders als Premium-Funktion (geprüft am 3. Dezember 2026)."
+    }
+  ],
+  "cta": {
+    "h2": "Was daili daraus macht",
+    "html": "<p>Wir machen einen Familienplaner, das hier ist also die Sicht von Beteiligten. Was wir klar sagen können: daili hat keine Werbung, in keinem Tarif, und die Kalenderverbindungen, der Essensplan und das Budget brauchen kein Abo.</p>\n<p>Und was es nicht hat: Chat und Standortfreigabe. Wenn du die brauchst, behalte die App, die sie anbietet.</p>"
+  }
+}

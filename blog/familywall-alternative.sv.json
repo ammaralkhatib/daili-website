@@ -1,0 +1,28 @@
+{
+  "title": "Alternativ till FamilyWall: vad som är gratis och vad som kostar extra",
+  "description": "Jämför du FamilyWall med andra familjeappar? Vad gratisplanen innehåller, vad Premium lägger till, vad daili gör annorlunda och vad daili inte gör alls.",
+  "h1": "Letar du efter ett alternativ till FamilyWall? En ärlig jämförelse",
+  "imageAlt": "En pappa och hans lille son som kommer in genom ytterdörren till sin lägenhet",
+  "faq": [
+    {
+      "q": "Är FamilyWall gratis?",
+      "a": "Ja. Planen \"Standard\" är gratis för hela familjen och innehåller den delade kalendern, listor, en meddelandefunktion, en kontaktbok och en receptsamling. Pristabellen listar gratisplanen som \"With ads\" (kontrollerat den 3 december 2026)."
+    },
+    {
+      "q": "Vad kostar FamilyWall Premium?",
+      "a": "$44.99 per år eller $7.99 per månad i amerikanska dollar, med en 30 dagars gratis provperiod, enligt FamilyWalls prissida den 3 december 2026. En prenumeration gäller hela familjen."
+    },
+    {
+      "q": "Finns det ett alternativ till FamilyWall med chatt och platsdelning?",
+      "a": "Inte daili — den har ingetdera. Om de två funktionerna är skälet till att du använder FamilyWall, behåll dem, och leta bara efter en annan app för de delar du annars skulle betala för."
+    },
+    {
+      "q": "Kan jag koppla Google Kalender gratis i en annan app?",
+      "a": "I daili, ja: att koppla en Google-kalender ingår i gratisappen, och du kan ställa om den till tvåvägs. I FamilyWall markerar hjälpcentret att lägga till en Google-kalender som en Premium-funktion (kontrollerat den 3 december 2026)."
+    }
+  ],
+  "cta": {
+    "h2": "Vad daili gör med det här",
+    "html": "<p>Vi gör en familjekalender, så det här är en partsinlaga. Det vi kan säga rakt ut: daili har ingen reklam i någon plan, och kalenderkopplingarna, matsedeln och budgeten kräver ingen prenumeration.</p>\n<p>Och det den inte har: chatt och platsdelning. Om du behöver dem, behåll appen som gör det.</p>"
+  }
+}

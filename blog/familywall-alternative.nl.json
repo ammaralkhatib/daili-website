@@ -1,0 +1,28 @@
+{
+  "title": "Alternatief voor FamilyWall: wat is gratis en wat kost extra",
+  "description": "Vergelijk je FamilyWall met andere gezinsapps? Wat het gratis abonnement bevat, wat Premium toevoegt, wat daili anders doet en wat daili helemaal niet doet.",
+  "h1": "Op zoek naar een alternatief voor FamilyWall? Een eerlijke vergelijking",
+  "imageAlt": "Een vader en zijn jonge zoon die door de voordeur hun appartement binnenkomen",
+  "faq": [
+    {
+      "q": "Is FamilyWall gratis?",
+      "a": "Ja. Het abonnement \"Standard\" is gratis voor het hele gezin en bevat de gedeelde agenda, lijsten, een messenger, een adresboek en een receptenbox. De prijstabel vermeldt het gratis abonnement als \"With ads\" (gecontroleerd op 3 december 2026)."
+    },
+    {
+      "q": "Hoeveel kost FamilyWall Premium?",
+      "a": "$44.99 per jaar of $7.99 per maand in Amerikaanse dollars, met een gratis proefperiode van 30 dagen, volgens de prijspagina van FamilyWall op 3 december 2026. Eén abonnement geldt voor het gezin."
+    },
+    {
+      "q": "Is er een alternatief voor FamilyWall met chat en locatie delen?",
+      "a": "Niet daili — dat heeft geen van beide. Zijn die twee functies de reden dat je FamilyWall gebruikt, houd ze dan, en zoek alleen een andere app voor de onderdelen waarvoor je anders zou betalen."
+    },
+    {
+      "q": "Kan ik in een andere app gratis Google Agenda koppelen?",
+      "a": "In daili wel: een Google-agenda koppelen hoort bij de gratis app, en je kunt hem op tweerichtingsverkeer zetten. Bij FamilyWall markeert het helpcentrum het toevoegen van een Google-agenda als functie van Premium (gecontroleerd op 3 december 2026)."
+    }
+  ],
+  "cta": {
+    "h2": "Wat daili hiermee doet",
+    "html": "<p>Wij maken een gezinsplanner, dus dit is een belanghebbende blik. Wat we gewoon kunnen zeggen: daili heeft geen reclame in welk abonnement dan ook, en voor de agendakoppelingen, de menuplanning en het budget heb je geen abonnement nodig.</p>\n<p>En wat het niet heeft: chat en locatie delen. Heb je die nodig, houd dan de app die dat doet.</p>"
+  }
+}
