@@ -375,7 +375,7 @@
       },
       {
         "q": "Funguje Daili s AI aplikáciami, ako sú ChatGPT a Claude?",
-        "a": "Áno. Nájdi Daili v aplikáciách (Apps) v ChatGPT alebo ho prepoj v Claude či inej AI aplikácii, ktorá podporuje MCP, a opýtaj sa, čo je dnes, alebo jej povedz, čo má pridať. Vidí len rodinu alebo skupinu, ktorú vyberieš — nikdy Rozpočet, Cyklus ani súkromné položky ostatných. <a {help:anywhere-ai-apps}>Ako prepojiť</a>"
+        "a": "Áno. Nájdi Daili v Plugins v ChatGPT alebo ho prepoj v Claude či inej AI aplikácii, ktorá podporuje MCP, a opýtaj sa, čo je dnes, alebo jej povedz, čo má pridať. Vidí len rodinu alebo skupinu, ktorú vyberieš — nikdy Rozpočet, Cyklus ani súkromné položky ostatných. <a {help:anywhere-ai-apps}>Ako prepojiť</a>"
       },
       {
         "q": "Kde sú uložené moje údaje?",

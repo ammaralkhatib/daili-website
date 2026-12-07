@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: daili gebruiken vanuit ChatGPT, Claude en andere AI-apps
 summary: Vraag ChatGPT, Claude of een andere AI-app naar de dag van je gezin en laat hem afspraken, to-do's en boodschappen toevoegen.
-keywords: ai, kunstmatige intelligentie, claude, chatgpt, openai, appcatalogus, mcp, connector, assistent, chatbot, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ai, kunstmatige intelligentie, claude, chatgpt, openai, plugins, mcp, connector, assistent, chatbot, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Vraag je AI-app: "Wat staat er dit weekend op het programma?" of "Zet melk op de boodschappenlijst."
 
-**In ChatGPT:** open **Apps**, zoek naar **Daili** en koppel hem.
+**In ChatGPT:** open **Plugins**, zoek naar **Daili** en koppel hem.
 
 **In Claude:**
 

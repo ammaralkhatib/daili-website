@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: daili'yi ChatGPT, Claude ve diğer yapay zekâ uygulamalarından kullan
 summary: ChatGPT'ye, Claude'a veya başka bir yapay zekâ uygulamasına ailenin gününü sor; etkinlik, yapılacak iş ve alışveriş eklemesine izin ver.
-keywords: yapay zeka, yapay zekâ, ai, claude, chatgpt, openai, uygulama dizini, mcp, bağlayıcı, sohbet botu, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: yapay zeka, yapay zekâ, ai, claude, chatgpt, openai, plugins, mcp, bağlayıcı, sohbet botu, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Yapay zekâ uygulamana sor: "Bu hafta sonu ne var?" ya da "Alışveriş listesine süt ekle."
 
-**ChatGPT'de:** **Apps** bölümünü aç, **Daili**'yi ara ve bağla.
+**ChatGPT'de:** **Plugins** bölümünü aç, **Daili**'yi ara ve bağla.
 
 **Claude'da:**
 

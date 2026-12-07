@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: Korzystaj z daili w ChatGPT, Claude i innych aplikacjach AI
 summary: Zapytaj ChatGPT, Claude lub inną aplikację AI o dzień twojej rodziny i pozwól dodawać wydarzenia, zadania i zakupy.
-keywords: ai, sztuczna inteligencja, claude, chatgpt, openai, katalog aplikacji, mcp, konektor, asystent, chatbot, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ai, sztuczna inteligencja, claude, chatgpt, openai, plugins, mcp, konektor, asystent, chatbot, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Zapytaj swoją aplikację AI: „Co mamy w ten weekend?” albo „Dopisz mleko do listy zakupów.”
 
-**W ChatGPT:** otwórz **Apps**, wyszukaj **Daili** i połącz je.
+**W ChatGPT:** otwórz **Plugins**, wyszukaj **Daili** i połącz je.
 
 **W Claude:**
 

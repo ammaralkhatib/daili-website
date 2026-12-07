@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: daili aus ChatGPT, Claude und anderen KI-Apps nutzen
 summary: Frag ChatGPT, Claude oder eine andere KI-App nach dem Tag deiner Familie und lass sie Termine, To-dos und Einkäufe hinzufügen.
-keywords: ki, künstliche intelligenz, claude, chatgpt, openai, app-verzeichnis, mcp, connector, assistent, chatbot, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ki, künstliche intelligenz, claude, chatgpt, openai, plugins, mcp, connector, assistent, chatbot, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Frag deine KI-App: „Was steht am Wochenende an?“ oder „Setz Milch auf die Einkaufsliste.“
 
-**In ChatGPT:** Öffne **Apps**, such nach **Daili** und verbinde es.
+**In ChatGPT:** Öffne **Plugins**, such nach **Daili** und verbinde es.
 
 **In Claude:**
 

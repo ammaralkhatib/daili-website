@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: ChatGPT, Claude 등 AI 앱에서 daili 쓰기
 summary: ChatGPT, Claude 등 AI 앱에 가족의 하루를 물어보고 일정, 할 일, 장보기를 추가하게 해 보세요.
-keywords: ai, 인공지능, claude, chatgpt, openai, 앱 디렉터리, mcp, 커넥터, 어시스턴트, 챗봇, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ai, 인공지능, claude, chatgpt, openai, plugins, mcp, 커넥터, 어시스턴트, 챗봇, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 쓰는 AI 앱에 "이번 주말에 뭐 있어?", "장보기 목록에 우유 추가해 줘"라고 말해 보세요.
 
-**ChatGPT에서:** **Apps**를 열고 **Daili**를 검색해 연결해요.
+**ChatGPT에서:** **Plugins**를 열고 **Daili**를 검색해 연결해요.
 
 **Claude에서:**
 

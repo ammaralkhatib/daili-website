@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: ChatGPT や Claude などのAIアプリから daili を使う
 summary: ChatGPT や Claude などのAIアプリに家族の一日をたずねて、予定・ToDo・買い物を追加してもらえます。
-keywords: ai, 人工知能, claude, chatgpt, openai, アプリディレクトリ, mcp, コネクタ, アシスタント, チャットボット, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ai, 人工知能, claude, chatgpt, openai, plugins, mcp, コネクタ, アシスタント, チャットボット, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 お使いのAIアプリに「今週末の予定は？」「買い物リストに牛乳を追加して」と頼めます。
 
-**ChatGPT の場合：** **Apps** を開き、**Daili** を検索して接続します。
+**ChatGPT の場合：** **Plugins** を開き、**Daili** を検索して接続します。
 
 **Claude の場合：**
 

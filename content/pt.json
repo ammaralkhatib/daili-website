@@ -375,7 +375,7 @@
       },
       {
         "q": "O Daili funciona com apps de IA como o ChatGPT e o Claude?",
-        "a": "Sim. Encontre o Daili nos apps do ChatGPT ou conecte-o no Claude ou em outro app de IA compatível com MCP e pergunte o que tem hoje ou diga o que adicionar. Ele só vê a família ou o grupo que você escolher — nunca Orçamento, Ciclo nem os itens privados dos outros. <a {help:anywhere-ai-apps}>Como conectar</a>"
+        "a": "Sim. Encontre o Daili em Plugins no ChatGPT ou conecte-o no Claude ou em outro app de IA compatível com MCP e pergunte o que tem hoje ou diga o que adicionar. Ele só vê a família ou o grupo que você escolher — nunca Orçamento, Ciclo nem os itens privados dos outros. <a {help:anywhere-ai-apps}>Como conectar</a>"
       },
       {
         "q": "Onde ficam os meus dados?",

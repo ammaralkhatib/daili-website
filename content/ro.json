@@ -375,7 +375,7 @@
       },
       {
         "q": "Funcționează Daili cu aplicații AI precum ChatGPT și Claude?",
-        "a": "Da. Găsește Daili în aplicațiile (Apps) din ChatGPT sau conectează-l în Claude ori în altă aplicație AI care acceptă MCP, apoi întreabă ce e azi sau spune-i ce să adauge. Vede doar familia sau grupul pe care îl alegi — niciodată Buget, Ciclu sau elementele private ale altora. <a {help:anywhere-ai-apps}>Cum conectezi</a>"
+        "a": "Da. Găsește Daili în Plugins din ChatGPT sau conectează-l în Claude ori în altă aplicație AI care acceptă MCP, apoi întreabă ce e azi sau spune-i ce să adauge. Vede doar familia sau grupul pe care îl alegi — niciodată Buget, Ciclu sau elementele private ale altora. <a {help:anywhere-ai-apps}>Cum conectezi</a>"
       },
       {
         "q": "Unde îmi sunt stocate datele?",

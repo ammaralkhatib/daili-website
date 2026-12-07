@@ -375,7 +375,7 @@
       },
       {
         "q": "Apakah Daili bisa dipakai dengan aplikasi AI seperti ChatGPT dan Claude?",
-        "a": "Bisa. Temukan Daili di Apps ChatGPT, atau hubungkan di Claude atau aplikasi AI lain yang mendukung MCP, lalu tanyakan ada apa hari ini atau minta ia menambahkan sesuatu. Ia hanya melihat keluarga atau grup yang kamu pilih — tidak pernah Anggaran, Siklus, atau item pribadi orang lain. <a {help:anywhere-ai-apps}>Cara menghubungkan</a>"
+        "a": "Bisa. Temukan Daili di Plugins ChatGPT, atau hubungkan di Claude atau aplikasi AI lain yang mendukung MCP, lalu tanyakan ada apa hari ini atau minta ia menambahkan sesuatu. Ia hanya melihat keluarga atau grup yang kamu pilih — tidak pernah Anggaran, Siklus, atau item pribadi orang lain. <a {help:anywhere-ai-apps}>Cara menghubungkan</a>"
       },
       {
         "q": "Di mana datanya disimpan?",

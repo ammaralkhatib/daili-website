@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: Usa daili da ChatGPT, da Claude e da altre app di IA
 summary: Chiedi a ChatGPT, a Claude o a un'altra app di IA com'è la giornata della tua famiglia e falle aggiungere eventi, cose da fare e spesa.
-keywords: ia, intelligenza artificiale, claude, chatgpt, openai, directory delle app, mcp, connettore, assistente, chatbot, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ia, intelligenza artificiale, claude, chatgpt, openai, plugins, mcp, connettore, assistente, chatbot, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Chiedi alla tua app di IA: "Cosa c'è questo weekend?" oppure "Metti il latte nella lista della spesa."
 
-**In ChatGPT:** apri **Apps**, cerca **Daili** e collegalo.
+**In ChatGPT:** apri **Plugins**, cerca **Daili** e collegalo.
 
 **In Claude:**
 

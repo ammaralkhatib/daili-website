@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: 在 ChatGPT、Claude 和其他 AI 應用程式中使用 daili
 summary: 向 ChatGPT、Claude 或其他 AI 應用程式詢問家人的一天，並讓它新增活動、待辦和購物項目。
-keywords: ai, 人工智慧, claude, chatgpt, openai, 應用程式目錄, mcp, 連接器, 助理, 聊天機器人, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ai, 人工智慧, claude, chatgpt, openai, plugins, mcp, 連接器, 助理, 聊天機器人, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 問你的 AI 應用程式：「這個週末有什麼安排？」或「把牛奶加到購物清單。」
 
-**在 ChatGPT 中：**打開 **Apps**，搜尋 **Daili** 並連結它。
+**在 ChatGPT 中：**打開 **Plugins**，搜尋 **Daili** 並連結它。
 
 **在 Claude 中：**
 

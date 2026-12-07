@@ -3,17 +3,17 @@ id: anywhere-ai-apps
 topic: anywhere
 title: Use daili from ChatGPT, Claude and other AI apps
 summary: Ask ChatGPT, Claude or another AI app about your family's day and let it add events, to-dos and shopping items.
-keywords: ai, artificial intelligence, claude, chatgpt, openai, app directory, mcp, connector, assistant, chatbot, cursor, claude code
+keywords: ai, artificial intelligence, claude, chatgpt, openai, plugins, mcp, connector, assistant, chatbot, cursor, claude code
 routes: /settings/ai-apps
 since: 1.11.0
-updated: 2026-11-23
+updated: 2026-12-07
 order: 6
 mediaPending: none on purpose: Claude's screens are English-only and change often
 related: anywhere-web, account-plus, calendar-private
 ---
 Ask your AI app "What's on this weekend?" or "Put milk on the shopping list".
 
-**In ChatGPT:** open **Apps**, search for **Daili** and connect it.
+**In ChatGPT:** open **Plugins**, search for **Daili** and connect it.
 
 **In Claude:**
 

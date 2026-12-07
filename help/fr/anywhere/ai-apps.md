@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: Utiliser daili depuis ChatGPT, Claude et d’autres applis d’IA
 summary: Demande à ChatGPT, à Claude ou à une autre appli d’IA la journée de ta famille et laisse-la ajouter des événements, des tâches et des courses.
-keywords: ia, intelligence artificielle, claude, chatgpt, openai, répertoire d’applis, mcp, connecteur, assistant, chatbot, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ia, intelligence artificielle, claude, chatgpt, openai, plugins, mcp, connecteur, assistant, chatbot, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Demande à ton appli d’IA : « Qu’est-ce qu’on a ce week-end ? » ou « Ajoute du lait à la liste de courses. »
 
-**Dans ChatGPT :** ouvre **Apps**, cherche **Daili** et connecte-le.
+**Dans ChatGPT :** ouvre **Plugins**, cherche **Daili** et connecte-le.
 
 **Dans Claude :**
 

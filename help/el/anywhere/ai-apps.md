@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: Χρησιμοποίησε το daili από το ChatGPT, το Claude και άλλες εφαρμογές ΤΝ
 summary: Ρώτα το ChatGPT, το Claude ή άλλη εφαρμογή ΤΝ για τη μέρα της οικογένειάς σου και άφησέ την να προσθέτει εκδηλώσεις, εργασίες και ψώνια.
-keywords: τν, τεχνητή νοημοσύνη, ai, claude, chatgpt, openai, κατάλογος εφαρμογών, mcp, connector, chatbot, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: τν, τεχνητή νοημοσύνη, ai, claude, chatgpt, openai, plugins, mcp, connector, chatbot, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Ρώτα την εφαρμογή ΤΝ σου: «Τι έχουμε αυτό το Σαββατοκύριακο;» ή «Βάλε γάλα στη λίστα για ψώνια.»
 
-**Στο ChatGPT:** άνοιξε **Apps**, αναζήτησε **Daili** και σύνδεσέ το.
+**Στο ChatGPT:** άνοιξε **Plugins**, αναζήτησε **Daili** και σύνδεσέ το.
 
 **Στο Claude:**
 

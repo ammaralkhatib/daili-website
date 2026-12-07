@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: Користуйся daili з ChatGPT, Claude та інших застосунків ШІ
 summary: Питай ChatGPT, Claude чи інший застосунок ШІ про день твоєї родини й дозволь йому додавати події, справи та покупки.
-keywords: ші, штучний інтелект, ai, claude, chatgpt, openai, каталог застосунків, mcp, конектор, чат-бот, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ші, штучний інтелект, ai, claude, chatgpt, openai, plugins, mcp, конектор, чат-бот, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Запитай свій застосунок ШІ: «Що в нас на вихідних?» або «Додай молоко до списку покупок.»
 
-**У ChatGPT:** відкрий **Apps**, знайди **Daili** й під’єднай його.
+**У ChatGPT:** відкрий **Plugins**, знайди **Daili** й під’єднай його.
 
 **У Claude:**
 

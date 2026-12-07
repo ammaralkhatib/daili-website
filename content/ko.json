@@ -375,7 +375,7 @@
       },
       {
         "q": "Daili를 ChatGPT나 Claude 같은 AI 앱에서 쓸 수 있나요?",
-        "a": "네. ChatGPT의 Apps에서 Daili를 찾거나, Claude 또는 MCP를 지원하는 다른 AI 앱에 연결하고 오늘 일정을 묻거나 추가할 것을 말하면 됩니다. AI 앱은 선택한 가족이나 그룹만 볼 수 있으며, 가계부, 생리 주기, 다른 사람의 비공개 항목은 절대 볼 수 없습니다. <a {help:anywhere-ai-apps}>연결 방법</a>"
+        "a": "네. ChatGPT의 Plugins에서 Daili를 찾거나, Claude 또는 MCP를 지원하는 다른 AI 앱에 연결하고 오늘 일정을 묻거나 추가할 것을 말하면 됩니다. AI 앱은 선택한 가족이나 그룹만 볼 수 있으며, 가계부, 생리 주기, 다른 사람의 비공개 항목은 절대 볼 수 없습니다. <a {help:anywhere-ai-apps}>연결 방법</a>"
       },
       {
         "q": "제 데이터는 어디에 보관되나요?",

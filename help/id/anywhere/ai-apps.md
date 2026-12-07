@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: Pakai daili dari ChatGPT, Claude, dan aplikasi AI lain
 summary: Tanyakan hari keluarga Anda kepada ChatGPT, Claude, atau aplikasi AI lain dan biarkan ia menambahkan acara, tugas, dan belanjaan.
-keywords: ai, kecerdasan buatan, claude, chatgpt, openai, direktori aplikasi, mcp, konektor, asisten, chatbot, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ai, kecerdasan buatan, claude, chatgpt, openai, plugins, mcp, konektor, asisten, chatbot, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Tanyakan kepada aplikasi AI Anda: "Ada apa akhir pekan ini?" atau "Tambahkan susu ke daftar belanja."
 
-**Di ChatGPT:** buka **Apps**, cari **Daili**, lalu hubungkan.
+**Di ChatGPT:** buka **Plugins**, cari **Daili**, lalu hubungkan.
 
 **Di Claude:**
 

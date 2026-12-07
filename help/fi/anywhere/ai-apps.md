@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: Käytä dailia ChatGPT:stä, Claudesta ja muista tekoälysovelluksista
 summary: Kysy ChatGPT:ltä, Claudelta tai muulta tekoälysovellukselta perheen päivästä ja anna sen lisätä tapahtumia, tehtäviä ja ostoksia.
-keywords: tekoäly, ai, claude, chatgpt, openai, sovellushakemisto, mcp, connector, avustaja, chatbot, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: tekoäly, ai, claude, chatgpt, openai, plugins, mcp, connector, avustaja, chatbot, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Kysy tekoälysovellukseltasi: ”Mitä viikonloppuna on?” tai ”Lisää maito ostoslistalle.”
 
-**ChatGPT:ssä:** avaa **Apps**, hae **Daili** ja yhdistä se.
+**ChatGPT:ssä:** avaa **Plugins**, hae **Daili** ja yhdistä se.
 
 **Claudessa:**
 

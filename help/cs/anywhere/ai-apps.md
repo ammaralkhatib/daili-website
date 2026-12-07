@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: Používej daili z ChatGPT, Claude a jiných AI aplikací
 summary: Zeptej se ChatGPT, Claude nebo jiné AI aplikace na den tvé rodiny a nech ji přidat události, úkoly a nákupy.
-keywords: ai, umělá inteligence, claude, chatgpt, openai, katalog aplikací, mcp, konektor, asistent, chatbot, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ai, umělá inteligence, claude, chatgpt, openai, plugins, mcp, konektor, asistent, chatbot, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 Zeptej se své AI aplikace: „Co nás čeká o víkendu?“ nebo „Přidej mléko na nákupní seznam.“
 
-**V ChatGPT:** otevři **Apps**, vyhledej **Daili** a propoj ho.
+**V ChatGPT:** otevři **Plugins**, vyhledej **Daili** a propoj ho.
 
 **V Claude:**
 

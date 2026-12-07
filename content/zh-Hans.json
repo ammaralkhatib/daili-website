@@ -375,7 +375,7 @@
       },
       {
         "q": "Daili 能和 ChatGPT、Claude 这样的 AI 应用一起用吗？",
-        "a": "可以。在 ChatGPT 的 Apps 中找到 Daili，也可以在 Claude 或其他支持 MCP 的 AI 应用中连接它，然后问今天有什么安排，或告诉它要添加什么。它只能看到你选择的家庭或群组——永远看不到预算、生理周期或别人的私密项目。<a {help:anywhere-ai-apps}>如何连接</a>"
+        "a": "可以。在 ChatGPT 的 Plugins 中找到 Daili，也可以在 Claude 或其他支持 MCP 的 AI 应用中连接它，然后问今天有什么安排，或告诉它要添加什么。它只能看到你选择的家庭或群组——永远看不到预算、生理周期或别人的私密项目。<a {help:anywhere-ai-apps}>如何连接</a>"
       },
       {
         "q": "我的数据存在哪里？",

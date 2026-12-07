@@ -2,12 +2,12 @@
 id: anywhere-ai-apps
 title: ใช้ daili จาก ChatGPT, Claude และแอป AI อื่น
 summary: ถาม ChatGPT, Claude หรือแอป AI อื่นเกี่ยวกับวันของครอบครัว และให้มันเพิ่มกิจกรรม สิ่งที่ต้องทำ และรายการซื้อของ
-keywords: ai, ปัญญาประดิษฐ์, claude, chatgpt, openai, ไดเรกทอรีแอป, mcp, ตัวเชื่อมต่อ, ผู้ช่วย, แชทบอท, cursor, claude code
-translatedFrom: 2026-11-23
+keywords: ai, ปัญญาประดิษฐ์, claude, chatgpt, openai, plugins, mcp, ตัวเชื่อมต่อ, ผู้ช่วย, แชทบอท, cursor, claude code
+translatedFrom: 2026-12-07
 ---
 ถามแอป AI ของคุณว่า "สุดสัปดาห์นี้มีอะไรบ้าง" หรือ "เพิ่มนมลงในรายการซื้อของ"
 
-**ใน ChatGPT:** เปิด **Apps** ค้นหา **Daili** แล้วเชื่อมต่อ
+**ใน ChatGPT:** เปิด **Plugins** ค้นหา **Daili** แล้วเชื่อมต่อ
 
 **ใน Claude:**
 
