@@ -3,7 +3,7 @@ id: vault-photos
 title: Photos et albums
 summary: Crée des albums, ajoute des photos depuis ta pellicule ou l'appareil photo, et vois toutes tes photos au même endroit.
 keywords: photos, images, album, albums, pellicule, galerie, prendre une photo, toutes les photos, partager une photo, afficher dans
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Garde les photos de famille rangées dans des albums.
 
@@ -19,6 +19,6 @@ Pour modifier ou supprimer un album, touche son **⋮**, puis **Modifier** ou **
 
 Si tu as deux familles ou groupes ou plus, **Afficher dans** te laisse choisir **Toutes mes familles** ou une seule famille. Une petite étiquette marque les albums affichés seulement dans celle-ci.
 
-Comme le dit la ligne sous les albums, elles sont seulement sur ce téléphone, et toi seul les vois.
+Comme le dit la ligne sous les albums, les albums privés sont seulement sur ce téléphone, et toi seul les vois.
 
 > Note: daili garde sa propre copie de chaque photo, donc supprimer l'une ne supprime jamais l'autre.

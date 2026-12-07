@@ -3,7 +3,7 @@ id: vault-photos
 title: Zdjęcia i albumy
 summary: Twórz albumy, dodawaj zdjęcia z galerii albo aparatu i oglądaj wszystkie zdjęcia w jednym miejscu.
 keywords: zdjęcia, fotki, album, albumy, galeria, rolka aparatu, zrób zdjęcie, wszystkie zdjęcia, udostępnij zdjęcie, pokaż w
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Trzymaj rodzinne zdjęcia poukładane w albumach.
 
@@ -19,6 +19,6 @@ Trzymaj rodzinne zdjęcia poukładane w albumach.
 
 Jeśli jesteś w dwóch lub więcej rodzinach albo grupach, w polu **Pokaż w** wybierasz **Wszystkie moje rodziny** albo jedną rodzinę. Mała etykieta oznacza albumy widoczne tylko w tej rodzinie.
 
-Jak mówi informacja pod albumami, są tylko na tym telefonie i widzisz je tylko ty.
+Jak mówi informacja pod albumami, prywatne albumy są tylko na tym telefonie i widzisz je tylko ty.
 
 > Note: daili trzyma własną kopię każdego zdjęcia, więc usunięcie jednej nigdy nie usuwa drugiej.

@@ -7,7 +7,7 @@ keywords: photos, pictures, album, albums, camera roll, gallery, take photo, all
 routes: /photos, /photos/all, /photos/:albumId
 tryIt: /photos
 since: 1.0.0
-updated: 2026-11-30
+updated: 2026-12-07
 order: 3
 media: vault-photos
 related: vault-where, vault-documents
@@ -26,6 +26,6 @@ To change or delete an album, tap its **⋮**, then **Edit** or **Delete**.
 
 In two or more families or groups, **Show in** picks **All my families** or one family. A small tag marks albums shown only in this one.
 
-As the line under the albums says, they are only on this phone, and only you see them.
+As the line under the albums says, private albums are only on this phone, and only you see them.
 
 > Note: daili keeps its own copy of each photo, so deleting one never deletes the other.

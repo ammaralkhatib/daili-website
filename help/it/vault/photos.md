@@ -3,7 +3,7 @@ id: vault-photos
 title: Foto e album
 summary: Crea album, aggiungi foto dal rullino o dalla fotocamera, e vedi tutte le foto in un solo posto.
 keywords: foto, immagini, album, rullino, galleria, scattare una foto, tutte le foto, condividere foto, fotocamera, mostra in
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Tieni le foto di famiglia ordinate in album.
 
@@ -19,6 +19,6 @@ Per modificare o eliminare un album, tocca il suo **⋮**, poi **Modifica** o **
 
 Se sei in due o più famiglie o gruppi, con **Mostra in** scegli **Tutte le mie famiglie** o una sola famiglia. Una piccola etichetta segna gli album mostrati solo in questa.
 
-Come dice la riga sotto gli album, sono solo su questo telefono, e solo tu le vedi.
+Come dice la riga sotto gli album, gli album privati sono solo su questo telefono, e solo tu li vedi.
 
 > Note: daili tiene una sua copia di ogni foto, quindi eliminarne una non elimina mai l'altra.

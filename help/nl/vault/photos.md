@@ -3,7 +3,7 @@ id: vault-photos
 title: Foto’s en albums
 summary: Maak albums, voeg foto’s toe uit je fotoalbum of van de camera, en zie al je foto’s op één plek.
 keywords: foto’s, fotos, afbeeldingen, album, albums, fotoalbum, galerij, foto maken, alle foto’s, tonen in
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Bewaar gezinsfoto’s geordend in albums.
 
@@ -19,6 +19,6 @@ Om een album te wijzigen of te verwijderen, tik je op zijn **⋮** en dan op **B
 
 Zit je in twee of meer gezinnen of groepen, dan kies je bij **Tonen in** voor **Al mijn gezinnen** of één gezin. Een klein label markeert albums die alleen in dit gezin staan.
 
-Zoals de regel onder de albums zegt, staan ze alleen op deze telefoon, en alleen jij ziet ze.
+Zoals de regel onder de albums zegt, staan privéalbums alleen op deze telefoon, en alleen jij ziet ze.
 
 > Note: daili bewaart een eigen kopie van elke foto, dus verwijder je de ene, dan blijft de andere staan.

@@ -3,7 +3,7 @@ id: vault-photos
 title: Fotky a alba
 summary: Vytvářej alba, přidávej obrázky z galerie nebo z fotoaparátu a měj všechny fotky na jednom místě.
 keywords: fotky, fotografie, obrázky, album, alba, galerie, vyfotit, všechny fotky, sdílet fotku, zobrazit v
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Měj rodinné fotky roztříděné v albech.
 
@@ -19,6 +19,6 @@ Pokud chceš album změnit nebo smazat, klepni na jeho **⋮** a pak na **Upravi
 
 Když jsi ve dvou nebo více rodinách či skupinách, u volby **Zobrazit v** vybereš **Všechny mé rodiny**, nebo jednu rodinu. Malý štítek označuje alba, která se ukazují jen v této rodině.
 
-Jak říká řádek pod alby, jsou jen v tomto telefonu a vidíš je jen ty.
+Jak říká řádek pod alby, soukromá alba jsou jen v tomto telefonu a vidíš je jen ty.
 
 > Note: daili si u každé fotky drží vlastní kopii, takže smazání jedné nikdy nesmaže tu druhou.

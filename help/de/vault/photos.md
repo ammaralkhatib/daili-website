@@ -3,7 +3,7 @@ id: vault-photos
 title: Fotos und Alben
 summary: Erstelle Alben, füg Bilder aus deinem Fotoalbum oder von der Kamera hinzu und sieh alle Fotos an einem Ort.
 keywords: fotos, bilder, album, alben, fotoalbum, galerie, foto aufnehmen, alle fotos, foto teilen, zeigen in
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Bewahre Familienfotos sortiert in Alben auf.
 
@@ -19,6 +19,6 @@ Um ein Album zu ändern oder zu löschen, tippe auf sein **⋮** und dann auf **
 
 Bist du in zwei oder mehr Familien oder Gruppen, wählst du bei **Zeigen in** entweder **In allen Familien** oder eine einzelne Familie. Ein kleines Etikett markiert Alben, die nur in dieser Familie erscheinen.
 
-Wie der Hinweis unter den Alben sagt, sind sie nur auf diesem Handy, und nur du siehst sie.
+Wie der Hinweis unter den Alben sagt, sind private Alben nur auf diesem Handy, und nur du siehst sie.
 
 > Note: daili behält eine eigene Kopie jedes Fotos: Löschst du eines, bleibt das andere.

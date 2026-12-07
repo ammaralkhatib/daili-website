@@ -318,7 +318,7 @@ export const BLOG_POSTS = [
     // being hard-coded into a template twenty posts have to share.
     cta: {
       h2: 'What daili does with this',
-      html: `<p>Daili has a documents vault built for exactly the second half of this article. Files you put in it are stored <strong>on your device only</strong> — they are never uploaded to our servers and are not part of any backup we hold. That means they are there with no signal, and they are not sitting in a company's cloud waiting on an account password.</p>
+      html: `<p>Daili has a documents vault built for exactly the second half of this article. Files you put in it are stored <strong>on your device</strong> — unless you share a folder with your family (then end-to-end encrypted), they are never uploaded to our servers and are not part of any backup we hold. That means they are there with no signal, and they are not sitting in a company's cloud waiting on an account password.</p>
 <p>It also means the vault is not a backup. Your originals still need the safe, and anything irreplaceable still needs a copy somewhere else. The vault is the ten-second answer, not the fire answer.</p>
 <p class="post-cta-link"><a href="/">See how the documents vault works →</a></p>`,
     },
@@ -353,7 +353,7 @@ export const BLOG_POSTS = [
     ],
     cta: {
       h2: 'What daili does with this',
-      html: `<p>Daili's documents vault is built for the second half of this article. Files you put in it are stored <strong>on your device only</strong> — never uploaded to our servers, and not part of any backup we hold. So they open in airplane mode, in a hospital basement, abroad with the data switched off.</p>
+      html: `<p>Daili's documents vault is built for the second half of this article. Files you put in it are stored <strong>on your device</strong> — unless you share a folder (then end-to-end encrypted), never uploaded to our servers, and not part of any backup we hold. So they open in airplane mode, in a hospital basement, abroad with the data switched off.</p>
 <p>That also means the vault is not a backup. Your originals still belong in the safe, and the other adult still needs their own copy. The vault is the part that is in your pocket.</p>
 <p class="post-cta-link"><a href="/">See how the documents vault works →</a></p>`,
     },
@@ -395,7 +395,7 @@ export const BLOG_POSTS = [
     ],
     cta: {
       h2: 'What daili does with this',
-      html: `<p>Daili has a documents vault for the instant set — the six or seven files you need at a school office or a hospital desk. Files in it are stored <strong>on your device only</strong>: never uploaded to our servers, not part of any backup we hold. They open with no signal.</p>
+      html: `<p>Daili has a documents vault for the instant set — the six or seven files you need at a school office or a hospital desk. Files in it are stored <strong>on your device</strong>: unless you share a folder (then end-to-end encrypted), never uploaded to our servers, not part of any backup we hold. They open with no signal.</p>
 <p>It is not a filing cabinet and it is not a backup. The originals still belong in the safe. The vault is the part you carry.</p>
 <p class="post-cta-link"><a href="/">See how the documents vault works →</a></p>`,
     },
@@ -501,7 +501,7 @@ export const BLOG_POSTS = [
     cta: {
       h2: 'What daili does with this',
       html: `<p>The handover page is the sort of thing you write once and then cannot find. Keep the filled-in version in daili's documents vault with the insurance card and the vaccination record, and it is <a href="/blog/digital-family-emergency-binder/">on your phone next time</a> — including the version you can send to a sitter in seconds.</p>
-<p>Vault files are stored <strong>on your device only</strong>: never uploaded to our servers, and not part of any backup we hold.</p>
+<p>Vault files are stored <strong>on your device</strong>: unless you share a folder or album (then end-to-end encrypted), never uploaded to our servers, and not part of any backup we hold.</p>
 <p class="post-cta-link"><a href="/">See how the documents vault works →</a></p>`,
     },
   },
@@ -570,7 +570,7 @@ export const BLOG_POSTS = [
     ],
     cta: {
       h2: 'What daili does with this',
-      html: `<p>Daili's documents vault holds this set. Files in it are stored <strong>on your device only</strong> — never uploaded to our servers, and not part of any backup we hold. So they open in airplane mode, in a hospital basement, or abroad with data off.</p>
+      html: `<p>Daili's documents vault holds this set. Files in it are stored <strong>on your device</strong> — unless you share a folder (then end-to-end encrypted), never uploaded to our servers, and not part of any backup we hold. So they open in airplane mode, in a hospital basement, or abroad with data off.</p>
 <p>That also means it is not a backup. The originals still belong somewhere safe.</p>
 <p class="post-cta-link"><a href="/">See how the documents vault works →</a></p>`,
     },
@@ -614,7 +614,7 @@ export const BLOG_POSTS = [
 <p><strong>Funding:</strong> free today, with no ads, no advertising networks, no data sold, and no analytics on this website — no cookies either. By our own question 2 that should make you suspicious, so: daili is free because it is new and small, and if we ever add paid extras, everything free today stays free for the people already here.</p>
 <p><strong>Export:</strong> there is a data export endpoint.</p>
 <p><strong>Deletion:</strong> account deletion with a 30-day grace period, then a hard delete.</p>
-<p><strong>Photos and documents:</strong> the vault is stored <strong>on your device only</strong>. Vault files are never uploaded to our servers and are not in any backup we hold.</p>
+<p><strong>Photos and documents:</strong> the vault is stored <strong>on your device</strong>. Unless you share a folder or album (then end-to-end encrypted), vault files are never uploaded to our servers and are not in any backup we hold.</p>
 <p class="post-cta-link"><a href="/privacy.html">Read our privacy policy →</a></p>`,
     },
   },
@@ -687,7 +687,7 @@ export const BLOG_POSTS = [
     cta: {
       h2: 'What daili does with this',
       html: `<p>Write it once, then keep the signed copy in daili's documents vault with the insurance card and the vaccination record. It is on your phone when a clinic asks, and you can send it in seconds.</p>
-<p>Vault files are stored <strong>on your device only</strong> — never uploaded to our servers and not part of any backup we hold.</p>
+<p>Vault files are stored <strong>on your device</strong> — unless you share a folder or album (then end-to-end encrypted), never uploaded to our servers and not part of any backup we hold.</p>
 <p class="post-cta-link"><a href="/">See how the documents vault works →</a></p>`,
     },
   },
@@ -839,7 +839,7 @@ export const BLOG_POSTS = [
 <p><strong>Where the data lives:</strong> Germany, with Host Europe GmbH. <strong>Firebase</strong> (Google) handles sign-in and push notifications and processes limited technical data, such as device tokens, outside the EU under standard contractual clauses.</p>
 <p><strong>Portability:</strong> there is a data export endpoint.</p>
 <p><strong>Erasure:</strong> account deletion with a 30-day grace period, then a hard delete.</p>
-<p><strong>Children's data in the vault:</strong> photos and documents are stored <strong>on your device only</strong> — never uploaded to our servers, not in any backup we hold.</p>
+<p><strong>Children's data in the vault:</strong> photos and documents are stored <strong>on your device</strong> — unless you share a folder or album (then end-to-end encrypted), never uploaded to our servers, not in any backup we hold.</p>
 <p>Run the test in this article on us.</p>
 <p class="post-cta-link"><a href="/privacy.html">Read our privacy policy →</a></p>`,
     },
@@ -1125,7 +1125,7 @@ export const BLOG_POSTS = [
     cta: {
       h2: 'What daili does with this',
       html: `<p>Two things that matter for this particular article, and they are the ones we would want to know as a user.</p>
-<p>Daili has a data export, so you never have to ask permission to take a copy. And vault documents are stored <strong>on your device only</strong> — never uploaded to our servers — which means the files you care about most are not ours to lose, whatever happens to us.</p>
+<p>Daili has a data export, so you never have to ask permission to take a copy. And vault documents are stored <strong>on your device</strong> — never uploaded to our servers unless you share a folder, and then end-to-end encrypted — which means the files you care about most are not ours to lose, whatever happens to us.</p>
 <p class="post-cta-link"><a href="/privacy.html">Read our privacy policy →</a></p>`,
     },
   },
@@ -1195,7 +1195,7 @@ export const BLOG_POSTS = [
     cta: {
       h2: 'What daili does with this',
       html: `<p>Daili is not for sale and we have no acquisition to announce — but that is a statement about today, and today is not a commitment.</p>
-<p>What is written down: our privacy policy says who we are, where the server is (Germany, with Host Europe GmbH), and that there is a data export. Vault documents are stored <strong>on your device only</strong> and are never uploaded, so they are not part of any company's assets in the first place.</p>
+<p>What is written down: our privacy policy says who we are, where the server is (Germany, with Host Europe GmbH), and that there is a data export. Vault documents are stored <strong>on your device</strong> and are never uploaded unless you share a folder (then end-to-end encrypted), so they are not part of any company's assets in the first place.</p>
 <p>Hold us to the checklist above.</p>
 <p class="post-cta-link"><a href="/privacy.html">Read our privacy policy →</a></p>`,
     },

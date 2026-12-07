@@ -1,19 +1,21 @@
 ---
 id: vault-where
 title: Belgelerin ve fotoğrafların nerede saklanır
-summary: Belgeler ve Fotoğraflar bu telefonda kalır. daili onları asla yüklemez ve ailenle paylaşmaz; telefonunun kendi yedeği onları saklayabilir.
+summary: Belgeler ve Fotoğraflar bu telefonda kalır. daili paylaşmadığın bir klasörü ya da albümü asla yüklemez; telefonunun kendi yedeği onları saklayabilir.
 keywords: yedek, yedekleme, bulut, eşitleme, özel, güvenli, yeni telefon, kayıp telefon, belgeler, fotoğraflar, paylaş, nerede
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-07
 ---
-Belgeler ve Fotoğraflar, daili'deki özel çekmecendir. Oraya koyduğun her şey bu telefonda kalır, başka hiçbir yerde değil.
+Belgeler ve Fotoğraflar, bu telefonda saklanan özel çekmecendir.
 
 ![Beş klasörlü Belgeler ekranı: Önemli evraklar, Sigorta, Okul, Araba ve Fişler.](vault-where)
 
-1. **Onları yalnızca sen görürsün.** Ailen göremez ve daili'nin sunucularına hiçbir şey gönderilmez.
-2. **Telefonunun yedeği onları saklayabilir.** iPhone: iCloud yedeğindedir ve o yedekten kurulan yeni bir iPhone'a geri gelir (iCloud'da yer varsa). Android: belgeler Google yedeğindedir (daili için en fazla 25 MB); fotoğraflar yalnızca telefondan telefona doğrudan aktarımla (kablo ya da Wi-Fi) taşınır.
-3. **Çıkış yapmak onları korur.** Bu telefonda aynı hesapla yeniden giriş yap, geri gelirler.
+1. **Onları yalnızca sen görürsün,** bir klasör ya da albüm paylaşmadıkça.
+2. **Telefonunun yedeği onları saklayabilir.** iPhone: iCloud yedeği onları o yedekten kurulan yeni bir iPhone'a getirir (iCloud'da yer varsa). Android: belgeler Google yedeğindedir (daili için en fazla 25 MB); fotoğraflar yalnızca telefondan telefona doğrudan aktarımla taşınır.
+3. **Çıkış yapmak onları korur.** Burada yeniden giriş yap, geri gelirler.
 4. **Hesabını uygulamada silmek onları kaldırır**, hem de hemen.
 
-daili kendi kopyasını tutar, yani burada bir dosyayı silmek aslını asla silmez. Önemli olan her şeyin aslını başka bir yerde de sakla, örneğin e-postanda ya da bir bulut hizmetinde.
+Paylaşılan dosyalar uçtan uca şifreli gider: daili onları açamaz; sunucumuzda en fazla 30 gün bekler. **Klasörleri ve albümleri ailenle paylaş** yazısına bak.
 
-> Note: Bir etkinliğe eklediğin belge ya da fotoğrafta **Yalnızca bu cihazda** yazar. Ailen etkinliği görür ama dosyayı görmez.
+daili kendi kopyasını tutar: burada bir dosyayı silmek aslını asla silmez. Önemli dosyaların aslını başka bir yerde de sakla.
+
+> Note: Bir etkinliğe eklediğin dosyada **Yalnızca bu cihazda** yazar. Ailen etkinliği görür ama dosyayı görmez.

@@ -1,19 +1,21 @@
 ---
 id: vault-where
 title: Dónde se guardan tus documentos y fotos
-summary: Documentos y Fotos se quedan en este teléfono. daili nunca los sube ni los comparte con tu familia; la copia de seguridad del teléfono puede guardarlos.
+summary: Documentos y Fotos se quedan en este teléfono. daili nunca sube una carpeta o un álbum que no compartas; la copia de seguridad del teléfono puede guardarlos.
 keywords: copia de seguridad, backup, nube, sincronizar, privado, seguro, teléfono nuevo, teléfono perdido, documentos, fotos, compartir, dónde
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-07
 ---
-Documentos y Fotos son tu cajón privado en daili. Todo lo que guardas ahí se queda en este teléfono, y en ningún otro sitio.
+Documentos y Fotos son tu cajón privado, guardado en este teléfono.
 
 ![La pantalla Documentos con cinco carpetas: Documentos importantes, Seguros, Colegio, Coche y Recibos.](vault-where)
 
-1. **Solo los ves tú.** Tu familia no, y no se envía nada a los servidores de daili.
-2. **La copia de seguridad del teléfono puede guardarlos.** iPhone: están en la copia de iCloud y vuelven en un iPhone nuevo configurado desde ella (si iCloud tiene espacio). Android: los documentos están en la copia de Google (hasta 25 MB para daili); las fotos solo pasan con una transferencia directa de teléfono a teléfono (cable o wifi).
-3. **Cerrar sesión los conserva.** Vuelve a iniciar sesión con la misma cuenta en este teléfono, y vuelven a estar.
+1. **Solo los ves tú,** salvo que compartas una carpeta o un álbum.
+2. **La copia de seguridad del teléfono puede guardarlos.** iPhone: la copia de iCloud los lleva a un iPhone nuevo configurado desde ella (si iCloud tiene espacio). Android: los documentos están en la copia de Google (hasta 25 MB para daili); las fotos solo pasan con una transferencia directa de teléfono a teléfono.
+3. **Cerrar sesión los conserva.** Vuelve a iniciar sesión aquí, y vuelven a estar.
 4. **Eliminar tu cuenta en la app los borra** al momento.
 
-daili guarda su propia copia, así que eliminar un archivo aquí nunca elimina el original. Guarda también el original de todo lo importante en otro sitio, como tu correo o una nube.
+Los archivos compartidos viajan con cifrado de extremo a extremo: daili no puede abrirlos; esperan en nuestro servidor 30 días como mucho. Mira **Comparte carpetas y álbumes con tu familia**.
 
-> Note: Un documento o una foto que adjuntas a un evento dice **Solo en este dispositivo**. Tu familia ve el evento, pero no el archivo.
+daili guarda su propia copia: eliminar un archivo aquí nunca elimina el original. Guarda también los originales importantes en otro sitio.
+
+> Note: Un archivo adjunto a un evento dice **Solo en este dispositivo**. Tu familia ve el evento, no el archivo.

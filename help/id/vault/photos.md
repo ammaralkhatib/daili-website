@@ -3,7 +3,7 @@ id: vault-photos
 title: Foto dan album
 summary: Buat album, tambah gambar dari galeri foto atau kamera, dan lihat semua foto di satu tempat.
 keywords: foto, gambar, album, galeri, galeri foto, ambil foto, semua foto, bagikan foto, tampilkan di
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Simpan foto keluarga rapi dalam album.
 
@@ -19,6 +19,6 @@ Untuk mengubah atau menghapus album, ketuk **⋮** di album itu, lalu **Edit** a
 
 Kalau Anda ada di dua keluarga atau grup atau lebih, **Tampilkan di** memilih **Semua keluarga saya** atau satu keluarga. Label kecil menandai album yang hanya tampil di keluarga ini.
 
-Seperti kata baris di bawah album, foto-foto ini hanya ada di ponsel ini, dan hanya Anda yang melihatnya.
+Seperti kata baris di bawah album, album pribadi hanya ada di ponsel ini, dan hanya Anda yang melihatnya.
 
 > Note: daili menyimpan salinannya sendiri untuk tiap foto, jadi menghapus yang satu tidak pernah menghapus yang lain.

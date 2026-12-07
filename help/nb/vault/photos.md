@@ -3,7 +3,7 @@ id: vault-photos
 title: Bilder og album
 summary: Lag album, legg til bilder fra kamerarullen eller kameraet, og se alle bildene på ett sted.
 keywords: bilder, foto, album, kamerarull, galleri, ta et bilde, alle bilder, del bilde, vis i
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Hold familiens bilder sortert i album.
 
@@ -19,6 +19,6 @@ Vil du endre eller slette et album, trykker du på **⋮** på det, og så på *
 
 Er du i to eller flere familier eller grupper, velger du under **Vis i** enten **Alle familiene mine** eller én familie. Et lite merke viser album som bare vises i denne.
 
-Som linjen under albumene sier, er de bare på denne telefonen, og bare du ser dem.
+Som linjen under albumene sier, er private album bare på denne telefonen, og bare du ser dem.
 
 > Note: daili lagrer sin egen kopi av hvert bilde, så sletter du det ene, slettes aldri det andre.

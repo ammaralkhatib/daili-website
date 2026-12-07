@@ -1,19 +1,21 @@
 ---
 id: vault-where
 title: Gdzie są przechowywane twoje dokumenty i zdjęcia
-summary: Dokumenty i Zdjęcia zostają na tym telefonie. daili nigdy ich nie wysyła ani nie udostępnia rodzinie; kopia zapasowa telefonu może je zachować.
+summary: Dokumenty i Zdjęcia zostają na tym telefonie. daili nigdy nie wysyła folderu ani albumu, którego nie udostępniasz; kopia zapasowa telefonu może je zachować.
 keywords: kopia zapasowa, backup, chmura, synchronizacja, prywatne, bezpieczne, nowy telefon, zgubiony telefon, dokumenty, zdjęcia, udostępnij, gdzie
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-07
 ---
-Dokumenty i Zdjęcia to twoja prywatna szuflada w daili. Wszystko, co tam włożysz, zostaje na tym telefonie i nigdzie indziej.
+Dokumenty i Zdjęcia to twoja prywatna szuflada, która zostaje na tym telefonie.
 
 ![Ekran Dokumenty z pięcioma folderami: Ważne dokumenty, Ubezpieczenia, Szkoła, Samochód i Paragony.](vault-where)
 
-1. **Widzisz je tylko ty.** Twoja rodzina ich nie widzi i nic nie jest wysyłane na serwery daili.
-2. **Kopia zapasowa telefonu może je zachować.** iPhone: są w kopii iCloud i wracają na nowym iPhonie skonfigurowanym z tej kopii (jeśli w iCloud jest miejsce). Android: dokumenty są w kopii Google (do 25 MB dla daili); zdjęcia przechodzą tylko przy bezpośrednim przenoszeniu z telefonu na telefon (kabel albo Wi-Fi).
-3. **Wylogowanie ich nie usuwa.** Zaloguj się ponownie na to samo konto na tym telefonie, a wrócą.
+1. **Widzisz je tylko ty,** chyba że udostępnisz folder albo album.
+2. **Kopia zapasowa telefonu może je zachować.** iPhone: kopia iCloud przenosi je na nowego iPhone'a skonfigurowanego z tej kopii (jeśli w iCloud jest miejsce). Android: dokumenty są w kopii Google (do 25 MB dla daili); zdjęcia przechodzą tylko przy bezpośrednim przenoszeniu z telefonu na telefon.
+3. **Wylogowanie ich nie usuwa.** Zaloguj się tu ponownie, a wrócą.
 4. **Usunięcie konta w aplikacji je kasuje** od razu.
 
-daili trzyma własną kopię, więc usunięcie pliku tutaj nigdy nie usuwa oryginału. Oryginał wszystkiego, co ważne, trzymaj też gdzie indziej, na przykład w poczcie albo w chmurze.
+Udostępnione pliki są przesyłane z szyfrowaniem end-to-end: daili nie może ich otworzyć; czekają na naszym serwerze najwyżej 30 dni. Zobacz **Udostępniaj foldery i albumy rodzinie**.
 
-> Note: Dokument albo zdjęcie dołączone do wydarzenia ma napis **Tylko na tym urządzeniu**. Twoja rodzina widzi wydarzenie, ale nie plik.
+daili trzyma własną kopię: usunięcie pliku tutaj nigdy nie usuwa oryginału. Ważne oryginały trzymaj też gdzie indziej.
+
+> Note: Plik dołączony do wydarzenia ma napis **Tylko na tym urządzeniu**. Twoja rodzina widzi wydarzenie, ale nie plik.

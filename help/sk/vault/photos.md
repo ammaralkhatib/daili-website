@@ -3,7 +3,7 @@ id: vault-photos
 title: Fotky a albumy
 summary: Vytváraj albumy, pridávaj obrázky z galérie alebo fotoaparátu a pozri si všetky fotky na jednom mieste.
 keywords: fotky, obrázky, album, albumy, galéria, fotoaparát, odfotiť, všetky fotky, zdieľať fotku, zobraziť v
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Maj rodinné fotky roztriedené v albumoch.
 
@@ -19,6 +19,6 @@ Ak chceš album zmeniť alebo vymazať, ťukni na jeho **⋮** a potom na **Upra
 
 Ak máš dve či viac rodín alebo skupín, v nastavení **Zobraziť v** vyberieš **Všetky moje rodiny** alebo jednu rodinu. Malá značka označuje albumy, ktoré sa zobrazujú len v tejto.
 
-Ako hovorí riadok pod albumami, sú len v tomto telefóne a vidíš ich len ty.
+Ako hovorí riadok pod albumami, súkromné albumy sú len v tomto telefóne a vidíš ich len ty.
 
 > Note: daili si drží vlastnú kópiu každej fotky, takže vymazanie jednej nikdy nevymaže druhú.

@@ -3,7 +3,7 @@ id: vault-photos
 title: Foton och album
 summary: Skapa album, lägg till bilder från bildbiblioteket eller kameran, och se alla foton på ett ställe.
 keywords: foton, bilder, album, bildbibliotek, galleri, kamerarulle, ta foto, alla foton, dela foto, visa i
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-07
 ---
 Förvara familjens foton sorterade i album.
 
@@ -19,6 +19,6 @@ För att ändra eller ta bort ett album trycker du på dess **⋮** och sedan p�
 
 Är du med i två eller fler familjer eller grupper väljer du **Alla mina familjer** eller en familj vid **Visa i**. En liten etikett markerar album som bara visas i den här familjen.
 
-Som raden under albumen säger finns de bara på den här telefonen, och bara du ser dem.
+Som raden under albumen säger finns privata album bara på den här telefonen, och bara du ser dem.
 
 > Note: daili har en egen kopia av varje foto, så tar du bort den ena finns den andra kvar.
