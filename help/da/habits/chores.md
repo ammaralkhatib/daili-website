@@ -3,7 +3,7 @@ id: habits-chores
 title: Pligter: del opgaverne derhjemme
 summary: Forældre tilføjer pligter som opvasken. Alle gør det, på skift eller først til mølle, og pligter giver stjerner.
 keywords: pligter, pligt, husarbejde, opgaver, opvask, på skift, først til mølle, pligtplan, børn, stjerner, arkivér, vægskærm
-translatedFrom: 2026-12-02
+translatedFrom: 2026-12-08
 ---
 Pligter vises i **Vaner** under vanerne. Kun forældre tilføjer og ændrer dem.
 
@@ -13,7 +13,7 @@ Pligter vises i **Vaner** under vanerne. Kun forældre tilføjer og ændrer dem.
 2. Tryk på et forslag, eller skriv et navn. Vælg antallet af **Stjerner**.
 3. Under **Hvem gør det?** vælger du personerne.
 4. Med to eller flere vælger du under **Hvordan deles den?** mellem **Alle gør det**, **På skift** og **Først til mølle**. Ved **På skift** trækker du i ≡ for at ændre, hvem der starter.
-5. Under **Hvornår?** vælger du **Hver dag**, **Bestemte dage**, **Et par gange om ugen** eller **Kun én gang**.
+5. Under **Hvornår?** vælger du **Hver dag**, **Bestemte dage**, **Et par gange om ugen** eller **Kun én gang**. Et **Tidspunkt på dagen** viser pligten fra 5:00, 12:00 eller 17:00, til dagen er slut.
 6. Tryk på **Tilføj pligt**.
 
 ![Hvad vil du tilføje? med Vane og Pligt. Pligt er markeret med en cirkel.](habits-new-chooser)

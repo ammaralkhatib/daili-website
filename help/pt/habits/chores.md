@@ -3,7 +3,7 @@ id: habits-chores
 title: Afazeres: dividam as tarefas de casa
 summary: Os pais adicionam afazeres, como lavar a louça. Todos fazem, revezamento ou quem fizer primeiro, e os afazeres dão estrelas.
 keywords: afazeres, afazer, tarefas de casa, trabalho doméstico, louça, revezamento, quem fizer primeiro, escala, crianças, estrelas, arquivar, tela de parede
-translatedFrom: 2026-12-02
+translatedFrom: 2026-12-08
 ---
 Os afazeres aparecem em **Hábitos**, embaixo dos hábitos. Só os pais adicionam e mudam afazeres.
 
@@ -13,7 +13,7 @@ Os afazeres aparecem em **Hábitos**, embaixo dos hábitos. Só os pais adiciona
 2. Toque numa sugestão ou digite um nome. Escolha as **Estrelas**.
 3. Em **Quem faz?**, escolha as pessoas.
 4. Com duas ou mais, em **Como é dividido?**, escolha **Todos fazem**, **Revezamento** ou **Quem fizer primeiro**. No revezamento, arraste ≡ para mudar quem começa.
-5. Em **Quando?**, escolha **Todos os dias**, **Alguns dias**, **Algumas vezes por semana** ou **Só uma vez**.
+5. Em **Quando?**, escolha **Todos os dias**, **Alguns dias**, **Algumas vezes por semana** ou **Só uma vez**. Um **Período do dia** mostra o afazer a partir das 5:00, das 12:00 ou das 17:00 até o fim do dia.
 6. Toque em **Adicionar afazer**.
 
 ![O que você quer adicionar? com Hábito e Afazer. Afazer está circulado.](habits-new-chooser)

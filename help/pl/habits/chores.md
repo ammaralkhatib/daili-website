@@ -3,7 +3,7 @@ id: habits-chores
 title: Obowiązki: dzielcie się pracami w domu
 summary: Rodzice dodają obowiązki, np. zmywanie. Każdy to robi, na zmianę albo kto pierwszy, ten lepszy, a obowiązki dają gwiazdki.
 keywords: obowiązki, obowiązek, prace domowe, sprzątanie, zmywanie, na zmianę, kto pierwszy, grafik, dzieci, gwiazdki, archiwizuj, ekran ścienny
-translatedFrom: 2026-12-02
+translatedFrom: 2026-12-08
 ---
 Obowiązki są na ekranie **Nawyki** pod nawykami. Dodawać i zmieniać je mogą tylko rodzice.
 
@@ -13,7 +13,7 @@ Obowiązki są na ekranie **Nawyki** pod nawykami. Dodawać i zmieniać je mogą
 2. Dotknij propozycji albo wpisz nazwę. Wybierz **Gwiazdki**.
 3. W sekcji **Kto to robi?** wybierz osoby.
 4. Przy dwóch lub więcej osobach w sekcji **Jak go dzielimy?** wybierz **Każdy to robi**, **Na zmianę** albo **Kto pierwszy, ten lepszy**. Przy zmianach przeciągnij ≡, żeby ustalić, kto zaczyna.
-5. W sekcji **Kiedy?** wybierz **Codziennie**, **W wybrane dni**, **Kilka razy w tygodniu** albo **Tylko raz**.
+5. W sekcji **Kiedy?** wybierz **Codziennie**, **W wybrane dni**, **Kilka razy w tygodniu** albo **Tylko raz**. **Pora dnia** pokazuje obowiązek od 5:00, 12:00 lub 17:00 do końca dnia.
 6. Dotknij **Dodaj obowiązek**.
 
 ![Panel Co chcesz dodać? z opcjami Nawyk i Obowiązek. Zakreślony jest Obowiązek.](habits-new-chooser)

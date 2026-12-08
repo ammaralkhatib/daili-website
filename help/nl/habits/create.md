@@ -3,7 +3,7 @@ id: habits-create
 title: Een gewoonte maken of wijzigen
 summary: Begin een gewoonte vanuit een sjabloon, een bewaarde gewoonte of je eigen idee, en kies een pictogram, een kleur, wie en hoe vaak.
 keywords: nieuwe gewoonte, gewoonte maken, sjabloon, pictogram, kleur, gewoonte bewerken, teller, bewaarde gewoonte, bepaalde dagen, om de 2 weken, herhalen
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-08
 ---
 ![Het formulier Nieuwe gewoonte met Bepaalde dagen, dinsdag en Herhalen: Om de 2 weken. De regel Herhalen is omcirkeld.](habits-create)
 
@@ -17,6 +17,8 @@ translatedFrom: 2026-11-29
 ![Het venster Kies een pictogram met zijn groepen. Het zoekveld is omcirkeld.](habits-icons)
 
 ![Het formulier Nieuwe gewoonte. Sterren: ronde knoppen 0, 1, 2, 3, 5 en 10, met 1 ster voor elke dag dat het gedaan is. De knoppen Sterren zijn omcirkeld.](habits-create-stars)
+
+Onder **Hoe vaak?** kies je een **Moment van de dag**: **Ochtend**, **Middag**, **Avond** of **Hele dag**. De gewoonte verschijnt vanaf 5:00, 12:00 of 17:00 uur en blijft staan tot het einde van de dag.
 
 Om elke 2 tot 8 weken te herhalen, tik je bij **Herhalen** op **+** en kies je de dag bij **Eerste keer** (bij bewerken: **Volgende keer**).
 

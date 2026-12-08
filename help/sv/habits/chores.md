@@ -3,7 +3,7 @@ id: habits-chores
 title: Sysslor: dela på jobben hemma
 summary: Föräldrar lägger till sysslor som disken. Alla gör det, ni turas om eller först till kvarn, och sysslor ger stjärnor.
 keywords: sysslor, syssla, hushållsarbete, hemsysslor, disk, turas om, först till kvarn, schema, barn, stjärnor, arkivera, väggskärm
-translatedFrom: 2026-12-02
+translatedFrom: 2026-12-08
 ---
 Sysslor visas i **Vanor** under vanorna. Bara föräldrar lägger till och ändrar dem.
 
@@ -13,7 +13,7 @@ Sysslor visas i **Vanor** under vanorna. Bara föräldrar lägger till och ändr
 2. Tryck på ett förslag eller skriv ett namn. Välj antal **Stjärnor**.
 3. Under **Vem gör det?** väljer du personer.
 4. Med två eller fler väljer du under **Hur delas den?** mellan **Alla gör det**, **Turas om** och **Först till kvarn**. När ni turas om drar du i ≡ för att ändra vem som börjar.
-5. Under **När?** väljer du **Varje dag**, **Vissa dagar**, **Några gånger i veckan** eller **Bara en gång**.
+5. Under **När?** väljer du **Varje dag**, **Vissa dagar**, **Några gånger i veckan** eller **Bara en gång**. En **Tid på dagen** visar sysslan från 5:00, 12:00 eller 17:00 till dagens slut.
 6. Tryck på **Lägg till syssla**.
 
 ![Vad vill du lägga till? med Vana och Syssla. Syssla är inringad.](habits-new-chooser)

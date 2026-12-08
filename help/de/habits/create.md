@@ -3,7 +3,7 @@ id: habits-create
 title: Eine Gewohnheit erstellen oder ändern
 summary: Starte eine Gewohnheit mit einer Vorlage, einer gespeicherten oder deiner eigenen Idee, und wähle Symbol, Farbe, wer und wie oft.
 keywords: neue gewohnheit, gewohnheit erstellen, vorlage, symbol, farbe, gewohnheit bearbeiten, zähler, gespeicherte gewohnheit, bestimmte tage, alle 2 wochen, wiederholen
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-08
 ---
 ![Das Formular Neue Gewohnheit mit An bestimmten Tagen, Dienstag und Wiederholen: Alle 2 Wochen. Die Zeile Wiederholen ist eingekreist.](habits-create)
 
@@ -17,6 +17,8 @@ translatedFrom: 2026-11-29
 ![Das Fenster Symbol wählen mit seinen Gruppen. Das Suchfeld ist eingekreist.](habits-icons)
 
 ![Das Formular Neue Gewohnheit. Sterne: runde Buttons 0, 1, 2, 3, 5 und 10, dazu 1 Stern für jeden Tag, an dem sie erledigt ist. Die Buttons Sterne sind eingekreist.](habits-create-stars)
+
+Unter **Wie oft?** wählst du eine **Tageszeit**: **Morgens**, **Nachmittags**, **Abends** oder **Jederzeit**. Sie erscheint ab 5:00, 12:00 oder 17:00 Uhr und bleibt bis zum Ende des Tages.
 
 Um alle 2 bis 8 Wochen zu wiederholen, tippe bei **Wiederholen** auf **+** und wähle dann unter **Erstes Mal** den Tag (beim Bearbeiten: **Nächstes Mal**).
 

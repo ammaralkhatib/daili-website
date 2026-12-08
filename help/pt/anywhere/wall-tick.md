@@ -3,18 +3,18 @@ id: anywhere-wall-tick
 title: Marcar e adicionar coisas na tela de parede
 summary: Toque numa tarefa, num item de compras, num hábito ou num afazer na tela da família, e ele conta para a pessoa certa. Lá você também adiciona coisas e aproveita as recompensas.
 keywords: tela de parede, tela da família, tablet, marcar, concluir, quem fez, desfazer, adicionar, recompensas, crianças, tarefas de casa
-translatedFrom: 2026-12-02
+translatedFrom: 2026-12-08
 ---
-Numa tela da família, toque numa tarefa, num item de compras, num hábito ou num afazer para marcar para a pessoa dele. Itens de compras, tarefas sem ninguém ou com várias pessoas e hábitos em conjunto perguntam **Quem fez?** Crianças sem login ganham o crédito pelos hábitos e afazeres.
+Toque numa tarefa, num item de compras, num hábito ou num afazer para marcar. Itens de compras, tarefas sem ninguém ou com várias pessoas e hábitos em conjunto perguntam **Quem fez?** Crianças sem login ganham o crédito.
 
-Os afazeres aparecem na coluna de cada pessoa, em **Afazeres**. **Revezamento** aparece só para quem está na vez hoje. **Quem fizer primeiro** aparece para todos até alguém marcar; se alguém foi mais rápido, a linha mostra quem pegou.
+Os afazeres ficam na coluna de cada pessoa: **Revezamento** na vez de hoje, **Quem fizer primeiro** para todos até alguém marcar, depois quem pegou.
 
-**Desfazer** aparece por 5 segundos (não em tarefas que se repetem). Devolva itens comprados com "3 feitos" no cartão de compras.
+**Desfazer** aparece por 5 segundos. O **+** adiciona eventos, tarefas, compras e refeições.
 
-O **+** redondo no canto superior direito adiciona eventos, tarefas, compras e refeições. Primeiro escolha quem está adicionando.
+Cada coluna mostra o que cabe agora. O que fica para depois espera numa caixinha no fim da coluna (como "2 esta noite"); toque nela para ver o que vem e quando.
 
-Um responsável toca em **Fizemos!** numa recompensa completa. **Recompensa** embaixo de uma coluna adiciona uma; só um responsável adiciona uma para uma só pessoa. Os dois perguntam antes **Quem é você?**.
+Numa recompensa completa, um responsável toca em **Fizemos!** **Recompensa** embaixo de uma coluna adiciona uma (uma pessoa: só responsável). Os dois perguntam antes **Quem é você?**.
 
-O modo jogo mostra o companheiro de cada pessoa e uma festa quando tudo está feito. O botão de som no canto inferior esquerdo silencia os sons do jogo.
+O modo jogo mostra o companheiro de cada pessoa e uma festa quando tudo está feito, uma vez por parte do dia. O botão de som silencia.
 
-> Note: Um quadro aberto com **Abrir o quadro aqui** ou **Iniciar modo parede** com o seu próprio login só mostra as coisas.
+> Note: Um quadro aberto com o seu próprio login só mostra as coisas.

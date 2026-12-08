@@ -3,7 +3,7 @@ id: habits-create
 title: Vytvořit nebo změnit návyk
 summary: Začni návyk ze šablony, z uloženého návyku nebo z vlastního nápadu a vyber ikonu, barvu, kdo ho dělá a jak často.
 keywords: nový návyk, vytvořit návyk, šablona, ikona, barva, upravit návyk, počítadlo, uložený návyk, vybrané dny, každé 2 týdny, opakovat
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-08
 ---
 ![Formulář Nový návyk s volbami Ve vybrané dny, úterý a Opakovat: Každé 2 týdny. Zakroužkovaný je řádek Opakovat.](habits-create)
 
@@ -17,6 +17,8 @@ translatedFrom: 2026-11-29
 ![Panel Vyber ikonu se skupinami. Zakroužkované je pole hledání.](habits-icons)
 
 ![Formulář Nový návyk. Hvězdy: kulatá tlačítka 0, 1, 2, 3, 5 a 10, 1 hvězda za každý den, kdy je hotovo. Tlačítka Hvězdy jsou zakroužkovaná.](habits-create-stars)
+
+V části **Jak často?** vyber **Denní dobu**: **Ráno**, **Odpoledne**, **Večer** nebo **Kdykoli**. Návyk se zobrazí od 5:00, 12:00 nebo 17:00 a zůstane do konce dne.
 
 Pokud chceš opakovat každé 2 až 8 týdnů, klepni u **Opakovat** na **+** a pak vyber datum v poli **Poprvé** (při úpravě: **Příště**).
 

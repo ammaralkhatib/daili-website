@@ -3,7 +3,7 @@ id: habits-chores
 title: Aufgaben: Arbeiten im Haushalt teilen
 summary: Eltern legen Aufgaben wie Abwaschen an. Alle machen es, abwechselnd oder wer zuerst kommt – und Aufgaben bringen Sterne.
 keywords: aufgaben, aufgabe, hausarbeit, haushalt, abwaschen, abwechselnd, wer zuerst kommt, putzplan, kinder, sterne, archivieren, wandbildschirm
-translatedFrom: 2026-12-02
+translatedFrom: 2026-12-08
 ---
 Aufgaben stehen in **Gewohnheiten** unter den Gewohnheiten. Nur Eltern legen sie an und ändern sie.
 
@@ -13,7 +13,7 @@ Aufgaben stehen in **Gewohnheiten** unter den Gewohnheiten. Nur Eltern legen sie
 2. Tippe auf einen Vorschlag oder gib einen Namen ein. Wähle die **Sterne**.
 3. Wähle unter **Wer macht es?** die Personen.
 4. Bei zwei oder mehr wählst du unter **Wie wird sie geteilt?** **Alle machen es**, **Abwechselnd** oder **Wer zuerst kommt**. Beim Abwechseln ziehst du an ≡, um zu ändern, wer anfängt.
-5. Wähle unter **Wann?** **Jeden Tag**, **An bestimmten Tagen**, **Ein paar Mal pro Woche** oder **Nur einmal**.
+5. Wähle unter **Wann?** **Jeden Tag**, **An bestimmten Tagen**, **Ein paar Mal pro Woche** oder **Nur einmal**. Eine **Tageszeit** zeigt sie ab 5:00, 12:00 oder 17:00 Uhr bis zum Ende des Tages.
 6. Tippe auf **Aufgabe hinzufügen**.
 
 ![Was möchtest du hinzufügen? mit Gewohnheit und Aufgabe. Aufgabe ist eingekreist.](habits-new-chooser)
