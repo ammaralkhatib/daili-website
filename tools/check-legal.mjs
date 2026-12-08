@@ -90,6 +90,15 @@ const WEB_PLUS_MUST_CONTAIN = { terms: ['Stripe'], privacy: ['id="web-plus"', 'S
 const WEB_PLUS_WHY = 'Daili Plus bought on the web (Stripe as the seller) is in every locale — see claude-prompts/2026-12-03/002';
 
 /**
+ * Share reward (#571): the gift rules (Terms section 6, after "Founders") and
+ * what the gift program stores (privacy, after the web-plus paragraph). The app's
+ * "Rules for gifts" link opens terms#gift. Both anchors are on a <p>, invisible
+ * to the <h2> id comparison below.
+ */
+const GIFT_MUST_CONTAIN = { terms: ['id="gift"'], privacy: ['id="gift"'] };
+const GIFT_WHY = 'the share reward (gifts for sharing Daili) is in every locale — see claude-prompts/2026-12-07/001';
+
+/**
  * Notes keep pictures, drawings and recordings — on the phone, or in Daili
  * cloud at Hetzner — and can be spoken, summarised and given link previews.
  * Every reader must find where those files go and who stores them. All three
@@ -338,6 +347,10 @@ for (const id of LEGAL_IDS) {
 
     for (const must of WEB_PLUS_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${WEB_PLUS_WHY}`);
+    }
+
+    for (const must of GIFT_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${GIFT_WHY}`);
     }
 
     for (const must of NOTES_MUST_CONTAIN[id]) {

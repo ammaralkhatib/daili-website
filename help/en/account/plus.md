@@ -10,7 +10,7 @@ since: 1.9.0
 updated: 2026-12-03
 media: plus-sheet
 order: 10
-related: notes-pictures-voice, calendar-photo, meals-suggest, account-delete
+related: notes-pictures-voice, calendar-photo, meals-suggest, account-delete, account-share-gift
 ---
 Free families get 3 AI actions per calendar month. Plus gives the family 50, and 5 GB of Daili cloud.
 
