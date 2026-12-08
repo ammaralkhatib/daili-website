@@ -2,8 +2,8 @@
 id: account-plus
 title: Daili Plus：更多 AI 操作和 Daili 雲端
 summary: 全家共用一個年度方案：每月 50 次 AI 操作和 5 GB 的 Daili 雲端。其他功能仍然免費。
-keywords: 多少錢, 費用, 付費, 進階版, 會員, 升級, 帳單, stripe, 網頁版, 取消訂閱, 退款, 發票
-translatedFrom: 2026-12-03
+keywords: 多少錢, 費用, 付費, link, 會員, 升級, 帳單, stripe, 網頁版, 取消訂閱, 退款, 發票
+translatedFrom: 2026-12-08
 ---
 免費家庭每個日曆月有 3 次 AI 操作。Plus 給全家 50 次，另有 5 GB 的 Daili 雲端。
 
@@ -13,7 +13,7 @@ translatedFrom: 2026-12-03
 2. 點**開通 Plus**：歐元區每年 €9.99，以你的幣別顯示。沒有試用期。
 3. 換了新手機？點**恢復購買**。
 
-在 app.daili.app 上，按一下你的名字，再按一下 **Daili Plus**。款項由 Stripe 收取；收據會用電子郵件寄給你。
+在 app.daili.app 上，按一下你的名字，再按一下 **Daili Plus**。款項由 Stripe 以 **Link** 名義收取：結帳頁、電子郵件收據和信用卡帳單上都顯示 Link（扣款以 LINK.COM 開頭）。
 
 Plus 屬於你購買時打開的那個家庭。即使你有多個家庭，每人也只能有一個訂閱。
 

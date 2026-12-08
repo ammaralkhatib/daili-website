@@ -2,8 +2,8 @@
 id: account-plus
 title: Daili Plus: più azioni IA e Cloud Daili
 summary: Un solo abbonamento annuale per tutta la famiglia: 50 azioni IA al mese e 5 GB di Cloud Daili. Tutto il resto resta gratis.
-keywords: quanto, prezzi, pagare, pagamento, premium, abbonarsi, fatturazione, stripe, web, disdire, rimborso, fattura
-translatedFrom: 2026-12-03
+keywords: quanto, prezzi, pagare, pagamento, link, abbonarsi, fatturazione, stripe, web, disdire, rimborso, fattura
+translatedFrom: 2026-12-08
 ---
 Le famiglie gratis hanno 3 azioni IA per mese di calendario. Daili Plus ne dà 50 alla famiglia, e 5 GB di Cloud Daili.
 
@@ -13,7 +13,7 @@ Le famiglie gratis hanno 3 azioni IA per mese di calendario. Daili Plus ne dà 5
 2. Tocca **Passa a Plus**: €9.99 all'anno nell'area euro, mostrato nella tua valuta. Nessun periodo di prova.
 3. Nuovo telefono? Tocca **Ripristina acquisti**.
 
-Su app.daili.app, fai clic sul tuo nome, poi su **Daili Plus**. Stripe incassa il pagamento; le ricevute arrivano via e-mail.
+Su app.daili.app, fai clic sul tuo nome, poi su **Daili Plus**. Stripe incassa il pagamento con il nome **Link**: la cassa, la ricevuta via e-mail e l'estratto conto della carta riportano Link (l'addebito inizia con LINK.COM).
 
 Plus appartiene alla famiglia aperta al momento dell'acquisto. Un solo abbonamento per persona, anche con più famiglie.
 

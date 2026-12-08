@@ -2,8 +2,8 @@
 id: account-plus
 title: Daili Plus: 더 많은 AI 작업과 Daili 클라우드
 summary: 가족 모두를 위한 연간 요금제 하나: 매달 AI 작업 50회와 Daili 클라우드 5GB. 나머지는 모두 계속 무료예요.
-keywords: 얼마, 가격, 비용, 유료, 프리미엄, 업그레이드, 결제, stripe, 웹, 해지, 환불, 영수증
-translatedFrom: 2026-12-03
+keywords: 얼마, 가격, 비용, 유료, link, 업그레이드, 결제, stripe, 웹, 해지, 환불, 영수증
+translatedFrom: 2026-12-08
 ---
 무료 가족은 달력 기준 한 달에 AI 작업 3회를 받아요. Plus는 가족에게 50회와 Daili 클라우드 5GB를 줘요.
 
@@ -13,7 +13,7 @@ translatedFrom: 2026-12-03
 2. **Plus 시작하기**를 누르세요: 유로 지역에서 1년에 €9.99이고, 내 통화로 표시돼요. 무료 체험은 없어요.
 3. 새 휴대폰인가요? **구매 복원**을 누르세요.
 
-app.daili.app에서는 내 이름을 클릭한 다음 **Daili Plus**를 클릭하세요. 결제는 Stripe가 받고, 영수증은 이메일로 와요.
+app.daili.app에서는 내 이름을 클릭한 다음 **Daili Plus**를 클릭하세요. 결제는 Stripe가 **Link**라는 이름으로 받고, 결제 화면, 이메일 영수증, 카드 명세서에 Link라고 표시돼요(청구는 LINK.COM로 시작해요).
 
 Plus는 구매할 때 열려 있던 가족의 것이에요. 가족이 여럿이어도 구독은 한 사람당 하나뿐이에요.
 

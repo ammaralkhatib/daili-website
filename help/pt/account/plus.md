@@ -2,8 +2,8 @@
 id: account-plus
 title: Daili Plus: mais ações de IA e Nuvem Daili
 summary: Um plano anual para toda a família: 50 ações de IA por mês e 5 GB de Nuvem Daili. Todo o resto continua grátis.
-keywords: quanto, preços, pagar, premium, upgrade, renovar, cobrança, stripe, web, cancelar, reembolso, fatura
-translatedFrom: 2026-12-03
+keywords: quanto, preços, pagar, link, upgrade, renovar, cobrança, stripe, web, cancelar, reembolso, fatura
+translatedFrom: 2026-12-08
 ---
 Famílias grátis ganham 3 ações de IA por mês do calendário. O Plus dá 50 à família, e 5 GB de Nuvem Daili.
 
@@ -13,7 +13,7 @@ Famílias grátis ganham 3 ações de IA por mês do calendário. O Plus dá 50 
 2. Toque em **Assinar o Plus**: €9.99 por ano na zona do euro, mostrado na sua moeda. Sem período de teste.
 3. Celular novo? Toque em **Restaurar compras**.
 
-No app.daili.app, clique no seu nome e depois em **Daili Plus**. A Stripe faz a cobrança; os recibos chegam por e-mail.
+No app.daili.app, clique no seu nome e depois em **Daili Plus**. A Stripe faz a cobrança sob o nome **Link**: o pagamento, o recibo por e-mail e o extrato do cartão mostram Link (a cobrança começa com LINK.COM).
 
 O Plus é da família que está aberta na hora da compra. Só uma assinatura por pessoa, mesmo com várias famílias.
 

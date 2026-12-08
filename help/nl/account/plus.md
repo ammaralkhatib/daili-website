@@ -2,8 +2,8 @@
 id: account-plus
 title: Daili Plus: meer AI-acties en Daili-cloud
 summary: Eén jaarabonnement voor het hele gezin: 50 AI-acties per maand en 5 GB Daili-cloud. Al het andere blijft gratis.
-keywords: aanschaffen, kosten, prijzen, betalen, premium, abonneren, facturering, stripe, web, opzeggen, terugbetaling, factuur
-translatedFrom: 2026-12-03
+keywords: aanschaffen, kosten, prijzen, betalen, link, abonneren, facturering, stripe, web, opzeggen, terugbetaling, factuur
+translatedFrom: 2026-12-08
 ---
 Gezinnen zonder Plus krijgen 3 AI-acties per kalendermaand gratis. Plus geeft het gezin er 50, en 5 GB Daili-cloud.
 
@@ -13,7 +13,7 @@ Gezinnen zonder Plus krijgen 3 AI-acties per kalendermaand gratis. Plus geeft he
 2. Tik op **Plus nemen**: €9.99 per jaar in de eurozone, getoond in je valuta. Geen proefperiode.
 3. Nieuwe telefoon? Tik op **Aankopen herstellen**.
 
-Op app.daili.app klik je op je naam en dan op **Daili Plus**. Stripe regelt de betaling; betaalbewijzen komen per e-mail.
+Op app.daili.app klik je op je naam en dan op **Daili Plus**. Stripe regelt de betaling onder de naam **Link**: de kassa, het betaalbewijs per e-mail en je kaartafschrift tonen Link (de afschrijving begint met LINK.COM).
 
 Plus hoort bij het gezin dat open is als je koopt. Maar één abonnement per persoon, ook met meerdere gezinnen.
 

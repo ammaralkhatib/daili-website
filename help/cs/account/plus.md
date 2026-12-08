@@ -2,8 +2,8 @@
 id: account-plus
 title: Daili Plus: víc akcí AI a Cloud Daili
 summary: Jeden roční tarif pro celou rodinu: 50 akcí AI měsíčně a 5 GB v úložišti Cloud Daili. Všechno ostatní zůstává zdarma.
-keywords: kolik, ceník, platba, prémiová, upgrade, předplatit, fakturace, stripe, web, zrušit, vrácení peněz, faktura
-translatedFrom: 2026-12-03
+keywords: kolik, ceník, platba, link, upgrade, předplatit, fakturace, stripe, web, zrušit, vrácení peněz, faktura
+translatedFrom: 2026-12-08
 ---
 Rodiny bez Plus mají 3 akce AI za kalendářní měsíc. Plus dá rodině 50 a 5 GB v úložišti Cloud Daili.
 
@@ -13,7 +13,7 @@ Rodiny bez Plus mají 3 akce AI za kalendářní měsíc. Plus dá rodině 50 a 
 2. Klepni na **Pořídit Plus**: €9.99 ročně v eurozóně, zobrazeno v tvé měně. Bez zkušební doby.
 3. Nový telefon? Klepni na **Obnovit nákupy**.
 
-Na app.daili.app klikni na své jméno a pak na **Daili Plus**. Platbu přijímá Stripe; účtenky přijdou e-mailem.
+Na app.daili.app klikni na své jméno a pak na **Daili Plus**. Platbu přijímá Stripe pod názvem **Link**: pokladna, účtenka e-mailem i výpis z karty uvádějí Link (platba začíná LINK.COM).
 
 Plus patří rodině, která je otevřená při nákupu. Jen jedno předplatné na osobu, i když máš víc rodin.
 

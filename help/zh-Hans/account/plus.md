@@ -2,8 +2,8 @@
 id: account-plus
 title: Daili Plus：更多 AI 操作和 Daili 云
 summary: 全家共用一个年度方案：每月 50 次 AI 操作和 5 GB 的 Daili 云。其他一切仍然免费。
-keywords: 多少钱, 费用, 付费, 高级版, 会员, 升级, 账单, stripe, 网页版, 取消订阅, 退款, 发票
-translatedFrom: 2026-12-03
+keywords: 多少钱, 费用, 付费, link, 会员, 升级, 账单, stripe, 网页版, 取消订阅, 退款, 发票
+translatedFrom: 2026-12-08
 ---
 免费家庭每个自然月有 3 次 AI 操作。Plus 给全家 50 次，另有 5 GB 的 Daili 云。
 
@@ -13,7 +13,7 @@ translatedFrom: 2026-12-03
 2. 点**开通 Plus**：欧元区每年 €9.99，以你的货币显示。没有试用期。
 3. 换了新手机？点**恢复购买**。
 
-在 app.daili.app 上，点击你的名字，再点击 **Daili Plus**。付款由 Stripe 收取；收据通过邮件发送。
+在 app.daili.app 上，点击你的名字，再点击 **Daili Plus**。付款由 Stripe 以 **Link** 的名义收取：结账页、邮件收据和银行卡账单上都显示 Link（扣款以 LINK.COM 开头）。
 
 Plus 属于你购买时打开的那个家庭。即使你有多个家庭，每人也只能有一个订阅。
 
