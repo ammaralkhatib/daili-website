@@ -1,35 +1,37 @@
 # Alternative pages on daili.app (plan v1.0 ✅ APPROVED by Ammar 2026-12-03)
 
-## State — next chat starts here (written 2026-12-03, end of the Design + Prompts chat 31.1)
+## State — next chat starts here (written 2026-12-08, end of the Verify chat 31.2)
 
-0. **Main chat:** 31 · daili.app website: more traffic, more app downloads · last sub chat 31.1.
-1. **Next:** Verify chat (31.2) — after Ammar's run `2026-12-03-alternative-pages.run` says ALL DONE:
-   read reports `claude-reports/2026-12-03/003`–`006` + `git show` each (WORKFLOW-VERIFY.md), check
-   the per-language table, the store buttons in all 6 languages, the 6 older-post links; then the
-   commits into `Family Planner/marketing/seo/actions.md`, the list (#569), the deploy command.
-2. **Done and proven:** nothing is built. Written (doc files, not committed — see 5): this plan,
-   drafts `claude-prompts/2026-12-03/drafts/028`–`030`, prompts `2026-12-03/003`–`006`, run file
-   `Family Planner/runs/2026-12-03-alternative-pages.run` (dry test OK 2026-12-03, with a scratch
-   lock folder because the all-open run holds the real website lock), 3 entries in `actions.md`.
-3. **Not done / not checked:** the run · the 3 photos (Ammar saves them) · the deploy. Each
-   draft's other-app facts were opened on that app's site on 2026-12-03 (lists at the end of each
-   draft). TimeTree's help center gave 403 — the TimeTree post only says "not on the pages we read".
-4. **Ammar's decisions and permissions:** table "Decisions" (rows 0–5, all 2026-12-03, Approve
-   2026-12-03). No new permission.
-5. **Running or uncommitted now:** run `2026-12-03-all-open.run` is RUNNING (all 4 queues; website
-   waits for `2026-11-26/003-contacts-help-privacy`). This run's first line waits for that report,
-   and a second website queue cannot start while that one holds the lock → start AFTER the
-   all-open website queue is done. All files of 2 are uncommitted in `daili-website` — the
-   executor commits them at its start (docs step). Run command handed to Ammar: see 1.
-6. **Open questions for Ammar:** none.
-7. **Traps found:** (a) 🔴 website `main` already holds the web-Plus help + legal (`55aad026`,
-   #558) — `./deploy.sh` only after Ammar's Stripe test purchase, else it shows "buy Plus on the
-   web" too early. (b) post 28 is the site's FIRST translated post: `/de/blog/` … appear, header
-   "Blog" link changes (expected). (c) the planning hook blocks `claude/blog-drafts/` → drafts sit
-   in `claude-prompts/2026-12-03/drafts/`, the executor copies them over. (d) `daili-facts.md` +
-   `daili-seo/rules.md` still say Outlook is not there; it is live (website `359f114a`) — list item.
-8. **Read first:** this file · the 4 prompts `claude-prompts/2026-12-03/003`–`006` · drafts
-   `claude-prompts/2026-12-03/drafts/` · `claude-prompts/BLOG-POST-TEMPLATE.md` · list #569.
+0. **Main chat:** 31 · daili.app website: more traffic, more app downloads · last sub chat 31.2.
+1. **Next:** the feature is BUILT + VERIFIED. Left: Ammar's go-live (#692: `./deploy.sh` when the
+   time-of-day help #553 may go live, then Search Console "Request indexing" ×3, then the live
+   date into `actions.md`) and the web check #693. Optional small text-fix prompt #695 and the nl
+   word bug #694 — a new sub chat writes them only if Ammar asks. The 4-week check (2026-12-28 or
+   4 weeks after the live date) is the SEO round's job (`actions.md` entries).
+2. **Done and proven (git, chat 31.2, 2026-12-08), all ✅:** website 003 `d93ed40b` (field
+   `storeBadges`, template engine now nests `{{? }}` blocks — whole-dist diff = only style.css) +
+   `261edc23` (`/chat-off` help pending, outside scope, needed for a green build) · 004 `b3ae7dd4`
+   Cozi (re-run in `2026-12-07-night-1`; alt text fixed to the photo) · 005 `7c474c49` TimeTree ·
+   006 `13cb820c` FamilyWall. Reports `claude-reports/2026-12-03/003`–`006`. All pushed, NOT
+   deployed. Checked myself: English body = draft word for word (all 3); `dist/` (built 02:50
+   2026-12-08) has one `post-badges` with 2 buttons on all 18 pages, in each page's own words; 7
+   hreflang in each head; `/de/ nb/ uk/ sv/ nl/blog/` list the 3 posts; the 6 older posts link in;
+   no forbidden word in the 36 post files; no web-purchase text. `actions.md` has the 3 commits.
+   List: #569 Done.
+3. **Not done / not checked:** the deploy and the live pages; the phone look (the executor looked
+   at 360 px light/dark in headless Chrome); translations read only through the report's tables.
+4. **Ammar's decisions and permissions:** table "Decisions" (rows 0–5, 2026-12-03). No new permission.
+5. **Running or uncommitted now:** nothing of this feature runs. Uncommitted: this file (the next
+   website run's Step 0 commits it). Another run (app 048) was going at 06:40 — no commit by me.
+6. **Open questions for Ammar:** none for this feature (deploy timing belongs to #553's chat).
+7. **Traps found:** (a) the Stripe gate is GONE (part C passed 2026-12-06, web-Plus help already
+   live — WEB-SUBSCRIPTION-PLAN State). (a2) 🔴 NEW gate: website `main` holds the time-of-day help
+   `efcc1c2c` (#553, feature not released; its report: deploy "after the Verify chat and the web
+   deploy"). Also on main: share-reward help (hidden until 1.19.0) + gift lines in Terms/Privacy
+   (#571, may go early), vault help `80000fea`, ChatGPT Plugins `175ef080` (#657 waits too).
+   (b) post 28 = first translated post: `/de/blog/` … appear (expected). (d) `daili-facts.md` +
+   `daili-seo/rules.md` still say Outlook is not there (list item from 31.1).
+8. **Read first:** this file · the reports `claude-reports/2026-12-03/004`–`006` · list #692–#695.
 
 ---
 
