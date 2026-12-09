@@ -175,12 +175,12 @@
     },
     "calendars": {
       "h3": "Vos agendas, réunis",
-      "p": "Voyez les agendas déjà présents sur votre téléphone — Google, Outlook, iCloud — à côté du planning familial. Ajoutez les jours fériés de votre pays.",
+      "p": "Connectez Google, Outlook ou Apple (iCloud) et modifiez leurs événements dans Daili — dans les deux sens. Les agendas du téléphone et les jours fériés s'affichent aussi.",
       "t": "Agendas de ce téléphone",
       "s": "À côté du planning familial",
       "apple": {
         "t": "Calendrier Apple",
-        "s": "Connecté via votre iPhone"
+        "s": "Synchro bidirectionnelle"
       }
     },
     "plus": {
@@ -367,7 +367,7 @@
       },
       {
         "q": "Puis-je récupérer mon agenda actuel ?",
-        "a": "Oui. Daili affiche les agendas déjà présents sur votre téléphone — Google, Outlook, iCloud et d'autres — à côté de l'agenda familial, uniquement sur votre appareil. Vous pouvez aussi ajouter les jours fériés de votre pays."
+        "a": "Oui. Les agendas de votre téléphone s'affichent à côté de l'agenda familial, uniquement sur votre appareil. Connectez Google, Outlook ou Calendrier Apple (iCloud), et ils s'affichent sur tous vos appareils et sur le web — vous choisissez qui, dans la famille, voit chacun d'eux. Réglez-en un sur Bidirectionnelle, et ce que vous ajoutez, modifiez ou supprimez dans Daili y est aussi enregistré, et inversement. Vous pouvez également ajouter les jours fériés de votre pays. <a {help:calendar-phone-calendars}>Plus dans l'Aide</a>"
       },
       {
         "q": "Y a-t-il un budget familial et un suivi du cycle ?",
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Chacun voit ce qui arrive, et chacun peut y ajouter quelque chose. Événements récurrents, rappels, et votre agenda Google ou celui du téléphone juste à côté du planning familial.",
+        "lead": "Chacun voit ce qui arrive, et chacun peut y ajouter quelque chose. Événements récurrents, rappels, et votre agenda Google, Outlook ou Apple juste à côté du planning familial, synchronisé dans les deux sens.",
         "benefits": [
           {
             "t": "Ça se répète, comme la vie",
@@ -504,7 +504,7 @@
           },
           {
             "t": "Vos autres agendas aussi",
-            "p": "Affichez votre agenda Google ou celui du téléphone dans Daili, à côté des événements de la famille."
+            "p": "Connectez Google, Outlook ou Apple et modifiez leurs événements dans Daili, dans les deux sens. Les agendas de votre téléphone s'affichent aussi."
           }
         ],
         "faq": []

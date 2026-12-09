@@ -175,12 +175,12 @@
     },
     "calendars": {
       "h3": "Kalenderne deres, samlet",
-      "p": "Se kalenderne som allerede er på mobilen — Google, Outlook, iCloud — ved siden av familieplanen. Legg til helligdagene i landet ditt.",
+      "p": "Koble til Google, Outlook eller Apple (iCloud) og endre hendelsene deres i Daili — begge veier. Mobilkalendere og helligdager vises også.",
       "t": "Kalendere på denne mobilen",
       "s": "Vises ved siden av familieplanen",
       "apple": {
         "t": "Apple Kalender",
-        "s": "Koblet til via iPhonen din"
+        "s": "Toveis synkronisering"
       }
     },
     "plus": {
@@ -367,7 +367,7 @@
       },
       {
         "q": "Kan jeg ta med kalenderen jeg bruker nå?",
-        "a": "Ja. Daili viser kalenderne som allerede er på telefonen din — Google, Outlook, iCloud og andre — ved siden av familiekalenderen, bare på enheten din. Du kan også legge til helligdagene i landet ditt."
+        "a": "Ja. Kalenderne på telefonen din vises ved siden av familiekalenderen, bare på enheten din. Kobler du til Google, Outlook eller Apple Kalender (iCloud), vises de på alle enhetene dine og i nettleseren — og du velger hvem i familien som ser hver av dem. Setter du en til Toveis, lagres det du legger til, endrer eller sletter i Daili, også der, og omvendt. Du kan også legge til helligdagene i landet ditt. <a {help:calendar-phone-calendars}>Mer i hjelpen</a>"
       },
       {
         "q": "Finnes det et familiebudsjett og en syklusapp?",
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Alle ser hva som skjer framover, og alle kan legge til. Gjentakende hendelser, påminnelser og Google- eller telefonkalenderen din rett ved siden av familieplanen.",
+        "lead": "Alle ser hva som skjer framover, og alle kan legge til. Gjentakende hendelser, påminnelser og Google-, Outlook- eller Apple-kalenderen din rett ved siden av familieplanen, synkronisert begge veier.",
         "benefits": [
           {
             "t": "Gjentas slik livet gjør",
@@ -504,7 +504,7 @@
           },
           {
             "t": "De andre kalenderne dine også",
-            "p": "Vis Google- eller telefonkalenderen din i Daili, ved siden av familiens hendelser."
+            "p": "Koble til Google, Outlook eller Apple og endre hendelsene deres i Daili, begge veier. Telefonkalenderne dine vises også."
           }
         ],
         "faq": []

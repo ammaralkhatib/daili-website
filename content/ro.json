@@ -175,12 +175,12 @@
     },
     "calendars": {
       "h3": "Calendarele tale, la un loc",
-      "p": "Vezi calendarele pe care le ai deja pe telefon — Google, Outlook, iCloud — lângă planul familiei. Adaugă sărbătorile legale din țara ta.",
+      "p": "Conectează Google, Outlook sau Apple (iCloud) și modifică evenimentele lor în Daili — în ambele sensuri. Apar și calendarele din telefon și sărbătorile legale.",
       "t": "Calendarele de pe telefon",
       "s": "Afișate lângă planul familiei",
       "apple": {
         "t": "Calendar Apple",
-        "s": "Conectat prin iPhone-ul tău"
+        "s": "Sincronizat în 2 sensuri"
       }
     },
     "plus": {
@@ -367,7 +367,7 @@
       },
       {
         "q": "Pot să aduc calendarul pe care îl am deja?",
-        "a": "Da. Daili arată calendarele pe care le ai deja pe telefon — Google, Outlook, iCloud și altele — lângă calendarul familiei, doar pe dispozitivul tău. Poți adăuga și sărbătorile legale din țara ta."
+        "a": "Da. Calendarele de pe telefonul tău apar lângă calendarul familiei, doar pe dispozitivul tău. Conectează Google, Outlook sau Calendar Apple (iCloud) și le vezi pe toate dispozitivele tale și pe web — tu alegi cine din familie vede fiecare calendar. Dacă setezi unul pe Bidirecțional, ce adaugi, modifici sau ștergi în Daili se salvează și acolo, și invers. Poți adăuga și sărbătorile legale din țara ta. <a {help:calendar-phone-calendars}>Mai multe în Ajutor</a>"
       },
       {
         "q": "Există un buget de familie și o urmărire a ciclului?",
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Toată lumea vede ce urmează și oricine poate adăuga ceva. Evenimente care se repetă, mementouri și calendarul tău Google sau din telefon chiar lângă planul familiei.",
+        "lead": "Toată lumea vede ce urmează și oricine poate adăuga ceva. Evenimente care se repetă, mementouri și calendarul tău Google, Outlook sau Apple chiar lângă planul familiei, sincronizat în ambele sensuri.",
         "benefits": [
           {
             "t": "Se repetă cum se repetă viața",
@@ -504,7 +504,7 @@
           },
           {
             "t": "Și celelalte calendare",
-            "p": "Afișează calendarul Google sau pe cel din telefon în Daili, lângă evenimentele familiei."
+            "p": "Conectează Google, Outlook sau Apple și modifică evenimentele lor în Daili, în ambele sensuri. Apar și calendarele din telefon."
           }
         ],
         "faq": []

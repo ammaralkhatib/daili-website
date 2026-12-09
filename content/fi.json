@@ -175,12 +175,12 @@
     },
     "calendars": {
       "h3": "Kalenterisi yhdessä",
-      "p": "Näe puhelimessasi jo olevat kalenterit — Google, Outlook, iCloud — perheen suunnitelman vieressä. Lisää oman maasi pyhäpäivät.",
+      "p": "Yhdistä Google, Outlook tai Apple (iCloud) ja muuta niiden tapahtumia Dailissa — molempiin suuntiin. Myös puhelimen kalenterit ja pyhäpäivät näkyvät.",
       "t": "Tämän puhelimen kalenterit",
       "s": "Perheen suunnitelman vieressä",
       "apple": {
         "t": "Apple Kalenteri",
-        "s": "Yhdistetty iPhonesi kautta"
+        "s": "Kaksisuuntainen synkkaus"
       }
     },
     "plus": {
@@ -367,7 +367,7 @@
       },
       {
         "q": "Voinko tuoda nykyisen kalenterini?",
-        "a": "Voit. Daili näyttää puhelimessasi jo olevat kalenterit — Googlen, Outlookin, iCloudin ja muut — perhekalenterin rinnalla, vain omalla laitteellasi. Voit myös lisätä oman maasi pyhäpäivät."
+        "a": "Voit. Puhelimesi kalenterit näkyvät perhekalenterin rinnalla, vain omalla laitteellasi. Kun yhdistät Googlen, Outlookin tai Apple Kalenterin (iCloud), ne näkyvät kaikilla laitteillasi ja selaimessa — ja valitset itse, kuka perheessä näkee minkäkin. Kun asetat kalenterin tilaan Kaksisuuntainen, Dailissa lisäämäsi, muuttamasi tai poistamasi tapahtumat tallentuvat myös sinne, ja päinvastoin. Voit myös lisätä oman maasi pyhäpäivät. <a {help:calendar-phone-calendars}>Lisää ohjeissa</a>"
       },
       {
         "q": "Onko perheen budjetti ja kierron seuranta?",
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Kaikki näkevät, mitä on tulossa, ja kaikki voivat lisätä menoja. Toistuvat tapahtumat, muistutukset ja Google- tai puhelimesi kalenteri perheen suunnitelman vieressä.",
+        "lead": "Kaikki näkevät, mitä on tulossa, ja kaikki voivat lisätä menoja. Toistuvat tapahtumat, muistutukset ja Google-, Outlook- tai Apple-kalenterisi perheen suunnitelman vieressä, synkronoituna molempiin suuntiin.",
         "benefits": [
           {
             "t": "Toistuu niin kuin elämäkin",
@@ -504,7 +504,7 @@
           },
           {
             "t": "Myös muut kalenterisi",
-            "p": "Näytä Google- tai puhelimesi kalenteri Dailissa perheen tapahtumien vieressä."
+            "p": "Yhdistä Google, Outlook tai Apple ja muuta niiden tapahtumia Dailissa, molempiin suuntiin. Myös puhelimesi kalenterit näkyvät."
           }
         ],
         "faq": []

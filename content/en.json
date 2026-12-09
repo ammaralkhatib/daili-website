@@ -208,13 +208,13 @@
     "calendars": {
       "@calendars": { "description": "Calendar-sync card. t/s = the connected-calendar widget (Google Calendar stays as written)." },
       "h3": "Your calendars, together",
-      "p": "See the calendars already on your phone — Google, Outlook, iCloud — next to the family plan. Add public holidays for your country.",
+      "p": "Connect Google, Outlook or Apple (iCloud) and change their events in Daili — both ways. Phone calendars and public holidays show too.",
       "t": "Calendars on this phone",
       "s": "Shown next to the family plan",
       "@apple": { "description": "Second floating calendar card next to the Google one: t = Apple's name for its calendar app in the language, s = one short line." },
       "apple": {
         "t": "Apple Calendar",
-        "s": "Connected via your iPhone"
+        "s": "Two-way sync"
       }
     },
     "plus": {
@@ -417,7 +417,7 @@
       },
       {
         "q": "Can I bring my existing calendar?",
-        "a": "Yes. Daili shows the calendars already on your phone — Google, Outlook, iCloud and others — next to the family calendar, on your device only. You can also add the public holidays for your country."
+        "a": "Yes. The calendars on your phone show next to the family calendar, on your device only. Connect Google, Outlook or Apple Calendar (iCloud), and they show on all your devices and on the web — you choose who in the family sees each one. Set one to Two-way, and what you add, change or delete in Daili is saved there too, and the other way round. You can also add the public holidays for your country. <a {help:calendar-phone-calendars}>More in Help</a>"
       },
       {
         "q": "Is there a family budget and a cycle tracker?",
@@ -545,7 +545,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Everyone sees what is coming up, and everyone can add to it. Repeating events, reminders, and your Google or phone calendar right next to the family plan.",
+        "lead": "Everyone sees what is coming up, and everyone can add to it. Repeating events, reminders, and your Google, Outlook or Apple calendar right next to the family plan, synced both ways.",
         "benefits": [
           {
             "t": "Repeats the way life does",
@@ -557,7 +557,7 @@
           },
           {
             "t": "Your other calendars too",
-            "p": "Show your Google or phone calendar inside Daili, next to the family's events."
+            "p": "Connect Google, Outlook or Apple and change their events in Daili, both ways. Your phone calendars show too."
           }
         ],
         "faq": []

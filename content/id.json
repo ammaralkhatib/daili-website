@@ -175,12 +175,12 @@
     },
     "calendars": {
       "h3": "Kalendermu, jadi satu",
-      "p": "Lihat kalender yang sudah ada di ponselmu — Google, Outlook, iCloud — di samping rencana keluarga. Tambahkan hari libur nasional negaramu.",
+      "p": "Hubungkan Google, Outlook, atau Apple (iCloud) dan ubah acaranya di Daili — dua arah. Kalender ponsel dan hari libur nasional juga tampil.",
       "t": "Kalender di ponsel ini",
       "s": "Di samping rencana keluarga",
       "apple": {
         "t": "Kalender Apple",
-        "s": "Terhubung lewat iPhone-mu"
+        "s": "Tersinkron dua arah"
       }
     },
     "plus": {
@@ -367,7 +367,7 @@
       },
       {
         "q": "Bisa membawa kalender yang sudah kupakai?",
-        "a": "Bisa. Daili menampilkan kalender yang sudah ada di ponselmu — Google, Outlook, iCloud, dan lainnya — di samping kalender keluarga, hanya di perangkatmu. Kamu juga bisa menambahkan hari libur nasional negaramu."
+        "a": "Bisa. Kalender di ponselmu tampil di samping kalender keluarga, hanya di perangkatmu. Hubungkan Google, Outlook, atau Apple Calendar (iCloud), dan kalender itu tampil di semua perangkatmu dan di web — kamu yang memilih siapa di keluarga yang bisa melihat masing-masing. Atur salah satunya ke Dua arah, dan apa yang kamu tambahkan, ubah, atau hapus di Daili juga tersimpan di sana, begitu pula sebaliknya. Kamu juga bisa menambahkan hari libur nasional negaramu. <a {help:calendar-phone-calendars}>Selengkapnya di Bantuan</a>"
       },
       {
         "q": "Apakah ada anggaran keluarga dan pelacak siklus?",
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Semua orang melihat apa yang akan datang, dan semua bisa menambahkan. Acara berulang, pengingat, serta kalender Google atau kalender ponselmu, tepat di samping rencana keluarga.",
+        "lead": "Semua orang melihat apa yang akan datang, dan semua bisa menambahkan. Acara berulang, pengingat, serta kalender Google, Outlook, atau Apple milikmu, tepat di samping rencana keluarga, tersinkron dua arah.",
         "benefits": [
           {
             "t": "Berulang seperti hidup sehari-hari",
@@ -504,7 +504,7 @@
           },
           {
             "t": "Kalendermu yang lain juga",
-            "p": "Tampilkan kalender Google atau kalender ponselmu di Daili, di samping acara keluarga."
+            "p": "Hubungkan Google, Outlook, atau Apple dan ubah acaranya di Daili, dua arah. Kalender ponselmu juga tampil."
           }
         ],
         "faq": []

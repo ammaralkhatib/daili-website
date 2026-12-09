@@ -175,12 +175,12 @@
     },
     "calendars": {
       "h3": "Tus calendarios, juntos",
-      "p": "Mira los calendarios que ya tienes en el móvil (Google, Outlook, iCloud) junto al plan familiar. Añade los festivos de tu país.",
+      "p": "Conecta Google, Outlook o Apple (iCloud) y cambia sus eventos en Daili, en ambos sentidos. También se ven los calendarios del móvil y los festivos.",
       "t": "Calendarios de este móvil",
       "s": "Se ven junto al plan familiar",
       "apple": {
         "t": "Calendario de Apple",
-        "s": "Conectado con tu iPhone"
+        "s": "Sincronía bidireccional"
       }
     },
     "plus": {
@@ -367,7 +367,7 @@
       },
       {
         "q": "¿Puedo traer mi calendario actual?",
-        "a": "Sí. Daili muestra los calendarios que ya tienes en el móvil (Google, Outlook, iCloud y otros) junto al calendario familiar, solo en tu dispositivo. También puedes añadir los festivos de tu país."
+        "a": "Sí. Los calendarios de tu móvil aparecen junto al calendario familiar, solo en tu dispositivo. Conecta Google, Outlook o Calendario de Apple (iCloud), y aparecerán en todos tus dispositivos y en la web — tú eliges quién de la familia ve cada uno. Si pones uno en Bidireccional, lo que añadas, cambies o borres en Daili también se guarda allí, y al revés. Además, puedes añadir los festivos de tu país. <a {help:calendar-phone-calendars}>Más en la Ayuda</a>"
       },
       {
         "q": "¿Hay un presupuesto familiar y un seguimiento del ciclo?",
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Todos ven lo que viene, y todos pueden añadir algo. Eventos que se repiten, avisos y tu calendario de Google o del móvil junto al plan de la familia.",
+        "lead": "Todos ven lo que viene, y todos pueden añadir algo. Eventos que se repiten, avisos y tu calendario de Google, Outlook o Apple junto al plan de la familia, sincronizado en ambos sentidos.",
         "benefits": [
           {
             "t": "Se repite como la vida",
@@ -504,7 +504,7 @@
           },
           {
             "t": "Tus otros calendarios también",
-            "p": "Muestra tu calendario de Google o del móvil dentro de Daili, junto a los eventos de la familia."
+            "p": "Conecta Google, Outlook o Apple y cambia sus eventos en Daili, en ambos sentidos. Los calendarios de tu móvil también aparecen."
           }
         ],
         "faq": []

@@ -175,12 +175,12 @@
     },
     "calendars": {
       "h3": "Takvimleriniz bir arada",
-      "p": "Telefonunuzda zaten bulunan takvimleri — Google, Outlook, iCloud — aile planının yanında görün. Ülkenizin resmî tatillerini ekleyin.",
+      "p": "Google, Outlook veya Apple (iCloud) takviminizi bağlayın ve etkinliklerini Daili'de değiştirin — çift yönlü. Telefon takvimleri ve resmî tatiller de görünür.",
       "t": "Bu telefondaki takvimler",
       "s": "Aile planının yanında görünür",
       "apple": {
         "t": "Apple Takvim",
-        "s": "iPhone'unuz üzerinden bağlı"
+        "s": "Çift yönlü senkronizasyon"
       }
     },
     "plus": {
@@ -367,7 +367,7 @@
       },
       {
         "q": "Şu anki takvimimi getirebilir miyim?",
-        "a": "Evet. Daili telefonunuzda zaten bulunan takvimleri — Google, Outlook, iCloud ve diğerleri — aile takviminin yanında, yalnızca cihazınızda gösterir. Ülkenizin resmî tatillerini de ekleyebilirsiniz."
+        "a": "Evet. Telefonunuzdaki takvimler aile takviminin yanında, yalnızca cihazınızda görünür. Google, Outlook veya Apple Takvim (iCloud) bağladığınızda takvimler tüm cihazlarınızda ve web'de görünür — ailede her birini kimin göreceğini siz seçersiniz. Birini Çift yönlü olarak ayarlarsanız Daili'de eklediğiniz, değiştirdiğiniz veya sildiğiniz her şey orada da kaydedilir, tersi de geçerlidir. Ülkenizin resmî tatillerini de ekleyebilirsiniz. <a {help:calendar-phone-calendars}>Yardımda daha fazlası</a>"
       },
       {
         "q": "Aile bütçesi ve döngü takibi var mı?",
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Herkes yaklaşanları görür, herkes ekleyebilir. Tekrarlanan etkinlikler, hatırlatmalar ve Google ya da telefon takviminiz, aile planının hemen yanında.",
+        "lead": "Herkes yaklaşanları görür, herkes ekleyebilir. Tekrarlanan etkinlikler, hatırlatmalar ve çift yönlü senkronize edilen Google, Outlook ya da Apple takviminiz, aile planının hemen yanında.",
         "benefits": [
           {
             "t": "Hayat nasıl tekrarlıyorsa öyle",
@@ -504,7 +504,7 @@
           },
           {
             "t": "Diğer takvimleriniz de",
-            "p": "Google ya da telefon takviminizi Daili'de, ailenin etkinliklerinin yanında görün."
+            "p": "Google, Outlook veya Apple takviminizi bağlayın ve etkinliklerini Daili'de değiştirin; senkronizasyon çift yönlüdür. Telefon takvimleriniz de görünür."
           }
         ],
         "faq": []

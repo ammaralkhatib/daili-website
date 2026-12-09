@@ -175,12 +175,12 @@
     },
     "calendars": {
       "h3": "Je agenda's, bij elkaar",
-      "p": "Zie de agenda's die al op je telefoon staan — Google, Outlook, iCloud — naast de gezinsplanning. Voeg de feestdagen van je land toe.",
+      "p": "Koppel Google, Outlook of Apple (iCloud) en wijzig hun afspraken in Daili — in twee richtingen. Telefoonagenda's en feestdagen staan er ook bij.",
       "t": "Agenda's op deze telefoon",
       "s": "Te zien naast de gezinsplanning",
       "apple": {
         "t": "Apple Agenda",
-        "s": "Verbonden via je iPhone"
+        "s": "Tweewegsynchronisatie"
       }
     },
     "plus": {
@@ -367,7 +367,7 @@
       },
       {
         "q": "Kan ik mijn huidige agenda meenemen?",
-        "a": "Ja. Daili toont de agenda's die al op je telefoon staan — Google, Outlook, iCloud en andere — naast de gezinsagenda, alleen op jouw apparaat. Je kunt ook de feestdagen van je land toevoegen."
+        "a": "Ja. De agenda's op je telefoon staan naast de gezinsagenda, alleen op jouw apparaat. Koppel je Google, Outlook of Apple Agenda (iCloud), dan zie je ze op al je apparaten en op het web — en jij kiest wie in het gezin welke agenda ziet. Zet je er een op Tweeweg, dan wordt wat je in Daili toevoegt, wijzigt of verwijdert ook daar opgeslagen, en andersom. Je kunt ook de feestdagen van je land toevoegen. <a {help:calendar-phone-calendars}>Meer in de hulp</a>"
       },
       {
         "q": "Is er een gezinsbudget en een cyclustracker?",
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Iedereen ziet wat er gaat komen, en iedereen kan iets toevoegen. Terugkerende afspraken, herinneringen en je Google- of telefoonagenda naast de gezinsplanning.",
+        "lead": "Iedereen ziet wat er gaat komen, en iedereen kan iets toevoegen. Terugkerende afspraken, herinneringen en je Google-, Outlook- of Apple-agenda naast de gezinsplanning, in twee richtingen gesynchroniseerd.",
         "benefits": [
           {
             "t": "Herhaalt zoals het leven gaat",
@@ -504,7 +504,7 @@
           },
           {
             "t": "Ook je andere agenda's",
-            "p": "Toon je Google- of telefoonagenda in Daili, naast de afspraken van het gezin."
+            "p": "Koppel Google, Outlook of Apple en wijzig hun afspraken in Daili, in twee richtingen. Ook je telefoonagenda's staan erbij."
           }
         ],
         "faq": []

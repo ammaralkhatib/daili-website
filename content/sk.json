@@ -175,12 +175,12 @@
     },
     "calendars": {
       "h3": "Tvoje kalendáre pokope",
-      "p": "Kalendáre, ktoré už máš v telefóne — Google, Outlook, iCloud — uvidíš vedľa rodinného plánu. Pridaj štátne sviatky svojej krajiny.",
+      "p": "Pripoj Google, Outlook alebo Apple (iCloud) a meň ich udalosti v Daili — oboma smermi. Uvidíš aj kalendáre z telefónu a štátne sviatky.",
       "t": "Kalendáre v tomto telefóne",
       "s": "Vidieť vedľa rodinného plánu",
       "apple": {
         "t": "Apple Kalendár",
-        "s": "Pripojené cez tvoj iPhone"
+        "s": "Synchronizuje obojsmerne"
       }
     },
     "plus": {
@@ -367,7 +367,7 @@
       },
       {
         "q": "Môžem si preniesť kalendár, ktorý už mám?",
-        "a": "Áno. Daili ukazuje kalendáre, ktoré už máš v telefóne — Google, Outlook, iCloud a ďalšie — vedľa rodinného kalendára, len v tvojom zariadení. Môžeš si pridať aj štátne sviatky svojej krajiny."
+        "a": "Áno. Kalendáre z tvojho telefónu sa zobrazujú vedľa rodinného kalendára, len v tvojom zariadení. Keď pripojíš Google, Outlook alebo Apple Kalendár (iCloud), uvidíš ich na všetkých svojich zariadeniach aj v prehliadači — a vyberieš si, kto z rodiny uvidí ktorý z nich. Keď niektorý nastavíš na Obojsmerne, to, čo v Daili pridáš, zmeníš alebo zmažeš, sa uloží aj tam, a naopak. Môžeš si pridať aj štátne sviatky svojej krajiny. <a {help:calendar-phone-calendars}>Viac v Pomocníkovi</a>"
       },
       {
         "q": "Je tu rodinný rozpočet a sledovanie cyklu?",
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Všetci vidia, čo ich čaká, a každý môže niečo pridať. Opakované udalosti, pripomienky a tvoj kalendár Google alebo kalendár z telefónu hneď vedľa rodinného plánu.",
+        "lead": "Všetci vidia, čo ich čaká, a každý môže niečo pridať. Opakované udalosti, pripomienky a tvoj kalendár Google, Outlook alebo Apple hneď vedľa rodinného plánu, synchronizovaný oboma smermi.",
         "benefits": [
           {
             "t": "Opakuje sa ako život",
@@ -504,7 +504,7 @@
           },
           {
             "t": "Aj tvoje ďalšie kalendáre",
-            "p": "Zobraz kalendár Google alebo kalendár z telefónu v Daili, vedľa rodinných udalostí."
+            "p": "Pripoj Google, Outlook alebo Apple a meň ich udalosti v Daili, oboma smermi. Uvidíš aj kalendáre z telefónu."
           }
         ],
         "faq": []
