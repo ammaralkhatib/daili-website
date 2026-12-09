@@ -235,6 +235,16 @@ const CONTACTS_WHY = 'contacts you save (the family address book, third persons\
 const CUSTOMER_CARDS_MUST_CONTAIN = { terms: [], privacy: ['id="customer-cards"'] };
 const CUSTOMER_CARDS_WHY = 'customer cards (shop name, card number and a photo of the card on our server) are in every locale — see claude-prompts/2026-12-08/001';
 
+/**
+ * Stock lists 2 (#611): places, best-before dates and barcodes are stored on
+ * our server, and a scan sends the code to our server, which asks Open Food
+ * Facts for the product name. The stock paragraph (<p id="stock-lists">) must
+ * name Open Food Facts in every locale before any user can scan — the check
+ * reads that paragraph only, not the whole page.
+ */
+const STOCK_SCAN_MUST_CONTAIN = { terms: [], privacy: ['Open Food Facts'] };
+const STOCK_SCAN_WHY = 'stock lists 2 (places, best-before dates, barcodes; the code goes to Open Food Facts through our server) are in every locale — see claude-prompts/2026-12-09/001';
+
 const FOCUS_MOVE_MUST_CONTAIN = { terms: [], privacy: ['id="focus-move-media"'] };
 const FOCUS_MOVE_WHY = 'Focus and Move videos and music from our Hetzner storage are in every locale — see claude-prompts/2026-11-22/001';
 
@@ -416,6 +426,11 @@ for (const id of LEGAL_IDS) {
 
     for (const must of CUSTOMER_CARDS_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${CUSTOMER_CARDS_WHY}`);
+    }
+
+    for (const must of STOCK_SCAN_MUST_CONTAIN[id]) {
+      const stock = src.match(/<p id="stock-lists">[\s\S]*?<\/p>/);
+      if (!stock || !stock[0].includes(must)) fail(rel, `its <p id="stock-lists"> does not contain ${must} — ${STOCK_SCAN_WHY}`);
     }
 
     for (const must of FOCUS_MOVE_MUST_CONTAIN[id]) {
