@@ -18,6 +18,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   loadBlogUi, loadBlogTranslations, judgeTranslations, englishLeftovers, forbiddenHits,
+  contentForbiddenProblems,
 } from './blog-i18n.mjs';
 import { BLOG_LOCALES } from '../site.config.mjs';
 
@@ -178,6 +179,39 @@ expectFail('a forbidden word in an English post', /rainy-day-picnic-plan \(Engli
     else failures.push(`8d ${loc}: "${text}" should hit "${word}"`);
   }
   if (forbiddenHits('Ein Familienkalender für alle', ['de', 'en']).length) failures.push('8d: a harmless German sentence hit a forbidden word');
+  else passed++;
+}
+
+// ---- 8d on the site text: content/<loc>.json (2026-12-09/005) -----------------
+{
+  const root = path.join(TMP, 'content-guard');
+  const write = (files) => {
+    fs.rmSync(root, { recursive: true, force: true });
+    fs.mkdirSync(path.join(root, 'content'), { recursive: true });
+    for (const [name, json] of Object.entries(files)) fs.writeFileSync(path.join(root, 'content', name), JSON.stringify(json));
+  };
+  const clean = {
+    'en.json': { '@home': { description: "No 'family planning' wording." }, home: { s: 'Shown next to the family calendar' } },
+    'nl.json': { home: { s: 'Te zien naast de gezinsagenda' } },
+    'zh-Hans.json': { home: { s: '家庭日历' } },
+  };
+  const cases = [
+    ['a clean content folder (the English note under "@" does not count)', clean, []],
+    ['a forbidden word in content/nl.json, any case', { ...clean, 'nl.json': { home: { s: ['Naast de GEZINSPLANNING'] } } },
+      ['content/nl.json: holds the forbidden word "gezinsplanning" — it means contraception']],
+    ['a forbidden English word in a locale with no list', { ...clean, 'zh-Hans.json': { home: { s: 'Family planning' } } },
+      ['content/zh-Hans.json: holds the forbidden word "family planning" — it means contraception']],
+    ['a forbidden word in content/en.json outside the notes', { ...clean, 'en.json': { home: { s: 'The family planning app' } } },
+      ['content/en.json: holds the forbidden word "family planning" — it means contraception']],
+  ];
+  for (const [name, files, want] of cases) {
+    write(files);
+    const got = contentForbiddenProblems({ root });
+    if (JSON.stringify(got) === JSON.stringify(want)) passed++;
+    else failures.push(`8d content: ${name}\n  want ${JSON.stringify(want)}\n  got  ${JSON.stringify(got)}`);
+  }
+  const real = contentForbiddenProblems({ root: REPO });
+  if (real.length) failures.push(`8d content: the real content/ holds forbidden words:\n  ${real.join('\n  ')}`);
   else passed++;
 }
 

@@ -259,6 +259,29 @@ export function forbiddenHits(text, langs, words = FORBIDDEN_BLOG_WORDS) {
 }
 
 /**
+ * The same rule for the site text (2026-12-09/005): every content/<loc>.json
+ * is checked for the words of <loc> + en, like a blog translation. Keys that
+ * start with "@" are left out: they are English notes for translators (en.json
+ * says "no 'family planning' wording"), never shown on the site. A locale with
+ * no list (zh-Hans, hi, …) only gets the English words. Called by
+ * tools/check-content.mjs before the build. Returns a list of messages.
+ */
+export function contentForbiddenProblems({ root }) {
+  const dir = path.join(root, 'content');
+  const out = [];
+  for (const name of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+    const loc = name.slice(0, -'.json'.length);
+    let json;
+    try { json = JSON.parse(fs.readFileSync(path.join(dir, name), 'utf8')); } catch { continue; } // the parity check reports bad JSON
+    const shown = JSON.stringify(json, (k, v) => (k.startsWith('@') ? undefined : v));
+    for (const w of forbiddenHits(shown, [...new Set([loc, 'en'])])) {
+      out.push(`content/${name}: holds the forbidden word "${w}" — it means contraception`);
+    }
+  }
+  return out;
+}
+
+/**
  * The rules of 8a, 8b and 8d for every loaded translation, and 8d for the
  * fixed words and the English posts. `enBodyOf(post)` reads an English body;
  * `localizeFor(loc)` returns the localize function shapeProblems needs.

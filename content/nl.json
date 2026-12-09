@@ -177,7 +177,7 @@
       "h3": "Je agenda's, bij elkaar",
       "p": "Koppel Google, Outlook of Apple (iCloud) en wijzig hun afspraken in Daili — in twee richtingen. Telefoonagenda's en feestdagen staan er ook bij.",
       "t": "Agenda's op deze telefoon",
-      "s": "Te zien naast de gezinsplanning",
+      "s": "Te zien naast de gezinsagenda",
       "apple": {
         "t": "Apple Agenda",
         "s": "Tweewegsynchronisatie"
@@ -262,7 +262,7 @@
     },
     "screens": {
       "h2": "Op elk scherm in huis",
-      "sub": "Een blik op je pols, je beginscherm of de keukenmuur. Dezelfde gezinsplanning, overal.",
+      "sub": "Een blik op je pols, je beginscherm of de keukenmuur. Dezelfde gezinsagenda, overal.",
       "watch": {
         "h3": "Apple Watch",
         "p": "Wat er straks is, het eten van vanavond en je lijsten — vink boodschappen, taken en gewoontes af, gewoon om je pols."
@@ -492,7 +492,7 @@
         "faq": []
       },
       "calendar": {
-        "lead": "Iedereen ziet wat er gaat komen, en iedereen kan iets toevoegen. Terugkerende afspraken, herinneringen en je Google-, Outlook- of Apple-agenda naast de gezinsplanning, in twee richtingen gesynchroniseerd.",
+        "lead": "Iedereen ziet wat er gaat komen, en iedereen kan iets toevoegen. Terugkerende afspraken, herinneringen en je Google-, Outlook- of Apple-agenda naast de gezinsagenda, in twee richtingen gesynchroniseerd.",
         "benefits": [
           {
             "t": "Herhaalt zoals het leven gaat",

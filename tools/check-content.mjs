@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LOCALES, DEFAULT_LOCALE, BRAND_TRANSLITERATIONS, FORBIDDEN_STRINGS } from '../site.config.mjs';
+import { contentForbiddenProblems } from './blog-i18n.mjs';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const errors = [];
@@ -145,6 +146,9 @@ for (const dir of ['content', 'templates', 'legal', 'static']) {
   };
   walk(path.join(ROOT, dir));
 }
+
+// words that mean contraception (FORBIDDEN_BLOG_WORDS, same rule as the blog)
+for (const line of contentForbiddenProblems({ root: ROOT })) errors.push(line);
 
 if (warnings.length) {
   console.warn(`\n${warnings.length} warning(s):`);
