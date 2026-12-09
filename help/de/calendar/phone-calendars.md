@@ -1,17 +1,18 @@
 ---
 id: calendar-phone-calendars
 title: Weitere Kalender hinzufügen: Handy, Google, Outlook, Links und Dateien
-summary: Zeig die Kalender deines Handys, Google oder Outlook neben den Familienterminen, folge einem Schulkalender oder importiere eine Datei.
+summary: Zeig die Kalender deines Handys, Google, Outlook oder Apple neben den Familienterminen, folge einem Schulkalender oder importiere eine Datei.
 keywords: handy-kalender, google kalender, outlook, kalender hinzufügen, abonnieren, link, schulkalender, arbeitskalender, nur ich, in daili bearbeiten, verknüpft, farbe
 tipTitle: Die Kalender deines Handys in daili
 tipBody: Arbeits-, Schul- oder Sportkalender können neben den Familienterminen erscheinen.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-09
 ---
 1. Öffne den **Kalender**, tippe auf das Zahnrad, unter **Andere Kalender** auf **Kalender hinzufügen**.
 2. **Kalender auf diesem iPhone** oder **Handy-Kalender** (Android).
 3. **Google Kalender** oder **Outlook**: Tippe auf **Verbinden**, melde dich an, wähle Kalender aus. Bis zu 3 Konten je Anbieter. **Nur ich** hält einen davon privat.
-4. **Per Link abonnieren**: ein Schul- oder Arbeitskalender, für alle (Admins) oder **Nur ich**.
-5. **Datei importieren (.ics)**: kopiert Termine einmalig hinein.
+4. **Apple Kalender (iCloud)**: siehe **Deinen Apple Kalender verbinden (iCloud)**.
+5. **Per Link abonnieren**: ein Schul- oder Arbeitskalender, für alle (Admins) oder **Nur ich**.
+6. **Datei importieren (.ics)**: kopiert Termine einmalig hinein.
 
 ![Kalender hinzufügen (Link) mit Name, Adresse und Farbe. Der Schalter Nur ich ist eingekreist.](calendar-link-only-me)
 

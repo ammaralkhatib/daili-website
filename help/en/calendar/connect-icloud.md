@@ -6,13 +6,13 @@ summary: Bring your iCloud calendars into daili with an app-specific password fr
 keywords: icloud, apple calendar, apple, iphone calendar, app-specific password, app password, two-way, sync, connect, reconnect, access expired
 routes: /calendar/settings, /calendar/external-edit
 tryIt: /calendar/settings
-since: 99.0.0
-updated: 2026-11-26
+since: 1.18.0
+updated: 2026-12-09
 mediaPending: the connect screen with the five steps; Apple's page with the new password
 order: 14
-related: calendar-two-way, calendar-phone-calendars, calendar-repeating
+related: calendar-two-way, calendar-phone-calendars, calendar-repeating, calendar-two-way-outlook
 ---
-Share iCloud calendars with your family, also on the web.
+Share iCloud calendars with your family.
 
 1. Open **Calendar**, tap the gear, **Add a calendar**, **Apple Calendar (iCloud)**.
 2. Tap **Open account.apple.com**, sign in.
@@ -25,7 +25,7 @@ Not your normal Apple password. No **App-Specific Passwords**? Turn on two-facto
 
 On iPhone, daili offers to turn off the same phone calendar, so nothing doubles.
 
-**Sync** → **Two-way**: edit, delete, add. Repeats: **This day only** or **Whole series** (not its time). Guest events stay view-only. Apple's changes show in about 15 minutes.
+**Sync** → **Two-way**: edit, delete, add. Repeats: **This day only** or **Whole series** (not its time). Events with guests or e-mail alerts stay view-only. Apple's changes show in about 15 minutes.
 
 **Access expired — reconnect**? You changed your Apple password or deleted the app password. Make a new one, reconnect on your phone.
 

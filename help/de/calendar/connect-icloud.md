@@ -3,9 +3,9 @@ id: calendar-connect-icloud
 title: Deinen Apple Kalender verbinden (iCloud)
 summary: Hol deine iCloud-Kalender mit einem App-spezifischen Passwort von Apple in daili. Teile sie mit deiner Familie, auch im Web.
 keywords: icloud, apple kalender, apple, iphone kalender, app-spezifisches passwort, app-passwort, beidseitig, synchronisieren, verbinden, neu verbinden, zugriff abgelaufen
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-09
 ---
-Teile iCloud-Kalender mit deiner Familie, auch im Web.
+Teile iCloud-Kalender mit deiner Familie.
 
 1. Öffne den **Kalender**, tippe auf das Zahnrad, dann auf **Kalender hinzufügen** und **Apple Kalender (iCloud)**.
 2. Tippe auf **account.apple.com öffnen** und melde dich an.
@@ -18,7 +18,7 @@ Nicht dein normales Apple-Passwort. Kein **App-spezifische Passwörter**? Schalt
 
 Auf dem iPhone bietet daili an, denselben Handy-Kalender auszuschalten, damit nichts doppelt erscheint.
 
-**Synchronisierung** → **Beidseitig**: bearbeiten, löschen, hinzufügen. Wiederholungen: **Nur dieser Tag** oder **Ganze Serie** (nicht die Zeit). Termine mit Gästen kannst du nur ansehen. Änderungen bei Apple kommen in etwa 15 Minuten an.
+**Synchronisierung** → **Beidseitig**: bearbeiten, löschen, hinzufügen. Wiederholungen: **Nur dieser Tag** oder **Ganze Serie** (nicht die Zeit). Termine mit Gästen oder E-Mail-Hinweisen kannst du nur ansehen. Änderungen bei Apple kommen in etwa 15 Minuten an.
 
 **Zugriff abgelaufen – neu verbinden**? Du hast dein Apple-Passwort geändert oder das App-Passwort gelöscht. Erstelle ein neues und verbinde neu auf dem Handy.
 

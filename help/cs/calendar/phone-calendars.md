@@ -1,17 +1,18 @@
 ---
 id: calendar-phone-calendars
 title: Přidat další kalendáře: z telefonu, Google, Outlook, odkazy a soubory
-summary: Zobraz kalendáře z telefonu, Google nebo Outlook vedle rodinných událostí, sleduj školní kalendář nebo importuj soubor.
+summary: Zobraz kalendáře z telefonu, Google, Outlook nebo Apple vedle rodinných událostí, sleduj školní kalendář nebo importuj soubor.
 keywords: kalendář v telefonu, google kalendář, outlook, přidat kalendář, odebírat, odkaz, školní kalendář, pracovní kalendář, jen já, upravit v daili, propojený, barva
 tipTitle: Kalendáře z telefonu v daili
 tipBody: Pracovní, školní nebo sportovní kalendáře se můžou zobrazovat vedle rodinných událostí.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-09
 ---
 1. Otevři **Kalendář**, klepni na ozubené kolečko, v sekci **Další kalendáře** na **Přidat kalendář**.
 2. **Kalendáře v tomto iPhonu** nebo **Kalendáře telefonu** (Android).
 3. **Google Kalendář** nebo **Outlook**: klepni na **Připojit**, přihlas se, vyber kalendáře. Od každého až 3 účty. Přepínač **Jen já** nechá kalendář soukromý.
-4. **Odebírat přes odkaz**: kalendář školy nebo práce, pro všechny (správci) nebo **Jen já**.
-5. **Importovat soubor (.ics)**: jednou zkopíruje události do daili.
+4. **Apple Kalendář (iCloud)**: viz **Připojit svůj Apple Kalendář (iCloud)**.
+5. **Odebírat přes odkaz**: kalendář školy nebo práce, pro všechny (správci) nebo **Jen já**.
+6. **Importovat soubor (.ics)**: jednou zkopíruje události do daili.
 
 ![Přidat kalendář (odkaz) s názvem, adresou a barvou. Zakroužkovaný je přepínač Jen já.](calendar-link-only-me)
 

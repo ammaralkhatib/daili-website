@@ -3,9 +3,9 @@ id: calendar-connect-icloud
 title: 连接你的 Apple 日历（iCloud）
 summary: 用 Apple 的 App 专用密码，把 iCloud 日历加到 daili。和家人共享，网页上也能用。
 keywords: icloud, apple日历, apple, iphone日历, app专用密码, 专用密码, 双向, 同步, 连接, 重新连接, 授权已过期
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-09
 ---
-和家人共享 iCloud 日历，网页上也可以。
+和家人共享 iCloud 日历。
 
 1. 打开**日历**，点齿轮，再点**添加日历**和**Apple日历（iCloud）**。
 2. 点**打开account.apple.com**，然后登录。
@@ -18,7 +18,7 @@ translatedFrom: 2026-11-26
 
 在 iPhone 上，daili 会提议关闭同一个手机日历，这样日程不会重复显示。
 
-**同步** → **双向**：可以编辑、删除和添加。重复日程：选**仅这一天**或**整个系列**（不能改时间）。有邀请对象的日程仅供查看。Apple 那边的修改大约 15 分钟后显示。
+**同步** → **双向**：可以编辑、删除和添加。重复日程：选**仅这一天**或**整个系列**（不能改时间）。有邀请对象或电子邮件提醒的日程仅供查看。Apple 那边的修改大约 15 分钟后显示。
 
 看到**授权已过期，请重新连接**？说明你改了 Apple 密码，或删除了 App 专用密码。生成一个新的，再在手机上重新连接。
 

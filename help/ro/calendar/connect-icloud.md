@@ -3,9 +3,9 @@ id: calendar-connect-icloud
 title: Conectează calendarul Apple (iCloud)
 summary: Adu calendarele iCloud în daili cu o parolă specifică aplicației de la Apple. Partajează-le cu familia, și pe web.
 keywords: icloud, calendar apple, apple, calendar iphone, parolă specifică aplicației, parolă de aplicație, bidirecțional, sincronizare, conectează, reconectează, accesul a expirat
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-09
 ---
-Partajează calendarele iCloud cu familia ta, și pe web.
+Partajează calendarele iCloud cu familia ta.
 
 1. Deschide **Calendar**, apasă pe rotiță, apoi pe **Adaugă un calendar** și pe **Calendar Apple (iCloud)**.
 2. Apasă pe **Deschide account.apple.com** și autentifică-te.
@@ -18,7 +18,7 @@ Nu este parola ta obișnuită pentru Apple. Nu ai **Parole specifice aplicațiil
 
 Pe iPhone, daili se oferă să dezactiveze același calendar al telefonului, ca nimic să nu apară de două ori.
 
-**Sincronizare** → **Bidirecțional**: editezi, ștergi, adaugi. Repetări: **Doar această zi** sau **Toată seria** (nu și ora). Evenimentele cu invitați rămân doar de vizualizat. Modificările de la Apple apar în aproximativ 15 minute.
+**Sincronizare** → **Bidirecțional**: editezi, ștergi, adaugi. Repetări: **Doar această zi** sau **Toată seria** (nu și ora). Evenimentele cu invitați sau alerte prin e-mail rămân doar de vizualizat. Modificările de la Apple apar în aproximativ 15 minute.
 
 **Accesul a expirat — reconectează**? Ți-ai schimbat parola Apple sau ai șters parola aplicației. Creează una nouă și reconectează-te pe telefon.
 

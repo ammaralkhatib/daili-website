@@ -10,7 +10,7 @@ since: 1.18.0
 updated: 2026-12-03
 mediaPending: the picker with the Two-way switch; an Outlook event open for editing
 order: 13
-related: calendar-two-way, calendar-phone-calendars, calendar-repeating
+related: calendar-two-way, calendar-phone-calendars, calendar-repeating, calendar-connect-icloud
 ---
 1. Open **Calendar**, tap the gear, then your Outlook account under **Other calendars**.
 2. At a calendar, set **Sync** to **Two-way**.

@@ -1,17 +1,18 @@
 ---
 id: calendar-phone-calendars
 title: Lisää muita kalentereita: puhelin, Google, Outlook, linkit ja tiedostot
-summary: Näytä puhelimen kalenterit, Google tai Outlook perheen tapahtumien vieressä, seuraa koulun kalenteria tai tuo tiedosto.
+summary: Näytä puhelimen kalenterit, Google, Outlook tai Apple perheen tapahtumien vieressä, seuraa koulun kalenteria tai tuo tiedosto.
 keywords: puhelimen kalenteri, google-kalenteri, outlook, lisää kalenteri, tilaa, linkki, koulun kalenteri, työkalenteri, vain minä, muokkaa dailissa, linkitetty, väri
 tipTitle: Näe puhelimen kalenterit dailissa
 tipBody: Työ-, koulu- tai harrastuskalenterit voivat näkyä perheen tapahtumien vieressä.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-09
 ---
 1. Avaa **Kalenteri**, napauta ratasta, kohdan **Muut kalenterit** alla **Lisää kalenteri**.
 2. **Tämän iPhonen kalenterit** tai **Puhelimen kalenterit** (Android).
 3. **Google-kalenteri** tai **Outlook**: napauta **Yhdistä**, kirjaudu sisään, valitse kalenterit. Enintään 3 tiliä kumpaakin. **Vain minä** pitää kalenterin yksityisenä.
-4. **Tilaa linkillä**: koulun tai työn kalenteri, kaikille (ylläpitäjät) tai **Vain minä**.
-5. **Tuo tiedosto (.ics)**: kopioi tapahtumat kerran.
+4. **Apple Kalenteri (iCloud)**: katso **Yhdistä Apple-kalenterisi (iCloud)**.
+5. **Tilaa linkillä**: koulun tai työn kalenteri, kaikille (ylläpitäjät) tai **Vain minä**.
+6. **Tuo tiedosto (.ics)**: kopioi tapahtumat kerran.
 
 ![Lisää kalenteri (linkki), jossa ovat nimi, osoite ja väri. Vain minä -kytkin on ympyröity.](calendar-link-only-me)
 

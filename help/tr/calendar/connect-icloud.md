@@ -3,9 +3,9 @@ id: calendar-connect-icloud
 title: Apple takvimini bağla (iCloud)
 summary: iCloud takvimlerini Apple'dan alacağın uygulamaya özgü bir parolayla daili'ye getir. Onları ailenle paylaş, web'de de.
 keywords: icloud, apple takvim, apple, iphone takvimi, uygulamaya özgü parola, uygulama parolası, çift yönlü, senkronizasyon, bağlan, yeniden bağlan, erişim sona erdi
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-09
 ---
-iCloud takvimlerini ailenle paylaş, web'de de.
+iCloud takvimlerini ailenle paylaş.
 
 1. **Takvim** ekranını aç, dişliye dokun, sonra **Takvim ekle** ve **Apple Takvim (iCloud)** seçeneğine dokun.
 2. **account.apple.com adresini aç** düğmesine dokun ve giriş yap.
@@ -18,7 +18,7 @@ Bu, normal Apple parolan değil. **Uygulamaya Özgü Parolalar** yok mu? Önce i
 
 iPhone'da daili aynı telefon takvimini kapatmayı önerir, böylece hiçbir şey iki kez görünmez.
 
-**Senkronizasyon** → **Çift yönlü**: düzenle, sil, ekle. Yinelenenler: **Yalnızca bu gün** ya da **Tüm seri** (saati değiştirilemez). Konuklu etkinlikler sadece görüntülenebilir kalır. Apple'daki değişiklikler yaklaşık 15 dakikada görünür.
+**Senkronizasyon** → **Çift yönlü**: düzenle, sil, ekle. Yinelenenler: **Yalnızca bu gün** ya da **Tüm seri** (saati değiştirilemez). Konuklu ya da e-posta uyarılı etkinlikler sadece görüntülenebilir kalır. Apple'daki değişiklikler yaklaşık 15 dakikada görünür.
 
 **Erişim sona erdi — yeniden bağlan** mı görüyorsun? Apple parolanı değiştirdin ya da uygulama parolasını sildin. Yeni bir tane oluştur ve telefonunda yeniden bağlan.
 

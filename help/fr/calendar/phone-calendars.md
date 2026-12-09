@@ -1,17 +1,18 @@
 ---
 id: calendar-phone-calendars
 title: Ajouter d'autres calendriers : ton téléphone, Google, Outlook, liens et fichiers
-summary: Affiche les calendriers de ton téléphone, Google ou Outlook à côté des événements de la famille, suis le calendrier de l'école ou importe un fichier.
+summary: Affiche les calendriers de ton téléphone, Google, Outlook ou Apple à côté des événements de la famille, suis le calendrier de l'école ou importe un fichier.
 keywords: calendrier du téléphone, google agenda, outlook, ajouter un calendrier, s'abonner, lien, calendrier scolaire, agenda pro, moi seul, modifier dans daili, lié, couleur
 tipTitle: Vois les agendas de ton téléphone dans daili
 tipBody: Les agendas du travail, de l'école ou du sport peuvent s'afficher à côté des événements de la famille.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-09
 ---
 1. Ouvre l'**Agenda**, touche la roue dentée, **Ajouter un calendrier** sous **Autres calendriers**.
 2. **Calendriers sur cet iPhone** ou **Calendriers du téléphone** (Android).
 3. **Google Agenda** ou **Outlook** : touche **Connecter**, connecte-toi, choisis des calendriers. Jusqu'à 3 comptes chacun. **Moi seul** en garde un privé.
-4. **S'abonner avec un lien** : un calendrier d'école ou de travail, pour tout le monde (admins) ou **Moi seul**.
-5. **Importer un fichier (.ics)** : copie les événements une seule fois.
+4. **Calendrier Apple (iCloud)** : consulte **Connecter ton calendrier Apple (iCloud)**.
+5. **S'abonner avec un lien** : un calendrier d'école ou de travail, pour tout le monde (admins) ou **Moi seul**.
+6. **Importer un fichier (.ics)** : copie les événements une seule fois.
 
 ![Ajouter un calendrier (lien) avec le nom, l'adresse et la couleur. L'interrupteur Moi seul est entouré.](calendar-link-only-me)
 

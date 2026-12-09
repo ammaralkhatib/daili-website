@@ -3,9 +3,9 @@ id: calendar-connect-icloud
 title: Koble til Apple-kalenderen din (iCloud)
 summary: Hent iCloud-kalenderne dine inn i daili med et appspesifikt passord fra Apple. Del dem med familien, også på nettet.
 keywords: icloud, apple kalender, apple, iphone kalender, appspesifikt passord, app-passord, toveis, synkronisering, koble til, koble til på nytt, tilgang utløpt
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-09
 ---
-Del iCloud-kalendere med familien din, også på nettet.
+Del iCloud-kalendere med familien din.
 
 1. Åpne **Kalender**, trykk på tannhjulet, og så på **Legg til en kalender** og **Apple Kalender (iCloud)**.
 2. Trykk på **Åpne account.apple.com** og logg på.
@@ -18,7 +18,7 @@ Ikke det vanlige Apple-passordet ditt. Finner du ikke **Appspesifikke passord**?
 
 På iPhone tilbyr daili å slå av den samme telefonkalenderen, så ingenting vises to ganger.
 
-**Synkronisering** → **Toveis**: rediger, slett, legg til. Gjentakelser: **Bare denne dagen** eller **Hele serien** (ikke tidspunktet). Hendelser med gjester er bare til visning. Endringer hos Apple dukker opp etter omtrent 15 minutter.
+**Synkronisering** → **Toveis**: rediger, slett, legg til. Gjentakelser: **Bare denne dagen** eller **Hele serien** (ikke tidspunktet). Hendelser med gjester eller e-postvarsler er bare til visning. Endringer hos Apple dukker opp etter omtrent 15 minutter.
 
 **Tilgangen er utløpt – koble til på nytt**? Du har endret Apple-passordet ditt eller slettet app-passordet. Lag et nytt, og koble til på nytt på telefonen.
 

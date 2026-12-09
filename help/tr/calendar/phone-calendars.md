@@ -1,17 +1,18 @@
 ---
 id: calendar-phone-calendars
 title: Başka takvimler ekle: telefonun, Google, Outlook, bağlantılar ve dosyalar
-summary: Telefonundaki takvimleri, Google'ı ya da Outlook'u aile etkinliklerinin yanında göster, okul takvimini takip et ya da bir dosya içe aktar.
+summary: Telefonundaki takvimleri, Google'ı, Outlook'u ya da Apple'ı aile etkinliklerinin yanında göster, okul takvimini takip et ya da bir dosya içe aktar.
 keywords: telefon takvimi, google takvim, outlook, takvim ekle, abone ol, bağlantı, okul takvimi, iş takvimi, sadece ben, daili'de düzenle, bağlı, renk
 tipTitle: Telefonundaki takvimleri daili'de gör
 tipBody: İş, okul ya da spor takvimlerin aile etkinliklerinin yanında görünebilir.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-09
 ---
 1. **Takvim** ekranını aç, dişliye dokun, **Diğer takvimler** altında **Takvim ekle** seçeneğine dokun.
 2. **Bu iPhone'daki takvimler** ya da **Telefon takvimleri** (Android).
 3. **Google Takvim** ya da **Outlook**: **Bağlan** düğmesine dokun, giriş yap, takvimleri seç. Her birinden en fazla 3 hesap. **Sadece ben** bir takvimi gizli tutar.
-4. **Bağlantıyla abone ol**: bir okul ya da iş takvimi, herkes için (yöneticiler) ya da **Sadece ben**.
-5. **Dosya içe aktar (.ics)**: etkinlikleri bir kez kopyalar.
+4. **Apple Takvim (iCloud)**: bkz. **Apple takvimini bağla (iCloud)**.
+5. **Bağlantıyla abone ol**: bir okul ya da iş takvimi, herkes için (yöneticiler) ya da **Sadece ben**.
+6. **Dosya içe aktar (.ics)**: etkinlikleri bir kez kopyalar.
 
 ![Ad, adres ve renk alanlarıyla bağlantıdan takvim ekleme ekranı. Sadece ben anahtarı daire içine alınmış.](calendar-link-only-me)
 

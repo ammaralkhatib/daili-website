@@ -1,17 +1,18 @@
 ---
 id: calendar-phone-calendars
 title: Pridaj ďalšie kalendáre: z telefónu, Google, Outlook, odkazy a súbory
-summary: Zobraz kalendáre z telefónu, Google alebo Outlook vedľa rodinných udalostí, sleduj školský kalendár alebo importuj súbor.
+summary: Zobraz kalendáre z telefónu, Google, Outlook alebo Apple vedľa rodinných udalostí, sleduj školský kalendár alebo importuj súbor.
 keywords: kalendár v telefóne, kalendár google, outlook, pridať kalendár, odoberať, odkaz, školský kalendár, pracovný kalendár, len ja, upraviť v daili, prepojený, farba
 tipTitle: Kalendáre z telefónu v daili
 tipBody: Pracovné, školské či športové kalendáre sa môžu zobraziť vedľa rodinných udalostí.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-09
 ---
 1. Otvor **Kalendár**, ťukni na ozubené koliesko, v časti **Ďalšie kalendáre** na **Pridať kalendár**.
 2. **Kalendáre v tomto iPhone** alebo **Kalendáre telefónu** (Android).
 3. **Kalendár Google** alebo **Outlook**: ťukni na **Pripojiť**, prihlás sa, vyber kalendáre. Až 3 účty z každého. **Len ja** nechá kalendár súkromný.
-4. **Odoberať cez odkaz**: kalendár školy alebo práce, pre všetkých (správcovia) alebo **Len ja**.
-5. **Importovať súbor (.ics)**: raz skopíruje udalosti.
+4. **Apple Kalendár (iCloud)**: pozri **Pripoj svoj Apple Kalendár (iCloud)**.
+5. **Odoberať cez odkaz**: kalendár školy alebo práce, pre všetkých (správcovia) alebo **Len ja**.
+6. **Importovať súbor (.ics)**: raz skopíruje udalosti.
 
 ![Pridať kalendár (odkaz) s názvom, adresou a farbou. Zakrúžkovaný je prepínač Len ja.](calendar-link-only-me)
 
