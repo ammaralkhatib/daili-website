@@ -375,7 +375,7 @@
       },
       {
         "q": "Virker Daili med AI-apps som ChatGPT og Claude?",
-        "a": "Ja. Find Daili under Plugins i ChatGPT, eller forbind den i Claude eller en anden AI-app, der understøtter MCP, og spørg så, hvad der sker i dag, eller sig, hvad den skal tilføje. Den ser kun den familie eller gruppe, du vælger — aldrig Husholdningsbudget, Cyklus eller andres private ting. <a {help:anywhere-ai-apps}>Sådan forbinder du</a>"
+        "a": "Ja. Find Daili under Plugins i ChatGPT, eller forbind den i Claude eller en anden AI-app, der understøtter MCP, og spørg så, hvad der sker i dag, eller sig, hvad den skal tilføje, ændre eller slette. Den ser kun den familie eller gruppe, du vælger — aldrig Husholdningsbudget, Cyklus eller andres private ting. <a {help:anywhere-ai-apps}>Sådan forbinder du</a>"
       },
       {
         "q": "Hvor ligger mine data?",

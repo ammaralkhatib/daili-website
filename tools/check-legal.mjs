@@ -138,6 +138,19 @@ const MCP_MUST_CONTAIN = { terms: [], privacy: ['id="ai-apps"', 'id="google-ai-a
 const MCP_WHY = 'AI apps you connect (MCP) are in every locale — see claude-prompts/2026-10-22/002';
 
 /**
+ * Connector v1.1 (api 2026-12-09/006): a connected AI app can now change or
+ * delete single events, to-dos and shopping items. The binding English and the
+ * authoritative German <p id="ai-apps"> must say so — before, they said it
+ * cannot change or delete anything. Checked inside that paragraph only, per
+ * locale (the other translations follow the English, the date check holds them).
+ */
+const MCP_CHANGE_DELETE_MUST_CONTAIN = {
+  terms: {},
+  privacy: { en: ['change or delete single'], de: ['Einkaufsartikel ändern oder löschen'] },
+};
+const MCP_CHANGE_DELETE_WHY = 'AI apps can change or delete single events, to-dos and shopping items since connector v1.1 — see claude-prompts/2026-12-09/004';
+
+/**
  * App 1.12.0: the AI avatar sends a selfie or picked looks to Gemini, and a
  * budget can have guests and an opt-in read-only link for them. Both anchors
  * are on <p> tags, invisible to the <h2> id comparison below.
@@ -386,6 +399,11 @@ for (const id of LEGAL_IDS) {
 
     for (const must of MCP_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${MCP_WHY}`);
+    }
+
+    for (const must of MCP_CHANGE_DELETE_MUST_CONTAIN[id][loc] || []) {
+      const aiApps = src.match(/<p id="ai-apps">[\s\S]*?<\/p>/);
+      if (!aiApps || !aiApps[0].includes(must)) fail(rel, `its <p id="ai-apps"> does not contain ${must} — ${MCP_CHANGE_DELETE_WHY}`);
     }
 
     for (const must of V112_MUST_CONTAIN[id]) {

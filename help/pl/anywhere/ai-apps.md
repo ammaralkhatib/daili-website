@@ -1,13 +1,11 @@
 ---
 id: anywhere-ai-apps
 title: Korzystaj z daili w ChatGPT, Claude i innych aplikacjach AI
-summary: Zapytaj ChatGPT, Claude lub inną aplikację AI o dzień twojej rodziny i pozwól dodawać wydarzenia, zadania i zakupy.
-keywords: ai, sztuczna inteligencja, claude, chatgpt, openai, plugins, mcp, konektor, asystent, chatbot, cursor, claude code
-translatedFrom: 2026-12-07
+summary: Zapytaj ChatGPT, Claude lub inną aplikację AI o dzień twojej rodziny i pozwól dodawać, zmieniać lub usuwać wydarzenia, zadania i zakupy.
+keywords: ai, sztuczna inteligencja, claude, chatgpt, openai, asystent, chatbot, cursor, edytuj, zmień, usuń, skasuj
+translatedFrom: 2026-12-09
 ---
-Zapytaj swoją aplikację AI: „Co mamy w ten weekend?” albo „Dopisz mleko do listy zakupów.”
-
-**W ChatGPT:** otwórz **Plugins**, wyszukaj **Daili** i połącz je.
+**W ChatGPT:** połącz **Daili** w **Plugins**.
 
 **W Claude:**
 
@@ -15,11 +13,11 @@ Zapytaj swoją aplikację AI: „Co mamy w ten weekend?” albo „Dopisz mleko 
 2. Nazwij go Daili, wklej https://api.daili.app/mcp i stuknij **Add**.
 3. Stuknij **Connect**.
 
-Inne aplikacje AI obsługujące MCP używają tego samego adresu.
+Inne aplikacje MCP używają tego samego adresu.
 
 Następnie zaloguj się, wybierz rodzinę lub grupę i stuknij **Zezwól**.
 
-Aplikacja AI czyta twój kalendarz, listy, posiłki, notatki, urodziny i rodzinę. Dodaje wydarzenia, zadania, zakupy, posiłki i notatki oraz odhacza pozycje. Niczego nie może edytować ani usuwać.
+Aplikacja AI czyta twój kalendarz, listy, posiłki, notatki, urodziny i rodzinę. Dodaje wydarzenia, zadania, zakupy, posiłki i notatki oraz odhacza pozycje. Zmienia lub usuwa też pojedyncze wydarzenia, zadania i zakupy, z wyjątkiem powtarzających się i zmian z grafiku. Daili prosi ją, żeby najpierw cię zapytała. Usunięcia nie da się cofnąć.
 
 > Note: Widzi tylko to, co ty widzisz w tej rodzinie lub grupie, nigdy prywatnych pozycji innych, Budżetu, Cyklu, Dokumentów, Zdjęć ani wydarzeń z Google i Outlooka. To, co czyta, trafia do firmy stojącej za aplikacją AI.
 

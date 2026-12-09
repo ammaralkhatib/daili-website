@@ -375,7 +375,7 @@
       },
       {
         "q": "Czy Daili działa z aplikacjami AI, takimi jak ChatGPT i Claude?",
-        "a": "Tak. Znajdź Daili w Plugins w ChatGPT albo połącz je w Claude lub innej aplikacji AI obsługującej MCP i zapytaj, co jest dziś, albo powiedz, co dodać. Widzi tylko rodzinę lub grupę, którą wybierzesz — nigdy Budżetu, Cyklu ani prywatnych pozycji innych osób. <a {help:anywhere-ai-apps}>Jak połączyć</a>"
+        "a": "Tak. Znajdź Daili w Plugins w ChatGPT albo połącz je w Claude lub innej aplikacji AI obsługującej MCP i zapytaj, co jest dziś, albo powiedz, co dodać, zmienić lub usunąć. Widzi tylko rodzinę lub grupę, którą wybierzesz — nigdy Budżetu, Cyklu ani prywatnych pozycji innych osób. <a {help:anywhere-ai-apps}>Jak połączyć</a>"
       },
       {
         "q": "Gdzie są przechowywane moje dane?",

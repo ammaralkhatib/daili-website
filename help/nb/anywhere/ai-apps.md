@@ -1,13 +1,11 @@
 ---
 id: anywhere-ai-apps
 title: Bruk daili fra ChatGPT, Claude og andre KI-apper
-summary: Spør ChatGPT, Claude eller en annen KI-app om familiens dag, og la den legge til avtaler, gjøremål og innkjøp.
-keywords: ai, kunstig intelligens, claude, chatgpt, openai, plugins, mcp, connector, assistent, chatbot, cursor, claude code
-translatedFrom: 2026-12-07
+summary: Spør ChatGPT, Claude eller en annen KI-app om familiens dag, og la den legge til, endre eller slette avtaler, gjøremål og innkjøp.
+keywords: ai, kunstig intelligens, claude, chatgpt, openai, assistent, chatbot, cursor, redigere, endre, slette, fjerne
+translatedFrom: 2026-12-09
 ---
-Spør KI-appen din: «Hva skjer i helgen?» eller «Sett melk på handlelisten.»
-
-**I ChatGPT:** åpne **Plugins**, søk etter **Daili**, og koble den til.
+**I ChatGPT:** koble til **Daili** under **Plugins**.
 
 **I Claude:**
 
@@ -15,11 +13,11 @@ Spør KI-appen din: «Hva skjer i helgen?» eller «Sett melk på handlelisten.�
 2. Kall den Daili, lim inn https://api.daili.app/mcp, og trykk på **Add**.
 3. Trykk på **Connect**.
 
-Andre KI-apper som støtter MCP, bruker samme adresse.
+Andre MCP-apper bruker samme adresse.
 
 Logg deretter på, velg familien eller gruppen, og trykk på **Tillat**.
 
-KI-appen leser kalenderen, listene, måltidene, notatene, bursdagene og familien din. Den legger til avtaler, gjøremål, innkjøp, måltider og notater og krysser av ting. Den kan ikke endre eller slette noe.
+KI-appen leser kalenderen, listene, måltidene, notatene, bursdagene og familien din. Den legger til avtaler, gjøremål, innkjøp, måltider og notater og krysser av ting. Den endrer eller sletter også enkelte avtaler, gjøremål og innkjøp, unntatt gjentakende og vakter. Daili ber den spørre deg først. Sletting kan ikke angres.
 
 > Note: Den ser bare det du ser i den familien eller gruppen, aldri andres private ting, Husholdningsbudsjett, Syklus, Dokumenter, Bilder eller avtaler fra Google og Outlook. Det den leser, går til selskapet bak KI-appen.
 

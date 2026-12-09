@@ -375,7 +375,7 @@
       },
       {
         "q": "Funktioniert Daili mit KI-Apps wie ChatGPT und Claude?",
-        "a": "Ja. Such Daili unter Plugins in ChatGPT oder verbinde es in Claude oder einer anderen KI-App, die MCP unterstützt, und frag dann, was heute ansteht, oder sag ihr, was sie eintragen soll. Sie sieht nur die Familie oder Gruppe, die du auswählst — nie Budget, Zyklus oder private Einträge anderer. <a {help:anywhere-ai-apps}>So verbindest du eine App</a>"
+        "a": "Ja. Such Daili unter Plugins in ChatGPT oder verbinde es in Claude oder einer anderen KI-App, die MCP unterstützt, und frag dann, was heute ansteht, oder sag ihr, was sie eintragen, ändern oder löschen soll. Sie sieht nur die Familie oder Gruppe, die du auswählst — nie Budget, Zyklus oder private Einträge anderer. <a {help:anywhere-ai-apps}>So verbindest du eine App</a>"
       },
       {
         "q": "Wo liegen meine Daten?",

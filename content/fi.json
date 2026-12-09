@@ -375,7 +375,7 @@
       },
       {
         "q": "Toimiiko Daili ChatGPT:n, Clauden ja muiden tekoälysovellusten kanssa?",
-        "a": "Toimii. Löydät Dailin ChatGPT:n Plugins-osiosta, tai voit yhdistää sen Claudeen tai muuhun MCP:tä tukevaan tekoälysovellukseen. Kysy sitten, mitä tänään on, tai kerro, mitä lisätä. Se näkee vain valitsemasi perheen tai ryhmän — ei koskaan Budjettia, Kiertoa tai muiden yksityisiä kohteita. <a {help:anywhere-ai-apps}>Näin yhdistät</a>"
+        "a": "Toimii. Löydät Dailin ChatGPT:n Plugins-osiosta, tai voit yhdistää sen Claudeen tai muuhun MCP:tä tukevaan tekoälysovellukseen. Kysy sitten, mitä tänään on, tai kerro, mitä lisätä, muuttaa tai poistaa. Se näkee vain valitsemasi perheen tai ryhmän — ei koskaan Budjettia, Kiertoa tai muiden yksityisiä kohteita. <a {help:anywhere-ai-apps}>Näin yhdistät</a>"
       },
       {
         "q": "Missä tietoni säilytetään?",

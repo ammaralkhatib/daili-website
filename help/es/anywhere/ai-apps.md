@@ -1,13 +1,11 @@
 ---
 id: anywhere-ai-apps
 title: Usa daili desde ChatGPT, Claude y otras apps de IA
-summary: Pregunta a ChatGPT, Claude u otra app de IA por el día de tu familia y deja que añada eventos, tareas y compras.
-keywords: ia, inteligencia artificial, claude, chatgpt, openai, plugins, mcp, conector, asistente, chatbot, cursor, claude code
-translatedFrom: 2026-12-07
+summary: Pregunta a ChatGPT, Claude u otra app de IA por el día de tu familia y deja que añada, cambie o borre eventos, tareas y compras.
+keywords: ia, inteligencia artificial, claude, chatgpt, openai, asistente, chatbot, cursor, editar, cambiar, borrar, eliminar
+translatedFrom: 2026-12-09
 ---
-Pregunta a tu app de IA: «¿Qué tenemos este fin de semana?» o «Pon leche en la lista de la compra».
-
-**En ChatGPT:** abre **Plugins**, busca **Daili** y conéctalo.
+**En ChatGPT:** conecta **Daili** en **Plugins**.
 
 **En Claude:**
 
@@ -15,11 +13,11 @@ Pregunta a tu app de IA: «¿Qué tenemos este fin de semana?» o «Pon leche en
 2. Llámalo Daili, pega https://api.daili.app/mcp y toca **Add**.
 3. Toca **Connect**.
 
-Otras apps de IA compatibles con MCP usan la misma dirección.
+Otras apps MCP usan la misma dirección.
 
 Después inicia sesión, elige la familia o el grupo y toca **Permitir**.
 
-La app de IA lee tu calendario, tus listas, comidas, notas, cumpleaños y tu familia. Añade eventos, tareas, compras, comidas y notas, y marca elementos. No puede editar ni borrar nada.
+La app de IA lee tu calendario, tus listas, comidas, notas, cumpleaños y tu familia. Añade eventos, tareas, compras, comidas y notas, y marca elementos. También cambia o borra eventos, tareas y compras de uno en uno, salvo los que se repiten y los turnos. Daili le pide que te pregunte antes. Lo que se borra no se puede recuperar.
 
 > Note: Solo ve lo que tú ves en esa familia o grupo, nunca los elementos privados de otros, Presupuesto, Ciclo, Documentos, Fotos ni los eventos de Google y Outlook. Lo que lee va a la empresa que hay detrás de la app de IA.
 
