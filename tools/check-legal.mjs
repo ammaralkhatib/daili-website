@@ -226,6 +226,15 @@ const TIKTOK_WHY = 'recipes from TikTok (the phone reads the post, the twin of I
 const CONTACTS_MUST_CONTAIN = { terms: [], privacy: ['id="contacts-you-save"'] };
 const CONTACTS_WHY = 'contacts you save (the family address book, third persons\' names, numbers and addresses on our server) are in every locale — see claude-prompts/2026-11-26/003';
 
+/**
+ * Customer cards (#747, app 1.19.0): the shop name, card number and an
+ * optional photo of the card are stored on our server. It must be in every
+ * locale before any user can save a card. The anchor is on a <p>, invisible
+ * to the <h2> id comparison below.
+ */
+const CUSTOMER_CARDS_MUST_CONTAIN = { terms: [], privacy: ['id="customer-cards"'] };
+const CUSTOMER_CARDS_WHY = 'customer cards (shop name, card number and a photo of the card on our server) are in every locale — see claude-prompts/2026-12-08/001';
+
 const FOCUS_MOVE_MUST_CONTAIN = { terms: [], privacy: ['id="focus-move-media"'] };
 const FOCUS_MOVE_WHY = 'Focus and Move videos and music from our Hetzner storage are in every locale — see claude-prompts/2026-11-22/001';
 
@@ -403,6 +412,10 @@ for (const id of LEGAL_IDS) {
 
     for (const must of CONTACTS_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${CONTACTS_WHY}`);
+    }
+
+    for (const must of CUSTOMER_CARDS_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${CUSTOMER_CARDS_WHY}`);
     }
 
     for (const must of FOCUS_MOVE_MUST_CONTAIN[id]) {
