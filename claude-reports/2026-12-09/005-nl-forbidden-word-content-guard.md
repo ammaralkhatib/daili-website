@@ -1,7 +1,7 @@
 # Report 005 — No "gezinsplanning" on the Dutch site + the build checks content files for forbidden words (#694)
 
 Prompt: `claude-prompts/2026-12-09/005-nl-forbidden-word-content-guard.md`
-Commit: see the last line (code + report in one commit), pushed to origin/main. Not deployed (`./deploy.sh` is Ammar's step).
+Commit: `c6f50c91`, pushed to origin/main (78c64cf8..c6f50c91). Not deployed (`./deploy.sh` is Ammar's step).
 
 Run result: done. Build and tests green.
 
@@ -55,4 +55,4 @@ none
 
 ## Commit
 
-`fix(nl): no "gezinsplanning" on the Dutch site + the build checks content files for forbidden words (#694)`. Push result: see the last line of Ammar's chat summary / `git log origin/main`.
+`fix(nl): no "gezinsplanning" on the Dutch site + the build checks content files for forbidden words (#694)` = `c6f50c91`. Push: OK, `78c64cf8..c6f50c91 main -> main`.
