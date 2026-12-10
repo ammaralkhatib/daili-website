@@ -7,16 +7,16 @@ keywords: pricing, how much, upgrade, link, subscribe, charge, billing, stripe, 
 routes: /settings
 tryIt: /settings
 since: 1.9.0
-updated: 2026-12-08
+updated: 2026-12-10
 media: plus-sheet
 order: 10
-related: notes-pictures-voice, calendar-photo, meals-suggest, account-delete, account-share-gift
+related: notes-pictures-voice, calendar-photo, meals-suggest, start-voice-commands, account-delete, account-share-gift
 ---
-Free: 3 AI actions a month. Plus: 50 for the family, and 5 GB of Daili cloud.
+Free: 3 AI actions a month. Plus: 50 for the family, and 5 GB of Daili cloud. Voice commands: 50 a day each, not 5.
 
 ![The Daili Plus sheet: what you get, the yearly price and the Get Plus button.](plus-sheet)
 
-1. Open **Settings**, tap **Daili Plus**. It opens when free actions run out.
+1. Open **Settings**, tap **Daili Plus**.
 2. Tap **Get Plus**: it costs €9.99 a year in the euro area, in your currency. No trial.
 3. New phone? Tap **Restore purchases**.
 

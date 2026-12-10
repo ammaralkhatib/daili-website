@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Fale, por exemplo "Coloca arroz e feijão na lista de compras". Para corrigir palavras, toque nelas ou em **Digitar**.
 3. Pare de falar ou toque em **Parar e enviar**.
 
-Você pode adicionar eventos, tarefas, itens de compras, notas e refeições, ou marcar um item. Errou? Toque em **Desfazer**.
+Você pode adicionar eventos, tarefas, itens de compras, notas e refeições, ou marcar um item. Uma barra mostra o resultado: toque nela para abrir, ou toque em **Desfazer**.
 
-Para alterar um evento ou item, ou excluir uma coisa, é só dizer: "Muda o dentista para sexta às 15h". Primeiro aparece um cartão: toque em **Sim, alterar** ou **Sim, excluir**. Mais de um combina? Escolha um. Um evento, item ou refeição excluído não tem **Desfazer**. Não funciona para coisas que se repetem nem para eventos do Google, Outlook e iCloud.
+Para alterar um evento, uma tarefa ou um item, ou excluir uma coisa, é só dizer: "Muda o dentista para sexta às 15h". Um cartão pergunta antes: **Sim, alterar** ou **Sim, excluir**. Mais de um combina? Escolha um. Depois de excluir, só uma nota tem **Desfazer**. Não funciona para coisas que se repetem nem para eventos de outros calendários.
 
-> Note: Os comandos de voz são para adultos e precisam de internet: 5 por dia, 50 com o Daili Plus. As crianças podem falar no campo de adicionar de uma lista. Só o texto vai para o Gemini, a IA do Google, nunca a sua voz. Veja a política de privacidade, Comandos de voz.
+> Note: Os comandos de voz são para adultos e precisam de internet: 5 por dia, 50 com o Daili Plus. As crianças podem falar no campo de adicionar de uma lista. Só o texto vai para o Gemini do Google, nunca a sua voz.

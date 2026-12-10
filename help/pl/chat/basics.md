@@ -12,7 +12,9 @@ Twoja rodzina ma już czat o nazwie **Rodzina**. Są w nim wszyscy, którzy maj�
 
 Przed pierwszą wiadomością zobaczysz **Bądźcie dla siebie mili**. Kliknij **OK, obiecuję**.
 
-Tylko osoby w czacie mogą go czytać. Daili nie może.
+Tylko osoby w czacie mogą go czytać. daili nie może. Pod nazwą czatu widzisz, kto pisze.
+
+Nie wysłano? Kliknij **Spróbuj ponownie** albo przytrzymaj wiadomość i kliknij **Usuń**.
 
 Żeby pisać z kilkoma osobami, kliknij **Nowa grupa**, wybierz osoby z rodziny i kliknij **Utwórz grupę**. Żeby wyjść, otwórz **Informacje o grupie** i kliknij **Opuść grupę**.
 

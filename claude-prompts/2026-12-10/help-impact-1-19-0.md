@@ -65,11 +65,15 @@ commit (else the build goes red). Never bump `LIVE_APP_VERSION` (Ammar's store-d
 
 ### List items
 
-#### [ ] #844 Release 1.19.0 help sync: voice commands - unhide start-voice-commands + pictures, update start-home, account-plus, lists-shopping, lists-todos
+#### [x] #844 Release 1.19.0 help sync: voice commands - unhide start-voice-commands + pictures, update start-home, account-plus, lists-shopping, lists-todos
+
+→ done: start-voice-commands opened (since 1.19.0) and fixed (bar + Undo, to-dos, only a note has Undo after a delete); start-home (Say it + the microphone above +), account-plus (50 voice commands a day per person, not 5), lists-shopping + lists-todos (the microphone in the add field). Pictures → report "Pictures owed".
 
 From website report 2026-12-10/003 (#642, chat 79.3). start-voice-commands: since 1.19.0 + pictures. start-home: the mic above + and 'Say it' in the + menu. account-plus: 50 voice commands a day with Plus. lists-shopping / lists-todos: the dictation mic in the add field. These are incomplete now, not false.
 
-#### [ ] #698 Help: new article 'Wish lists' (Lists - Wishes) + the Shopping screen article gets the Wishes group and the third '+' row
+#### [x] #698 Help: new article 'Wish lists' (Lists - Wishes) + the Shopping screen article gets the Wishes group and the third '+' row
+
+→ done: NEW lists-wish-lists; lists-shopping has the + rows Shopping list / Stock list / Wish list and the Wishes group. The Birthdays field "Whose birthday?" → moved to Part 006 (birthdays/* is Part 006's).
 
 From the Help impact lines of app 021-025 and web 003 (#634). Article: make a list for yourself, add a wish with link, price, note; tick 'I got it'; the family marks 'I buy this' / 'Take back' and the wisher never sees it; secret gift ideas for a person; a list for a child without login; online only; not on widgets, watch, wall. Write it when the app release with wish lists is cut.
 ROUND 2 (Help impact of app 2026-12-08/006-007 and web 2026-12-08/001, added by chat 53.6 on 2026-12-09):
@@ -79,21 +83,29 @@ ROUND 2 (Help impact of app 2026-12-08/006-007 and web 2026-12-08/001, added by 
 
 ### Report lines
 
-#### [ ] app 2026-12-06/013-chat-entry-and-list.md
+#### [=] app 2026-12-06/013-chat-entry-and-list.md
+
+→ already true (268eeda7 chat-basics); opened here.
 
 New screens `/chat` and `/chat/:id` (the help article comes in round 4).
 
-#### [ ] app 2026-12-06/014-chat-screen.md
+#### [=] app 2026-12-06/014-chat-screen.md
+
+→ already true (268eeda7 chat-basics); opened here.
 
 The chat screen `/chat/:id` (round 4 writes the article; its words: "Private chat").
 
-#### [ ] app 2026-12-06/015-chat-groups-and-mute.md
+#### [=] app 2026-12-06/015-chat-groups-and-mute.md
+
+→ already true (268eeda7 chat-basics: New group, Group info, Mute); opened here.
 
 New sheet "New group", new screen "Group info" (and "Chat info" for the family chat), new sheet
 "Mute this chat", new long-press menu in the chat list, new settings row "Chat" in Notification
 settings. Round 4 writes the article.
 
-#### [ ] app 2026-12-06/016-chat-new-phone.md
+#### [=] app 2026-12-06/016-chat-new-phone.md
+
+→ already true (268eeda7 chat-basics "Yes, mine"); the vault articles quote no yes-card words.
 
 - New: the new-phone state in the chat list ("This phone is new here", the grey rows, "Locked
   until this phone is allowed", the Home tile line "Waiting for a yes"). Round 4 writes the
@@ -102,51 +114,71 @@ settings. Round 4 writes the article.
   new phone") now name the chats — but only for families with chat on. Families without chat
   see the old words.
 
-#### [ ] app 2026-12-06/017-contacts-whatsapp-button.md
+#### [x] app 2026-12-06/017-contacts-whatsapp-button.md
+
+→ done: contacts-basics — Message (SMS), WhatsApp its own button.
 
 `help/en/contacts/basics.md` (website) line 23 says: write a **Message** (SMS or WhatsApp). The new wording for the
 website help sync should be "**Message** (SMS), **WhatsApp**". As the prompt says, the website is not changed here.
 This only matters once Contacts is switched on.
 
-#### [ ] app 2026-12-06/019-fixup-contacts-event-icons-and-add-chip.md
+#### [x] app 2026-12-06/019-fixup-contacts-event-icons-and-add-chip.md
+
+→ done: contacts-only-me-and-events step 1 — Contact under Add.
 
 `help/en/contacts/basics.md` (or the calendar article that lists the event sheet's Add chips): there is now a
 "Contact" chip under Add when an event has no contact; it opens the Edit form at Contact. For the website help
 sync, after the Contacts switch goes on. Website not changed here.
 
-#### [ ] app 2026-12-06/025-chat-push-keys-and-the-switch.md
+#### [x] app 2026-12-06/025-chat-push-keys-and-the-switch.md
+
+→ done: chat-edit-delete-report — the text shows by default; switch off Show message text for only who wrote.
 
 Notification settings: a new switch "Show message text" right under "Chat" ("The notification shows what a chat
 message says. Off: only who wrote."). The chat hint changed to "New messages." (it said "never shows the text").
 
-#### [ ] app 2026-12-06/026-chat-push-android-draws-the-text.md
+#### [x] app 2026-12-06/026-chat-push-android-draws-the-text.md
+
+→ done: chat-edit-delete-report (same line).
 
 Chat notifications on Android show the message text (switch in Settings → Notifications).
 
-#### [ ] app 2026-12-06/027-chat-push-iphone-extension.md
+#### [x] app 2026-12-06/027-chat-push-iphone-extension.md
+
+→ done: chat-edit-delete-report (same line).
 
 Chat notifications on the iPhone show the message text ("Anna: Dinner is ready"). The switch is
 Settings → Notifications → "Show message text". Off: only who wrote, as before.
 
-#### [ ] app 2026-12-06/039-chat-round-2-edit-and-delete-screens.md
+#### [=] app 2026-12-06/039-chat-round-2-edit-and-delete-screens.md
+
+→ already true (268eeda7 chat-edit-delete-report); opened here.
 
 Chat — new: edit a message (15 minutes), delete a message for everyone, parents can delete any message. A deleted message shows "… deleted this message"; an edited one shows "edited". Copy text also works on a big emoji message.
 
-#### [ ] app 2026-12-06/040-chat-round-2-be-kind-report-hide.md
+#### [=] app 2026-12-06/040-chat-round-2-be-kind-report-hide.md
+
+→ already true (268eeda7 chat-basics Be kind, chat-edit-delete-report Report / Hide); opened here.
 
 Chat — new: the "Be kind" rules (shown before the first message, again under Chat info → "Chat rules"); Report a message (5 reasons, an optional note; Daili gets a copy of that message and the 5 before it — the only time Daili can read chat text; the sender is not told); Hide messages from a person (a grey line in their place, "Show" for now; show again for good by a long press on the line or Chat info → "Hidden people").
 
-#### [ ] app 2026-12-06/041-chat-round-2-parents-switch.md
+#### [=] app 2026-12-06/041-chat-round-2-parents-switch.md
+
+→ already true (268eeda7 chat-children); opened here.
 
 - Family screen, a member's row: new switch "May use chat" (parents only, for members with a login who are not parents). A tap on the row or the ⋯ item "May use chat" opens it. OFF = that member sees no chat and gets no chat notifications. The old messages stay. The line "You can't read groups you are not in." sits under it.
 - What the child sees while it is off: no Chat tile on Home, no Chat in the tablet rail, and on a chat link or old notification a screen "Chat is off for you" with "Back".
 - New screen `/chat-off`.
 
-#### [ ] app 2026-12-06/042-chat-round-2-is-writing-and-chat-copy.md
+#### [x] app 2026-12-06/042-chat-round-2-is-writing-and-chat-copy.md
+
+→ done: chat-basics (who is writing); chat-edit-delete-report (the copy is a text file made on the phone, never uploaded).
 
 Chat — the bar's second line shows "… is writing" (e.g. "Anna is writing…") while someone types. Chat info — new row "Save a copy of this chat" (a text file made on this phone, shared through the share sheet, never uploaded).
 
-#### [ ] app 2026-12-07/019-voice-home-button-and-result-bar.md
+#### [x] app 2026-12-07/019-voice-home-button-and-result-bar.md
+
+→ done: start-voice-commands (the bar: tap to open, Undo), start-home.
 
 `new: Voice commands`. A new Help article is owed (list #635). It should cover:
 - the Home microphone above "+" and "Say it" in the Quick add menu (long press on "+");
@@ -155,21 +187,29 @@ Chat — the bar's second line shows "… is writing" (e.g. "Anna is writing…"
 - 5 a day free, 50 with Plus;
 - adults only (hidden after "I'm under 18").
 
-#### [ ] app 2026-12-07/020-voice-dictation-in-list-add-bar.md
+#### [x] app 2026-12-07/020-voice-dictation-in-list-add-bar.md
+
+→ done: lists-shopping, lists-todos (the microphone in the add field).
 
 `lists`: a microphone in the add field — speak the item instead of typing.
 
-#### [ ] app 2026-12-07/022-wish-lists-shopping-screen-group-and-create.md
+#### [x] app 2026-12-07/022-wish-lists-shopping-screen-group-and-create.md
+
+→ done: lists-shopping (+ rows, Wishes group), lists-wish-lists.
 
 New screen `/lists/new?type=wish` ("New wish list"). The Shopping screen has a "Wishes" group,
 and the "+" sheet has a third row "Wish list" (the "New" pill moved there from Stock). The
 article comes in 025.
 
-#### [ ] app 2026-12-07/023-wish-lists-my-own-list-and-wish-sheet.md
+#### [x] app 2026-12-07/023-wish-lists-my-own-list-and-wish-sheet.md
+
+→ done: lists-wish-lists.
 
 New screen: the wish list (`/lists/:id` for your own wish list) and the wish sheet. The article comes in 025.
 
-#### [ ] app 2026-12-07/024-wish-lists-i-buy-this-ideas-and-child-lists.md
+#### [x] app 2026-12-07/024-wish-lists-i-buy-this-ideas-and-child-lists.md
+
+→ done: lists-wish-lists.
 
 - The wish list for other members: "I buy this" / "You buy this" + "Take back" / "{name} buys
   this", the quiet line "Only {name} adds wishes here.", and the wish detail with "Open link".
@@ -177,7 +217,9 @@ New screen: the wish list (`/lists/:id` for your own wish list) and the wish she
 - Children's lists: everyone adds, ticks and marks.
 - The article comes in 025.
 
-#### [ ] app 2026-12-07/025-wish-lists-deep-links-languages-full-suite.md
+#### [x] app 2026-12-07/025-wish-lists-deep-links-languages-full-suite.md
+
+→ done: lists-wish-lists + lists-shopping.
 
 - **NEW help article "Wish lists"** (Lists → Wishes):
   - make a list for yourself, and add a wish with a link, a price and a note; tick "I got it";
@@ -187,12 +229,16 @@ New screen: the wish list (`/lists/:id` for your own wish list) and the wish she
   - online only; not on widgets, the watch or wall screens.
 - **Shopping screen article:** the "Wishes" group, and "Wish list" as the third kind in "+".
 
-#### [ ] app 2026-12-07/028-chat-round-3-reply-and-reactions-screens.md
+#### [=] app 2026-12-07/028-chat-round-3-reply-and-reactions-screens.md
+
+→ already true (268eeda7 chat-photos-cards); opened here.
 
 Chat — new: reply to a message (a tap on the small box jumps to the old message); react with one of 6 emoji, one per
 person per message; a tap on the chip removes it; a long press on a chip shows who reacted.
 
-#### [ ] app 2026-12-07/029-chat-round-3-photo-screens.md
+#### [=] app 2026-12-07/029-chat-round-3-photo-screens.md
+
+→ already true (268eeda7 chat-photos-cards); opened here.
 
 Chat — new: send photos. A "+" button left of the text field opens "Take a photo" / "Choose photos" (up to 10 at
 once). A preview lets you take one out, add more and write ONE text for all of them. "Locked" means the photos are
@@ -200,31 +246,43 @@ end-to-end encrypted like messages. "Place removed" means the phone removes wher
 sends it. A tap on a photo opens it full screen (swipe, zoom). "Save to phone" puts it into the phone's photos (on
 old Android phones it opens the share sheet). Photos are free for everyone.
 
-#### [ ] app 2026-12-07/030-chat-round-3-daili-cards-full-suite.md
+#### [=] app 2026-12-07/030-chat-round-3-daili-cards-full-suite.md
+
+→ already true (268eeda7 chat-photos-cards); opened here.
 
 Chat — new: "Send to chat" on an event (the third button on the event sheet), in a list's ⋮ menu (shopping, to-do and stock lists) and in a recipe's ⋮ menu. You pick one chat and can add a message. A tap on the card opens the thing. Others who may not see a private thing see "You cannot see this · It is private."; a deleted thing shows "No longer there · This … was deleted."
 
-#### [ ] app 2026-12-07/045-chatgpt-plugins-wording-full-suite.md
+#### [=] app 2026-12-07/045-chatgpt-plugins-wording-full-suite.md
+
+→ already true (175ef080 anywhere-ai-apps "Plugins").
 
 anywhere-ai-apps: the app's ChatGPT card now says **Plugins** and its button opens chatgpt.com/plugins (the help
 itself is changed in `../daili-website` 003 in the same run).
 
-#### [ ] app 2026-12-07/071-birthday-import-picker-screen-full-suite.md
+#### [>] app 2026-12-07/071-birthday-import-picker-screen-full-suite.md
+
+→ moved to Part 006 (birthdays-import is Part 006's).
 
 `birthdays-import`: on Android 17+ the import opens the phone's contact picker, no permission;
 pick people, "Pick more people".
 
-#### [ ] app 2026-12-08/001-fixup-voice-phase-1.md
+#### [=] app 2026-12-08/001-fixup-voice-phase-1.md
+
+→ already true (8326fcc9 start-voice-commands: "tap them or Type it").
 
 voice commands (article owed, #642): "Type it" also when the microphone is off
 
-#### [ ] app 2026-12-08/006-wish-lists-photo-new-wish-sheet-and-leftovers.md
+#### [x] app 2026-12-08/006-wish-lists-photo-new-wish-sheet-and-leftovers.md
+
+→ done: lists-wish-lists (photo: Add a photo / Change / Remove; + opens a new wish).
 
 #698 "Wish lists": a wish can have a photo (Add a photo / Change / Remove in the wish sheet; others
 see it big when they open the wish), and "+" in the add bar opens a new wish with name, link, price,
 note and photo.
 
-#### [ ] app 2026-12-08/007-celebrations-whose-birthday-and-wish-row.md
+#### [x] app 2026-12-08/007-celebrations-whose-birthday-and-wish-row.md
+
+→ done: lists-wish-lists (Whose birthday? → the birthday shows their wishes). The Birthdays-article half → moved to Part 006 ("Moved here").
 
 - `#698` "Wish lists" article: a birthday with a person shows "See <name>'s wishes" (or "No wishes yet ·
   Add a gift idea"; on your own birthday "Your wishes", only your own lists) — a tap opens the list, a
@@ -232,7 +290,9 @@ note and photo.
 - Birthdays article: the new field "Whose birthday?" on the birthday form (Nobody / a member / a child
   without login; birthdays only; the name stays free).
 
-#### [ ] app 2026-12-08/010-voice-confirm-card-and-result-bar.md
+#### [x] app 2026-12-08/010-voice-confirm-card-and-result-bar.md
+
+→ done: start-voice-commands (a card asks first; several fit → pick one; after a delete only a note has Undo; not for repeating or Google/Outlook/iCloud).
 
 New: the voice help article (list #642) must say:
 - change and delete by voice always ask first (a card with "Yes");
@@ -240,47 +300,63 @@ New: the voice help article (list #642) must say:
 - no Undo after a delete, except a note, which goes to Recently deleted and can be undone;
 - not for repeating events and to-dos, and not for events from Google, Outlook or iCloud.
 
-#### [ ] app 2026-12-09/001-chat-outbox-give-up-after-a-day.md
+#### [x] app 2026-12-09/001-chat-outbox-give-up-after-a-day.md
+
+→ done: chat-basics ("Not sent? Tap Try again …").
 
 none — there is no chat article in the Help center yet (no chat help strings in the app), so nothing
 describes "sending".
 
-#### [ ] app 2026-12-09/002-chat-delete-unsent-and-lock-waiting-phone.md
+#### [x] app 2026-12-09/002-chat-delete-unsent-and-lock-waiting-phone.md
+
+→ done: chat-basics (long-press an unsent message → Delete). The waiting-phone line is covered by "Until then the chats stay locked".
 
 none — the Help center has no chat article yet (chat is behind the server switch). When one is written, it
 should say: "A message that was not sent can be deleted: long-press it → Delete (or ✕ on a photo). A new
 phone that waits for a yes cannot write yet — it shows why."
 
-#### [ ] app 2026-12-09/023-contacts-switch-on-by-default.md
+#### [x] app 2026-12-09/023-contacts-switch-on-by-default.md
+
+→ done: the three Contacts articles opened (since 1.19.0).
 
 `contacts` help: Contacts is now in every build — the Help center's Contacts pages (if any are planned
 for 1.19.0) describe a live feature. The welcome screen row and the feature picker now show a Contacts tile/card.
 
-#### [ ] app 2026-12-10/001-contacts-older-android-phone-number-pick.md
+#### [-] app 2026-12-10/001-contacts-older-android-phone-number-pick.md
+
+→ skipped: replaced the same day by app 2026-12-10/007 (Android 16 and older ask for access, then all details come over).
 
 `contacts`: on Android 16 and older, "From your phone" now picks a phone number. Only the name
 and that one number come over (no email, address, birthday or photo), and people without a
 number cannot be picked there. iPhone and Android 17+ are unchanged.
 
-#### [ ] app 2026-12-10/005-chat-round3-leftovers-before-switch-on.md
+#### [=] app 2026-12-10/005-chat-round3-leftovers-before-switch-on.md
+
+→ already true for "Save to phone" on Android 10 (268eeda7 chat-photos-cards); the photo-preview-stays-open and archived-list-card lines are left out for the 150-word cap (listed in the 004 report).
 
 - chat help article (photos): on Android 10 and older, "Save to phone" opens the share sheet (pick Photos / Gallery there); Android 11+ and the iPhone save directly.
 - chat help article (photos): if a photo message cannot be sent, the preview stays open with your photos and text, so you can try again.
 - chat help article (cards): a card of an archived list opens the list; a card of a moved day of a repeating event shows that moved day.
 - iPhone permission texts for Camera and Photos now name the chat (privacy text / store review notes may quote them).
 
-#### [ ] app 2026-12-10/007-contacts-older-android-asks-permission.md
+#### [x] app 2026-12-10/007-contacts-older-android-asks-permission.md
+
+→ done: contacts-from-phone (Android asks once; Try again / Open settings / Type it in; the note no longer says daili never asks).
 
 `contacts`: on Android 16 and older, "From your phone" now asks once for access to your contacts (Android's
 own question), then you pick one person and all their details come over. If you say no, a note offers
 "Try again" / "Open settings" or "Type it in". iPhone and newer Android: unchanged, no question.
 
-#### [ ] api 2026-12-08/001-fixup-wish-lists-child-gets-a-login.md
+#### [-] api 2026-12-08/001-fixup-wish-lists-child-gets-a-login.md
+
+→ skipped: left out of lists-wish-lists for the 150-word cap (a child who gets a login stops seeing the lists made for them); listed in the 004 report.
 
 wish lists article: when a child gets their own login, the wish lists made for them become hidden
 from them (the family still sees and edits them).
 
-#### [ ] web 2026-12-01/007-board-exercise-sound-wall-rules.md
+#### [>] web 2026-12-01/007-board-exercise-sound-wall-rules.md
+
+→ moved to Part 008 (anywhere-wall is Part 008's).
 
 `anywhere-wall` (daili-website) for all of phase 6: the tab list says **"Focus & Exercise"** — a hub with two cards,
 the Focus timer and Exercise (one at a time); a new part **Exercise with the sloth**: three routines (Wake up, Full
@@ -289,7 +365,9 @@ level on this tablet); the **Sound** line adds the routine's beeps, voice and mu
 Night or in quiet hours); the **Night** line says automatic Night waits while a Focus timer or a routine runs.
 Website not changed.
 
-#### [ ] web 2026-12-03/003-web-plus-rows-delete-csp.md
+#### [=] web 2026-12-03/003-web-plus-rows-delete-csp.md
+
+→ already true (55aad026 / 91ca7343: account-plus Manage billing; account-delete "cancel it first … Manage billing").
 
 - account/plus: buy on the web; the row says where Plus was bought; Manage billing cancels, changes
   the card and gets invoices.
@@ -298,25 +376,33 @@ Website not changed.
 
 DONE
 
-#### [ ] web 2026-12-06/001-fixup-contacts-favourites-on-top.md
+#### [x] web 2026-12-06/001-fixup-contacts-favourites-on-top.md
+
+→ done: contacts-basics ("Favourites sit on top under Favourites").
 
 `contacts-basics`: the help article does NOT match any more. `daili-website/help/en/contacts/basics.md:25`
 says "With 6 or more contacts, favourites sit on top under **Favourites**." After this fix (and app
 `2026-12-06/001`) favourites sit on top with any number of contacts. Suggested wording: "Favourites sit on
 top under **Favourites**." (all languages). Not changed here — the website is another repo.
 
-#### [ ] web 2026-12-07/003-wish-lists-i-buy-this-ideas-child-push.md
+#### [x] web 2026-12-07/003-wish-lists-i-buy-this-ideas-child-push.md
+
+→ done: lists-wish-lists ("on app.daili.app too"), lists-shopping.
 
 New help article **"Wish lists"** — the same as the app's. On the web: the "Wishes" group on the
 Shopping page, "New list" → "Wish list", "I buy this" / "Take back" on someone else's list, and
 secret ideas lists that the person never sees.
 
-#### [ ] web 2026-12-07/009-chatgpt-plugins-wording.md
+#### [=] web 2026-12-07/009-chatgpt-plugins-wording.md
+
+→ already true (175ef080 anywhere-ai-apps "Plugins").
 
 anywhere-ai-apps — the web's ChatGPT block now says **Plugins** (help is changed in `../daili-website` 003 in the
 same run).
 
-#### [ ] web 2026-12-08/001-wish-lists-photo-whose-birthday-and-leftovers.md
+#### [x] web 2026-12-08/001-wish-lists-photo-whose-birthday-and-leftovers.md
+
+→ done: lists-wish-lists (photo, Whose birthday?). The Birthdays-article half → moved to Part 006.
 
 - Wish lists article (#698): a wish can have a photo (Add a photo in the wish; others see it on
   the row and big in the wish); a birthday with a person shows "See Anna's wishes" / "No wishes
@@ -573,6 +659,21 @@ good, and OK signs out.
 
 `help.account.appColour`: a third choice "Pick a colour" — any of the 15 family colours, only in
 this browser; it does not change your member colour.
+
+### Moved here
+
+#### [ ] (from Part 004) app 2026-12-07/071-birthday-import-picker-screen-full-suite.md
+
+`birthdays-import`: on Android 17+ the import opens the phone's contact picker, no permission;
+pick people, "Pick more people".
+
+#### [ ] (from Part 004, #698 round 2 + app 2026-12-08/007 + web 2026-12-08/001) Birthdays article: "Whose birthday?"
+
+The birthday form has a new field "Whose birthday?" (Nobody by default / a member / a child without login; birthdays
+only; the name stays free text). A birthday with a person shows "See <name>'s wishes" (or "No wishes yet · Add a gift
+idea"; on your own birthday "Your wishes", only your own lists). Part 004's new article `lists-wish-lists` already
+says "On a birthday, pick the person under **Whose birthday?** The birthday then shows their wishes." A `related:`
+link from a birthdays article to `lists-wish-lists` would fit (Part 004 left birthdays/* alone).
 
 ## Part 007 — Widgets, Apple Watch, Documents & photos (vault), welcome screen, Weather, Nutrition (stays hidden), anything not in another Part
 
@@ -1088,3 +1189,13 @@ must lose it.
 
 (no section)
 
+### Moved here
+
+#### [ ] (from Part 004) web 2026-12-01/007-board-exercise-sound-wall-rules.md
+
+`anywhere-wall` (daili-website) for all of phase 6: the tab list says **"Focus & Exercise"** — a hub with two cards,
+the Focus timer and Exercise (one at a time); a new part **Exercise with the sloth**: three routines (Wake up, Full
+body, Calm yoga), Easy / Medium / Hard, Pause / Back / Skip, "Show me how", "Well done!", nothing is saved (only the
+level on this tablet); the **Sound** line adds the routine's beeps, voice and music (same Sound switch, never at
+Night or in quiet hours); the **Night** line says automatic Night waits while a Focus timer or a routine runs.
+Website not changed.

@@ -3,13 +3,13 @@ id: account-plus
 title: Daili Plus: mehr KI-Aktionen und Daili Cloud
 summary: Ein Jahresabo für die ganze Familie: 50 KI-Aktionen im Monat und 5 GB Daili Cloud. Alles andere bleibt kostenlos.
 keywords: upgrade, link, bezahlen, kaufen, abonnieren, kostenpflichtig, gebühr, wie viel, abrechnung, kündigen, erstattung, rechnung
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Familien ohne Plus bekommen 3 KI-Aktionen pro Kalendermonat kostenlos. Plus gibt der Familie 50, dazu 5 GB Daili Cloud.
+Familien ohne Plus bekommen 3 KI-Aktionen pro Kalendermonat kostenlos. Plus gibt der Familie 50, dazu 5 GB Daili Cloud. Sprachbefehle: 50 am Tag pro Person statt 5.
 
 ![Das Fenster Daili Plus: was du bekommst, der Jahrespreis und der Button Plus holen.](plus-sheet)
 
-1. Öffne **Einstellungen** und tippe auf **Daili Plus**. Das Fenster öffnet sich auch, wenn die kostenlosen Aktionen aufgebraucht sind.
+1. Öffne **Einstellungen** und tippe auf **Daili Plus**.
 2. Tippe auf **Plus holen**: Plus kostet €9.99 im Jahr im Euroraum; den Preis siehst du in deiner Währung. Keine Testphase.
 3. Neues Handy? Tippe auf **Käufe wiederherstellen**.
 

@@ -3,7 +3,7 @@ id: contacts-basics
 title: Familiens kontakter samlet ét sted
 summary: Læge, skole, babysitter: gem deres numre én gang, så kan hele familien ringe til dem.
 keywords: kontakter, adressebog, telefonnummer, læge, babysitter, skole, ringe, tilføj kontakt, favorit, del kontakt, nødsituation, numre
-translatedFrom: 2026-12-04
+translatedFrom: 2026-12-10
 ---
 Gem et nummer én gang, så har hele familien det.
 
@@ -13,8 +13,8 @@ Gem et nummer én gang, så har hele familien det.
 4. Vil du have mere? Med **Flere felter** kan du tilføje firma, e-mail, adresse, hvem kontakten er til, fødselsdag og note.
 5. Tryk på **Gem**.
 
-Åbn en kontakt. Der kan du trykke på **Ring**, **Besked** (sms eller WhatsApp), **E-mail**, **Rute** eller **Del**. Ring og Besked kræver et nummer, E-mail en e-mailadresse og Rute en adresse.
+Åbn en kontakt. Der kan du trykke på **Ring**, **Besked** (sms), **WhatsApp**, **E-mail**, **Rute** eller **Del**. Ring, Besked og WhatsApp kræver et nummer (WhatsApp med landekode), E-mail en e-mailadresse og Rute en adresse.
 
-Tryk på stjernen øverst for at gøre en kontakt til favorit for hele familien. Med 6 eller flere kontakter ligger favoritterne øverst under **Favoritter**.
+Tryk på stjernen øverst for at gøre en kontakt til favorit for hele familien. Favoritterne ligger øverst under **Favoritter**.
 
 Alle i familien ser en delt kontakt og kan ændre den. En familie kan have op til 300 kontakter.

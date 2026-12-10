@@ -3,15 +3,15 @@ id: start-home
 title: Pikakierros aloitusnäytöllä
 summary: Perheen viikko ylhäällä, ruutu jokaiselle osa-alueelle ja +-painike: napauta uutta tapahtumaa varten, paina pitkään, niin saat lisää.
 keywords: aloitusnäyttö, etusivu, kojelauta, ruudut, viikko, yleiskatsaus, päänäkymä, sää, pikalisäys
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
 Yläosassa kuvasi avaa näkymän **Asetukset**, ja lihavoitu rivi vaihtaa perhettä tai ryhmää. Sen jälkeen tulevat sää, Tänään-näkymän kalenterikuvake ja kello näkymälle **Toiminta**.
 
-1. Ylhäällä oleva kortti näyttää tämän päivän seuraavat tapahtumat, enintään 3, aikoineen. Napauta tapahtumia, niin näet koko viikon, tai päiviä, niin kalenteri avautuu.
-2. Jokainen ruutu avaa yhden osa-alueen, kuten **Ostokset** tai **Muistiinpanot**. Ruudun pieni pyöreä painike näyttää yhteenvedon.
-3. Napauta pyöreää **+**-painiketta, niin voit lisätä uuden tapahtuman. Paina sitä pitkään, niin valittavana ovat **Kalenteri**, **Ostokset**, **Tehtävät**, **Ruokalista**, **Muistiinpano** ja budjetin kanssa **Meno**. Sen vieressä on **Lue ääneen**.
+1. Ylhäällä oleva kortti näyttää tämän päivän seuraavat tapahtumat, enintään 3. Napauta tapahtumia, niin näet koko viikon, tai päiviä, niin kalenteri avautuu.
+2. Jokainen ruutu avaa yhden osa-alueen. Ruudun pieni pyöreä painike näyttää yhteenvedon.
+3. Napauta pyöreää **+**-painiketta, niin voit lisätä uuden tapahtuman. Paina sitä pitkään, niin valittavana ovat **Kalenteri**, **Ostokset**, **Tehtävät**, **Ruokalista**, **Muistiinpano**, **Puhu** ja budjetin kanssa **Meno**. Sen yläpuolella on mikrofoni äänikomentoja varten. Sen vieressä on **Lue ääneen**.
 
-Uusi tili saa myös tarkistuslistan **Aloita daili**. **Piilota tämä lista** poistaa sen lopullisesti.
+Uudet tilit saavat tarkistuslistan **Aloita daili**; **Piilota tämä lista** poistaa sen.
 
 Ovatko ilmoitukset pois päältä tai sähköposti vahvistamatta? Ensimmäisen päivän jälkeen kortti kertoo siitä. X piilottaa sen 30 päiväksi.
 

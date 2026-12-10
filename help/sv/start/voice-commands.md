@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Tala, till exempel ”Lägg till mjölk och knäckebröd på inköpslistan”. För att rätta ord trycker du på dem eller på **Skriv**.
 3. Sluta prata eller tryck på **Stoppa och skicka**.
 
-Du kan lägga till händelser, uppgifter, inköp, anteckningar och måltider, eller bocka av en sak. Fel? Tryck på **Ångra**.
+Du kan lägga till händelser, uppgifter, inköp, anteckningar och måltider, eller bocka av en sak. En rad visar det: tryck på den för att öppna, eller tryck på **Ångra**.
 
-Ändra en händelse eller sak, eller ta bort en sak: säg det, till exempel ”Flytta tandläkaren till fredag klockan 15”. Först ser du ett kort: tryck på **Ja, ändra** eller **Ja, ta bort**. Passar flera? Välj en. Det finns ingen **Ångra** för en borttagen händelse, sak eller måltid. Inte för saker som upprepas eller händelser från Google, Outlook och iCloud.
+Vill du ändra en händelse, uppgift eller sak, eller ta bort en sak, säg det: ”Flytta tandläkaren till fredag klockan 15”. Ett kort frågar först: **Ja, ändra** eller **Ja, ta bort**. Passar flera? Välj en. Efter en borttagning har bara en anteckning **Ångra**. Inte för saker som upprepas eller händelser från andra kalendrar.
 
-> Note: Röstkommandon är för vuxna och kräver internet: 5 om dagen, 50 med Daili Plus. Barn kan tala in i en listas fält för att lägga till. Bara texten går till Googles Gemini-AI, aldrig din röst. Se integritetspolicyn, Röstkommandon.
+> Note: Röstkommandon är för vuxna och kräver internet: 5 om dagen, 50 med Daili Plus. Barn kan tala in i en listas fält för att lägga till. Bara texten går till Googles Gemini, aldrig din röst.

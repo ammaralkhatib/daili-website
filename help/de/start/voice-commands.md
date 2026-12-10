@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Sprich, zum Beispiel „Milch und Eier auf die Einkaufsliste“. Um die Wörter zu korrigieren, tippe auf sie oder auf **Tippen**.
 3. Hör auf zu sprechen oder tippe auf **Stoppen und senden**.
 
-Du kannst Termine, Aufgaben, Einkaufsartikel, Notizen und Essen eintragen oder einen Eintrag abhaken. Falsch? Tippe auf **Rückgängig**.
+Du kannst Termine, Aufgaben, Einkaufsartikel, Notizen und Essen eintragen oder einen Eintrag abhaken. Eine Leiste zeigt es: Tippe darauf, um es zu öffnen, oder tippe auf **Rückgängig**.
 
-Einen Termin oder Eintrag ändern oder eine Sache löschen: Sag es, zum Beispiel „Verschieb den Zahnarzt auf Freitag um 15 Uhr“. Zuerst siehst du eine Karte: Tippe auf **Ja, ändern** oder **Ja, löschen**. Passt mehr als eins? Wähl eins aus. Ein gelöschter Termin, Eintrag oder ein gelöschtes Essen hat kein **Rückgängig**. Nicht für Wiederholungen oder Termine aus Google, Outlook und iCloud.
+Willst du einen Termin, eine Aufgabe oder einen Eintrag ändern oder eine Sache löschen, sag es: „Verschieb den Zahnarzt auf Freitag um 15 Uhr“. Eine Karte fragt vorher: **Ja, ändern** oder **Ja, löschen**. Passt mehr als eins? Wähl eins aus. Nach dem Löschen hat nur eine Notiz **Rückgängig**. Nicht für Wiederholungen oder Termine aus anderen Kalendern.
 
-> Note: Sprachbefehle sind für Erwachsene und brauchen Internet: 5 am Tag, 50 mit Daili Plus. Kinder können in das Eingabefeld einer Liste sprechen. Nur der Text geht an die KI Gemini von Google, nie deine Stimme. Siehe Datenschutzerklärung, Sprachbefehle.
+> Note: Sprachbefehle sind für Erwachsene und brauchen Internet: 5 am Tag, 50 mit Daili Plus. Kinder können in das Eingabefeld einer Liste sprechen. Nur der Text geht an Gemini von Google, nie deine Stimme.

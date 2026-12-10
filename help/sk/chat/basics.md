@@ -12,7 +12,9 @@ Tvoja rodina už má chat s názvom **Rodina**. Sú v ňom všetci, čo majú vl
 
 Pred prvou správou uvidíš **Buďte k sebe milí**. Ťukni na **OK, sľubujem**.
 
-Chat môžu čítať len ľudia, ktorí v ňom sú. Daili nie.
+Chat môžu čítať len ľudia, ktorí v ňom sú. daili nie. Pod názvom chatu vidíš, kto píše.
+
+Neodoslané? Ťukni na **Skúsiť znova**, alebo správu podrž a ťukni na **Vymazať**.
 
 Pre pár ľudí ťukni na **Nová skupina**, vyber ľudí z rodiny a ťukni na **Vytvoriť skupinu**. Keď chceš odísť, otvor **Info o skupine** a ťukni na **Opustiť skupinu**.
 

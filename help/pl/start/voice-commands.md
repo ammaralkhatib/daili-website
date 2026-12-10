@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Mów, na przykład „Dodaj mleko i chleb do listy zakupów”. Aby poprawić słowa, dotknij ich albo **Wpisz**.
 3. Przestań mówić albo dotknij **Zatrzymaj i wyślij**.
 
-Możesz dodawać wydarzenia, zadania, zakupy, notatki i posiłki albo odhaczyć pozycję. Coś nie tak? Dotknij **Cofnij**.
+Możesz dodawać wydarzenia, zadania, zakupy, notatki i posiłki albo odhaczyć pozycję. Pokaże to pasek: dotknij go, żeby otworzyć, albo dotknij **Cofnij**.
 
-Zmień wydarzenie lub pozycję albo usuń jedną rzecz: powiedz to, na przykład „Przełóż dentystę na piątek na 15”. Najpierw zobaczysz kartę: dotknij **Tak, zmień** albo **Tak, usuń**. Pasuje kilka? Wybierz jedno. Dla usuniętego wydarzenia, pozycji lub posiłku nie ma **Cofnij**. Nie dla powtarzających się rzeczy ani wydarzeń z Google, Outlook i iCloud.
+Aby zmienić wydarzenie, zadanie lub pozycję albo usunąć jedną rzecz, powiedz to, na przykład „Przełóż dentystę na piątek na 15”. Najpierw karta zapyta: **Tak, zmień** albo **Tak, usuń**. Pasuje kilka? Wybierz jedno. Po usunięciu **Cofnij** ma tylko notatka. Nie dla powtarzających się rzeczy ani wydarzeń z innych kalendarzy.
 
-> Note: Polecenia głosowe są dla dorosłych i wymagają internetu: 5 dziennie, 50 z Daili Plus. Dzieci mogą mówić do pola dodawania na liście. Do Gemini, AI od Google, trafia tylko tekst, nigdy twój głos. Zobacz politykę prywatności, Polecenia głosowe.
+> Note: Polecenia głosowe są dla dorosłych i wymagają internetu: 5 dziennie, 50 z Daili Plus. Dzieci mogą mówić do pola dodawania na liście. Do Gemini od Google trafia tylko tekst, nigdy twój głos.

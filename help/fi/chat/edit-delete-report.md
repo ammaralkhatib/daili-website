@@ -7,7 +7,7 @@ translatedFrom: 2026-12-10
 ---
 Paina viestiä pitkään nähdäksesi, mitä voit tehdä.
 
-**Muokkaa:** voit muuttaa viestiäsi 15 minuutin ajan. Sen jälkeen **Muokkaa** katoaa.
+**Muokkaa:** voit muuttaa viestiäsi 15 minuutin ajan.
 
 **Poista kaikilta:** poistaa viestisi kaikilta puhelimilta. Vanhempi (admin) voi poistaa minkä tahansa viestin chatissa, jossa hän on mukana.
 
@@ -15,6 +15,6 @@ Paina viestiä pitkään nähdäksesi, mitä voit tehdä.
 
 **Piilota henkilön … viestit:** et enää näe kyseisen henkilön viestejä. Voit näyttää ne taas chatin tiedoissa kohdassa **Piilotetut henkilöt**.
 
-Jos haluat säilyttää chatin, avaa sen tiedot ja napauta **Tallenna kopio tästä keskustelusta**. Tiedosto jää puhelimeesi.
+Jos haluat säilyttää chatin, avaa sen tiedot ja napauta **Tallenna kopio tästä keskustelusta**. Puhelimesi tekee tekstitiedoston ja avaa jakovalikon. daili ei koskaan lähetä sitä minnekään.
 
-Ilmoituksissa voi näkyä viestin teksti. Laita se päälle kohdasta **Asetukset** → **Ilmoitukset** → **Näytä viestin teksti**.
+Chat-ilmoituksissa näkyy viestin teksti. Jos haluat nähdä vain, kuka kirjoitti, laita jokaisessa puhelimessa pois päältä **Asetukset** → **Ilmoitukset** → **Näytä viestin teksti**.

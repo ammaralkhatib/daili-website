@@ -3,12 +3,12 @@ id: lists-todos
 title: Görev listeleri
 summary: Ev işleri, ayak işleri ve okul işleri için ortak görev listeleri. Görevleri işaretle ve kimin ne yaptığını gör.
 keywords: görev, görevler, yapılacaklar, ev işleri, ayak işleri, kontrol listesi, ev, işaretle, tamamlandı, liste, ayrıntılarla ekle
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 ![Tek listeli Görevler ekranı. Ev işleri listesinin kartı daire içine alınmış.](lists-todos)
 
 1. Ana ekranda **Görevler** kutucuğuna, sonra bir listeye dokun. Yeni bir liste için **+** simgesine dokun, **Ad** alanına bir ad yaz ve **Oluştur** düğmesine dokun.
-2. Görevi alttaki **Öğe ekle** alanına yaz ve ekle.
+2. Görevi **Öğe ekle** alanına yaz ya da mikrofona dokun, sonra ekle.
 3. **Sorumlu**, **Bitiş tarihi**, **Kategori**, **Not** ya da adımlar vermek için bir göreve dokun.
 4. Bitti mi? Kutusuna dokun. Görev **Tamamlandı** bölümüne geçer.
 5. Listeyi sıralamak için **⋯** simgesine, sonra **Şuna göre grupla** seçeneğine dokun.

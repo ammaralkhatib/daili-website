@@ -6,7 +6,7 @@ summary: Tap the microphone on Home and say it. daili adds it, or shows you firs
 keywords: voice, voice command, microphone, speak, say it, talk, add by voice, hands-free, assistant, change, delete, undo
 routes: /
 tryIt: /
-since: 99.0.0
+since: 1.19.0
 updated: 2026-12-10
 mediaPending: pictures come with the release help sync
 order: 10
@@ -16,8 +16,8 @@ related: start-home, start-read-aloud, notes-pictures-voice, lists-shopping
 2. Speak, like "Milk and eggs on the shopping list". To fix words, tap them or **Type it**.
 3. Stop talking or tap **Stop and send**.
 
-You can add events, to-dos, shopping items, notes and meals, or tick off an item. Wrong? Tap **Undo**.
+You can add events, to-dos, shopping items, notes and meals, or tick off an item. A bar shows it: tap it to open, or tap **Undo**.
 
-Change an event or item, or delete one thing? Say it: "Move the dentist to Friday at 3". First you see a card: tap **Yes, change it** or **Yes, delete it**. Several fit? Pick one. A deleted event, item or meal has no **Undo**. Not for repeating things or Google, Outlook and iCloud events.
+To change an event, to-do or item, or delete one thing, say it: "Move the dentist to Friday at 3". A card asks first: **Yes, change it** or **Yes, delete it**. Several fit? Pick one. After a delete, only a note has **Undo**. Not for repeating things or events from other calendars.
 
-> Note: Voice commands are for adults and need internet: 5 a day, 50 with Daili Plus. Children can speak into a list's add field. Only the text goes to Google's Gemini AI, never your voice. See the privacy policy, Voice commands.
+> Note: Voice commands are for adults and need internet: 5 a day, 50 with Daili Plus. Children can speak into a list's add field. Only the text goes to Google's Gemini, never your voice.

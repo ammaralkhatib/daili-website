@@ -3,13 +3,13 @@ id: account-plus
 title: Daili Plus: fler AI-åtgärder och Daili-molnet
 summary: Ett årsabonnemang för hela familjen: 50 AI-åtgärder i månaden och 5 GB i Daili-molnet. Allt annat förblir gratis.
 keywords: hur mycket, priser, betala, link, köpa, prenumerera, fakturering, stripe, webb, säga upp, återbetalning, faktura
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Familjer utan Plus får 3 AI-åtgärder per kalendermånad gratis. Plus ger familjen 50, och 5 GB i Daili-molnet.
+Familjer utan Plus får 3 AI-åtgärder per kalendermånad gratis. Plus ger familjen 50, och 5 GB i Daili-molnet. Röstkommandon: 50 om dagen per person, inte 5.
 
 ![Rutan Daili Plus: vad du får, årspriset och knappen Skaffa Plus.](plus-sheet)
 
-1. Öppna **Inställningar** och tryck på **Daili Plus**. Rutan öppnas också när gratisåtgärderna är slut.
+1. Öppna **Inställningar** och tryck på **Daili Plus**.
 2. Tryck på **Skaffa Plus**: €9.99 per år i euroområdet, visat i din valuta. Ingen provperiod.
 3. Ny telefon? Tryck på **Återställ köp**.
 

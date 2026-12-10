@@ -12,12 +12,14 @@ Familia ta are deja un chat numit **Familie**. Toți cei cu cont propriu sunt î
 
 Înainte de primul mesaj vezi **Fiți drăguți**. Atinge **OK, promit**.
 
-Doar cei din chat îl pot citi. Daili nu poate.
+Doar cei din chat îl pot citi. daili nu poate. Sub numele chatului vezi cine scrie.
+
+Nu s-a trimis? Atinge **Încearcă din nou** sau ține apăsat pe mesaj și atinge **Șterge**.
 
 Pentru câteva persoane, atinge **Grup nou**, alege oameni din familia ta și atinge **Creează grupul**. Ca să pleci, deschide **Info grup** și atinge **Ieși din grup**.
 
 Ca să faci liniște, deschide info chat și atinge **Amuțește**.
 
-Telefon nou? Deschide Daili pe celălalt telefon și atinge **Da, e al meu**. Până atunci chaturile rămân blocate.
+Telefon nou? Deschide daili pe celălalt telefon și atinge **Da, e al meu**. Până atunci chaturile rămân blocate.
 
 > Note: Chatul funcționează în aplicația de pe telefoane și tablete, nu pe web.

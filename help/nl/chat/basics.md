@@ -12,7 +12,9 @@ Je gezin heeft al een chat die **Gezin** heet. Iedereen met een eigen login zit 
 
 Voor je eerste bericht zie je **Wees aardig**. Tik op **Oké, doe ik**.
 
-Alleen de mensen in een chat kunnen hem lezen. Daili niet.
+Alleen de mensen in een chat kunnen hem lezen. daili niet. Onder de naam van de chat zie je wie er typt.
+
+Niet verstuurd? Tik op **Opnieuw proberen**, of houd het bericht ingedrukt en tik op **Verwijderen**.
 
 Voor een paar mensen tik je op **Nieuwe groep**, kies je mensen uit je gezin en tik je op **Groep maken**. Om weg te gaan open je **Groepsinfo** en tik je op **Groep verlaten**.
 

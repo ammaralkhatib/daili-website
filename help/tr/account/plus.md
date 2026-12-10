@@ -3,13 +3,13 @@ id: account-plus
 title: Daili Plus: daha fazla yapay zekâ işlemi ve Daili bulutu
 summary: Tüm aile için tek yıllık plan: ayda 50 yapay zekâ işlemi ve 5 GB Daili bulutu. Geri kalan her şey ücretsiz kalır.
 keywords: kaç para, maliyet, ödeme, link, yükselt, üyelik, faturalandırma, stripe, web, iptal, iade, fatura
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Ücretsiz aileler her takvim ayında 3 yapay zekâ işlemi alır. Plus aileye 50 işlem ve 5 GB Daili bulutu verir.
+Ücretsiz aileler her takvim ayında 3 yapay zekâ işlemi alır. Plus aileye 50 işlem ve 5 GB Daili bulutu verir. Sesli komutlar: kişi başına günde 5 değil, 50.
 
 ![Daili Plus paneli: neler aldığın, yıllık fiyat ve Plus'ı al düğmesi.](plus-sheet)
 
-1. **Ayarlar** sayfasını aç ve **Daili Plus** satırına dokun. Ücretsiz işlemler bitince de açılır.
+1. **Ayarlar** sayfasını aç ve **Daili Plus** satırına dokun.
 2. **Plus'ı al** düğmesine dokun: euro bölgesinde yıllık €9.99, senin para biriminde gösterilir. Deneme süresi yok.
 3. Yeni telefon mu? **Satın alımları geri yükle** seçeneğine dokun.
 

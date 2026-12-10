@@ -12,7 +12,9 @@ Ta famille a déjà un chat qui s'appelle **Famille**. Toutes les personnes qui 
 
 Avant ton premier message, tu vois **Soyez gentils**. Touche **D'accord, promis**.
 
-Seules les personnes d'un chat peuvent le lire. Pas daili.
+Seules les personnes d'un chat peuvent le lire. Pas daili. Sous le nom du chat, tu vois qui est en train d'écrire.
+
+Non envoyé ? Touche **Réessayer**, ou appuie longuement sur le message et touche **Supprimer**.
 
 Pour quelques personnes, touche **Nouveau groupe**, choisis des proches et touche **Créer le groupe**. Pour partir, ouvre **Infos du groupe** et touche **Quitter le groupe**.
 

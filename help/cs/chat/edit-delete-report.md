@@ -7,14 +7,14 @@ translatedFrom: 2026-12-10
 ---
 Podrž zprávu a uvidíš, co s ní můžeš udělat.
 
-**Upravit:** svou zprávu můžeš měnit 15 minut. Potom **Upravit** zmizí.
+**Upravit:** svou zprávu můžeš měnit 15 minut.
 
 **Smazat pro všechny:** odstraní tvou zprávu ze všech telefonů. Rodič (admin) může smazat jakoukoli zprávu v chatu, ve kterém je.
 
-**Nahlásit:** vyber důvod a odešli. Daili dostane kopii té zprávy a 5 předchozích, nikdo jiný. Dotyčný se to nedozví. Vysvětluje to naše zásady ochrany soukromí v části o chatu.
+**Nahlásit:** vyber důvod a odešli. daili dostane kopii té zprávy a 5 předchozích, nikdo jiný. Dotyčný se to nedozví. Vysvětluje to naše zásady ochrany soukromí v části o chatu.
 
 **Skrýt zprávy od: …:** přestaneš vidět zprávy toho člověka. Znovu je zobrazíš v **Skryté osoby** v info chatu.
 
-Chceš-li chat zachovat, otevři jeho info a klepni na **Uložit kopii tohoto chatu**. Soubor zůstane v tvém telefonu.
+Chceš-li chat zachovat, otevři jeho info a klepni na **Uložit kopii tohoto chatu**. Telefon vytvoří textový soubor a otevře nabídku sdílení. daili ho nikdy nikam nenahrává.
 
-Oznámení mohou ukazovat text zprávy. Zapneš to v **Nastavení** → **Oznámení** → **Zobrazit text zprávy**.
+Oznámení z chatu ukazují text zprávy. Chceš-li vidět jen, kdo psal, vypni na každém telefonu **Nastavení** → **Oznámení** → **Zobrazit text zprávy**.

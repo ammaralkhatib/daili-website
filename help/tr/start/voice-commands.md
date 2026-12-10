@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Konuş, örneğin “Alışveriş listesine süt ve ekmek ekle”. Kelimeleri düzeltmek için onlara ya da **Yaz** seçeneğine dokun.
 3. Konuşmayı bırak ya da **Durdur ve gönder** düğmesine dokun.
 
-Etkinlik, görev, alışveriş ürünü, not ve yemek ekleyebilir ya da bir öğeyi tamamlandı olarak işaretleyebilirsin. Yanlış mı oldu? **Geri al** düğmesine dokun.
+Etkinlik, görev, alışveriş ürünü, not ve yemek ekleyebilir ya da bir öğeyi tamamlandı olarak işaretleyebilirsin. Bir çubuk bunu gösterir: açmak için çubuğa ya da **Geri al** düğmesine dokun.
 
-Bir etkinliği veya öğeyi değiştirmek ya da tek bir şeyi silmek için söylemen yeterli: “Dişçi randevusunu cuma saat 15'e al”. Önce bir kart görürsün: **Evet, değiştir** ya da **Evet, sil** düğmesine dokun. Birden fazla eşleşme mi var? Birini seç. Silinen bir etkinlik, öğe veya yemek için **Geri al** yoktur. Tekrarlanan şeyler ya da Google, Outlook ve iCloud etkinlikleri için çalışmaz.
+Bir etkinliği, görevi veya öğeyi değiştirmek ya da tek bir şeyi silmek için söylemen yeterli: “Dişçi randevusunu cuma saat 15'e al”. Önce bir kart sorar: **Evet, değiştir** ya da **Evet, sil**. Birden fazla eşleşme mi var? Birini seç. Silmeden sonra yalnızca notlarda **Geri al** vardır. Tekrarlanan şeyler ya da başka takvimlerden gelen etkinlikler için çalışmaz.
 
-> Note: Sesli komutlar yetişkinler içindir ve internet gerektirir: günde 5, Daili Plus ile 50. Çocuklar bir listenin ekleme alanına konuşabilir. Google'ın yapay zekâsı Gemini'ye yalnızca metin gider, sesin asla gitmez. Gizlilik politikasındaki Sesli komutlar bölümüne bak.
+> Note: Sesli komutlar yetişkinler içindir ve internet gerektirir: günde 5, Daili Plus ile 50. Çocuklar bir listenin ekleme alanına konuşabilir. Google'ın Gemini'sine yalnızca metin gider, sesin asla gitmez.

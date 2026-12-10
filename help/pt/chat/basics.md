@@ -12,7 +12,9 @@ Sua família já tem um chat chamado **Família**. Todo mundo com login próprio
 
 Antes da sua primeira mensagem, você vê **Sejam gentis**. Toque em **Ok, combinado**.
 
-Só quem está em um chat consegue ler. O daili não consegue.
+Só quem está em um chat consegue ler. O daili não consegue. Abaixo do nome do chat, você vê quem está escrevendo.
+
+Não foi enviada? Toque em **Tentar de novo**, ou toque e segure a mensagem e toque em **Excluir**.
 
 Para conversar com algumas pessoas, toque em **Novo grupo**, escolha pessoas da sua família e toque em **Criar grupo**. Para sair, abra **Info do grupo** e toque em **Sair do grupo**.
 

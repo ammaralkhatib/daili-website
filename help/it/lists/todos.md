@@ -3,12 +3,12 @@ id: lists-todos
 title: Liste di attività
 summary: Liste di attività condivise per faccende, commissioni e cose di scuola. Spunta le attività e guarda chi fa cosa.
 keywords: attività, cose da fare, compito, faccende, commissioni, checklist, casa, spuntare, fatto, lista, aggiungi con dettagli
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 ![La schermata Attività con una lista. La scheda della lista Casa è cerchiata.](lists-todos)
 
 1. Nella schermata iniziale, tocca **Attività**, poi tocca una lista. Per una nuova lista, tocca **+**, inserisci un **Nome** e tocca **Crea**.
-2. Scrivi l'attività in **Aggiungi un elemento** in basso e aggiungila.
+2. Scrivi l'attività in **Aggiungi un elemento**, oppure tocca il microfono, e aggiungila.
 3. Tocca un'attività per darle **Chi se ne occupa**, una **Scadenza**, una **Categoria**, una **Nota** o dei passaggi.
 4. Fatto? Tocca la sua casella. Passa in **Completati**.
 5. Per ordinare la lista, tocca **⋯**, poi **Raggruppa per**.

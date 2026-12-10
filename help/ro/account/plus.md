@@ -3,13 +3,13 @@ id: account-plus
 title: Daili Plus: mai multe acțiuni AI și Cloud Daili
 summary: Un singur plan anual pentru toată familia: 50 de acțiuni AI pe lună și 5 GB în Cloud Daili. Tot restul rămâne gratuit.
 keywords: prețuri, plată, link, costuri, upgrade, abonare, facturare, stripe, web, anulare, rambursare, factură
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Familiile gratuite primesc 3 acțiuni AI pe lună calendaristică. Plus îi oferă familiei 50 și 5 GB în Cloud Daili.
+Familiile gratuite primesc 3 acțiuni AI pe lună calendaristică. Plus îi oferă familiei 50 și 5 GB în Cloud Daili. Comenzi vocale: 50 pe zi de persoană, nu 5.
 
 ![Panoul Daili Plus: ce primești, prețul anual și butonul Ia Plus.](plus-sheet)
 
-1. Deschide **Setări** și apasă pe **Daili Plus**. Panoul se deschide și când acțiunile gratuite s-au terminat.
+1. Deschide **Setări** și apasă pe **Daili Plus**.
 2. Apasă pe **Ia Plus**: €9.99 pe an în zona euro, afișat în moneda ta. Fără perioadă de probă.
 3. Telefon nou? Apasă pe **Restaurează achizițiile**.
 

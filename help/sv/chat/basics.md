@@ -12,7 +12,9 @@ Din familj har redan en chatt som heter **Familj**. Alla med egen inloggning är
 
 Före ditt första meddelande ser du **Var snälla**. Tryck på **Okej, det lovar jag**.
 
-Bara de som är med i en chatt kan läsa den. Det kan inte daili.
+Bara de som är med i en chatt kan läsa den. Det kan inte daili. Under chattens namn ser du vem som skriver.
+
+Inte skickat? Tryck på **Försök igen**, eller håll in meddelandet och tryck på **Radera**.
 
 För några få personer trycker du på **Ny grupp**, väljer personer ur din familj och trycker på **Skapa grupp**. För att gå ur öppnar du **Gruppinfo** och trycker på **Lämna gruppen**.
 

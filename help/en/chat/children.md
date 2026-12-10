@@ -6,7 +6,7 @@ summary: A child needs their own login to chat. Parents can switch chat off for 
 keywords: child, kid, children, parent, may use chat, switch off, chat off, safe, admin, own login
 routes: /chat-off
 tryIt: /chat
-since: 99.0.0
+since: 1.19.0
 updated: 2026-12-10
 mediaPending: pictures come with the release help sync
 order: 4

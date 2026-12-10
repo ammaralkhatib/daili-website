@@ -12,7 +12,9 @@ Din familie har allerede en chat, der hedder **Familie**. Alle med eget login er
 
 Før din første besked ser du **Vær søde**. Tryk på **OK, det gør jeg**.
 
-Kun dem i en chat kan læse den. Det kan daili ikke.
+Kun dem i en chat kan læse den. Det kan daili ikke. Under chattens navn ser du, hvem der skriver.
+
+Ikke sendt? Tryk på **Prøv igen**, eller hold beskeden nede, og tryk på **Slet**.
 
 Til nogle få personer trykker du på **Ny gruppe**, vælger folk fra din familie og trykker på **Opret gruppe**. For at gå ud åbner du **Gruppeinfo** og trykker på **Forlad gruppen**.
 

@@ -3,13 +3,13 @@ id: account-plus
 title: Daili Plus: flere AI-handlinger og Daili-skyen
 summary: Ét årsabonnement til hele familien: 50 AI-handlinger om måneden og 5 GB i Daili-skyen. Alt andet er stadig gratis.
 keywords: hvor meget, priser, link, opgrader, abonnere, betaling, stripe, web, opsig, refusion, faktura, penge
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Gratis familier får 3 AI-handlinger pr. kalendermåned. Plus giver familien 50 og 5 GB i Daili-skyen.
+Gratis familier får 3 AI-handlinger pr. kalendermåned. Plus giver familien 50 og 5 GB i Daili-skyen. Stemmekommandoer: 50 om dagen pr. person, ikke 5.
 
 ![Arket Daili Plus: hvad du får, årsprisen og knappen Få Plus.](plus-sheet)
 
-1. Åbn **Indstillinger**, og tryk på **Daili Plus**. Arket åbner også, når de gratis handlinger er brugt op.
+1. Åbn **Indstillinger**, og tryk på **Daili Plus**.
 2. Tryk på **Få Plus**: €9.99 om året i euroområdet, vist i din valuta. Ingen prøveperiode.
 3. Ny telefon? Tryk på **Gendan køb**.
 

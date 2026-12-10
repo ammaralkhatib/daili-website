@@ -12,7 +12,9 @@ Perheelläsi on jo chat nimeltä **Perhe**. Kaikki, joilla on oma tunnus, ovat s
 
 Ennen ensimmäistä viestiäsi näet **Ollaan kilttejä**. Napauta **Selvä, lupaan**.
 
-Vain chatin jäsenet voivat lukea sen. daili ei voi.
+Vain chatin jäsenet voivat lukea sen. daili ei voi. Chatin nimen alla näet, kuka kirjoittaa.
+
+Ei lähetetty? Napauta **Yritä uudelleen** tai paina viestiä pitkään ja napauta **Poista**.
 
 Jos haluat chatata muutaman kanssa, napauta **Uusi ryhmä**, valitse ihmisiä perheestäsi ja napauta **Luo ryhmä**. Lähtemiseksi avaa **Ryhmän tiedot** ja napauta **Poistu ryhmästä**.
 

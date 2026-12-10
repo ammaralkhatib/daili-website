@@ -3,12 +3,12 @@ id: lists-todos
 title: Uppgiftslistor
 summary: Delade uppgiftslistor för sysslor, ärenden och skolgrejer. Bocka av uppgifter och se vem som gör vad.
 keywords: uppgift, uppgifter, att göra, todo, sysslor, ärenden, checklista, hushåll, bocka av, klar, lägg till med detaljer
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 ![Skärmen Uppgifter med en lista. Kortet för listan Hushåll är inringat.](lists-todos)
 
 1. Tryck på **Uppgifter** på startskärmen och sedan på en lista. För en ny lista trycker du på **+**, skriver ett **Namn** och trycker på **Skapa**.
-2. Skriv uppgiften i **Lägg till post** längst ned och lägg till den.
+2. Skriv uppgiften i **Lägg till post**, eller tryck på mikrofonen, och lägg till den.
 3. Tryck på en uppgift för att fylla i **Vem gör det**, ett **Förfallodatum**, en **Kategori**, en **Anteckning** eller steg.
 4. Klar? Tryck på rutan. Uppgiften flyttas till **Klart**.
 5. För att sortera listan trycker du på **⋯** och sedan på **Gruppera efter**.

@@ -3,7 +3,7 @@ id: contacts-basics
 title: Los contactos de tu familia, en un solo sitio
 summary: Médico, colegio, canguro: guarda sus números una vez y toda la familia puede llamarlos.
 keywords: contactos, agenda, número de teléfono, médico, canguro, niñera, colegio, llamar, añadir contacto, favorito, compartir contacto, emergencia
-translatedFrom: 2026-12-04
+translatedFrom: 2026-12-10
 ---
 Guarda un número una vez y toda tu familia lo tiene.
 
@@ -13,8 +13,8 @@ Guarda un número una vez y toda tu familia lo tiene.
 4. ¿Quieres más? **Más campos** añade empresa, correo, dirección, para quién es, cumpleaños y nota.
 5. Toca **Guardar**.
 
-Abre un contacto para **Llamar**, escribir un **Mensaje** (SMS o WhatsApp), enviar un **Correo**, ver la **Ruta** o **Compartir** el contacto. Llamar y Mensaje necesitan un número; Correo, un e-mail; Ruta, una dirección.
+Abre un contacto para **Llamar**, escribir un **Mensaje** (SMS), abrir **WhatsApp**, enviar un **Correo**, ver la **Ruta** o **Compartir** el contacto. Llamar, Mensaje y WhatsApp necesitan un número (WhatsApp, con el prefijo del país); Correo, un e-mail; Ruta, una dirección.
 
-Toca la estrella de arriba para que un contacto sea favorito de toda la familia. Con 6 contactos o más, los favoritos aparecen arriba, en **Favoritos**.
+Toca la estrella de arriba para que un contacto sea favorito de toda la familia. Los favoritos aparecen arriba, en **Favoritos**.
 
 Todos en tu familia ven un contacto compartido y pueden cambiarlo. Una familia puede guardar hasta 300 contactos.

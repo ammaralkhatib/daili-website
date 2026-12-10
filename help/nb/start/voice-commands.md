@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Snakk, for eksempel «Legg melk og brunost på handlelisten». For å rette ord trykker du på dem eller på **Skriv**.
 3. Slutt å snakke, eller trykk på **Stopp og send**.
 
-Du kan legge til hendelser, oppgaver, innkjøp, notater og måltider, eller krysse av et punkt. Feil? Trykk på **Angre**.
+Du kan legge til hendelser, oppgaver, innkjøp, notater og måltider, eller krysse av et punkt. En linje viser det: Trykk på den for å åpne, eller trykk på **Angre**.
 
-Endre en hendelse eller et punkt, eller slette én ting: Si det, for eksempel «Flytt tannlegen til fredag klokken 15». Først ser du et kort: Trykk på **Ja, endre** eller **Ja, slett**. Passer flere? Velg én. Det finnes ingen **Angre** for en slettet hendelse, et slettet punkt eller måltid. Ikke for ting som gjentas, eller hendelser fra Google, Outlook og iCloud.
+Vil du endre en hendelse, en oppgave eller et punkt, eller slette én ting, så si det, for eksempel «Flytt tannlegen til fredag klokken 15». Et kort spør først: **Ja, endre** eller **Ja, slett**. Passer flere? Velg én. Etter en sletting har bare et notat **Angre**. Ikke for ting som gjentas, eller hendelser fra andre kalendere.
 
-> Note: Talekommandoer er for voksne og trenger internett: 5 om dagen, 50 med Daili Plus. Barn kan snakke inn i feltet for å legge til i en liste. Bare teksten går til Googles Gemini-AI, aldri stemmen din. Se personvernerklæringen, Talekommandoer.
+> Note: Talekommandoer er for voksne og trenger internett: 5 om dagen, 50 med Daili Plus. Barn kan snakke inn i feltet for å legge til i en liste. Bare teksten går til Googles Gemini, aldri stemmen din.

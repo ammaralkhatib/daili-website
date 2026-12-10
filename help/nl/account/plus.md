@@ -3,13 +3,13 @@ id: account-plus
 title: Daili Plus: meer AI-acties en Daili-cloud
 summary: Eén jaarabonnement voor het hele gezin: 50 AI-acties per maand en 5 GB Daili-cloud. Al het andere blijft gratis.
 keywords: aanschaffen, kosten, prijzen, betalen, link, abonneren, facturering, stripe, web, opzeggen, terugbetaling, factuur
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Gezinnen zonder Plus krijgen 3 AI-acties per kalendermaand gratis. Plus geeft het gezin er 50, en 5 GB Daili-cloud.
+Gezinnen zonder Plus krijgen 3 AI-acties per kalendermaand gratis. Plus geeft het gezin er 50, en 5 GB Daili-cloud. Spraakopdrachten: 50 per dag per persoon, niet 5.
 
 ![Het venster Daili Plus: wat je krijgt, de jaarprijs en de knop Plus nemen.](plus-sheet)
 
-1. Open **Instellingen** en tik op **Daili Plus**. Het venster opent ook als de gratis acties op zijn.
+1. Open **Instellingen** en tik op **Daili Plus**.
 2. Tik op **Plus nemen**: €9.99 per jaar in de eurozone, getoond in je valuta. Geen proefperiode.
 3. Nieuwe telefoon? Tik op **Aankopen herstellen**.
 

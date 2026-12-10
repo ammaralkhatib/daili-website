@@ -12,7 +12,9 @@ Keluarga Anda sudah punya chat bernama **Keluarga**. Semua orang yang punya logi
 
 Sebelum pesan pertama, Anda akan melihat **Bersikap baiklah**. Ketuk **Oke, aku janji**.
 
-Hanya orang di dalam chat yang bisa membacanya. Daili tidak bisa.
+Hanya orang di dalam chat yang bisa membacanya. daili tidak bisa. Di bawah nama chat, Anda melihat siapa yang sedang mengetik.
+
+Tidak terkirim? Ketuk **Coba lagi**, atau tekan lama pesannya lalu ketuk **Hapus**.
 
 Untuk beberapa orang saja, ketuk **Grup baru**, pilih orang dari keluarga Anda, lalu ketuk **Buat grup**. Untuk keluar, buka **Info grup** dan ketuk **Keluar dari grup**.
 

@@ -7,7 +7,7 @@ keywords: to-do, todo, task, chores, errands, checklist, household, tick, done, 
 routes: /lists/todos, /lists/:id
 tryIt: /lists/todos
 since: 1.4.0
-updated: 2026-11-30
+updated: 2026-12-10
 media: lists-todos
 order: 4
 related: lists-assign, lists-due-reminders, lists-repeating, lists-steps
@@ -15,7 +15,7 @@ related: lists-assign, lists-due-reminders, lists-repeating, lists-steps
 ![The To-dos screen with one list. The Household list card is circled.](lists-todos)
 
 1. On Home, tap **To-dos**, then tap a list. For a new list, tap **+**, type a **Name** and tap **Create**.
-2. Type the task in **Add item** at the bottom and add it.
+2. Type the task in **Add item**, or tap the microphone, and add it.
 3. Tap a task to give it an **Assignee**, a **Due date**, a **Category**, a **Note** or steps.
 4. Done? Tap its box. It moves to **Completed**.
 5. To sort the list, tap **⋯**, then **Group by**.

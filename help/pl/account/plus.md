@@ -3,13 +3,13 @@ id: account-plus
 title: Daili Plus: więcej akcji AI i Chmura Daili
 summary: Jeden roczny plan dla całej rodziny: 50 akcji AI miesięcznie i 5 GB w usłudze Chmura Daili. Cała reszta pozostaje darmowa.
 keywords: ile, cennik, link, kupić, subskrybować, opłata, płatności, stripe, web, anulować, zwrot, faktura
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Darmowe rodziny dostają 3 akcje AI na miesiąc kalendarzowy. Plus daje rodzinie 50 i 5 GB w usłudze Chmura Daili.
+Darmowe rodziny dostają 3 akcje AI na miesiąc kalendarzowy. Plus daje rodzinie 50 i 5 GB w usłudze Chmura Daili. Polecenia głosowe: 50 dziennie na osobę, a nie 5.
 
 ![Panel Daili Plus: co dostajesz, cena roczna i przycisk Kup Plus.](plus-sheet)
 
-1. Otwórz **Ustawienia** i dotknij **Daili Plus**. Panel otwiera się też, gdy skończą się darmowe akcje.
+1. Otwórz **Ustawienia** i dotknij **Daili Plus**.
 2. Dotknij **Kup Plus**: €9.99 rocznie w strefie euro, cena w twojej walucie. Bez okresu próbnego.
 3. Nowy telefon? Dotknij **Przywróć zakupy**.
 

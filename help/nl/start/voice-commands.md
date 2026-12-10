@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Spreek, bijvoorbeeld „Melk en hagelslag op de boodschappenlijst”. Om woorden te verbeteren, tik je erop of op **Typen**.
 3. Stop met praten of tik op **Stoppen en versturen**.
 
-Je kunt afspraken, taken, boodschappen, notities en maaltijden toevoegen, of een item afvinken. Fout? Tik op **Ongedaan maken**.
+Je kunt afspraken, taken, boodschappen, notities en maaltijden toevoegen, of een item afvinken. Een balk laat het zien: tik erop om het te openen, of tik op **Ongedaan maken**.
 
-Een afspraak of item wijzigen, of één ding verwijderen: zeg het, bijvoorbeeld „Verzet de tandarts naar vrijdag om 15 uur”. Eerst zie je een kaart: tik op **Ja, wijzigen** of **Ja, verwijderen**. Passen er meerdere? Kies er een. Een verwijderde afspraak, een verwijderd item of een verwijderde maaltijd heeft geen **Ongedaan maken**. Niet voor herhalende dingen of afspraken uit Google, Outlook en iCloud.
+Wil je een afspraak, taak of item wijzigen, of één ding verwijderen, zeg het dan: „Verzet de tandarts naar vrijdag om 15 uur”. Een kaart vraagt het eerst: **Ja, wijzigen** of **Ja, verwijderen**. Passen er meerdere? Kies er een. Na het verwijderen heeft alleen een notitie **Ongedaan maken**. Niet voor herhalende dingen of afspraken uit andere agenda's.
 
-> Note: Spraakopdrachten zijn voor volwassenen en hebben internet nodig: 5 per dag, 50 met Daili Plus. Kinderen kunnen in het invoerveld van een lijst spreken. Alleen de tekst gaat naar de Gemini-AI van Google, nooit je stem. Zie het privacybeleid, Spraakopdrachten.
+> Note: Spraakopdrachten zijn voor volwassenen en hebben internet nodig: 5 per dag, 50 met Daili Plus. Kinderen kunnen in het invoerveld van een lijst spreken. Alleen de tekst gaat naar Gemini van Google, nooit je stem.

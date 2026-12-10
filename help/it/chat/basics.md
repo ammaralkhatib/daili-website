@@ -12,7 +12,9 @@ La tua famiglia ha già una chat che si chiama **Famiglia**. Ci sono tutti quell
 
 Prima del tuo primo messaggio vedi **Siate gentili**. Tocca **OK, promesso**.
 
-Solo chi è in una chat può leggerla. daili no.
+Solo chi è in una chat può leggerla. daili no. Sotto il nome della chat vedi chi sta scrivendo.
+
+Non inviato? Tocca **Riprova**, oppure tieni premuto il messaggio e tocca **Elimina**.
 
 Per poche persone, tocca **Nuovo gruppo**, scegli persone della tua famiglia e tocca **Crea gruppo**. Per uscire, apri **Info gruppo** e tocca **Esci dal gruppo**.
 

@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Parle, par exemple « Ajoute du lait et une baguette à la liste de courses ». Pour corriger des mots, touche-les ou touche **Écrire**.
 3. Arrête de parler ou touche **Arrêter et envoyer**.
 
-Tu peux ajouter des événements, des tâches, des articles de courses, des notes et des repas, ou cocher un élément. Une erreur ? Touche **Annuler**.
+Tu peux ajouter des événements, des tâches, des articles de courses, des notes et des repas, ou cocher un élément. Une barre te le montre : touche-la pour l'ouvrir, ou touche **Annuler**.
 
-Pour modifier un événement ou un élément, ou supprimer une chose, dis-le : « Décale le dentiste à vendredi 15 h ». Tu vois d'abord une carte : touche **Oui, modifier** ou **Oui, supprimer**. Plusieurs correspondent ? Choisis-en un. Pas de **Annuler** pour un événement, un élément ou un repas supprimé. Pas pour les éléments récurrents ni pour les événements Google, Outlook et iCloud.
+Pour modifier un événement, une tâche ou un élément, ou supprimer une chose, dis-le : « Décale le dentiste à vendredi 15 h ». Une carte te demande d'abord : **Oui, modifier** ou **Oui, supprimer**. Plusieurs correspondent ? Choisis-en un. Après une suppression, seule une note a **Annuler**. Pas pour les éléments récurrents ni pour les événements d'autres calendriers.
 
-> Note: Les commandes vocales sont réservées aux adultes et ont besoin d'internet : 5 par jour, 50 avec Daili Plus. Les enfants peuvent parler dans le champ d'ajout d'une liste. Seul le texte est envoyé à Gemini, l'IA de Google, jamais ta voix. Voir la politique de confidentialité, Commandes vocales.
+> Note: Les commandes vocales sont réservées aux adultes et ont besoin d'internet : 5 par jour, 50 avec Daili Plus. Les enfants peuvent parler dans le champ d'ajout d'une liste. Seul le texte est envoyé à Gemini, l'IA de Google, jamais ta voix.

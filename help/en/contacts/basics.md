@@ -6,8 +6,8 @@ summary: Doctor, school, babysitter: save their numbers once, and the whole fami
 keywords: contacts, address book, phone number, doctor, babysitter, school, call, add contact, favourite, share contact, emergency, numbers
 routes: /contacts, /contacts/new, /contacts/:id, /contacts/:id/edit
 tryIt: /contacts
-since: 99.0.0
-updated: 2026-12-04
+since: 1.19.0
+updated: 2026-12-10
 mediaPending: pictures come with the release help sync
 order: 1
 related: contacts-from-phone, contacts-only-me-and-events
@@ -20,8 +20,8 @@ Save a number once, and your whole family has it.
 4. Want more? **More fields** adds company, mail, address, who it is for, birthday and note.
 5. Tap **Save**.
 
-Open a contact to **Call**, write a **Message** (SMS or WhatsApp), **Mail**, get the **Route** or **Share** it. Call and Message need a number, Mail an e-mail, Route an address.
+Open a contact to **Call**, write a **Message** (SMS), open **WhatsApp**, **Mail**, get the **Route** or **Share** it. Call, Message and WhatsApp need a number (WhatsApp with the country code), Mail an e-mail, Route an address.
 
-Tap the star at the top to make a contact a favourite for the whole family. With 6 or more contacts, favourites sit on top under **Favourites**.
+Tap the star at the top to make a contact a favourite for the whole family. Favourites sit on top under **Favourites**.
 
 Everyone in your family sees a shared contact and can change it. A family can keep up to 300 contacts.

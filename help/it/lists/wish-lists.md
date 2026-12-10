@@ -1,0 +1,21 @@
+---
+id: lists-wish-lists
+title: Liste dei desideri e idee regalo
+summary: Scrivi i tuoi desideri. La tua famiglia segna cosa compra, e tu non vedi mai cosa compra.
+keywords: lista dei desideri, desideri, regalo, regali, compleanno, natale, idee regalo, lo compro io, sorpresa, bambino, foto
+translatedFrom: 2026-12-10
+---
+1. Nella schermata iniziale, tocca **Spesa**, poi **+** e **Lista dei desideri**.
+2. Lascia **Io** sotto **Per chi?** Controlla il **Nome** e tocca **Crea**.
+3. Scrivi un desiderio in **Aggiungi un desiderio**. Oppure tocca **+** in quel campo per un **Link**, un **Prezzo**, una **Nota** e **Aggiungi una foto**.
+4. Hai ricevuto il regalo? Spuntalo.
+
+Tocca un desiderio per modificarlo, o per **Cambia** o **Rimuovi** la sua foto.
+
+Solo tu aggiungi desideri alla tua lista. La tua famiglia tocca **Lo compro io**; **Annulla** torna indietro. Non vedi mai cosa compra qualcuno.
+
+Idee regalo per qualcuno? Scegli quella persona sotto **Per chi?** Non può vedere quella lista. Per un bambino senza accesso, tutti aggiungono desideri e li segnano.
+
+Per un compleanno, scegli la persona sotto **Di chi è il compleanno?** Il compleanno mostra poi i suoi desideri.
+
+> Note: Le modifiche richiedono internet. Le liste dei desideri ci sono anche su app.daili.app. Non compaiono nei widget, sull'orologio o sugli schermi a parete.

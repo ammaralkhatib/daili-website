@@ -3,12 +3,12 @@ id: lists-todos
 title: Tehtävälistat
 summary: Yhteiset tehtävälistat kotitöille, asioille ja koulujutuille. Merkitse tehtävät tehdyiksi ja näe, kuka tekee mitäkin.
 keywords: tehtävä, tehtävät, to-do, kotityöt, asiat, tarkistuslista, kotitalous, merkitse, tehty, lista, lisää tiedoilla
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 ![Tehtävät-näkymä, jossa on yksi lista. Kotityöt-listan kortti on ympyröity.](lists-todos)
 
 1. Napauta aloitusnäytöllä **Tehtävät** ja sitten listaa. Jos haluat uuden listan, napauta **+**, kirjoita **Nimi** ja napauta **Luo**.
-2. Kirjoita tehtävä alareunan kenttään **Lisää kohde** ja lisää se.
+2. Kirjoita tehtävä kenttään **Lisää kohde** tai napauta mikrofonia, ja lisää se.
 3. Napauta tehtävää, niin voit asettaa kohdat **Vastuussa**, **Eräpäivä**, **Luokka**, **Muistiinpano** tai vaiheet.
 4. Valmista? Napauta sen ruutua. Se siirtyy kohtaan **Tehty**.
 5. Jos haluat järjestää listan, napauta **⋯** ja sitten **Ryhmittele**.

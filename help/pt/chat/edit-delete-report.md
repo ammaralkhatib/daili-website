@@ -7,7 +7,7 @@ translatedFrom: 2026-12-10
 ---
 Toque e segure uma mensagem para ver o que você pode fazer.
 
-**Editar:** você pode mudar sua mensagem por 15 minutos. Depois disso, **Editar** some.
+**Editar:** você pode mudar sua mensagem por 15 minutos.
 
 **Apagar para todos:** remove sua mensagem de todos os celulares. Um responsável (admin) pode apagar qualquer mensagem de um chat em que esteja.
 
@@ -15,6 +15,6 @@ Toque e segure uma mensagem para ver o que você pode fazer.
 
 **Ocultar mensagens de …:** você deixa de ver as mensagens dessa pessoa. Para vê-las de novo, vá em **Pessoas ocultas**, nas informações do chat.
 
-Para guardar um chat, abra as informações dele e toque em **Salvar uma cópia deste chat**. O arquivo fica no seu celular.
+Para guardar um chat, abra as informações dele e toque em **Salvar uma cópia deste chat**. O seu celular cria um arquivo de texto e abre o menu de compartilhar. O daili nunca faz upload dele.
 
-As notificações podem mostrar o texto da mensagem. Ative em **Configurações** → **Notificações** → **Mostrar o texto da mensagem**.
+As notificações do chat mostram o texto da mensagem. Para mostrar só quem escreveu, desligue, em cada celular, **Configurações** → **Notificações** → **Mostrar o texto da mensagem**.

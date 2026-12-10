@@ -3,12 +3,12 @@ id: lists-todos
 title: Aufgabenlisten
 summary: Gemeinsame Aufgabenlisten für Hausarbeit, Besorgungen und Schulsachen. Hake Aufgaben ab und sieh, wer was macht.
 keywords: aufgabe, aufgaben, to-do, todo, hausarbeit, besorgungen, checkliste, haushalt, abhaken, erledigt, liste, mit details hinzufügen
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 ![Der Bildschirm Aufgaben mit einer Liste. Die Karte der Liste Haushalt ist eingekreist.](lists-todos)
 
 1. Tippe auf dem Startbildschirm auf **Aufgaben** und dann auf eine Liste. Für eine neue Liste tippst du auf **+**, gibst unter **Name** einen Namen ein und tippst auf **Erstellen**.
-2. Gib die Aufgabe unten in **Eintrag hinzufügen** ein und füg sie hinzu.
+2. Gib die Aufgabe in **Eintrag hinzufügen** ein oder tippe auf das Mikrofon, und füg sie hinzu.
 3. Tippe auf eine Aufgabe, um ihr eine Person unter **Zuständig**, ein Datum unter **Fällig am**, eine **Kategorie**, eine **Notiz** oder Schritte zu geben.
 4. Fertig? Tippe auf ihr Kästchen. Sie rutscht zu **Erledigt**.
 5. Um die Liste zu sortieren, tippe auf **⋯** und dann auf **Gruppieren nach**.

@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Habla, por ejemplo «Añade leche y pan a la lista de la compra». Para corregir palabras, tócalas o toca **Escribir**.
 3. Deja de hablar o toca **Detener y enviar**.
 
-Puedes añadir eventos, tareas, artículos de la compra, notas y comidas, o marcar un elemento. ¿Algo mal? Toca **Deshacer**.
+Puedes añadir eventos, tareas, artículos de la compra, notas y comidas, o marcar un elemento. Una barra te lo muestra: tócala para abrirlo, o toca **Deshacer**.
 
-Para cambiar un evento o un elemento, o eliminar una cosa, dilo: «Mueve el dentista al viernes a las 15:00». Primero ves una tarjeta: toca **Sí, cambiar** o **Sí, eliminar**. ¿Encaja más de uno? Elige uno. Un evento, elemento o comida eliminado no tiene **Deshacer**. No sirve para cosas que se repiten ni para eventos de Google, Outlook e iCloud.
+Para cambiar un evento, una tarea o un elemento, o eliminar una cosa, dilo: «Mueve el dentista al viernes a las 15:00». Primero una tarjeta te pregunta: **Sí, cambiar** o **Sí, eliminar**. ¿Encaja más de uno? Elige uno. Después de eliminar, solo una nota tiene **Deshacer**. No sirve para cosas que se repiten ni para eventos de otros calendarios.
 
-> Note: Los comandos de voz son para adultos y necesitan internet: 5 al día, 50 con Daili Plus. Los niños pueden hablar en el campo para añadir de una lista. Solo el texto va a Gemini, la IA de Google, nunca tu voz. Consulta la política de privacidad, Comandos de voz.
+> Note: Los comandos de voz son para adultos y necesitan internet: 5 al día, 50 con Daili Plus. Los niños pueden hablar en el campo para añadir de una lista. Solo el texto va a Gemini, la IA de Google, nunca tu voz.

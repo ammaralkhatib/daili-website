@@ -7,14 +7,14 @@ translatedFrom: 2026-12-10
 ---
 Hold en besked nede for at se, hvad du kan gøre.
 
-**Rediger:** du kan ændre din besked i 15 minutter. Derefter forsvinder **Rediger**.
+**Rediger:** du kan ændre din besked i 15 minutter.
 
 **Slet for alle:** fjerner din besked fra alle telefoner. En forælder (admin) kan slette alle beskeder i en chat, vedkommende er med i.
 
-**Anmeld:** vælg en grund og send. Daili får en kopi af den besked og de 5 før den, og ingen andre. Personen får det ikke at vide. Vores privatlivspolitik forklarer det i afsnittet om chatten.
+**Anmeld:** vælg en grund og send. daili får en kopi af den besked og de 5 før den, og ingen andre. Personen får det ikke at vide. Vores privatlivspolitik forklarer det i afsnittet om chatten.
 
 **Skjul beskeder fra …:** du holder op med at se den persons beskeder. Vis dem igen under **Skjulte personer** i chatinfoen.
 
-Vil du gemme en chat, så åbn dens info og tryk på **Gem en kopi af denne chat**. Filen bliver på din telefon.
+Vil du gemme en chat, så åbn dens info og tryk på **Gem en kopi af denne chat**. Din telefon laver en tekstfil og åbner delingsmenuen. daili uploader den aldrig.
 
-Notifikationer kan vise beskedteksten. Slå det til under **Indstillinger** → **Notifikationer** → **Vis beskedtekst**.
+Chatnotifikationer viser beskedteksten. Vil du kun se, hvem der skrev, så slå **Indstillinger** → **Notifikationer** → **Vis beskedtekst** fra på hver telefon.

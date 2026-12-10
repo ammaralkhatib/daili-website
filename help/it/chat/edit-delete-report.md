@@ -7,7 +7,7 @@ translatedFrom: 2026-12-10
 ---
 Tieni premuto su un messaggio per vedere cosa puoi fare.
 
-**Modifica:** puoi cambiare il tuo messaggio per 15 minuti. Dopo, **Modifica** sparisce.
+**Modifica:** puoi cambiare il tuo messaggio per 15 minuti.
 
 **Elimina per tutti:** toglie il tuo messaggio da tutti i telefoni. Un genitore (admin) può eliminare qualsiasi messaggio in una chat di cui fa parte.
 
@@ -15,6 +15,6 @@ Tieni premuto su un messaggio per vedere cosa puoi fare.
 
 **Nascondi i messaggi di …:** non vedi più i messaggi di quella persona. Per rivederli, vai su **Persone nascoste** nelle info della chat.
 
-Per tenere una chat, apri le sue info e tocca **Salva una copia di questa chat**. Il file resta sul tuo telefono.
+Per tenere una chat, apri le sue info e tocca **Salva una copia di questa chat**. Il telefono crea un file di testo e apre il menu di condivisione. daili non lo carica mai online.
 
-Le notifiche possono mostrare il testo del messaggio. Attivalo in **Impostazioni** → **Notifiche** → **Mostra il testo del messaggio**.
+Le notifiche della chat mostrano il testo del messaggio. Per vedere solo chi ha scritto, disattiva, su ogni telefono, **Impostazioni** → **Notifiche** → **Mostra il testo del messaggio**.

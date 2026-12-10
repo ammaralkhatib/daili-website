@@ -3,12 +3,12 @@ id: lists-todos
 title: Seznamy úkolů
 summary: Společné seznamy úkolů na domácí práce, pochůzky a věci do školy. Odškrtávej úkoly a měj přehled, kdo co dělá.
 keywords: úkol, úkoly, to-do, povinnosti, pochůzky, checklist, domácnost, odškrtnout, hotovo, seznam, přidat s podrobnostmi
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 ![Obrazovka Úkoly s jedním seznamem. Zakroužkovaná je karta seznamu Domácnost.](lists-todos)
 
 1. Na domovské obrazovce klepni na **Úkoly** a pak na seznam. Pro nový seznam klepni na **+**, vyplň **Název** a klepni na **Vytvořit**.
-2. Napiš úkol do pole **Přidat položku** dole a přidej ho.
+2. Napiš úkol do pole **Přidat položku**, nebo klepni na mikrofon, a přidej ho.
 3. Klepnutím na úkol nastavíš **Přiřazeno**, **Termín**, **Kategorie**, **Poznámka** nebo kroky.
 4. Hotovo? Klepni na jeho políčko. Přesune se do části **Hotovo**.
 5. Pokud chceš seznam uspořádat, klepni na **⋯** a pak na **Seskupit podle**.

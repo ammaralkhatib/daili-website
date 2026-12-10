@@ -7,18 +7,18 @@ keywords: home, dashboard, start, tiles, week, overview, main screen, weather, q
 routes: /
 tryIt: /
 since: 1.0.0
-updated: 2026-11-29
+updated: 2026-12-10
 order: 1
 media: start-home
-related: start-edit-home, start-today, family-invite, start-weather, start-read-aloud
+related: start-edit-home, start-today, start-voice-commands, family-invite, start-weather, start-read-aloud
 ---
 At the top, your picture opens **Settings** and the bold line switches family or group. Then the weather, the Today calendar icon and the bell for **Activity**.
 
-1. The top card lists today's next events, up to 3, with times. Tap the events for the whole week, or the days for the calendar.
-2. Each tile opens one area, like **Shopping** or **Notes**. A tile's small round button shows a summary.
-3. Tap the round **+** for a new event. Hold it for **Calendar**, **Shopping**, **To-dos**, **Meal plan**, **Note** or, with a budget, **Expense**. Next to it: **Read aloud**.
+1. The top card lists today's next events, up to 3. Tap the events for the whole week, or the days for the calendar.
+2. Each tile opens one area. A tile's small round button shows a summary.
+3. Tap the round **+** for a new event. Hold it for **Calendar**, **Shopping**, **To-dos**, **Meal plan**, **Note**, **Say it** or, with a budget, **Expense**. Above it: a microphone for voice commands. Next to it: **Read aloud**.
 
-A new account also gets a **Get started with daili** checklist. **Hide this list** removes it for good.
+New accounts get a **Get started with daili** checklist; **Hide this list** removes it.
 
 Notifications off or email not verified? After your first day, a card says so. X hides it for 30 days.
 

@@ -3,12 +3,12 @@ id: lists-todos
 title: Listes de tâches
 summary: Des listes de tâches partagées pour les corvées, les courses à faire et l'école. Coche les tâches et vois qui fait quoi.
 keywords: tâche, tâches, à faire, corvées, commissions, checklist, ménage, cocher, fait, liste, ajouter avec détails
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 ![L'écran Tâches avec une liste. La carte de la liste Maison est entourée.](lists-todos)
 
 1. Sur l'écran d'accueil, touche **Tâches**, puis touche une liste. Pour une nouvelle liste, touche **+**, saisis un **Nom** et touche **Créer**.
-2. Saisis la tâche dans **Ajouter un élément** en bas et ajoute-la.
+2. Saisis la tâche dans **Ajouter un élément**, ou touche le micro, et ajoute-la.
 3. Touche une tâche pour lui donner **Qui s'en occupe**, une **Échéance**, une **Catégorie**, une **Note** ou des étapes.
 4. C'est fait ? Touche sa case. Elle passe dans **Terminé**.
 5. Pour trier la liste, touche **⋯**, puis **Grouper par**.

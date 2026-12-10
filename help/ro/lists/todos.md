@@ -3,12 +3,12 @@ id: lists-todos
 title: Liste de sarcini
 summary: Liste de sarcini comune pentru treburile casei, comisioane și lucruri de școală. Bifează sarcinile și vezi cine ce face.
 keywords: sarcină, sarcini, to-do, treburi, comisioane, listă de verificare, gospodărie, bifează, gata, listă, adaugă cu detalii
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 ![Ecranul Sarcini cu o listă. Cardul listei Casă este încercuit.](lists-todos)
 
 1. Pe ecranul principal, apasă pe **Sarcini**, apoi pe o listă. Pentru o listă nouă, apasă pe **+**, scrie un **Nume** și apasă pe **Creează**.
-2. Scrie sarcina la **Adaugă articol**, jos, și adaug-o.
+2. Scrie sarcina la **Adaugă articol** sau apasă pe microfon, apoi adaug-o.
 3. Apasă pe o sarcină ca să-i setezi **Cine se ocupă**, **Termen**, **Categorie**, **Notă** sau pași.
 4. Ai terminat? Apasă pe căsuța ei. Trece la **Finalizate**.
 5. Ca să sortezi lista, apasă pe **⋯**, apoi pe **Grupează după**.

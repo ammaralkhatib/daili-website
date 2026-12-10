@@ -3,13 +3,13 @@ id: account-plus
 title: Daili Plus: enemmän tekoälytoimintoja ja Daili-pilvi
 summary: Yksi vuositilaus koko perheelle: 50 tekoälytoimintoa kuukaudessa ja 5 Gt Daili-pilveä. Kaikki muu pysyy ilmaisena.
 keywords: paljonko, hinnat, maksu, link, päivitys, tilata, laskutus, stripe, verkko, peruutus, hyvitys, lasku
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Ilmaiset perheet saavat 3 tekoälytoimintoa kalenterikuukaudessa. Plus antaa perheelle 50 sekä 5 Gt Daili-pilveä.
+Ilmaiset perheet saavat 3 tekoälytoimintoa kalenterikuukaudessa. Plus antaa perheelle 50 sekä 5 Gt Daili-pilveä. Äänikomennot: 50 päivässä jokaiselle, ei 5.
 
 ![Daili Plus -paneeli: mitä saat, vuosihinta ja painike Hanki Plus.](plus-sheet)
 
-1. Avaa **Asetukset** ja napauta **Daili Plus**. Paneeli avautuu myös, kun ilmaiset toiminnot on käytetty.
+1. Avaa **Asetukset** ja napauta **Daili Plus**.
 2. Napauta **Hanki Plus**: €9.99 vuodessa euroalueella, näytetään omassa valuutassasi. Ei kokeilujaksoa.
 3. Uusi puhelin? Napauta **Palauta ostokset**.
 

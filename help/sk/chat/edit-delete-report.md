@@ -7,14 +7,14 @@ translatedFrom: 2026-12-10
 ---
 Podrž správu a uvidíš, čo s ňou môžeš urobiť.
 
-**Upraviť:** svoju správu môžeš meniť 15 minút. Potom **Upraviť** zmizne.
+**Upraviť:** svoju správu môžeš meniť 15 minút.
 
 **Vymazať pre všetkých:** odstráni tvoju správu zo všetkých telefónov. Rodič (admin) môže vymazať akúkoľvek správu v chate, v ktorom je.
 
-**Nahlásiť:** vyber dôvod a odošli. Daili dostane kópiu tej správy a 5 predchádzajúcich, nikto iný. Dotyčný sa to nedozvie. Vysvetľujú to naše zásady ochrany osobných údajov v časti o chate.
+**Nahlásiť:** vyber dôvod a odošli. daili dostane kópiu tej správy a 5 predchádzajúcich, nikto iný. Dotyčný sa to nedozvie. Vysvetľujú to naše zásady ochrany osobných údajov v časti o chate.
 
 **Skryť správy od: …:** prestaneš vidieť správy toho človeka. Znova ich zobrazíš v **Skryté osoby** v info chatu.
 
-Ak chceš chat zachovať, otvor jeho info a ťukni na **Uložiť kópiu tohto chatu**. Súbor ostane v tvojom telefóne.
+Ak chceš chat zachovať, otvor jeho info a ťukni na **Uložiť kópiu tohto chatu**. Telefón vytvorí textový súbor a otvorí ponuku zdieľania. daili ho nikdy nikam nenahráva.
 
-Upozornenia môžu ukazovať text správy. Zapneš to v **Nastavenia** → **Upozornenia** → **Zobraziť text správy**.
+Upozornenia z chatu ukazujú text správy. Ak chceš vidieť len, kto písal, vypni na každom telefóne **Nastavenia** → **Upozornenia** → **Zobraziť text správy**.

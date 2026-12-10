@@ -15,6 +15,6 @@ Orang tua yang menentukan siapa yang boleh memakai chat:
 
 Kalau mati, anak tidak melihat chat apa pun dan tidak menerima notifikasi chat. Mereka melihat **Chat dimatikan untukmu** jika membuka tautan lama. Pesan lama tetap ada dan kembali saat Anda mengaktifkannya lagi.
 
-Orang tua hanya bisa membaca chat yang mereka ikuti. **Kamu tidak bisa membaca grup yang tidak kamu ikuti.**
+Orang tua hanya bisa membaca chat yang mereka ikuti. Anda tidak bisa membaca grup yang tidak Anda ikuti.
 
 Orang tua juga bisa menghapus pesan apa pun di chat yang mereka ikuti.

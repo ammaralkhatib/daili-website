@@ -7,7 +7,7 @@ translatedFrom: 2026-12-10
 ---
 Appuie longuement sur un message pour voir ce que tu peux faire.
 
-**Modifier :** tu peux changer ton message pendant 15 minutes. Après, **Modifier** disparaît.
+**Modifier :** tu peux changer ton message pendant 15 minutes.
 
 **Supprimer pour tous :** retire ton message de tous les téléphones. Un parent (admin) peut supprimer n'importe quel message d'un chat dont il fait partie.
 
@@ -15,6 +15,6 @@ Appuie longuement sur un message pour voir ce que tu peux faire.
 
 **Masquer les messages de … :** tu ne vois plus les messages de cette personne. Pour les revoir, va dans **Personnes masquées** dans les infos du chat.
 
-Pour garder un chat, ouvre ses infos et touche **Enregistrer une copie de ce chat**. Le fichier reste sur ton téléphone.
+Pour garder un chat, ouvre ses infos et touche **Enregistrer une copie de ce chat**. Ton téléphone crée un fichier texte et ouvre le menu de partage. daili ne l'envoie jamais sur ses serveurs.
 
-Les notifications peuvent afficher le texte du message. Active-le dans **Paramètres** → **Notifications** → **Afficher le texte du message**.
+Les notifications du chat affichent le texte du message. Pour voir seulement qui a écrit, désactive, sur chaque téléphone, **Paramètres** → **Notifications** → **Afficher le texte du message**.

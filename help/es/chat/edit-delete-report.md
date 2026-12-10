@@ -7,7 +7,7 @@ translatedFrom: 2026-12-10
 ---
 Mantén pulsado un mensaje para ver qué puedes hacer.
 
-**Editar:** puedes cambiar tu mensaje durante 15 minutos. Después, **Editar** desaparece.
+**Editar:** puedes cambiar tu mensaje durante 15 minutos.
 
 **Eliminar para todos:** quita tu mensaje de todos los teléfonos. Un padre o una madre (admin) puede eliminar cualquier mensaje de un chat en el que está.
 
@@ -15,6 +15,6 @@ Mantén pulsado un mensaje para ver qué puedes hacer.
 
 **Ocultar mensajes de …:** dejas de ver los mensajes de esa persona. Para volver a verlos, ve a **Personas ocultas** en la info del chat.
 
-Para guardar un chat, abre su info y toca **Guardar una copia de este chat**. El archivo se queda en tu teléfono.
+Para guardar un chat, abre su info y toca **Guardar una copia de este chat**. Tu teléfono crea un archivo de texto y abre el menú de compartir. daili nunca lo sube a internet.
 
-Las notificaciones pueden mostrar el texto del mensaje. Actívalo en **Ajustes** → **Notificaciones** → **Mostrar el texto del mensaje**.
+Las notificaciones del chat muestran el texto del mensaje. Para ver solo quién escribió, desactiva, en cada teléfono, **Ajustes** → **Notificaciones** → **Mostrar el texto del mensaje**.

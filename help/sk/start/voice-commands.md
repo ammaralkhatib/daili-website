@@ -9,8 +9,8 @@ translatedFrom: 2026-12-10
 2. Hovor, napríklad „Pridaj mlieko a rožky do nákupného zoznamu“. Slová opravíš ťuknutím na ne alebo na **Napísať**.
 3. Prestaň hovoriť alebo ťukni na **Zastaviť a odoslať**.
 
-Môžeš pridávať udalosti, úlohy, nákupy, poznámky a jedlá alebo odškrtnúť položku. Zle? Ťukni na **Späť**.
+Môžeš pridávať udalosti, úlohy, nákupy, poznámky a jedlá alebo odškrtnúť položku. Ukáže to lišta: ťuknutím ju otvoríš, alebo ťukni na **Späť**.
 
-Zmeň udalosť alebo položku, alebo vymaž jednu vec: povedz to, napríklad „Presuň zubára na piatok na 15:00“. Najprv uvidíš kartu: ťukni na **Áno, zmeniť** alebo **Áno, vymazať**. Hodí sa ich viac? Vyber jednu. Vymazaná udalosť, položka alebo jedlo nemá **Späť**. Neplatí pre opakujúce sa veci ani udalosti z Google, Outlook a iCloud.
+Chceš zmeniť udalosť, úlohu alebo položku, alebo vymazať jednu vec? Povedz to, napríklad „Presuň zubára na piatok na 15:00“. Najprv sa opýta karta: **Áno, zmeniť** alebo **Áno, vymazať**. Hodí sa ich viac? Vyber jednu. Po vymazaní má **Späť** len poznámka. Neplatí pre opakujúce sa veci ani udalosti z iných kalendárov.
 
-> Note: Hlasové príkazy sú pre dospelých a potrebujú internet: 5 denne, 50 s Daili Plus. Deti môžu hovoriť do poľa na pridanie v zozname. Do Gemini, umelej inteligencie od Googlu, ide len text, nikdy tvoj hlas. Pozri zásady ochrany osobných údajov, Hlasové príkazy.
+> Note: Hlasové príkazy sú pre dospelých a potrebujú internet: 5 denne, 50 s Daili Plus. Deti môžu hovoriť do poľa na pridanie v zozname. Do Gemini od Googlu ide len text, nikdy tvoj hlas.

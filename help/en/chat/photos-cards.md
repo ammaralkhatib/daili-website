@@ -6,7 +6,7 @@ summary: Send photos, reply to a message, react with an emoji and share an event
 keywords: photo, picture, reply, emoji, reaction, card, share, event, shopping list, recipe, save to phone, send to chat
 routes: /chat/:id
 tryIt: /chat
-since: 99.0.0
+since: 1.19.0
 updated: 2026-12-10
 mediaPending: pictures come with the release help sync
 order: 2

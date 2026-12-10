@@ -12,7 +12,9 @@ Tu familia ya tiene un chat que se llama **Familia**. Están todas las personas 
 
 Antes de tu primer mensaje ves **Sed amables**. Toca **Vale, lo prometo**.
 
-Solo las personas de un chat pueden leerlo. daili no.
+Solo las personas de un chat pueden leerlo. daili no. Debajo del nombre del chat ves quién está escribiendo.
+
+¿No se envió? Toca **Reintentar**, o mantén pulsado el mensaje y toca **Eliminar**.
 
 Para unas pocas personas, toca **Nuevo grupo**, elige gente de tu familia y toca **Crear grupo**. Para irte, abre **Info del grupo** y toca **Salir del grupo**.
 
