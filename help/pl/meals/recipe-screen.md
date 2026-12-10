@@ -3,7 +3,7 @@ id: meals-recipe-screen
 title: Przepis: porcje, kto go lubi i wasze notatki
 summary: Zmień liczbę porcji, a ilości same się dostosują. Zobacz, kto uwielbia danie, jak często je jedliście, i zapisuj rodzinne notatki.
 keywords: przepis, porcje, liczba porcji, przeliczanie, ilości, kto to lubi, uwielbiam, nie dla mnie, ulubione, nasze notatki, notatki rodzinne, jadłospis
-translatedFrom: 2026-11-13
+translatedFrom: 2026-12-10
 ---
 Przepis pokazuje więcej niż kroki: co rodzina o nim myśli i jak często był w jadłospisie.
 
@@ -18,7 +18,7 @@ Twarz jest przygaszona, dopóki ta osoba nie odpowie. Admini odpowiadają za dzi
 
 ![Curry warzywne ustawione na 6 porcji. Widać Przepis na 4 porcje, a ilości się zmieniły (1½ mała dynia). Zakreślona jest karta Składniki.](meals-recipe-servings)
 
-Inna liczba porcji nie jest zapisywana: przepis otwiera się z własną liczbą albo z liczbą z zaplanowanego posiłku. **Dodaj wszystko do listy** i przycisk z wózkiem na górze biorą nowe ilości. Linijka, której daili nie umie przeliczyć, ma oznaczenie **nie przeliczono**.
+Inna liczba porcji nie jest zapisywana: przepis otwiera się z własną liczbą albo z liczbą z zaplanowanego posiłku. Przepisy składowe się do niej dostosowują. **Dodaj wszystko do listy** i przycisk z wózkiem biorą nowe ilości. Linijka, której daili nie umie przeliczyć, ma oznaczenie **nie przeliczono**.
 
 ![Koniec przepisu, pod krokami. Zakreślone jest pole Dodaj notatkę dla rodziny.](meals-recipe-notes)
 

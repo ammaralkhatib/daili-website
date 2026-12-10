@@ -12,10 +12,10 @@ Hari ini menampilkan hari keluarga Anda. Di ponsel, Hari ini adalah lembar di at
 1. Lembar ini terbuka sendiri sekali sehari, atau ketuk ikon kalender di Beranda.
 2. Ulang tahun hari ini muncul paling atas. Lalu acara, tugas berjam, dan menu makan.
 3. Waktu luang (30 mnt atau lebih) muncul di antaranya. Yang sedang berlangsung menampilkan sisa waktunya.
-4. Tugas tanpa jam adalah chip yang bisa Anda geser ke samping: ketuk lingkaran untuk mencentang, ketuk tulisannya untuk membuka. Lalu **Kebiasaan** dan **Belanja**.
-5. Geser ke bawah, ketuk Beranda di atasnya, atau ketuk X untuk menutupnya.
+4. Tugas tanpa jam adalah chip yang bisa Anda geser ke samping: ketuk lingkaran untuk mencentang, ketuk tulisannya untuk membuka. Lalu **Kebiasaan** (yang untuk nanti menunggu di "2 lagi nanti hari ini") dan **Belanja**.
+5. Geser ke bawah, ketuk Beranda di atasnya, atau ketuk X untuk menutup.
 
-Roda gigi di sebelah X membuka **Pengaturan Hari ini**: **Tampilkan Hari ini saat saya membuka Daili**, **Cuaca di Hari ini**, dan **Satuan suhu**, masing-masing langsung tersimpan, serta **Semua pengaturan**.
+Roda gigi di sebelah X membuka **Pengaturan Hari ini**: **Tampilkan Hari ini saat saya membuka Daili**, **Cuaca di Hari ini**, dan **Satuan suhu**, lalu **Semua pengaturan**.
 
 Jika lokasi sudah diatur, baris cuaca membuka **Cuaca**.
 

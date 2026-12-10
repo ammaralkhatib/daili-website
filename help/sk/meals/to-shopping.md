@@ -5,10 +5,8 @@ summary: Pridaj všetko, čo recept alebo celý týždeň jedál potrebuje, do n
 keywords: suroviny, nákupný zoznam, potraviny, nákup, pridať do zoznamu, recept, jedálniček, kúpiť, porcie, počet porcií
 tipTitle: Z jedálnička do nákupného zoznamu
 tipBody: Naplánuj jedlá na týždeň a potom daj všetky ich suroviny do nákupného zoznamu naraz.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Už žiadne ručné prepisovanie surovín.
-
 ![Recept so surovinami. Zakrúžkované je tlačidlo nákupného košíka hore.](meals-to-shopping)
 
 1. Otvor recept a ťukni hore na tlačidlo nákupného košíka. Alebo v **Jedálniček** ťukni dole na **Nákup** a vezmi celý týždeň.
@@ -18,7 +16,7 @@ Už žiadne ručné prepisovanie surovín.
 
 Ťukni v správe na **Otvoriť zoznam** a uvidíš ich.
 
-**Pridať všetko do zoznamu** pod surovinami receptu urobí to isté. Ak si zmenil počet porcií, do zoznamu pôjdu nové množstvá.
+**Pridať všetko do zoznamu** pod surovinami receptu urobí to isté. Ak si zmenil počet porcií, do zoznamu pôjdu nové množstvá. Čiastkové recepty pôjdu tiež, každý vo vlastnej skupine. Nadpisy ako „Na omáčku:“ sa nepridávajú.
 
 Z obrazovky **Jedálniček** sa množstvá riadia údajom **Porcie** pri každom jedle. Recept pre 4 naplánovaný pre 8 ukazuje „pre 8“ a jeho množstvá sa zdvojnásobia. Riadok bez množstva dostane „2×“.
 

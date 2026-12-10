@@ -3,7 +3,7 @@ id: meals-recipe-screen
 title: En opskrift: portioner, hvem der kan lide den og jeres noter
 summary: Skift antal portioner, så følger mængderne med. Se, hvem der elsker en ret, hvor tit I har fået den, og gem familiens egne noter.
 keywords: opskrift, portioner, omregn, mængder, hvem kan lide det, elsker det, ikke lige mig, favorit, vores noter, familiens noter, på menuen
-translatedFrom: 2026-11-13
+translatedFrom: 2026-12-10
 ---
 En opskrift viser mere end sine trin: hvad familien synes om den, og hvor tit den har været på menuen.
 
@@ -18,7 +18,7 @@ Et ansigt forbliver nedtonet, indtil personen svarer. Admins svarer for børn ud
 
 ![Grøntsagscurry sat til 6 portioner. Der står Omregnet fra 4 portioner, og mængderne er ændret (1½ lille græskar). Kortet Ingredienser er ringet ind.](meals-recipe-servings)
 
-Andre portioner bliver ikke gemt: opskriften åbner med sit eget antal eller det planlagte måltids. **Alt til listen** og indkøbskurvknappen øverst tager de nye mængder. En linje, daili ikke kan omregne, er markeret med **ikke omregnet**.
+Andre portioner bliver ikke gemt: opskriften åbner med sit eget antal eller det planlagte måltids. Delopskrifter følger med. **Alt til listen** og indkøbskurvknappen tager de nye mængder. En linje, daili ikke kan omregne, er markeret med **ikke omregnet**.
 
 ![Slutningen af en opskrift, under trinene. Feltet Tilføj en note til familien er ringet ind.](meals-recipe-notes)
 

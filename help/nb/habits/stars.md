@@ -3,7 +3,7 @@ id: habits-stars
 title: Stjerner og kompisen din
 summary: Hvordan vaner og husarbeid gir stjerner, og kompisdyret som heier sammen med deg når du tjener dem.
 keywords: stjerner, stjerne, kompis, dyr, velg kompisen din, spill-look, fest, levende klipp, tjen stjerner, barn, motivasjon, belønninger
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 En fullført vanedag eller husoppgave gir stjernene en forelder har valgt.
 
@@ -15,9 +15,9 @@ Et kompisdyr heier sammen med deg. Trykk på **Kompisen din** i **Belønninger**
 
 ![Arket Velg kompisen din med tolv dyr og Ingen kompis, bare stjerner.](habits-buddy)
 
-Med **Spill-look** på (øverst i arket) står kompisen din ved **+** og hopper når du haker av. Alt ferdig for i dag? Da starter en fest. Er det av, sitter den ved **I dag**, og **Alt ferdig for i dag!** vises i stedet.
+Med **Spill-look** på (øverst i arket) står kompisen din ved **+** og hopper når du haker av. Alt ferdig? Da starter en fest, én gang per del av dagen. Er det av, vises **Alt ferdig for nå!**, eller **Alt ferdig for i dag!** når ingenting venter til senere.
 
-Kompisen din beveger seg når du trykker på den, haker av og feirer. På wifi lastes klippene ned av seg selv; på mobildata trykker du på **Last ned levende klipp** samme sted (daili spør først).
+Kompisen din beveger seg. På wifi lastes klippene ned av seg selv; på mobildata trykker du på **Last ned levende klipp** samme sted.
 
 ![Kortet Alt ferdig for i dag! med kaninen, 4 ferdig · +2 stjerner i dag og Hurra!](habits-all-done)
 

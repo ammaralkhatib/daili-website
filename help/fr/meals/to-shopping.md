@@ -5,10 +5,8 @@ summary: Ajoute tout ce qu'il faut pour une recette, ou pour une semaine entièr
 keywords: ingrédients, liste de courses, courses, épicerie, ajouter à la liste, recette, menus, acheter, portions, nombre de personnes
 tipTitle: Des menus à la liste de courses
 tipBody: Planifie les repas de la semaine, puis mets tous leurs ingrédients sur ta liste de courses en une fois.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Fini de recopier les ingrédients à la main.
-
 ![Une recette avec ses ingrédients. Le bouton caddie en haut est entouré.](meals-to-shopping)
 
 1. Ouvre une recette et touche le bouton caddie en haut. Ou, dans **Menus**, touche **Courses** en bas pour prendre toute la semaine.
@@ -18,7 +16,7 @@ Fini de recopier les ingrédients à la main.
 
 Touche **Ouvrir la liste** dans le message pour les voir.
 
-**Tout ajouter à la liste**, sous les ingrédients d'une recette, fait la même chose. Si tu as changé les portions, les nouvelles quantités vont sur la liste.
+**Tout ajouter à la liste**, sous les ingrédients d'une recette, fait la même chose. Si tu as changé les portions, les nouvelles quantités vont sur la liste. Les sous-recettes viennent aussi, chacune dans son propre groupe. Les titres comme « Pour la sauce : » ne sont pas ajoutés.
 
 Depuis les **Menus**, les quantités suivent les **Portions** de chaque repas. Une recette pour 4 prévue pour 8 indique « pour 8 » et ses quantités doublent. Une ligne sans quantité reçoit « 2× ».
 

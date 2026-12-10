@@ -5,10 +5,8 @@ summary: Tilføj alt, hvad en opskrift eller en hel uges mad kræver, til din in
 keywords: ingredienser, indkøbsliste, dagligvarer, indkøb, tilføj til liste, opskrift, madplan, købe, portioner, antal personer
 tipTitle: Fra madplan til indkøbsliste
 tipBody: Planlæg ugens mad, og sæt så alle ingredienserne på din indkøbsliste i ét hug.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Slut med at skrive ingredienser af i hånden.
-
 ![En opskrift med dens ingredienser. Indkøbskurvknappen øverst er markeret med en cirkel.](meals-to-shopping)
 
 1. Åbn en opskrift, og tryk på indkøbskurvknappen øverst. Eller tryk på **Handl** forneden i **Madplan** for at tage hele ugen med.
@@ -18,7 +16,7 @@ Slut med at skrive ingredienser af i hånden.
 
 Tryk på **Åbn listen** i beskeden for at se dem.
 
-**Alt til listen** under en opskrifts ingredienser gør det samme. Har du ændret portionerne, kommer de nye mængder på listen.
+**Alt til listen** under en opskrifts ingredienser gør det samme. Har du ændret portionerne, kommer de nye mængder på listen. Delopskrifter kommer også med, hver i sin egen gruppe. Overskrifter som »Til saucen:« kommer ikke med.
 
 Fra **Madplan** følger mængderne hvert måltids **Portioner**. En opskrift til 4, der er planlagt til 8, viser »til 8«, og mængderne fordobles. En linje uden mængde får »2×«.
 

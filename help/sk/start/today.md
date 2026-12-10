@@ -12,10 +12,10 @@ Dnes ukazuje deň tvojej rodiny. V telefóne je to panel nad domovskou obrazovko
 1. Otvorí sa sám raz denne, alebo ťukni na ikonu kalendára na domovskej obrazovke.
 2. Prvé sú dnešné narodeniny. Potom udalosti, úlohy s časom a jedlá.
 3. Medzi nimi sa ukáže voľný čas (30 min a viac). Pri tom, čo práve prebieha, vidíš zostávajúci čas.
-4. Úlohy bez času sú čipy, ktoré posúvaš do strany: ťukni na krúžok a odškrtneš, na text a otvoríš. Potom **Návyky** a **Nákupy**.
+4. Úlohy bez času sú čipy, ktoré posúvaš do strany: ťukni na krúžok a odškrtneš, na text a otvoríš. Potom **Návyky** (neskoršie čakajú v „Dnes neskôr: 2“) a **Nákupy**.
 5. Zatvoríš ho potiahnutím nadol, ťuknutím na domovskú obrazovku nad ním alebo na X.
 
-Ozubené koliesko vedľa X otvorí **Nastavenia pre Dnes**: **Zobraziť Dnes pri otvorení Daili**, **Počasie v Dnes** a **Jednotka teploty**, každé sa uloží hneď, a **Všetky nastavenia**.
+Ozubené koliesko vedľa X otvorí **Nastavenia pre Dnes**: **Zobraziť Dnes pri otvorení Daili**, **Počasie v Dnes** a **Jednotka teploty**, potom **Všetky nastavenia**.
 
 Keď máš nastavené miesto, riadok s počasím otvorí **Počasie**.
 

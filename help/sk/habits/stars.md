@@ -3,7 +3,7 @@ id: habits-stars
 title: Hviezdy a tvoj kamarát
 summary: Ako návyky a domáce práce prinášajú hviezdy a zvieratko-kamarát, ktoré sa s tebou teší, keď ich získaš.
 keywords: hviezdy, hviezda, kamarát, zvieratko, vyber si kamaráta, herný vzhľad, oslava, pohyblivé klipy, získať hviezdy, deti, motivácia, odmeny
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 Splnený deň návyku alebo domáca práca prinesie toľko hviezd, koľko nastavil rodič.
 
@@ -15,9 +15,9 @@ Zvieratko-kamarát sa s tebou teší. Na obrazovke **Odmeny** ťukni na **Tvoj k
 
 ![Panel Vyber si kamaráta s dvanástimi zvieratkami a Bez kamaráta, len hviezdy.](habits-buddy)
 
-Keď je zapnutý **Herný vzhľad** (navrchu toho panelu), tvoj kamarát stojí pri **+** a poskočí, keď odškrtneš. Na dnes je všetko hotové? Otvorí sa oslava. Keď je vypnutý, kamarát sedí pri **Dnes** a namiesto oslavy sa ukáže **Na dnes hotovo!**.
+Keď je zapnutý **Herný vzhľad** (navrchu toho panelu), tvoj kamarát stojí pri **+** a poskočí, keď odškrtneš. Všetko hotové? Otvorí sa oslava, raz za každú časť dňa. Keď je vypnutý, ukáže sa **Zatiaľ hotovo!**, alebo **Na dnes hotovo!**, keď už na neskôr nič nečaká.
 
-Tvoj kamarát sa hýbe, keď naň ťukneš, pri odškrtnutí a pri oslave. Cez Wi-Fi sa jeho klipy stiahnu samy; pri mobilných dátach tam ťukni na **Stiahnuť pohyblivé klipy** (daili sa najprv opýta).
+Tvoj kamarát sa hýbe. Cez Wi-Fi sa jeho klipy stiahnu samy; pri mobilných dátach tam ťukni na **Stiahnuť pohyblivé klipy**.
 
 ![Karta Na dnes hotovo! so zajačikom, Hotovo: 4 · +2 hviezdy dnes a Hurá!](habits-all-done)
 

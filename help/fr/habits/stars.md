@@ -3,7 +3,7 @@ id: habits-stars
 title: Les étoiles et ton compagnon
 summary: Comment les habitudes et les corvées rapportent des étoiles, et le compagnon animal qui se réjouit avec toi quand tu en gagnes.
 keywords: étoiles, étoile, compagnon, animal, choisis ton compagnon, mode jeu, fête, clips animés, gagner des étoiles, enfants, motivation, récompenses
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 Une journée d'habitude terminée ou une corvée faite rapporte les étoiles choisies par un parent.
 
@@ -15,9 +15,9 @@ Un compagnon animal se réjouit avec toi. Dans **Récompenses**, touche **Ton co
 
 ![La fiche Choisis ton compagnon avec douze animaux et Pas de compagnon, juste des étoiles.](habits-buddy)
 
-Avec **Mode jeu** activé (en haut de cette fiche), ton compagnon se tient à côté du **+** et saute quand tu coches. Tout est fait pour aujourd'hui ? Une fête commence. Désactivé, il se place à côté de **Aujourd'hui** ; la carte **Tout est fait pour aujourd'hui !** s'affiche à la place.
+Avec **Mode jeu** activé (en haut de cette fiche), ton compagnon se tient à côté du **+** et saute quand tu coches. Tout est fait ? Une fête commence, une fois par moment de la journée. Désactivé, **Tout est fait pour l'instant !** s'affiche, ou **Tout est fait pour aujourd'hui !** quand plus rien n'attend pour plus tard.
 
-Ton compagnon bouge quand tu le touches, quand tu coches et pendant la fête. En Wi-Fi, ses clips se chargent tout seuls ; avec les données mobiles, touche **Charger les clips animés** au même endroit (daili demande d'abord).
+Ton compagnon bouge. En Wi-Fi, ses clips se chargent tout seuls ; avec les données mobiles, touche **Charger les clips animés** au même endroit.
 
 ![La carte Tout est fait pour aujourd'hui ! avec le lapin, 4 faits · +2 étoiles aujourd'hui et Youpi !](habits-all-done)
 

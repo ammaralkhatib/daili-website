@@ -3,17 +3,17 @@ id: habits-chores
 title: Pligter: del opgaverne derhjemme
 summary: Forældre tilføjer pligter som opvasken. Alle gør det, på skift eller først til mølle, og pligter giver stjerner.
 keywords: pligter, pligt, husarbejde, opgaver, opvask, på skift, først til mølle, pligtplan, børn, stjerner, arkivér, vægskærm
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Pligter vises i **Vaner** under vanerne. Kun forældre tilføjer og ændrer dem.
+Kun admins tilføjer og ændrer pligter.
 
 ![Emmas side Vaner med afsnittet Pligter: Vask op (i dag står Emma for tur), Gå ud med skraldet (først til mølle), Ryd op på værelset. Overskriften Pligter er markeret med en cirkel.](habits-chores)
 
 1. I **Vaner** trykker du på **+** og så på **Pligt**.
 2. Tryk på et forslag, eller skriv et navn. Vælg antallet af **Stjerner**.
 3. Under **Hvem gør det?** vælger du personerne.
-4. Med to eller flere vælger du under **Hvordan deles den?** mellem **Alle gør det**, **På skift** og **Først til mølle**. Ved **På skift** trækker du i ≡ for at ændre, hvem der starter.
-5. Under **Hvornår?** vælger du **Hver dag**, **Bestemte dage**, **Et par gange om ugen** eller **Kun én gang**. Et **Tidspunkt på dagen** viser pligten fra 5:00, 12:00 eller 17:00, til dagen er slut.
+4. Med to eller flere vælger du under **Hvordan deles den?** mellem **Alle gør det**, **På skift** og **Først til mølle**. Træk i ≡ for at ændre rækkefølgen på skift.
+5. Under **Hvornår?** vælger du **Hver dag**, **Bestemte dage**, **Et par gange om ugen** eller **Kun én gang**. Et **Tidspunkt på dagen** holder den i »1 senere i dag« indtil 5:00, 12:00 eller 17:00.
 6. Tryk på **Tilføj pligt**.
 
 ![Hvad vil du tilføje? med Vane og Pligt. Pligt er markeret med en cirkel.](habits-new-chooser)
@@ -26,4 +26,4 @@ Pligter vises i **Vaner** under vanerne. Kun forældre tilføjer og ændrer dem.
 
 En ugentlig pligt med **Først til mølle** er taget, når den er gjort nok gange den uge. Åbn en pligt: **Denne måned** viser, hvem der gjorde den. Dens blyant åbner **Rediger pligt** med **Arkivér** og **Slet** i menuen.
 
-> Note: Alle sætter selv flueben; ved **På skift** den, der står for tur. En forælder kan trykke på et barns klarede pligt og så på **Ikke gjort**; stjernerne bliver taget tilbage. Pligter virker også på nettet. På en familievægskærm sætter børnene flueben ved deres pligter i deres egen kolonne og får stjernerne.
+> Note: Alle sætter selv flueben; ved **På skift** den, der står for tur. En forælder kan trykke på et barns klarede pligt og så på **Ikke gjort**; stjernerne bliver taget tilbage. På en vægskærm sætter børn også flueben ved dem.

@@ -12,10 +12,10 @@ I dag viser familiens dag. På en telefon er den et ark over startskjermen.
 1. Den åpnes av seg selv én gang om dagen, eller trykk på kalenderikonet på startskjermen.
 2. Dagens bursdager kommer først. Så hendelser, oppgaver med klokkeslett og måltider.
 3. Ledig tid (30 min eller mer) vises mellom dem. Det som skjer nå, viser hvor lang tid som er igjen.
-4. Oppgaver uten klokkeslett er brikker du sveiper sidelengs: trykk på sirkelen for å krysse av, på teksten for å åpne. Så kommer **Vaner** og **Innkjøp**.
-5. Sveip ned, trykk på startskjermen over arket, eller trykk på X for å lukke det.
+4. Oppgaver uten klokkeslett er brikker du sveiper sidelengs: trykk på sirkelen for å krysse av, på teksten for å åpne. Så kommer **Vaner** (senere vaner venter i «2 senere i dag») og **Innkjøp**.
+5. Sveip ned, trykk på startskjermen over arket, eller trykk på X for å lukke.
 
-Tannhjulet ved siden av X åpner **Innstillinger for I dag**: **Vis I dag når jeg åpner Daili**, **Vær på I dag** og **Temperaturenhet**, som hver lagres med en gang, og **Alle innstillinger**.
+Tannhjulet ved siden av X åpner **Innstillinger for I dag**: **Vis I dag når jeg åpner Daili**, **Vær på I dag** og **Temperaturenhet**, og så **Alle innstillinger**.
 
 Når et sted er valgt, åpner værlinjen **Vær**.
 

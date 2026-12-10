@@ -953,7 +953,9 @@ shift article for a line like "end must be after start".
 
 ### List items
 
-#### [ ] #514 Help: wall articles - Settings button, the '+' in the Habits head, the tick card (anywhere-wall, anywhere-wall-tick)
+#### [x] #514 Help: wall articles - Settings button, the '+' in the Habits head, the tick card (anywhere-wall, anywhere-wall-tick)
+
+→ done: anywhere-wall (Focus & Exercise tab, Settings with Sound / Language / Leave the family board, Night = the pairing parent's quiet hours, Cook with sides), anywhere-wall-tick (Your turn / First one, Undo not on repeating to-dos, later rows lighter "from 17:00", long columns scroll, the + in the column head, limited rewards, party once a day, Settings → Sound), NEW anywhere-wall-focus (Focus timer + Exercise with the sloth, sounds, Night waits, nothing saved).
 
 Wall display phase 2 (#508, web f732179) moved Sound and the way out into one Settings button at the bottom of the left bar. Two help articles (repo daili-website) still speak of the old buttons:
 - anywhere-wall (help/en/anywhere/wall.md line 29): "tap the exit icon at the bottom left, hold Hold to leave" -> now: tap Settings at the bottom left, then "Leave the family board", then hold.
@@ -969,44 +971,48 @@ All languages of both articles. Only after the web deploy of phase 3.
 2026-12-07 (chat 60, #651): web 6d78b37 adds a third row to the wall Settings popup - Language. Add to anywhere-wall, after the web deploy: the wall speaks the language of the parent who paired it; Settings > Language picks another one for this tablet only ('Automatic' = back to the paired language).
 2026-12-09 (chat 76.4, #806, web 2026-12-09/005-006): anywhere-wall-tick (or anywhere-wall, the article is at its word cap): on the wall a Habits column now SCROLLS when rows do not fit; '↓ N more' at the bottom shows there are more (tap = one page down); the column jumps back to the top after 2 minutes. Habits and chores for later today sit in the column, lighter, with 'from 17:00', and can be ticked early (the time is a reminder). No 'later' box, no 'Nothing now'. 'N of M done' and the party count all of today; the party comes once a day. Any wall line that says '+N more' for Habits or names the 'later' box is no longer true. Only after the web deploy (#715).
 
-#### [ ] #646 Help: side recipes - new article + recipe screen / Cook mode + shopping (headings no longer added) (#613)
+#### [x] #646 Help: side recipes - new article + recipe screen / Cook mode + shopping (headings no longer added) (#613)
+
+→ done: NEW meals-side-recipes; meals-cook-mode (sideways layout + sides with own title, steps from 1); meals-recipe-screen (sides follow the servings); meals-to-shopping (sides in their own group, headings like "For the sauce:" not added).
 
 From app report 2026-12-07/005 Help impact. NEW article Side recipes: what it is; how to add (edit, Side recipes, Add a side recipe, pick, Save); one servings number scales all parts; the Not scaled line when a side has no servings; the Used in row; Add to list = one group per part; limits: up to 6, one level. Recipe screen / Cook mode article: sides with own title row, steps from 1 per part. Shopping article: typed headings (For the sauce:) are no longer added as items. Ships with the app release.
 
-#### [ ] #718 Help at the release help sync: phone Habits screen + Home 'N later today - Show' fold, 'All done for now!' once per part of the day (#553, app 041 + 042)
+#### [x] #718 Help at the release help sync: phone Habits screen + Home 'N later today - Show' fold, 'All done for now!' once per part of the day (#553, app 041 + 042)
+
+→ done: habits-tick ("2 later today" with Show / Hide, Home's Habits left today and Today the same), habits-chores ("1 later today" until the part starts), habits-stars (party / All done for now! once per part of the day), start-today (Habits group with the later line).
 
 Articles habits-tick (Habits screen), habits-chores (end of Chores) and Home Today. The Help impact lines are in reports 041 and 042. The website help (website 002) already has the form row and the wall box.
 
 ### Report lines
 
-#### [ ] app 2026-11-29/007-buddy-clips-picker-button.md
+#### [=] app 2026-11-29/007-buddy-clips-picker-button.md — already true (cb568b48: habits-stars, Load moving clips in the buddy picker)
 
 none in this release (the row shows only once clips exist). Later, with the clips: one line in the buddy
 help article — "Your buddy can move: load its clips in the buddy picker."
 
-#### [ ] app 2026-11-29/011-focus-island-new-heads-on.md
+#### [=] app 2026-11-29/011-focus-island-new-heads-on.md — already true (812dd8e4: habits-focus, lock screen and Dynamic Island + the switch)
 
 focus-timer: new — the timer also shows on the iPhone's Dynamic Island and lock screen; switch
 "Lock screen & Dynamic Island" in the timer settings
 
-#### [ ] app 2026-11-29/012-habits-clips-auto-on-wifi.md
+#### [=] app 2026-11-29/012-habits-clips-auto-on-wifi.md — already true (cb568b48: habits-stars, clips load by themselves on Wi-Fi)
 
 `habits-stars`: the clips now load by themselves on Wi-Fi; on mobile data tap **Load moving clips**
 at the top of the buddy picker (under **Game look**).
 
-#### [ ] app 2026-11-30/003-move-info-text-and-no-google-help-link.md
+#### [-] app 2026-11-30/003-move-info-text-and-no-google-help-link.md — skipped: no text to change; notifications-android stays true (Learn more only opens it), no article quotes the Exercise info sheet
 
 `notifications-android`: on a phone without Google services, "Learn more" in Settings → Notifications
 now opens this article in the app (help 1.18.0+), with `notifications/help` on the web as the fallback.
 The Exercise info sheet text changed (onboarding feature picker), but no help article quotes it.
 
-#### [ ] app 2026-12-06/028-recipe-sideways-two-halves.md
+#### [x] app 2026-12-06/028-recipe-sideways-two-halves.md
 
 `meals-recipe-screen` / the Cook mode article: a phone turned sideways shows the ingredients on the left
 and the steps on the right, each scrolling on its own. Cook mode, Plan and the menu are in a thin bar on
 top. Picture, notes and "Who likes it" show only upright.
 
-#### [ ] app 2026-12-07/005-side-recipes-fresh-screens-languages-full-suite.md
+#### [x] app 2026-12-07/005-side-recipes-fresh-screens-languages-full-suite.md
 
 - **NEW help article "Side recipes"** (website help + the app's Help screens). It should explain:
   - what a side recipe is (a sauce, rice or a salad linked to a main recipe);
@@ -1021,11 +1027,11 @@ top. Picture, notes and "Who likes it" show only upright.
 - **Shopping article:** typed headings in a recipe (like "For the sauce:") are no longer added
   as items.
 
-#### [ ] app 2026-12-07/037-share-reward-settings-card-share-page.md
+#### [=] app 2026-12-07/037-share-reward-settings-card-share-page.md — already true (f5a8c6d0 + e9e6cde4: account-share-gift, the gift card at the top of Settings, Got a gift code?)
 
 new screen `/settings/share`; new Settings gift card at the top of Settings, and a new row "Invite friends" in the Daili Plus card; a family whose Plus is a friend's gift sees "Gift from a friend · Plus until …"; new line "Or invite a friend's family — you both get 1 month Plus" in the AI limit sheet.
 
-#### [ ] app 2026-12-07/040-time-of-day-model-rule-form.md
+#### [=] app 2026-12-07/040-time-of-day-model-rule-form.md — already true (efcc1c2c: habits-create and habits-chores, Time of day)
 
 - Habit form ("How often?" card) and chore form ("When?" card): new row **"Time of day"** with four chips — Any time · Morning · Afternoon · Evening. Any time is the default.
 - Hint under the chips:
@@ -1034,7 +1040,7 @@ new screen `/settings/share`; new Settings gift card at the top of Settings, and
 - Habit rows (cards view): a timed habit's grey line ends with a small coloured mark ("· ☀ Afternoon").
 - Hiding rows before their part ("N later today") is NOT in this step (041 / 042).
 
-#### [ ] app 2026-12-07/041-time-of-day-habits-screen-fold.md
+#### [x] app 2026-12-07/041-time-of-day-habits-screen-fold.md
 
 - `habits-tick` (Habits screen):
   - a habit or chore with a time of day waits in a "{count} later today" line until its part starts (Morning 05:00,
@@ -1046,7 +1052,7 @@ new screen `/settings/share`; new Settings gift card at the top of Settings, and
   "All done for today!" when nothing waits.
 - Checklist rows, compact cells and chore rows show the small part mark.
 
-#### [ ] app 2026-12-07/042-time-of-day-home-today.md
+#### [x] app 2026-12-07/042-time-of-day-home-today.md
 
 - Home Today: later habits fold.
   - The "Habits left today" card and the Today sheet's Habits group show only the habits for this part of the day.
@@ -1054,75 +1060,75 @@ new screen `/settings/share`; new Settings gift card at the top of Settings, and
   - "N of M done" counts only what is shown.
   - Habits with a time of day show the part ("☀ Afternoon") under their name.
 
-#### [ ] app 2026-12-07/092-calendar-meal-week-import-family-save-to-filter-clipboard.md
+#### [=] app 2026-12-07/092-calendar-meal-week-import-family-save-to-filter-clipboard.md — already true (calendar-connect-icloud step 5 only says "Paste it")
 
 none. The iCloud help article (`help/en/calendar/connect-icloud.md`, step 5) only says "Paste it…". It never says the password stays on the clipboard, so it stays true.
 
-#### [ ] app 2026-12-09/006-reward-limits-data-and-form.md
+#### [x] app 2026-12-09/006-reward-limits-data-and-form.md
 
 Written by 007.
 
-#### [ ] app 2026-12-09/007-reward-limits-card-line-full-suite.md
+#### [x] app 2026-12-09/007-reward-limits-card-line-full-suite.md
 
 `habits-rewards`: needs one line — "A reward that costs stars can have a limit (per day or per week). The child sees how many are left; a parent can still give it anyway." (Planning Claude adds it to the list at Verify.) The Help picture key `help.habits.askForIt` stays on the "Ask for it" button (not on the off button at the limit).
 
-#### [ ] api 2026-12-07/017-habits-time-of-day-field.md
+#### [=] api 2026-12-07/017-habits-time-of-day-field.md — already true (server only; the visible parts are app 040–042: efcc1c2c and this prompt)
 
 none yet — the field is server-only in this step. The app / web prompts (app `040–042`, web `007–008`)
 bring the visible change (the "later today" fold, the time picker on the habit form).
 
-#### [ ] api 2026-12-07/021-icloud-writer-fixes-false-gone-series-title-mail-403.md
+#### [=] api 2026-12-07/021-icloud-writer-fixes-false-gone-series-title-mail-403.md — already true (6430ff74: calendar-connect-icloud "Events with guests or e-mail alerts stay view-only"; the mailto refusal explains itself)
 
 `calendar-connect-icloud`: Apple events with a mail alarm (or a mail link in their text) are now view-only in Daili.
 Saving a title, place or notes with "mailto:" to an Apple calendar is refused with a message asking to remove
 the mail link.
 
-#### [ ] api 2026-12-07/026-recipe-import-full-needs-ingredients-and-steps-social-hosts.md
+#### [=] api 2026-12-07/026-recipe-import-full-needs-ingredients-and-steps-social-hosts.md — already true (meals-import-link: a page without recipe data gives the title and photo, add the rest yourself)
 
 none — no screen, button or label changed. (A website recipe with only a name now gives the "add the rest by hand"
 hint, like a page without a recipe already did; worth a glance if a Help article promises a full recipe from any
 recipe website.)
 
-#### [ ] web 2026-11-30/002-board-settings-popup.md
+#### [x] web 2026-11-30/002-board-settings-popup.md
 
 `anywhere-wall` (repo `daili-website`, `help/en/anywhere/wall.md` line 29): "Or on the tablet, tap the exit icon at
 the bottom left, hold **Hold to leave**…" — now: tap **Settings** at the bottom left, then **Leave the family
 board**. Also `anywhere-wall-tick` (`help/en/anywhere/wall-tick.md` line 22): "The sound button at the bottom left
 mutes the game sounds" — now the Sound switch inside **Settings**. Website not changed.
 
-#### [ ] web 2026-11-30/003-board-habits-plus-buddy-size.md
+#### [x] web 2026-11-30/003-board-habits-plus-buddy-size.md
 
 `anywhere-wall`: no line speaks of the "+ Reward" row. The line is in `anywhere-wall-tick`
 (`daili-website/help/en/anywhere/wall-tick.md`, line 20): "**Reward** under a column adds one" — it should now
 say the "+" in the column's head. Website not changed.
 
-#### [ ] web 2026-11-30/004-board-habits-tick-card-in-column.md
+#### [=] web 2026-11-30/004-board-habits-tick-card-in-column.md — already true (anywhere-wall-tick "Undo shows for 5 seconds"; the optional "inside the column" was left out for the word cap)
 
 `anywhere-wall-tick` (`daili-website/help/en/anywhere/wall-tick.md`, line 16): "**Undo** shows for 5 seconds"
 is still true, and no line says the Undo sits at the bottom. It could add "on Habits it shows inside that
 person's column, above the buddy". `anywhere-wall`: no line about Undo. Website not changed.
 
-#### [ ] web 2026-12-01/002-board-focus-page.md
+#### [x] web 2026-12-01/002-board-focus-page.md
 
 new page /board?view=focus (the wall's Focus timer: buddy picker, Timer popup, Stop question)
 
-#### [ ] web 2026-12-01/003-board-focus-wall-rules.md
+#### [x] web 2026-12-01/003-board-focus-wall-rules.md
 
 `anywhere-wall` (daili-website): the part that lists the wall's tabs (Home … Habits) should add **Focus** — a timer
 with a buddy, nothing saved; the Sound line should say a round's end plays a soft sound; the Night line should say
 automatic Night waits while a Focus timer runs. Website not changed.
 
-#### [ ] web 2026-12-01/005-board-focus-exercise-hub.md
+#### [x] web 2026-12-01/005-board-focus-exercise-hub.md
 
 `anywhere-wall` — the tab list says "Focus & Exercise" (a hub with two cards: the Focus timer and Exercise with the
 sloth) instead of "Focus". Website not changed.
 
-#### [ ] web 2026-12-01/006-board-exercise-session.md
+#### [x] web 2026-12-01/006-board-exercise-session.md
 
 `anywhere-wall` — Exercise on the wall: routines with the sloth (step times, Pause / Back / Skip, "Show me how",
 "Well done!"), nothing saved. Website not changed.
 
-#### [ ] web 2026-12-02/002-board-chores-fold-refused.md
+#### [x] web 2026-12-02/002-board-chores-fold-refused.md
 
 - `anywhere-wall-tick`: on the wall, each child's Habits column has a "Chores" part. Children tick their
   chores there and get the stars.
@@ -1132,66 +1138,66 @@ sloth) instead of "Focus". Website not changed.
   moment, then the row goes.
 - `anywhere-wall-tick`: a very full column folds its done rows into one "✓ N done" line at the top.
 
-#### [ ] web 2026-12-03/001-move-new-stills.md
+#### [-] web 2026-12-03/001-move-new-stills.md — skipped: its report has no Help impact part
 
 (no section)
 
-#### [ ] web 2026-12-06/003-side-recipes-detail-and-list.md
+#### [-] web 2026-12-06/003-side-recipes-detail-and-list.md — skipped: no help article describes the web recipe page; meals-side-recipes (new) covers the feature
 
 `recipes` (web): a main recipe shows its side recipes — their ingredients and steps under their own
 titles, "Add all" takes every part, a side says where it is used, and the list names the sides.
 
-#### [ ] web 2026-12-06/004-side-recipes-wall-and-range.md
+#### [x] web 2026-12-06/004-side-recipes-wall-and-range.md
 
 `board` (wall screen cook mode) + `meal-plan` ("add ingredients of these days"): side recipes are
 included. Their ingredients and steps show under their own titles, and their lines go on the list.
 
-#### [ ] web 2026-12-07/004-wall-screen-language.md
+#### [x] web 2026-12-07/004-wall-screen-language.md
 
 `anywhere-wall`: add one line — the wall speaks the language of the parent who paired it; Settings →
 Language picks another one for this tablet (Automatic = back to the paired language).
 
-#### [ ] web 2026-12-07/007-time-of-day-forms-and-habits-page.md
+#### [=] web 2026-12-07/007-time-of-day-forms-and-habits-page.md — already true (efcc1c2c: Time of day in habits-create and habits-chores; the web Habits page folds like habits-tick says)
 
 - `habits-create` + `habits-chores`: the new "Time of day" row in the habit and chore forms (Any time / Morning /
   Afternoon / Evening, with the "Shows from …" hint), and on the Habits page the "{n} later today · Show" line that
   holds rows until their time comes.
 
-#### [ ] web 2026-12-07/008-time-of-day-wall.md
+#### [x] web 2026-12-07/008-time-of-day-wall.md
 
 - `anywhere-wall-tick`: the wall's Habits columns show only what fits the time of day. The rest waits in a "later"
   box ("2 this evening"), and a tap on it lists what comes and from when (read only). A column with nothing to do
   yet says "Nothing now". The party comes once per part of the day (morning, afternoon, evening).
 
-#### [ ] web 2026-12-07/016-notes-one-list-show-all-private-shared.md
+#### [=] web 2026-12-07/016-notes-one-list-show-all-private-shared.md — already true (notes-find uses All · Private · Shared)
 
 `notes-find` (`help/en/notes/find.md`): none. No web help article says "Mine / Shared with me". `notes-find` already
 uses All · Private · Shared, which are the web's new words. It describes the phone's filter sheet. One line about
 the web's top row could be added later.
 
-#### [ ] web 2026-12-09/001-reward-limits-habits-page.md
+#### [x] web 2026-12-09/001-reward-limits-habits-page.md
 
 Rewards help: a reward that costs stars and repeats can have a limit per day or per week; the child
 sees how many are left; at 0 it comes back the next day or Monday; a parent can still give it anyway.
 
-#### [ ] web 2026-12-09/002-reward-limits-wall-line.md
+#### [x] web 2026-12-09/002-reward-limits-wall-line.md
 
 wall-screen help (Habits on the wall): a star reward with a limit shows how many are left today (or
 this week), and "Again tomorrow" / "Again on Monday" when none are left.
 
-#### [ ] web 2026-12-09/005-wall-habits-later-rows-in-column.md
+#### [x] web 2026-12-09/005-wall-habits-later-rows-in-column.md
 
 `anywhere-wall-tick`: later habits and chores now show faded in the column with "from 17:00" and can be
 ticked early; the party is once a day. Any wall help text that names the "later" box or "Nothing now"
 must lose it.
 
-#### [ ] web 2026-12-09/006-wall-habits-column-scrolls.md
+#### [x] web 2026-12-09/006-wall-habits-column-scrolls.md
 
 (no section)
 
 ### Moved here
 
-#### [ ] (from Part 004) web 2026-12-01/007-board-exercise-sound-wall-rules.md
+#### [x] (from Part 004) web 2026-12-01/007-board-exercise-sound-wall-rules.md
 
 `anywhere-wall` (daili-website) for all of phase 6: the tab list says **"Focus & Exercise"** — a hub with two cards,
 the Focus timer and Exercise (one at a time); a new part **Exercise with the sloth**: three routines (Wake up, Full
@@ -1199,3 +1205,29 @@ body, Calm yoga), Easy / Medium / Hard, Pause / Back / Skip, "Show me how", "Wel
 level on this tablet); the **Sound** line adds the routine's beeps, voice and music (same Sound switch, never at
 Night or in quiet hours); the **Night** line says automatic Night waits while a Focus timer or a routine runs.
 Website not changed.
+
+## Final check
+
+Done by website prompt 2026-12-10/008 after its own Part, on the built tree (`npm run build` green, LIVE_APP_VERSION
+1.18.0).
+
+- **Open ticks:** no `#### [ ]` is left in any Part. Counts: Part 004 [x] 24 · [=] 15 · [-] 2 · [>] 2 — Part 005 [x] 15
+  · [=] 3 · [-] 2 — Part 006 [x] 18 · [=] 7 · [-] 4 — Part 007 [x] 26 · [=] 9 · [-] 9 · [P] 3 — Part 008 [x] 24 · [=] 12
+  · [-] 3. Left open by earlier prompts: none.
+- **[>] moved lines:** 004 app 2026-12-07/071 → ticked [x] under Part 006 "Moved here"; 004 web 2026-12-01/007 → ticked
+  [x] under Part 008 "Moved here". The Birthdays halves ("Whose birthday?") moved out of 004 [x] lines → ticked [x]
+  under Part 006 "Moved here".
+- **since: 1.19.0 (16 English articles):** chat-basics, chat-children, chat-photos-cards, chat-edit-delete-report,
+  contacts-basics, contacts-from-phone, contacts-only-me-and-events, start-voice-commands, lists-stock-scan,
+  lists-customer-cards, lists-wish-lists, account-share-gift, anywhere-widgets-month, anywhere-widgets-lock-screen,
+  anywhere-wall-focus, meals-side-recipes. Each one is in all 25 `dist/help/<loc>.json`; none has a page
+  (`dist/help/…` and `dist/<loc>/help/…` checked) while LIVE_APP_VERSION is 1.18.0.
+- **Nutrition:** the 5 articles (nutrition/start, scan, estimates, settings, support) still have `since: 99.0.0`.
+- **"Never in help texts" grep over help/** (25 locales):** free forever 0 · Minzi 0 · Siri 0 · iPhone widgets updating
+  in the background 0 · Nutrition only in its 5 hidden articles and the topic name in `_ui.json` (hidden with them).
+  Two hits that are older than this sync, NOT changed here (they sit in other Parts' articles; Planning Claude decides):
+  - **price:** `account-plus` step 2 "it costs €9.99 a year in the euro area", in all 25 locales (added on purpose in
+    93b37e7f "pricing finds Daili Plus").
+  - **Tips:** `notifications-tips` (since 1.15.0) and `account-tips` (since 1.7.0) describe tips as on, while the Tips
+    server switch is OFF in 1.19.0. Part 006 kept notifications-tips as true (web 2026-12-07/015).
+- **help/routes-allowlist.json "pending":** empty — nothing left.

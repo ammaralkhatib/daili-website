@@ -12,10 +12,10 @@ Bugün, ailenin gününü gösterir. Telefonda ana ekranın üzerinde bir paneld
 1. Günde bir kez kendiliğinden açılır ya da ana ekrandaki takvim simgesine dokun.
 2. Önce bugünün doğum günleri gelir. Sonra etkinlikler, saatli görevler ve öğünler.
 3. Aralarında boş zaman (30 dk. veya daha fazla) görünür. Şu an süren şeyde kalan süre yazar.
-4. Saati olmayan görevler, yana kaydırdığın çiplerdir: işaretlemek için daireye, açmak için yazıya dokun. Sonra **Alışkanlıklar** ve **Alışveriş** gelir.
+4. Saati olmayan görevler, yana kaydırdığın çiplerdir: işaretlemek için daireye, açmak için yazıya dokun. Sonra **Alışkanlıklar** (sonrakiler "Bugün daha sonra: 2" satırında bekler) ve **Alışveriş** gelir.
 5. Kapatmak için aşağı kaydır, üstündeki ana ekrana ya da X'e dokun.
 
-X'in yanındaki dişli **Bugün ayarları** panelini açar: **Daili açılınca Bugün'ü göster**, **Bugün'de hava durumu** ve **Sıcaklık birimi**, her biri anında kaydedilir, ayrıca **Tüm ayarlar**.
+X'in yanındaki dişli **Bugün ayarları** panelini açar: **Daili açılınca Bugün'ü göster**, **Bugün'de hava durumu** ve **Sıcaklık birimi**, sonra **Tüm ayarlar**.
 
 Bir yer seçiliyse hava durumu satırı **Hava durumu** ekranını açar.
 

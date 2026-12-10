@@ -3,18 +3,18 @@ id: anywhere-wall-tick
 title: Bifează și adaugă lucruri pe ecranul de perete
 summary: Apasă pe o sarcină, un articol de cumpărături, un obicei sau o treabă pe ecranul familiei, iar bifa i se socotește persoanei potrivite. Tot acolo adaugi lucruri și te bucuri de recompense.
 keywords: perete, ecran de perete, ecranul familiei, tabletă, bifează, cine a făcut, anulează, adaugă, recompense, copii, treburi
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Apasă pe o sarcină, un articol de cumpărături, un obicei sau o treabă ca să-l bifezi pentru persoana lui. Articolele de cumpărături, sarcinile nimănui sau ale mai multor persoane și obiceiurile împreună întreabă **Cine a făcut-o?** Copiii fără cont primesc meritul.
+Apasă pe o sarcină, un articol de cumpărături, un obicei sau o treabă ca să-l bifezi. Cumpărăturile, sarcinile nimănui sau ale mai multor persoane și obiceiurile împreună întreabă **Cine a făcut-o?** Copiii fără cont primesc meritul.
 
-Treburile apar în coloana fiecărei persoane: **Pe rând** în ziua cuiva, **Primul care ajunge** pentru toți până se bifează, apoi cine l-a luat.
+**Treburi**: **Rândul tău** apare doar la persoana de azi, **Primul** apare la toți până o ia cineva.
 
-**Anulează** apare timp de 5 secunde (nu și la sarcinile care se repetă). Pui înapoi articolele cumpărate cu „3 gata” de pe cardul de cumpărături. **+** adaugă evenimente, sarcini, cumpărături și mese. Mai întâi alege cine adaugă.
+**Anulează** apare timp de 5 secunde, dar nu la sarcinile care se repetă. **+** de sus adaugă evenimente, sarcini, cumpărături și mese.
 
-Fiecare coloană arată ce se potrivește acum. Lucrurile pentru mai târziu așteaptă într-o căsuță la capătul coloanei („2 diseară”); apasă pe ea ca să vezi ce vine și când.
+Coloanele de obiceiuri arată toată ziua de azi. Rândurile de mai târziu sunt mai deschise („de la 17:00”) și se pot bifa mai devreme. Coloanele lungi se derulează.
 
-La o recompensă completă, un părinte apasă pe **Am făcut-o**. **Recompensă** sub o coloană adaugă una (pentru o singură persoană, doar un părinte). Amândouă întreabă mai întâi **Cine ești?**
+La o recompensă completă, un părinte apasă pe **Am făcut-o**. **+** din capul unei coloane adaugă o recompensă (pentru o singură persoană, doar un părinte). Amândouă întreabă mai întâi **Cine ești?** O recompensă cu limită arată câte au mai rămas.
 
-Modul joc arată prietenul fiecărei persoane și o petrecere când totul e gata, o dată pentru fiecare parte a zilei. Butonul de sunet oprește sunetele de joc.
+Modul joc arată prietenii, iar o petrecere o dată pe zi, când totul e gata. **Setări** → **Sunet** oprește sunetul.
 
 > Note: Un panou deschis din propriul tău cont doar afișează lucrurile.

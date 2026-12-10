@@ -12,10 +12,10 @@ Azi arată ziua familiei tale. Pe telefon, e o fișă peste ecranul principal.
 1. Se deschide singur o dată pe zi, sau apasă pe pictograma calendar de pe ecranul principal.
 2. Întâi vin zilele de naștere de azi. Apoi evenimentele, sarcinile cu oră și mesele.
 3. Între ele apare timpul liber (30 min sau mai mult). La ce e acum în desfășurare vezi cât timp a mai rămas.
-4. Sarcinile fără oră sunt etichete pe care le glisezi lateral: apasă pe cerc ca să bifezi, pe text ca să deschizi. Apoi **Obiceiuri** și **Cumpărături**.
-5. Glisează în jos, apasă pe ecranul principal de deasupra sau apasă pe X ca să-l închizi.
+4. Sarcinile fără oră sunt etichete pe care le glisezi lateral: apasă pe cerc ca să bifezi, pe text ca să deschizi. Apoi **Obiceiuri** (cele de mai târziu așteaptă în „Mai târziu azi: 2”) și **Cumpărături**.
+5. Glisează în jos, apasă pe ecranul principal de deasupra sau apasă pe X ca să închizi.
 
-Rotița de lângă X deschide **Setări pentru Azi**: **Arată Azi când deschid Daili**, **Vremea pe Azi** și **Unitate de temperatură**, fiecare salvată pe loc, și **Toate setările**.
+Rotița de lângă X deschide **Setări pentru Azi**: **Arată Azi când deschid Daili**, **Vremea pe Azi** și **Unitate de temperatură**, apoi **Toate setările**.
 
 Cu un loc setat, rândul cu vremea deschide **Vremea**.
 

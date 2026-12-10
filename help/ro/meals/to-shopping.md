@@ -5,10 +5,8 @@ summary: Adaugă dintr-o dată pe lista de cumpărături tot ce îi trebuie unei
 keywords: ingrediente, listă de cumpărături, alimente, cumpărături, adaugă pe listă, rețetă, meniu, de cumpărat, porții, persoane
 tipTitle: De la meniu la lista de cumpărături
 tipBody: Planifică mesele săptămânii, apoi pune toate ingredientele lor pe lista de cumpărături dintr-o dată.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Gata cu copiatul ingredientelor de mână.
-
 ![O rețetă cu ingredientele ei. Butonul cu coșul de cumpărături de sus este încercuit.](meals-to-shopping)
 
 1. Deschide o rețetă și apasă pe butonul cu coșul de cumpărături de sus. Sau în **Meniu**, apasă jos pe **Cumpărături** ca să iei toată săptămâna.
@@ -18,7 +16,7 @@ Gata cu copiatul ingredientelor de mână.
 
 Apasă pe **Deschide lista** în mesaj ca să le vezi.
 
-**Adaugă tot pe listă**, sub ingredientele unei rețete, face același lucru. Dacă ai schimbat porțiile, pe listă ajung cantitățile noi.
+**Adaugă tot pe listă**, sub ingredientele unei rețete, face același lucru. Dacă ai schimbat porțiile, pe listă ajung cantitățile noi. Vin și subrețetele, fiecare în grupul ei. Titluri ca „Pentru sos:” nu se adaugă.
 
 Din **Meniu**, cantitățile urmează rândul **Porții** al fiecărei mese. O rețetă pentru 4 planificată pentru 8 arată „pentru 8” și cantitățile ei se dublează. Un rând fără cantitate primește „2×”.
 

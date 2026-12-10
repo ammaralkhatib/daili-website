@@ -5,10 +5,8 @@ summary: Lisää kaikki, mitä resepti tai koko viikon ateriat tarvitsevat, osto
 keywords: ainesosat, ostoslista, ruokaostokset, kauppalista, lisää listalle, resepti, ruokalista, osta, annokset, henkilömäärä
 tipTitle: Ruokalistasta ostoslistaan
 tipBody: Suunnittele viikon ateriat ja lisää sitten kaikki niiden ainesosat ostoslistallesi kerralla.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Ei enää ainesosien kopioimista käsin.
-
 ![Resepti ainesosineen. Yläreunan ostoskärrypainike on ympyröity.](meals-to-shopping)
 
 1. Avaa resepti ja napauta yläreunan ostoskärrypainiketta. Tai napauta näkymässä **Ruokalista** alhaalla **Ostokset**, niin mukaan tulee koko viikko.
@@ -18,7 +16,7 @@ Ei enää ainesosien kopioimista käsin.
 
 Näet ne napauttamalla ilmoituksessa **Avaa lista**.
 
-Reseptin ainesosien alla oleva **Lisää kaikki listalle** tekee saman. Jos muutit annosmäärää, listalle menevät uudet määrät.
+Reseptin ainesosien alla oleva **Lisää kaikki listalle** tekee saman. Jos muutit annosmäärää, listalle menevät uudet määrät. Myös osareseptit tulevat mukaan, kukin omana ryhmänään. Otsikoita, kuten ”Kastikkeeseen:”, ei lisätä.
 
 Näkymästä **Ruokalista** määrät seuraavat kunkin aterian kohtaa **Annokset**. Resepti 4 hengelle, joka on suunniteltu 8 hengelle, näyttää ”8 hengelle”, ja sen määrät kaksinkertaistuvat. Rivi ilman määrää saa merkinnän ”2×”.
 

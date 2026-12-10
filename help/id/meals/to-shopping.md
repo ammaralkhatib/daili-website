@@ -5,10 +5,8 @@ summary: Tambahkan semua yang dibutuhkan sebuah resep, atau menu seminggu penuh,
 keywords: bahan, daftar belanja, belanja dapur, bahan makanan, tambah ke daftar, resep, rencana makan, beli, porsi, jumlah orang
 tipTitle: Dari rencana makan ke daftar belanja
 tipBody: Rencanakan menu seminggu, lalu masukkan semua bahannya ke daftar belanja sekaligus.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Tidak perlu lagi menyalin bahan satu per satu.
-
 ![Sebuah resep dengan bahan-bahannya. Tombol troli belanja di atas dilingkari.](meals-to-shopping)
 
 1. Buka resep dan ketuk tombol troli belanja di atas. Atau di **Rencana makan**, ketuk **Belanja** di bawah untuk mengambil seminggu penuh.
@@ -18,7 +16,7 @@ Tidak perlu lagi menyalin bahan satu per satu.
 
 Ketuk **Buka daftar** di pesannya untuk melihatnya.
 
-**Tambah semua ke daftar** di bawah bahan sebuah resep juga melakukan hal yang sama. Kalau Anda mengubah porsinya, takaran yang baru yang masuk ke daftar.
+**Tambah semua ke daftar** di bawah bahan sebuah resep juga melakukan hal yang sama. Kalau Anda mengubah porsinya, takaran yang baru yang masuk ke daftar. Resep pelengkap juga ikut, masing-masing dalam kelompoknya sendiri. Judul seperti "Untuk saus:" tidak ditambahkan.
 
 Dari **Rencana makan**, takarannya mengikuti **Porsi** tiap menu. Resep untuk 4 yang direncanakan untuk 8 bertuliskan "untuk 8" dan takarannya jadi dua kali lipat. Baris tanpa takaran mendapat "2×".
 

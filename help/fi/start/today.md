@@ -12,10 +12,10 @@ Tänään-näkymä näyttää perheesi päivän. Puhelimessa se on paneeli aloit
 1. Se avautuu itsestään kerran päivässä, tai napauta aloitusnäytön kalenterikuvaketta.
 2. Päivän syntymäpäivät tulevat ensin. Sitten tapahtumat, kellonajalliset tehtävät ja ateriat.
 3. Vapaa aika (30 min tai enemmän) näkyy niiden välissä. Meneillään olevassa näkyy jäljellä oleva aika.
-4. Tehtävät ilman kellonaikaa ovat pieniä laattoja, joita pyyhkäiset sivuttain: napauta ympyrää kuitataksesi, tekstiä avataksesi. Sitten tulevat **Tavat** ja **Ostokset**.
+4. Tehtävät ilman kellonaikaa ovat pieniä laattoja, joita pyyhkäiset sivuttain: napauta ympyrää kuitataksesi, tekstiä avataksesi. Sitten tulevat **Tavat** (myöhemmät odottavat kohdassa ”2 myöhemmin tänään”) ja **Ostokset**.
 5. Sulje se pyyhkäisemällä alas, napauttamalla sen yläpuolella näkyvää aloitusnäyttöä tai napauttamalla X.
 
-X:n vieressä oleva ratas avaa näkymän **Tänään-asetukset**: **Näytä Tänään, kun avaan Dailin**, **Sää Tänään-näkymässä** ja **Lämpötilan yksikkö**, jotka kaikki tallentuvat heti, sekä **Kaikki asetukset**.
+X:n vieressä oleva ratas avaa näkymän **Tänään-asetukset**: **Näytä Tänään, kun avaan Dailin**, **Sää Tänään-näkymässä** ja **Lämpötilan yksikkö**, sitten **Kaikki asetukset**.
 
 Kun paikka on valittu, säärivi avaa näkymän **Sää**.
 

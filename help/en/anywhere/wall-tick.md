@@ -6,21 +6,21 @@ summary: Tap a to-do, shopping item, habit or chore on the family screen, and it
 keywords: wall, wall screen, family screen, tablet, tick, check off, who did it, undo, add, rewards, kids, chores
 routes: /
 since: 1.13.0
-updated: 2026-12-08
+updated: 2026-12-10
 order: 4
 mediaPending: hand-made photo of a hand ticking a to-do on a wall screen
-related: anywhere-wall, habits-tick, habits-rewards, lists-todos
+related: anywhere-wall, anywhere-wall-focus, habits-tick, habits-rewards, lists-todos
 ---
-Tap a to-do, shopping item, habit or chore to tick it. Shopping items, to-dos for nobody or several people, and together habits ask **Who did it?** Children without a login get credit.
+Tap a to-do, shopping item, habit or chore to tick it. Shopping, to-dos for nobody or several, and together habits ask **Who did it?** Children without a login get credit.
 
-Chores sit in each person's column: **Take turns** on today's turn, **First one gets it** for all until ticked, then who got it.
+**Chores**: **Your turn** shows only for today's person, **First one** for all until taken.
 
-**Undo** shows for 5 seconds. **+** adds events, to-dos, shopping and meals.
+**Undo** shows for 5 seconds, not on repeating to-dos. **+** at the top adds events, to-dos, shopping and meals.
 
-Each column shows what fits now. Later things wait in a small box at its end ("2 this evening"); tap it for what and when.
+Habits columns show all of today. Later rows are lighter ("from 17:00") and can be ticked early. Long columns scroll.
 
-On a full reward, a parent taps **We did it**. **Reward** under a column adds one (one person: parents only). Both ask **Who is this?**
+On a full reward, a parent taps **We did it**. The **+** in a column's head adds a reward (one person: parents only). Both ask **Who is this?** A limited reward shows how many are left.
 
-The game look shows buddies and a party, once per part of the day, when all is done. The sound button mutes it.
+The game look shows buddies, and a party once a day when all is done. **Settings** → **Sound** mutes it.
 
 > Note: A board opened under your own sign-in only shows things.

@@ -7,23 +7,25 @@ keywords: wall, tablet, ipad, kitchen, family board, display, wall screen, wall 
 routes: /settings/wall-display, /settings/wall-display/connect, /settings/wall-display/connect/scan, /settings/wall-display/screens
 tryIt: /settings/wall-display
 since: 1.2.0
-updated: 2026-11-13
+updated: 2026-12-10
 order: 4
 media: anywhere-wall
-related: anywhere-wall-tick, anywhere-web, anywhere-trmnl
+related: anywhere-wall-focus, anywhere-wall-tick, anywhere-web, anywhere-trmnl
 ---
-An old tablet becomes a family screen: **Home**, **Calendar** (Day · Week · Month), **Meals**, **To-dos**, **Shopping** and **Habits**, with the weather on top. It dims to **Night** at its parent's quiet hours.
+An old tablet becomes a family screen: **Home**, **Calendar** (Day, Week, Month), **Meals**, **To-dos**, **Shopping**, **Habits** and **Focus & Exercise**, with the weather. It dims to **Night** in the quiet hours of the parent who paired it.
 
-1. On the tablet, open app.daili.app/board/pair. A code and a QR appear.
-2. In the app (admins): **Settings** → **Wall display**. **Copy** copies that address.
-3. Tap **Connect a screen**. Type the code and tap **Continue**, or **Scan QR code**. Then **Approve**.
+1. On the tablet, open app.daili.app/board/pair for a code and QR.
+2. In the app (admins): **Settings** → **Wall display**.
+3. Tap **Connect a screen**, type the code, **Continue** (or **Scan QR code**), then **Approve**.
 
 ![Wall display with the tablet address app.daili.app/board/pair and Copy, then Connect a screen, Wall screens and Setup guide. The address card is circled.](anywhere-wall)
 
-**Setup guide** opens daili.app/wall-display: tips for each tablet. On a computer: **Wall display** in the left menu.
+**Setup guide** has tips for each tablet. On a computer: **Wall display**, left menu.
 
-Tap an event for its details, or a face for one person's plans. A recipe's **Cook** fills the screen.
+Tap an event for details, a face for one person's plans. A recipe's **Cook** fills the screen, sides included.
 
-> Note: It never shows private things, not even yours, nor Notes, Budget, Cycle or Documents.
+> Note: It never shows private things (not even yours), Notes, Budget, Cycle or Documents.
 
-To stop: **Wall display** → **Wall screens** → **Remove**. Or on the tablet, tap the exit icon at the bottom left, hold **Hold to leave**, then **Stop using**.
+On the tablet, **Settings** (bottom left) has **Sound**, **Language** (**Automatic**: that parent's language) and **Leave the family board**: hold **Hold to leave**, **Stop using**.
+
+Or in the app: **Wall display** → **Wall screens** → **Remove**.

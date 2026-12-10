@@ -5,10 +5,8 @@ summary: Bir tarifin ya da bütün bir haftanın yemeklerinin ihtiyacı olan her
 keywords: malzemeler, alışveriş listesi, market, alışveriş, listeye ekle, tarif, yemek planı, satın al, porsiyon, porsiyonlar
 tipTitle: Yemek planından alışveriş listesine
 tipBody: Haftanın yemeklerini planla, sonra tüm malzemelerini tek seferde alışveriş listene ekle.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Malzemeleri elle kopyalamaya son.
-
 ![Malzemeleriyle bir tarif. Üstteki alışveriş sepeti düğmesi daire içine alınmış.](meals-to-shopping)
 
 1. Bir tarif aç ve üstteki alışveriş sepeti düğmesine dokun. Ya da tüm haftayı almak için **Yemek planı** ekranında alttaki **Alışveriş** düğmesine dokun.
@@ -18,7 +16,7 @@ Malzemeleri elle kopyalamaya son.
 
 Onları görmek için mesajdaki **Listeyi aç** düğmesine dokun.
 
-Bir tarifin malzemelerinin altındaki **Tümünü listeye ekle** de aynısını yapar. Porsiyonları değiştirdiysen yeni miktarlar listeye gider.
+Bir tarifin malzemelerinin altındaki **Tümünü listeye ekle** de aynısını yapar. Porsiyonları değiştirdiysen yeni miktarlar listeye gider. Alt tarifler de gelir, her biri kendi grubunda. "Sos için:" gibi başlıklar eklenmez.
 
 **Yemek planı** ekranından miktarlar her yemeğin **Porsiyon** değerine göre ayarlanır. 4 kişilik bir tarif 8 kişi için planlandıysa "8 kişilik" yazar ve miktarları iki katına çıkar. Miktarı olmayan bir satır "2×" alır.
 

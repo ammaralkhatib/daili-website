@@ -7,10 +7,10 @@ keywords: recipe, servings, portions, scale, amounts, who likes it, love it, not
 routes: /recipes/:id
 tryIt: /recipes
 since: 1.16.2
-updated: 2026-11-13
+updated: 2026-12-10
 media: meals-recipe-screen
 order: 3
-related: meals-add-recipe, meals-to-shopping, meals-cook-mode, meals-plan-week
+related: meals-side-recipes, meals-add-recipe, meals-to-shopping, meals-cook-mode, meals-plan-week
 ---
 A recipe shows more than its steps: what the family thinks of it, and how often it was on the menu.
 
@@ -25,7 +25,7 @@ A face stays dimmed until that person answers. Admins answer for children withou
 
 ![Vegetable curry set to 6 servings. It says Scaled from 4 and the amounts have changed (1½ small pumpkin). The Ingredients card is circled.](meals-recipe-servings)
 
-Other servings aren't saved: it opens with its own number, or the planned meal's. **Add all to list** and the cart button at the top take the new amounts. A line daili can't change is marked **not scaled**.
+Other servings aren't saved: it opens with its own number, or the planned meal's. Side recipes follow it. **Add all to list** and the cart button take the new amounts. A line daili can't change is marked **not scaled**.
 
 ![The end of a recipe, under the steps. The Add a note for your family field is circled.](meals-recipe-notes)
 

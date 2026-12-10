@@ -3,7 +3,7 @@ id: habits-stars
 title: Stelele și prietenul tău
 summary: Cum aduc obiceiurile și treburile stele și prietenul animal care se bucură cu tine când le câștigi.
 keywords: stele, stea, prieten, animal, alege-ți prietenul, mod joc, petrecere, clipuri animate, câștigă stele, copii, motivație, recompense
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 O zi încheiată a unui obicei sau o treabă făcută aduce stelele setate de un părinte.
 
@@ -15,9 +15,9 @@ Prietenul e un animal care se bucură cu tine. La **Recompense**, apasă pe **Pr
 
 ![Fișa Alege-ți prietenul cu douăsprezece animale și Fără prieten, doar stele.](habits-buddy)
 
-Cu **Mod joc** pornit (sus pe aceeași fișă), prietenul tău stă lângă **+** și sare când bifezi. Ai terminat tot pentru azi? Începe o petrecere. Cu el oprit, prietenul stă lângă **Azi**, iar în loc apare **Gata totul pentru azi!**.
+Cu **Mod joc** pornit (sus pe aceeași fișă), prietenul tău stă lângă **+** și sare când bifezi. Ai terminat tot? Începe o petrecere, o dată pentru fiecare parte a zilei. Cu el oprit, apare **Gata totul deocamdată!** sau **Gata totul pentru azi!** când nu mai așteaptă nimic pentru mai târziu.
 
-Prietenul tău se mișcă atunci când îl atingi, când bifezi și la petrecere. Pe Wi-Fi, clipurile lui se încarcă singure; pe date mobile, apasă pe **Încarcă clipurile animate** de acolo (daili întreabă întâi).
+Prietenul tău se mișcă. Pe Wi-Fi, clipurile lui se încarcă singure; pe date mobile, apasă pe **Încarcă clipurile animate** de acolo.
 
 ![Cardul Gata totul pentru azi! cu iepurașul, Gata: 4 · +2 stele azi și Ura!](habits-all-done)
 

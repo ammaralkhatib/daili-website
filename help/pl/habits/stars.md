@@ -3,7 +3,7 @@ id: habits-stars
 title: Gwiazdki i twój kumpel
 summary: Jak nawyki i obowiązki dają gwiazdki i jak zwierzątko-kumpel cieszy się razem z tobą, gdy je zdobywasz.
 keywords: gwiazdki, gwiazdka, kumpel, zwierzątko, wybierz kumpla, tryb gry, impreza, ruchome klipy, zdobywanie gwiazdek, dzieci, motywacja, nagrody
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 Ukończony dzień nawyku albo obowiązek daje tyle gwiazdek, ile ustawił rodzic.
 
@@ -15,9 +15,9 @@ Kumpel to zwierzątko, które kibicuje razem z tobą. Na ekranie **Nagrody** dot
 
 ![Panel Wybierz swojego kumpla z dwunastoma zwierzątkami i opcją Bez kumpla, tylko gwiazdki.](habits-buddy)
 
-Gdy opcja **Tryb gry** (na górze tego panelu) jest włączona, twój kumpel stoi obok **+** i podskakuje, gdy odhaczasz. Wszystko zrobione na dziś? Zaczyna się impreza. Gdy jest wyłączona, kumpel siedzi obok **Dziś**, a zamiast imprezy pokazuje się **Wszystko zrobione na dziś!**.
+Gdy opcja **Tryb gry** (na górze tego panelu) jest włączona, twój kumpel stoi obok **+** i podskakuje, gdy odhaczasz. Wszystko zrobione? Zaczyna się impreza, raz dla każdej pory dnia. Gdy jest wyłączona, pokazuje się **Na razie wszystko zrobione!** albo **Wszystko zrobione na dziś!**, gdy nic nie czeka na później.
 
-Twój kumpel rusza się, gdy go dotkniesz, gdy odhaczasz i podczas imprezy. Przez Wi-Fi jego klipy pobierają się same; przy danych komórkowych dotknij tam **Pobierz ruchome klipy** (daili najpierw pyta).
+Twój kumpel się rusza. Przez Wi-Fi jego klipy pobierają się same; przy danych komórkowych dotknij tam **Pobierz ruchome klipy**.
 
 ![Okno Wszystko zrobione na dziś! z króliczkiem, napisem Zrobione: 4 · +2 gwiazdki dziś i przyciskiem Hura!](habits-all-done)
 

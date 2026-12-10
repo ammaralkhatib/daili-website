@@ -3,7 +3,7 @@ id: meals-recipe-screen
 title: Uma receita: porções, quem gosta e as suas notas
 summary: Mude as porções e as quantidades acompanham. Veja quem adora um prato, quantas vezes ele foi feito e guarde as notas da família.
 keywords: receita, porções, rendimento, ajustar, quantidades, quem gosta, adoro, não é pra mim, favorita, nossas notas, notas da família, cardápio
-translatedFrom: 2026-11-13
+translatedFrom: 2026-12-10
 ---
 Uma receita mostra mais do que os passos: o que a família acha dela e quantas vezes ela entrou no cardápio.
 
@@ -18,7 +18,7 @@ Um rosto fica apagado até a pessoa responder. Os admins respondem pelas crianç
 
 ![Curry de legumes ajustado para 6 porções. Diz Receita para 4 porções e as quantidades mudaram (1½ abóbora pequena). O cartão Ingredientes está circulado.](meals-recipe-servings)
 
-As porções mudadas não ficam salvas: a receita abre com o número dela, ou com o da refeição planejada. **Adicionar tudo à lista** e o botão do carrinho lá em cima levam as novas quantidades. Uma linha que o daili não consegue ajustar fica marcada como **sem ajuste**.
+As porções mudadas não ficam salvas: a receita abre com o número dela, ou com o da refeição planejada. As sub-receitas acompanham esse número. **Adicionar tudo à lista** e o botão do carrinho levam as novas quantidades. Uma linha que o daili não consegue ajustar fica marcada como **sem ajuste**.
 
 ![O fim de uma receita, embaixo dos passos. O campo Adicione uma nota para a família está circulado.](meals-recipe-notes)
 

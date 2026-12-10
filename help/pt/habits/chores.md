@@ -3,9 +3,9 @@ id: habits-chores
 title: Afazeres: dividam as tarefas de casa
 summary: Os pais adicionam afazeres, como lavar a louça. Todos fazem, revezamento ou quem fizer primeiro, e os afazeres dão estrelas.
 keywords: afazeres, afazer, tarefas de casa, trabalho doméstico, louça, revezamento, quem fizer primeiro, escala, crianças, estrelas, arquivar, tela de parede
-translatedFrom: 2026-12-08
+translatedFrom: 2026-12-10
 ---
-Os afazeres aparecem em **Hábitos**, embaixo dos hábitos. Só os pais adicionam e mudam afazeres.
+Só os admins adicionam e mudam afazeres.
 
 ![A página Hábitos de Emma com a seção Afazeres: Lavar a louça (hoje é a vez de Emma), Levar o lixo para fora (quem fizer primeiro), Arrumar o quarto. O título Afazeres está circulado.](habits-chores)
 
@@ -13,7 +13,7 @@ Os afazeres aparecem em **Hábitos**, embaixo dos hábitos. Só os pais adiciona
 2. Toque numa sugestão ou digite um nome. Escolha as **Estrelas**.
 3. Em **Quem faz?**, escolha as pessoas.
 4. Com duas ou mais, em **Como é dividido?**, escolha **Todos fazem**, **Revezamento** ou **Quem fizer primeiro**. No revezamento, arraste ≡ para mudar quem começa.
-5. Em **Quando?**, escolha **Todos os dias**, **Alguns dias**, **Algumas vezes por semana** ou **Só uma vez**. Um **Período do dia** mostra o afazer a partir das 5:00, das 12:00 ou das 17:00 até o fim do dia.
+5. Em **Quando?**, escolha **Todos os dias**, **Alguns dias**, **Algumas vezes por semana** ou **Só uma vez**. Um **Período do dia** deixa o afazer em "1 mais tarde hoje" até as 5:00, as 12:00 ou as 17:00.
 6. Toque em **Adicionar afazer**.
 
 ![O que você quer adicionar? com Hábito e Afazer. Afazer está circulado.](habits-new-chooser)
@@ -26,4 +26,4 @@ Os afazeres aparecem em **Hábitos**, embaixo dos hábitos. Só os pais adiciona
 
 Um afazer semanal **Quem fizer primeiro** fica como já pego quando foi feito as vezes previstas naquela semana. Abra um afazer: **Este mês** mostra quem fez. O lápis dele abre **Editar afazer**, com **Arquivar** e **Excluir** no menu.
 
-> Note: Cada pessoa marca o seu; com **Revezamento**, quem está na vez. Um dos pais pode tocar num afazer feito de uma criança e depois em **Não feito**; as estrelas dele são retiradas. Os afazeres também funcionam na web. Numa tela de parede da família, as crianças marcam os afazeres na própria coluna e ganham as estrelas.
+> Note: Cada pessoa marca o seu; com **Revezamento**, quem está na vez. Um dos pais pode tocar num afazer feito de uma criança e depois em **Não feito**; as estrelas dele são retiradas. Numa tela de parede, as crianças também marcam os afazeres.

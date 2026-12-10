@@ -7,7 +7,7 @@ keywords: ingredients, shopping list, grocery, groceries, add to list, recipe, m
 routes: /add-to-shopping
 tryIt: /meal-plan
 since: 1.0.0
-updated: 2026-11-16
+updated: 2026-12-10
 media: meals-to-shopping
 order: 10
 related: meals-plan-week, meals-recipe-screen, lists-shopping
@@ -16,8 +16,6 @@ tipBody: Plan the week's meals, then put all their ingredients on your shopping 
 tipSkipIf: hasMealPlan
 tipPriority: 50
 ---
-No more copying ingredients by hand.
-
 ![A recipe with its ingredients. The shopping cart button at the top is circled.](meals-to-shopping)
 
 1. Open a recipe and tap the shopping cart button at the top. Or on **Meal plan**, tap **Shop** at the bottom to take the whole week.
@@ -27,7 +25,7 @@ No more copying ingredients by hand.
 
 Tap **Open list** in the message to see them.
 
-**Add all to list** under a recipe's ingredients does the same. If you changed the servings, the new amounts go on the list.
+**Add all to list** under a recipe's ingredients does the same. If you changed the servings, the new amounts go on the list. Side recipes come too, each in its own group. Headings like "For the sauce:" are not added.
 
 From **Meal plan**, the amounts follow each meal's **Servings**. A recipe for 4 planned for 8 says "for 8" and its amounts double. A line without an amount gets "2×".
 

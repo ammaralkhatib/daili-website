@@ -3,7 +3,7 @@ id: habits-stars
 title: Hvězdy a tvůj kamarád
 summary: Jak návyky a domácí práce dávají hvězdy a jak se s tebou zvířecí kamarád raduje, když je získáš.
 keywords: hvězdy, hvězda, kamarád, zvířátko, vyber si kamaráda, herní vzhled, oslava, pohyblivé klipy, získat hvězdy, děti, motivace, odměny
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 Splněný den návyku nebo domácí práce dá tolik hvězd, kolik nastavil rodič.
 
@@ -15,9 +15,9 @@ Kamarád je zvířátko, které se s tebou raduje. V části **Odměny** klepni 
 
 ![Panel Vyber si kamaráda s dvanácti zvířátky a volbou Bez kamaráda, jen hvězdy.](habits-buddy)
 
-Když je zapnutý **Herní vzhled** (nahoře na tom panelu), tvůj kamarád stojí vedle **+** a poskočí, když odškrtneš. Pro dnešek hotovo? Začne oslava. Když je vypnutý, sedí vedle **Dnes** a místo oslavy se ukáže **Pro dnešek hotovo!**.
+Když je zapnutý **Herní vzhled** (nahoře na tom panelu), tvůj kamarád stojí vedle **+** a poskočí, když odškrtneš. Všechno hotovo? Začne oslava, jednou za každou část dne. Když je vypnutý, ukáže se **Zatím hotovo!**, nebo **Pro dnešek hotovo!**, když už na později nic nečeká.
 
-Tvůj kamarád se hýbe, když na něj klepneš, když odškrtneš i při oslavě. Přes Wi-Fi se jeho klipy stáhnou samy; na mobilních datech klepni tam na **Stáhnout pohyblivé klipy** (daili se nejdřív zeptá).
+Tvůj kamarád se hýbe. Přes Wi-Fi se jeho klipy stáhnou samy; na mobilních datech klepni tam na **Stáhnout pohyblivé klipy**.
 
 ![Karta Pro dnešek hotovo! se zajíčkem, Hotovo: 4 · +2 hvězdy dnes a Hurá!](habits-all-done)
 

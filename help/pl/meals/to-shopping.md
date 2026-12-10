@@ -5,10 +5,8 @@ summary: Dodaj za jednym razem do listy zakupów wszystko, czego potrzebuje prze
 keywords: składniki, lista zakupów, zakupy, spożywcze, dodaj do listy, przepis, jadłospis, kupić, porcje, liczba porcji
 tipTitle: Z jadłospisu na listę zakupów
 tipBody: Zaplanuj posiłki na tydzień, a potem dodaj wszystkie ich składniki do listy zakupów za jednym razem.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Koniec z przepisywaniem składników ręcznie.
-
 ![Przepis ze składnikami. Zakreślony jest przycisk z wózkiem na zakupy na górze.](meals-to-shopping)
 
 1. Otwórz przepis i dotknij przycisku z wózkiem na zakupy na górze. Albo na ekranie **Jadłospis** dotknij **Zakupy** na dole, żeby wziąć cały tydzień.
@@ -18,7 +16,7 @@ Koniec z przepisywaniem składników ręcznie.
 
 Dotknij **Otwórz listę** w komunikacie, żeby je zobaczyć.
 
-**Dodaj wszystko do listy** pod składnikami przepisu robi to samo. Jeśli zmienisz liczbę porcji, na listę trafią nowe ilości.
+**Dodaj wszystko do listy** pod składnikami przepisu robi to samo. Jeśli zmienisz liczbę porcji, na listę trafią nowe ilości. Przepisy składowe też tam trafiają, każdy w osobnej grupie. Nagłówki takie jak „Do sosu:” nie są dodawane.
 
 Z ekranu **Jadłospis** ilości zależą od pola **Porcje** każdego posiłku. Przepis na 4 osoby zaplanowany dla 8 ma dopisek „dla 8”, a jego ilości się podwajają. Pozycja bez ilości dostaje „2×”.
 

@@ -5,10 +5,8 @@ summary: Adicione tudo o que uma receita, ou uma semana inteira de refeições, 
 keywords: ingredientes, lista de compras, mercado, compras, adicionar à lista, receita, cardápio, comprar, porções, pessoas
 tipTitle: Do cardápio para a lista de compras
 tipBody: Planeje as refeições da semana e depois coloque todos os ingredientes na lista de compras de uma vez.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Chega de copiar ingredientes à mão.
-
 ![Uma receita com os ingredientes. O botão do carrinho de compras, lá em cima, está circulado.](meals-to-shopping)
 
 1. Abra uma receita e toque no botão do carrinho de compras, lá em cima. Ou, no **Cardápio**, toque em **Compras**, embaixo, para levar a semana inteira.
@@ -18,7 +16,7 @@ Chega de copiar ingredientes à mão.
 
 Toque em **Abrir a lista** na mensagem para ver os itens.
 
-**Adicionar tudo à lista**, embaixo dos ingredientes de uma receita, faz o mesmo. Se você mudou as porções, as novas quantidades vão para a lista.
+**Adicionar tudo à lista**, embaixo dos ingredientes de uma receita, faz o mesmo. Se você mudou as porções, as novas quantidades vão para a lista. As sub-receitas vão junto, cada uma no seu próprio grupo. Títulos como "Para o molho:" não são adicionados.
 
 No **Cardápio**, as quantidades seguem as **Porções** de cada refeição. Uma receita para 4 planejada para 8 mostra "para 8" e as quantidades dobram. Uma linha sem quantidade ganha "2×".
 

@@ -3,7 +3,7 @@ id: habits-stars
 title: Bintang dan teman Anda
 summary: Cara kebiasaan dan pekerjaan rumah tangga memberi bintang, dan teman hewan yang ikut bersorak saat Anda mendapatkannya.
 keywords: bintang, teman, hewan, pilih temanmu, tampilan game, pesta, klip bergerak, dapat bintang, anak, motivasi, hadiah, maskot
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 Setiap hari kebiasaan atau pekerjaan rumah tangga yang selesai memberi bintang yang diatur orang tua.
 
@@ -15,9 +15,9 @@ Teman hewan ikut bersorak bersama Anda. Di **Hadiah**, ketuk **Temanmu**. Pilih 
 
 ![Lembar Pilih temanmu dengan dua belas hewan dan Tanpa teman, bintang saja.](habits-buddy)
 
-Dengan **Tampilan game** menyala (di atas lembar itu), teman Anda berdiri di samping **+** dan melompat saat Anda mencentang. Semua beres hari ini? Sebuah pesta dimulai. Jika mati, ia duduk di samping **Hari ini**, dan yang muncul adalah **Semua beres hari ini!**
+Dengan **Tampilan game** menyala (di atas lembar itu), teman Anda berdiri di samping **+** dan melompat saat Anda mencentang. Semua beres? Sebuah pesta dimulai, sekali untuk tiap bagian hari. Jika mati, yang muncul adalah **Semua beres untuk sekarang!**, atau **Semua beres hari ini!** jika tidak ada lagi yang menunggu untuk nanti.
 
-Teman Anda bergerak saat Anda mengetuknya, mencentang, dan berpesta. Di Wi-Fi, klipnya dimuat sendiri; dengan data seluler, ketuk **Muat klip bergerak** di sana (daili bertanya dulu).
+Teman Anda bergerak. Di Wi-Fi, klipnya dimuat sendiri; dengan data seluler, ketuk **Muat klip bergerak** di sana.
 
 ![Kartu Semua beres hari ini! dengan kelinci, 4 selesai · +2 bintang hari ini, dan Hore!](habits-all-done)
 

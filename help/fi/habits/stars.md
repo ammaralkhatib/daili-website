@@ -3,7 +3,7 @@ id: habits-stars
 title: Tähdet ja kaverisi
 summary: Miten tavat ja kotityöt tuovat tähtiä, ja kaverieläin, joka iloitsee kanssasi, kun ansaitset niitä.
 keywords: tähdet, tähti, kaveri, eläin, valitse kaverisi, pelitila, juhlat, liikkuvat klipit, ansaitse tähtiä, lapset, motivaatio, palkinnot
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 Valmis tapapäivä tai kotityö tuo tähdet, jotka vanhempi on asettanut.
 
@@ -15,9 +15,9 @@ Kaverieläin iloitsee kanssasi. Napauta näkymässä **Palkinnot** kohtaa **Kave
 
 ![Valitse kaverisi -paneeli, jossa on kaksitoista eläintä ja Ei kaveria, vain tähtiä.](habits-buddy)
 
-Kun **Pelitila** on päällä (paneelin ylälaidassa), kaverisi seisoo painikkeen **+** vieressä ja hyppää, kun merkitset. Kaikki tehty tältä päivältä? Juhlat alkavat. Kun se on pois päältä, kaveri istuu kohdan **Tänään** vieressä, ja sen sijaan näkyy **Kaikki tehty tältä päivältä!**
+Kun **Pelitila** on päällä (paneelin ylälaidassa), kaverisi seisoo painikkeen **+** vieressä ja hyppää, kun merkitset. Kaikki tehty? Juhlat alkavat, kerran jokaisena vuorokaudenaikana. Kun se on pois päältä, näkyy **Kaikki tehty toistaiseksi!**, tai **Kaikki tehty tältä päivältä!**, kun mikään ei odota myöhemmäksi.
 
-Kaverisi liikkuu, kun napautat sitä, merkitset ja juhlit. Wi-Fi-yhteydellä sen klipit latautuvat itsestään; mobiilidatalla napauta samassa paikassa **Lataa liikkuvat klipit** (daili kysyy ensin).
+Kaverisi liikkuu. Wi-Fi-yhteydellä sen klipit latautuvat itsestään; mobiilidatalla napauta samassa paikassa **Lataa liikkuvat klipit**.
 
 ![Kaikki tehty tältä päivältä! -kortti, jossa on pupu, 4 tehty · +2 tähteä tänään ja Jee!](habits-all-done)
 

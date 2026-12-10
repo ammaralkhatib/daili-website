@@ -2,8 +2,8 @@
 id: meals-cook-mode
 title: Režim varenia: obrazovka zostane zapnutá, kým varíš
 summary: Zapni v recepte režim varenia a obrazovka telefónu zostane počas varenia zapnutá.
-keywords: režim varenia, obrazovka zapnutá, nezhasínať, zhasnutie obrazovky, displej, varenie, recept, kuchyňa, spánok
-translatedFrom: 2026-11-05
+keywords: režim varenia, obrazovka zapnutá, nezhasínať, zhasnutie obrazovky, displej, varenie, recept, kuchyňa, spánok, na šírku, otočenie
+translatedFrom: 2026-12-10
 ---
 Múku na prstoch? Režim varenia nedovolí obrazovke stmavnúť.
 
@@ -15,3 +15,7 @@ Múku na prstoch? Režim varenia nedovolí obrazovke stmavnúť.
 Obrazovka teraz zostane zapnutá, kým je recept otvorený.
 
 Pri každom otvorení receptu je režim varenia vypnutý. Sám sa vypne po 1 hodine bez dotyku.
+
+Pri varení otoč telefón na šírku: suroviny sú vľavo, postup vpravo a každá strana sa posúva zvlášť. **Režim varenia**, **Naplánovať** a **⋮** sú v tenkom páse hore. Obrázok, poznámky a **Komu chutí** vidno len na výšku.
+
+Čiastkové recepty majú vlastný nadpis a ich kroky začínajú od 1.

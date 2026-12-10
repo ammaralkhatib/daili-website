@@ -3,7 +3,7 @@ id: meals-recipe-screen
 title: Resepti: annokset, kuka tykkää ja perheen muistiinpanot
 summary: Muuta annosmäärää, niin määrät muuttuvat mukana. Katso, kuka rakastaa ruokaa ja kuinka usein sitä on syöty, ja pidä perheen omat muistiinpanot tallessa.
 keywords: resepti, annokset, annosmäärä, skaalaus, määrät, kuka tykkää, rakastan, ei minun juttuni, suosikki, perheen muistiinpanot, ruokalista
-translatedFrom: 2026-11-13
+translatedFrom: 2026-12-10
 ---
 Resepti näyttää muutakin kuin vaiheensa: mitä perhe siitä pitää ja kuinka usein se on ollut ruokalistalla.
 
@@ -18,7 +18,7 @@ Kasvot pysyvät himmeinä, kunnes henkilö vastaa. Ylläpitäjät vastaavat last
 
 ![Kasviscurry 6 annokselle. Siinä lukee Resepti on 4 annokselle, ja määrät ovat muuttuneet (1½ pieni kurpitsa). Ainesosat-kortti on ympyröity.](meals-recipe-servings)
 
-Muutettua annosmäärää ei tallenneta: resepti avautuu omalla annosmäärällään tai suunnitellun aterian määrällä. **Lisää kaikki listalle** ja yläreunan ostoskärrypainike käyttävät uusia määriä. Rivi, jota daili ei osaa muuntaa, merkitään **ei muunnettu**.
+Muutettua annosmäärää ei tallenneta: resepti avautuu omalla annosmäärällään tai suunnitellun aterian määrällä. Osareseptit seuraavat sitä. **Lisää kaikki listalle** ja ostoskärrypainike käyttävät uusia määriä. Rivi, jota daili ei osaa muuntaa, merkitään **ei muunnettu**.
 
 ![Reseptin loppu vaiheiden alla. Lisää muistiinpano perheelle -kenttä on ympyröity.](meals-recipe-notes)
 

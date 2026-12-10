@@ -3,7 +3,7 @@ id: meals-recipe-screen
 title: Ein Rezept: Portionen, wer es mag und eure Notizen
 summary: Ändere die Portionen, und die Mengen passen sich an. Sieh, wer ein Gericht liebt und wie oft es dran war, und halte die eigenen Notizen der Familie fest.
 keywords: rezept, portionen, umrechnen, mengen, wer mag es, sehr lecker, nicht so meins, lieblingsgericht, unsere notizen, familiennotizen, speiseplan
-translatedFrom: 2026-11-13
+translatedFrom: 2026-12-10
 ---
 Ein Rezept zeigt mehr als seine Schritte: was die Familie davon hält und wie oft es auf dem Speiseplan stand.
 
@@ -18,7 +18,7 @@ Ein Gesicht bleibt blass, bis die Person antwortet. Admins antworten für Kinder
 
 ![Gemüsecurry auf 6 Portionen eingestellt. Dort steht Umgerechnet von 4 Portionen, und die Mengen haben sich geändert (1½ kleiner Hokkaido-Kürbis). Die Karte Zutaten ist eingekreist.](meals-recipe-servings)
 
-Andere Portionen werden nicht gespeichert: Das Rezept öffnet sich mit seiner eigenen Zahl oder der der geplanten Mahlzeit. **Alle zur Liste** und der Einkaufswagen-Button oben nehmen die neuen Mengen. Eine Zeile, die daili nicht umrechnen kann, ist mit **nicht umgerechnet** markiert.
+Andere Portionen werden nicht gespeichert: Das Rezept öffnet sich mit seiner eigenen Zahl oder der der geplanten Mahlzeit. Teilrezepte richten sich danach. **Alle zur Liste** und der Einkaufswagen-Button nehmen die neuen Mengen. Eine Zeile, die daili nicht umrechnen kann, ist mit **nicht umgerechnet** markiert.
 
 ![Das Ende eines Rezepts, unter den Schritten. Das Feld Eine Notiz für die Familie hinzufügen ist eingekreist.](meals-recipe-notes)
 

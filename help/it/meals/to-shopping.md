@@ -5,10 +5,8 @@ summary: Aggiungi alla lista della spesa tutto ciò che serve per una ricetta, o
 keywords: ingredienti, lista della spesa, spesa, alimentari, aggiungere alla lista, ricetta, menu, comprare, porzioni, persone
 tipTitle: Dal menu alla lista della spesa
 tipBody: Pianifica i pasti della settimana, poi metti tutti i loro ingredienti nella lista della spesa in un colpo solo.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Basta ricopiare gli ingredienti a mano.
-
 ![Una ricetta con i suoi ingredienti. Il pulsante del carrello in alto è cerchiato.](meals-to-shopping)
 
 1. Apri una ricetta e tocca il pulsante del carrello in alto. Oppure, in **Menu**, tocca **Spesa** in basso per prendere tutta la settimana.
@@ -18,7 +16,7 @@ Basta ricopiare gli ingredienti a mano.
 
 Tocca **Apri la lista** nel messaggio per vederli.
 
-**Aggiungi tutto alla lista**, sotto gli ingredienti di una ricetta, fa lo stesso. Se hai cambiato le porzioni, nella lista vanno le nuove quantità.
+**Aggiungi tutto alla lista**, sotto gli ingredienti di una ricetta, fa lo stesso. Se hai cambiato le porzioni, nella lista vanno le nuove quantità. Arrivano anche le sottoricette, ognuna nel suo gruppo. I titoli come «Per la salsa:» non vengono aggiunti.
 
 Dal **Menu**, le quantità seguono le **Porzioni** di ogni pasto. Una ricetta per 4 pianificata per 8 dice «per 8» e le sue quantità raddoppiano. Una riga senza quantità riceve «2×».
 

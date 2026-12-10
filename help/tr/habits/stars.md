@@ -3,7 +3,7 @@ id: habits-stars
 title: Yıldızlar ve arkadaşın
 summary: Alışkanlıkların ve ev işlerinin nasıl yıldız kazandırdığı ve yıldız kazandığında seninle sevinen arkadaş hayvan.
 keywords: yıldızlar, yıldız, arkadaş, hayvan, arkadaşını seç, oyun görünümü, parti, hareketli klipler, yıldız kazan, çocuklar, motivasyon, ödüller
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
 Tamamlanan bir alışkanlık günü ya da ev işi, bir ebeveynin ayarladığı yıldızları kazandırır.
 
@@ -15,9 +15,9 @@ Arkadaş, seninle birlikte sevinen bir hayvandır. **Ödüller** ekranında **Ar
 
 ![On iki hayvan ve Arkadaş yok, sadece yıldızlar seçeneğiyle Arkadaşını seç paneli.](habits-buddy)
 
-**Oyun görünümü** açıkken (aynı panelin üstünde), arkadaşın **+** yanında durur ve işaretlediğinde zıplar. Bugünlük her şey bitti mi? Bir parti açılır. Kapalıyken **Bugün** yanında oturur; onun yerine **Bugünlük hepsi tamam!** görünür.
+**Oyun görünümü** açıkken (aynı panelin üstünde), arkadaşın **+** yanında durur ve işaretlediğinde zıplar. Her şey bitti mi? Günün her bölümünde bir kez bir parti açılır. Kapalıyken **Şimdilik hepsi tamam!** görünür, sonraya bekleyen bir şey yoksa **Bugünlük hepsi tamam!**.
 
-Arkadaşın, ona dokunduğunda, işaretlediğinde ve partide hareket eder. Wi-Fi'da klipleri kendiliğinden yüklenir; mobil veride oradaki **Hareketli klipleri yükle** düğmesine dokun (daili önce sorar).
+Arkadaşın hareket eder. Wi-Fi'da klipleri kendiliğinden yüklenir; mobil veride oradaki **Hareketli klipleri yükle** düğmesine dokun.
 
 ![Tavşanlı Bugünlük hepsi tamam! kartı, 4 tamamlandı · Bugün +2 yıldız ve Yaşasın! ile.](habits-all-done)
 

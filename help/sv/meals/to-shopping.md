@@ -5,10 +5,8 @@ summary: Lägg allt som ett recept, eller en hel veckas måltider, behöver på 
 keywords: ingredienser, inköpslista, matvaror, handla, lägg till på listan, recept, matsedel, köpa, portioner, antal personer
 tipTitle: Från matsedel till inköpslista
 tipBody: Planera veckans måltider och lägg sedan alla ingredienser på inköpslistan på en gång.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Inget mer skriva av ingredienser för hand.
-
 ![Ett recept med sina ingredienser. Kundvagnsknappen högst upp är inringad.](meals-to-shopping)
 
 1. Öppna ett recept och tryck på kundvagnsknappen högst upp. Eller tryck på **Handla** längst ned i **Matsedel** för att ta med hela veckan.
@@ -18,7 +16,7 @@ Inget mer skriva av ingredienser för hand.
 
 Tryck på **Öppna listan** i meddelandet för att se dem.
 
-**Allt till listan** under ett recepts ingredienser gör samma sak. Om du har ändrat portionerna hamnar de nya mängderna på listan.
+**Allt till listan** under ett recepts ingredienser gör samma sak. Om du har ändrat portionerna hamnar de nya mängderna på listan. Delrecept följer med, vart och ett i en egen grupp. Rubriker som ”Till såsen:” läggs inte till.
 
 Från **Matsedel** följer mängderna varje måltids **Portioner**. Ett recept för 4 som är planerat för 8 visar ”för 8” och mängderna dubblas. En rad utan mängd får ”2×”.
 

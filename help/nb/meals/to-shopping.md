@@ -5,10 +5,8 @@ summary: Legg alt en oppskrift, eller en hel uke med måltider, trenger på hand
 keywords: ingredienser, handleliste, dagligvarer, innkjøp, legg til på liste, oppskrift, matplan, kjøpe, porsjoner, antall personer
 tipTitle: Fra matplan til handleliste
 tipBody: Planlegg ukens måltider, og legg så alle ingrediensene på handlelisten på én gang.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Slutt på å skrive av ingredienser for hånd.
-
 ![En oppskrift med ingrediensene. Handlevognknappen øverst er ringet inn.](meals-to-shopping)
 
 1. Åpne en oppskrift, og trykk på handlevognknappen øverst. Eller trykk på **Handle** nederst i **Matplan** for å ta med hele uken.
@@ -18,7 +16,7 @@ Slutt på å skrive av ingredienser for hånd.
 
 Trykk på **Åpne listen** i meldingen for å se dem.
 
-**Alt til listen** under ingrediensene i en oppskrift gjør det samme. Har du endret porsjonene, kommer de nye mengdene på listen.
+**Alt til listen** under ingrediensene i en oppskrift gjør det samme. Har du endret porsjonene, kommer de nye mengdene på listen. Deloppskrifter kommer også med, hver i sin egen gruppe. Overskrifter som «Til sausen:» legges ikke til.
 
 Fra **Matplan** følger mengdene **Porsjoner** for hvert måltid. En oppskrift for 4 som er planlagt for 8, viser «for 8», og mengdene dobles. En linje uten mengde får «2×».
 

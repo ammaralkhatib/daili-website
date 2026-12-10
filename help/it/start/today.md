@@ -12,10 +12,10 @@ Oggi mostra la giornata della tua famiglia. Sul telefono è un pannello sopra la
 1. Si apre da solo una volta al giorno, oppure tocca l'icona del calendario nella schermata iniziale.
 2. Prima vengono i compleanni di oggi. Poi eventi, attività con un orario e pasti.
 3. Tra di loro compare il tempo libero (30 min o più). Ciò che è in corso mostra il tempo che resta.
-4. Le attività senza orario sono etichette da scorrere di lato: tocca il cerchio per spuntare, il testo per aprire. Poi **Abitudini** e **Spesa**.
-5. Per chiuderlo, scorri verso il basso, tocca la schermata iniziale sopra, oppure tocca la X.
+4. Le attività senza orario sono etichette da scorrere di lato: tocca il cerchio per spuntare, il testo per aprire. Poi **Abitudini** (quelle per dopo aspettano in «2 più tardi oggi») e **Spesa**.
+5. Scorri verso il basso, tocca la schermata iniziale sopra, oppure tocca la X per chiudere.
 
-L'ingranaggio accanto alla X apre **Impostazioni di Oggi**: **Mostra Oggi quando apro Daili**, **Meteo su Oggi** e **Unità di temperatura**, ognuna salvata subito, e **Tutte le impostazioni**.
+L'ingranaggio accanto alla X apre **Impostazioni di Oggi**: **Mostra Oggi quando apro Daili**, **Meteo su Oggi** e **Unità di temperatura**, poi **Tutte le impostazioni**.
 
 Con un luogo scelto, la riga del meteo apre **Meteo**.
 

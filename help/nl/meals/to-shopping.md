@@ -5,10 +5,8 @@ summary: Zet alles wat een recept, of een hele week aan maaltijden, nodig heeft 
 keywords: ingrediënten, boodschappenlijst, boodschappen, supermarkt, op de lijst zetten, recept, menuplanner, kopen, porties, aantal personen
 tipTitle: Van menuplanner naar boodschappenlijst
 tipBody: Plan de maaltijden van de week en zet dan alle ingrediënten in één keer op je boodschappenlijst.
-translatedFrom: 2026-11-16
+translatedFrom: 2026-12-10
 ---
-Nooit meer ingrediënten met de hand overschrijven.
-
 ![Een recept met de ingrediënten. De winkelwagenknop bovenaan is omcirkeld.](meals-to-shopping)
 
 1. Open een recept en tik bovenaan op de winkelwagenknop. Of tik in de **Menuplanner** onderaan op **Boodschappen** om de hele week te nemen.
@@ -18,7 +16,7 @@ Nooit meer ingrediënten met de hand overschrijven.
 
 Tik op **Lijst openen** in het bericht om ze te zien.
 
-**Alles naar lijst** onder de ingrediënten van een recept doet hetzelfde. Heb je de porties veranderd, dan gaan de nieuwe hoeveelheden op de lijst.
+**Alles naar lijst** onder de ingrediënten van een recept doet hetzelfde. Heb je de porties veranderd, dan gaan de nieuwe hoeveelheden op de lijst. Deelrecepten gaan mee, elk in een eigen groep. Kopjes zoals „Voor de saus:” komen er niet bij.
 
 Vanuit de **Menuplanner** volgen de hoeveelheden de **Porties** van elke maaltijd. Een recept voor 4 dat gepland is voor 8, toont „voor 8” en de hoeveelheden verdubbelen. Een regel zonder hoeveelheid krijgt „2×”.
 
