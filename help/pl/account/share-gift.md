@@ -3,17 +3,16 @@ id: account-share-gift
 title: Poleć Daili, zdobądź Plus
 summary: Udostępnij swój link prezentowy. Gdy znajomi założą z nim nową rodzinę, obie rodziny dostaną 1 miesiąc Daili Plus.
 keywords: prezent, kod prezentowy, zaproś znajomych, polecić, polecenie, udostępnij link, nagroda, bonus, akcje ai, dodatkowy miesiąc
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-10
 ---
-Gdy nowa rodzina znajomych zostanie zaliczona, dostaje 1 miesiąc Daili Plus, a twoja rodzina też. Masz już Plus (albo rodzinę Founder)? Wtedy twoja rodzina dostaje zamiast tego +50 akcji AI, które zostają, dopóki ich nie użyjecie.
+Nowa rodzina znajomych dostaje 1 miesiąc Daili Plus, a twoja też. Masz Plus albo Founder? Wtedy dostajesz zamiast tego +50 akcji AI, które zostają, dopóki ich nie użyjesz.
 
-1. Otwórz **Ustawienia** i dotknij karty prezentu na górze.
-2. Dotknij **Udostępnij link** i wyślij go znajomym.
-3. Znajomi zakładają nową rodzinę z twoim kodem.
-4. Gdy skorzystają z Daili w 3 różne dni w ciągu 14 dni, obie rodziny dostają prezent.
+1. W menu **Ustawienia** dotknij karty prezentu na górze.
+2. Dotknij **Udostępnij link**. Wiadomość zawiera twój link i kod.
+3. Znajomi zakładają z nim nową rodzinę i otwierają daili w 3 różne dni w ciągu 14 dni. Wtedy obie strony dostają prezent.
 
-Masz kod prezentowy? Wpisz go, gdy zakładasz rodzinę, albo na stronie udostępniania w ciągu pierwszych 7 dni.
+Masz kod? Wpisz go, gdy zakładasz rodzinę, albo w pierwszym tygodniu w menu **Ustawienia** → **Masz kod prezentowy?** Panel pokaże, od kogo jest prezent. Dopóki nie dotrze, karta na końcu ekranu Start i ten wiersz odliczają dni. Prezent się nie zaliczył? Zobaczysz to tylko raz.
 
-Dołączenie do twojej rodziny ani druga własna rodzina nigdy się nie liczą. Twoja rodzina dostaje najwyżej 12 prezentów w ciągu 12 miesięcy; znajomi i tak dostają swój miesiąc.
+Dołączenie do twojej rodziny ani założenie kolejnej własnej nigdy się nie liczy. Dostajesz najwyżej 12 prezentów w ciągu 12 miesięcy.
 
-> Note: Miesiąc dla znajomych nie zawsze jest oferowany; strona udostępniania pokazuje, co dostajesz. Pełne zasady: **Zasady prezentów** na stronie udostępniania (Warunki korzystania).
+> Note: Strona udostępniania pokazuje twój prezent. Pełne zasady: **Zasady prezentów** na tej stronie.

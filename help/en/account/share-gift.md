@@ -7,20 +7,19 @@ keywords: gift, gift code, invite friends, recommend, referral, share link, rewa
 routes: /settings/share
 tryIt: /settings/share
 since: 1.19.0
-updated: 2026-12-07
+updated: 2026-12-10
 mediaPending: share page shot after the 1.19.0 release
 order: 11
 related: account-plus
 ---
-When a friend's new family counts, it gets 1 month of Daili Plus, and so does yours. Already have Plus (or Founder)? Your family gets +50 AI actions instead, kept until used.
+A friend's new family gets 1 month of Daili Plus, and so does yours. Have Plus or Founder? You get +50 AI actions instead, kept until used.
 
-1. Open **Settings** and tap the gift card at the top.
-2. Tap **Share link** and send it to a friend.
-3. Your friend starts a new family with your code.
-4. Once they use Daili on 3 different days within 14 days, you both get the gift.
+1. In **Settings**, tap the gift card at the top.
+2. Tap **Share link**. The message holds your link and code.
+3. Your friend starts a new family with it and opens daili on 3 different days within 14 days. Then you both get it.
 
-Got a gift code? Type it when you start your family, or on the share page in the first 7 days.
+Got a code? Type it when creating your family, or in the first week in **Settings** → **Got a gift code?**. A sheet shows who it's from. Until it comes, a card at the end of Home and that row count the days. Didn't count? You see that once.
 
-Joining your family, or a second family of your own, never counts. Your family gets at most 12 gifts in 12 months; friends still get their month.
+Joining your family or starting another of your own never counts. You get at most 12 gifts in 12 months.
 
-> Note: The friend's month isn't always offered; the share page shows what you get. Full rules: **Rules for gifts** on the share page (the Terms of Use).
+> Note: The share page shows your gift. Full rules: **Rules for gifts** there.

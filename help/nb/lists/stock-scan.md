@@ -3,7 +3,7 @@ id: lists-stock-scan
 title: Lagerlister: skanning, holdbarhet og steder
 summary: Sorter lageret ditt etter kjøleskap, fryser eller matskap, se hva som bør brukes snart, og skann strekkoder for å legge til mat raskt.
 keywords: strekkode, skanne, best før, holdbarhetsdato, siste forbruksdag, utløpsdato, kjøleskap, fryser, matskap, spiskammer, steder, open food facts
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
 Sorter en lagerliste etter sted, som Kjøleskap eller Fryser: bruk kortet **Hvor oppbevarer dere ting?**, eller trykk på **⋯** → **Steder**.
 
@@ -13,8 +13,8 @@ Om morgenen får du et varsel når mat flyttes til **Bruk snart**, og ett til p�
 
 1. Trykk på **Skann**, og hold strekkoden innenfor rammen.
 2. Funnet? Da er navnet fylt ut. Velg sted og dato, og trykk på **Lagre · neste**.
-3. Ukjent? Skriv inn navnet. Daili husker koden til neste gang.
+3. Ukjent? Skriv inn navnet. daili husker koden til neste gang.
 
 Står den allerede på listen? Trykk på **Brukt opp** (den havner på handlelisten din) eller **Kjøpt igjen**.
 
-> Note: Skanning virker bare på telefoner og krever nett. På app.daili.app kan du endre steder og datoer.
+> Note: Skanning finnes på telefoner og nettbrett og krever nett. På app.daili.app kan du endre steder og datoer.

@@ -3,7 +3,7 @@ id: account-delete
 title: Șterge-ți contul (și răzgândește-te în 30 de zile)
 summary: Contul tău se șterge definitiv după 30 de zile. Până atunci, îl aduci înapoi conectându-te sau cu linkul din e-mailul nostru.
 keywords: șterge contul, elimină contul, închide contul, anulează ștergerea, restaurează contul, 30 de zile, părăsește daili, gdpr
-translatedFrom: 2026-12-03
+translatedFrom: 2026-12-10
 ---
 Vrei datele tale? Descarcă-le mai întâi.
 
@@ -11,17 +11,17 @@ Vrei datele tale? Descarcă-le mai întâi.
 
 1. Deschide **Setări** și apasă pe numele tău. Încă n-ai o familie? Apasă pe pictograma cu persoana.
 2. La **Cont**, apasă pe **Șterge contul**.
-3. Dacă vrei, alege un motiv și scrie o notă.
-4. Scrie **ȘTERGE** (merge și cuvântul englezesc delete) și apasă pe **Șterge contul meu**.
-5. daili te deconectează și trimite pe e-mail un link de anulare.
+3. Apasă pe motivul pentru care pleci sau pe **Sari peste întrebare**.
+4. Dacă vrei, spune-ne mai multe pe ecranul următor, apoi apasă pe **Continuă**.
+5. Scrie **ȘTERGE** (merge și cuvântul englezesc delete) și apasă pe **Șterge contul meu**.
 
-Pe app.daili.app, dă clic pe numele tău, apoi pe **Șterge contul**.
+Un ecran de rămas-bun îți arată datele. Te-ai răzgândit? Timp de 30 de zile, conectează-te și apasă pe **Recuperează-mi contul** sau folosește linkul din e-mailul nostru.
 
-Unele motive oferă **Scrieți-mi o dată când se îmbunătățește**: un singur e-mail când adăugăm sau reparăm asta.
+Deții o familie cu alți membri? Mai întâi apasă pe **Alege noul proprietar** sau șterge familia.
 
-Te-ai răzgândit? Timp de 30 de zile, conectează-te și apasă pe **Recuperează-mi contul** sau pe linkul din e-mailul nostru. Apoi se șterge definitiv.
+Pe app.daili.app: dă clic pe numele tău, apoi pe **Șterge contul**.
 
-Deții o familie? Fă pe altcineva proprietar sau șterge-o mai întâi.
+Unele răspunsuri oferă **Scrieți-mi o dată când se îmbunătățește**.
 
 Ștergerea nu anulează Daili Plus: anulează-l mai întâi din App Store, Google Play sau, pe app.daili.app, din **Gestionează facturarea**.
 

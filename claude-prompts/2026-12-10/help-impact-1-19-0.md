@@ -413,61 +413,61 @@ same run).
 
 ### List items
 
-#### [ ] #813 Help: 'Share Daili, get Plus' - the gift code is in the message; type it on Create family or in Settings in the first week (#571, app 2026-12-09/022)
+#### [x] #813 Help: 'Share Daili, get Plus' - the gift code is in the message; type it on Create family or in Settings in the first week (#571, app 2026-12-09/022)
 
 (no note — the title says it)
 
-#### [ ] #656 Release: help 'Delete your account' rewritten for the new steps (6 answers, 3 steps, goodbye screen, hand over inside)
+#### [x] #656 Release: help 'Delete your account' rewritten for the new steps (6 answers, 3 steps, goodbye screen, hand over inside)
 
 Article account-delete (daili-website/help/<lang>/account/delete.md, 25 languages). The app part is built and verified (app 2026-12-07/033-035, 8fd40f4d). What changed for the user: Delete account is now three steps (reason, a screen for that reason, confirm); 6 answers instead of 9; Skip this question; the owner of a family with other members sees First hand over your family before the steps; the end is a goodbye screen (signed out today, back until the date, deleted after). Goes live with the app release that carries the steps, not before.
 Round 2 (#738, app 2026-12-08/011, cadf68b6): the owner hands over the family right inside Delete account (button 'Choose the new owner'); a plain member is made admin first, then owner. 'Go to {family}' stays as a text button. Step 3: 'Download my data' now sits in a bordered box (same words).
 
-#### [ ] #777 Release 1.19.0: help - App colour has a third choice 'Pick a colour' (any of the 15 family colours, this phone or this browser only, member colour unchanged) (#748)
+#### [x] #777 Release 1.19.0: help - App colour has a third choice 'Pick a colour' (any of the 15 family colours, this phone or this browser only, member colour unchanged) (#748)
 
 Article help.account.appColour (app and web Help). From the Help impact lines of app 026 and web 002.
 
-#### [ ] #843 Release 1.19.0: Help account-feedback - one sentence about the new Rating sheet after an update (app 2026-12-10/009)
+#### [x] #843 Release 1.19.0: Help account-feedback - one sentence about the new Rating sheet after an update (app 2026-12-10/009)
 
 After an app update Daili may show a Rating sheet with Rate Daili / Send feedback / Not now, at most once every 120 days. Settings steps unchanged.
 
 ### Report lines
 
-#### [ ] app 2026-12-03/003-plus-web-store-texts.md
+#### [=] app 2026-12-03/003-plus-web-store-texts.md — already true (55aad026: account-plus web purchase + one subscription per person; account-delete "cancel it first … Manage billing")
 
 account/plus — website part 5: the help must say that Plus can be bought in the app or on the web; one subscription per person; a web subscription is managed and cancelled on app.daili.app. The delete-account help needs "cancel a web subscription first".
 
-#### [ ] app 2026-12-07/034-delete-account-steps-flow.md
+#### [x] app 2026-12-07/034-delete-account-steps-flow.md
 
 account-delete: Delete account is now three steps (reason → a screen for that reason → confirm); 6
 answers instead of 9; "Skip this question" (list #656).
 
-#### [ ] app 2026-12-07/036-share-reward-data-links-gift-code-field.md
+#### [x] app 2026-12-07/036-share-reward-data-links-gift-code-field.md
 
 new field on the create family screen ("Got a gift code from a friend?"). It opens a field for a friend's 8-letter gift code, and a snackbar says whether the code was saved, does not work, or is your own.
 
-#### [ ] app 2026-12-07/038-share-reward-happy-sheet-reward-screen-full-suite.md
+#### [-] app 2026-12-07/038-share-reward-happy-sheet-reward-screen-full-suite.md — skipped: account-share-gift is at the 150-word cap; the "Love Daili?" sheet and the "Great!" reward screen explain themselves (listed in report 005)
 
 new — happy-moment share sheet "Love Daili?" (Share / Not now; at most once in 30 days, never on the rating day); new — full-screen reward screen when a friend's family counted ("Great!" closes; also opens from the reward push). Help article "Share Daili, get Plus" should mention both.
 
-#### [ ] app 2026-12-08/027-customer-cards-data-and-till.md
+#### [x] app 2026-12-08/027-customer-cards-data-and-till.md
 
 new screen `/customer-cards/:id` (the big card at the till: drawn barcode, full brightness, photo
 one tap away). The help article is written by the website prompt of this run.
 
-#### [ ] app 2026-12-08/028-customer-cards-add-sheet-and-scan.md
+#### [x] app 2026-12-08/028-customer-cards-add-sheet-and-scan.md
 
 new sheet "New customer card" / "Edit card" (scan, photo or typed number; colour; photo of the card;
 "Only me"; delete) and the scan screen "Scan the card". The website help article of this run
 describes them.
 
-#### [ ] app 2026-12-08/029-customer-cards-way-in-and-grid-full-suite.md
+#### [x] app 2026-12-08/029-customer-cards-way-in-and-grid-full-suite.md
 
 new screen `/customer-cards` (the cards grid) · new Shopping-screen row "Customer cards" (0 cards:
 "Add a customer card"; cards: tap = the big card, "All" = the grid) · new wallet button in the top
 bar of every shopping and stock list (→ the grid). The website help article "Customer cards" of
 this run covers them.
 
-#### [ ] app 2026-12-09/016-stock-barcode-list-dates-item-sheet.md
+#### [x] app 2026-12-09/016-stock-barcode-list-dates-item-sheet.md
 
 `lists-stock`:
 - the list is sorted by place, with "Use soon" on top;
@@ -475,38 +475,38 @@ this run covers them.
 - Place + Best before in the item sheet;
 - "use soon" on the list card.
 
-#### [ ] app 2026-12-09/017-stock-barcode-scan-full-suite.md
+#### [x] app 2026-12-09/017-stock-barcode-scan-full-suite.md
 
 `lists-stock`: the Scan button in the stock add bar; the scan flow ("Save · next", "n added", unknown code → type the name, the code is kept); a code already in the list → "Used up" / "Bought again" + a new best-before date.
 
-#### [ ] app 2026-12-09/022-fixup-share-gift-code-easy-to-find.md
+#### [x] app 2026-12-09/022-fixup-share-gift-code-easy-to-find.md
 
 `account-share-gift` ("Share Daili, get Plus"): the share message now contains the gift code as well as the link. Where to type a friend's code:
 - on "Create family", in the gift card under the name;
 - or later, in the family's first week, in Settings → "Got a gift code?" at the top (the share page's card still works too).
 
-#### [ ] app 2026-12-10/003-share-gift-waiting-sheet.md
+#### [x] app 2026-12-10/003-share-gift-waiting-sheet.md
 
 Article "Share Daili, get Plus" (list #813): after a good gift code, a sheet now shows who the gift is from and the 3 days ("Open Daili on 3 different days", Day 1 ✓ · Day 2 · Day 3 · Gift, "2 more days"). The old "Gift code saved — the gift comes after 3 days" message is gone.
 
-#### [ ] app 2026-12-10/004-share-gift-waiting-home-card-settings-row.md
+#### [x] app 2026-12-10/004-share-gift-waiting-home-card-settings-row.md
 
 Article "Share Daili, get Plus" (#813): while the gift waits, a card at the end of Home and the "Got a gift code?" row in Settings show the days left ("Gift from Lena · 2 more days"; at 3 of 3 "Comes tomorrow morning"). Tapping either one opens the gift sheet. If the gift did not count, a note says so once, then both go away.
 
-#### [ ] app 2026-12-10/009-whats-new-sheet-and-rating-sheet.md
+#### [x] app 2026-12-10/009-whats-new-sheet-and-rating-sheet.md
 
 `account-feedback`: after an app update, Daili may now also show a Rating sheet with **Rate Daili** / **Send feedback** / **Not now** (at most once every 120 days). The article could add one sentence. The steps in Settings did not change.
 
-#### [ ] api 2026-12-07/020-share-reward-count-job-push-dashi.md
+#### [=] api 2026-12-07/020-share-reward-count-job-push-dashi.md — already true (f5a8c6d0, account-share-gift)
 
 new — "Share Daili, get Plus" (the website article comes in its own prompt). Nothing changes in the apps yet.
 
-#### [ ] web 2026-12-06/002-web-plus-link-wording-ai-card.md
+#### [=] web 2026-12-06/002-web-plus-link-wording-ai-card.md — already true (91ca7343, account-plus "Link")
 
 none. No help article quotes "Secure payment by Stripe". The help/legal texts in daili-website (#558)
 already say that Stripe's checkout may show "Link".
 
-#### [ ] web 2026-12-07/006-gift-page-aasa-gift-plus-row.md
+#### [-] web 2026-12-07/006-gift-page-aasa-gift-plus-row.md — skipped: the report has no Help impact part; nothing in account-share-gift depends on the gift page or the web Plus row
 
 (no section)
 

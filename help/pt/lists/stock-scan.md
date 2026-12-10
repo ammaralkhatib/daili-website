@@ -3,7 +3,7 @@ id: lists-stock-scan
 title: Listas de despensa: escanear, validade e locais
 summary: Organize sua despensa por geladeira, freezer ou armário, veja o que usar logo e escaneie códigos de barras para adicionar alimentos rápido.
 keywords: código de barras, escanear, validade, data de validade, vencimento, prazo de validade, geladeira, freezer, armário, despensa, locais, open food facts
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
 Organize uma lista de despensa por local, como Geladeira ou Freezer: use o cartão **Onde vocês guardam as coisas?** ou toque em **⋯** → **Locais**.
 
@@ -13,8 +13,8 @@ De manhã chega uma notificação quando um alimento passa para **Usar logo**, e
 
 1. Toque em **Escanear** e mantenha o código de barras dentro da moldura.
 2. Encontrado? O nome já vem preenchido. Escolha um local e uma data e toque em **Salvar · próximo**.
-3. Não reconhecido? Digite o nome. O Daili guarda o código para a próxima vez.
+3. Não reconhecido? Digite o nome. O daili guarda o código para a próxima vez.
 
 Já está na lista? Toque em **Acabou** (vai para a sua lista de compras) ou **Comprado de novo**.
 
-> Note: Escanear só funciona em celulares e precisa de internet. No app.daili.app você pode mudar locais e datas.
+> Note: Escanear funciona em celulares e tablets e precisa de internet. No app.daili.app você pode mudar locais e datas.

@@ -3,7 +3,7 @@ id: account-delete
 title: Je account verwijderen (en binnen 30 dagen van gedachten veranderen)
 summary: Je account wordt na 30 dagen definitief verwijderd. Tot dan haal je het terug door in te loggen of via de link in onze e-mail.
 keywords: account verwijderen, account opheffen, account sluiten, verwijdering annuleren, account herstellen, 30 dagen, daili verlaten, avg
-translatedFrom: 2026-12-03
+translatedFrom: 2026-12-10
 ---
 Wil je je gegevens? Download ze eerst.
 
@@ -11,17 +11,17 @@ Wil je je gegevens? Download ze eerst.
 
 1. Open **Instellingen** en tik op je naam. Nog geen gezin? Tik op het persoonicoon.
 2. Tik onder **Account** op **Account verwijderen**.
-3. Kies een reden als je wilt, en schrijf er iets bij.
-4. Typ **VERWIJDEREN** en tik op **Mijn account verwijderen**.
-5. daili logt je uit en mailt een link om het te annuleren.
+3. Tik op waarom je weggaat, of op **Vraag overslaan**.
+4. Vertel ons op het volgende scherm meer als je wilt, en tik dan op **Verder**.
+5. Typ **VERWIJDEREN** en tik op **Mijn account verwijderen**.
 
-Op app.daili.app klik je op je naam en dan op **Account verwijderen**.
+Een afscheidsscherm toont de datums. Van gedachten veranderd? Log binnen 30 dagen in en tik op **Mijn account herstellen**, of gebruik de link in onze e-mail.
 
-Bij sommige redenen kun je **Mail me één keer als dit beter wordt** kiezen: één e-mail als we het toevoegen of verhelpen.
+Ben je eigenaar van een gezin met andere leden? Tik eerst op **Nieuwe eigenaar kiezen**, of verwijder het gezin.
 
-Van gedachten veranderd? Log 30 dagen lang in en tik op **Mijn account herstellen**, of op de link in onze e-mail. Daarna is het definitief verwijderd.
+Op app.daili.app: klik op je naam en dan op **Account verwijderen**.
 
-Ben je eigenaar van een gezin? Maak dan eerst iemand anders eigenaar, of verwijder het.
+Bij sommige antwoorden kun je **Mail me één keer als dit beter wordt** kiezen.
 
 Verwijderen zegt Daili Plus niet op: zeg het eerst op in de App Store, Google Play of, op app.daili.app, via **Facturering beheren**.
 

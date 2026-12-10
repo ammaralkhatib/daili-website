@@ -3,17 +3,16 @@ id: account-share-gift
 title: Bagikan Daili, dapatkan Plus
 summary: Bagikan tautan hadiah Anda. Saat teman membuat keluarga baru dengan tautan itu, kedua keluarga mendapat 1 bulan Daili Plus.
 keywords: hadiah, kode hadiah, undang teman, rekomendasi, referral, bagikan tautan, imbalan, bonus, aksi ai, bulan tambahan
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-10
 ---
-Saat keluarga baru teman Anda terhitung, keluarga itu mendapat 1 bulan Daili Plus, begitu juga keluarga Anda. Sudah punya Plus (atau Founder)? Keluarga Anda mendapat +50 aksi AI sebagai gantinya, tersimpan sampai terpakai.
+Keluarga baru teman Anda mendapat 1 bulan Daili Plus, begitu juga keluarga Anda. Punya Plus atau Founder? Anda mendapat +50 aksi AI sebagai gantinya, tersimpan sampai terpakai.
 
-1. Buka **Pengaturan** dan ketuk kartu hadiah di bagian atas.
-2. Ketuk **Bagikan tautan** dan kirim ke teman.
-3. Teman Anda membuat keluarga baru dengan kode Anda.
-4. Setelah teman memakai Daili pada 3 hari berbeda dalam 14 hari, Anda berdua mendapat hadiahnya.
+1. Di **Pengaturan**, ketuk kartu hadiah di bagian atas.
+2. Ketuk **Bagikan tautan**. Pesannya berisi tautan dan kode Anda.
+3. Teman Anda membuat keluarga baru dengannya dan membuka daili pada 3 hari berbeda dalam 14 hari. Lalu Anda berdua mendapat hadiahnya.
 
-Punya kode hadiah? Ketik saat Anda membuat keluarga, atau di halaman berbagi dalam 7 hari pertama.
+Punya kode? Ketik saat membuat keluarga, atau di minggu pertama di **Pengaturan** → **Punya kode hadiah?**. Sebuah lembar menunjukkan dari siapa hadiahnya. Sampai hadiahnya datang, sebuah kartu di akhir Beranda dan baris itu menghitung harinya. Tidak terhitung? Anda melihatnya sekali.
 
-Bergabung ke keluarga Anda, atau ke keluarga kedua milik Anda sendiri, tidak pernah terhitung. Keluarga Anda mendapat paling banyak 12 hadiah dalam 12 bulan; teman tetap mendapat bulan mereka.
+Bergabung ke keluarga Anda atau membuat keluarga lain milik Anda sendiri tidak pernah terhitung. Anda mendapat paling banyak 12 hadiah dalam 12 bulan.
 
-> Note: Bulan untuk teman tidak selalu ditawarkan; halaman berbagi menunjukkan apa yang Anda dapat. Aturan lengkap: **Aturan hadiah** di halaman berbagi (Ketentuan Penggunaan).
+> Note: Halaman berbagi menunjukkan hadiah Anda. Aturan lengkap: **Aturan hadiah** di sana.

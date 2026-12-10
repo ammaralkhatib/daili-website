@@ -10,7 +10,7 @@ since: 1.16.0
 updated: 2026-11-10
 order: 12
 media: lists-stock
-related: lists-shopping, lists-categories, meals-to-shopping
+related: lists-stock-scan, lists-shopping, lists-categories, meals-to-shopping
 ---
 A stock list holds what you always keep at home.
 

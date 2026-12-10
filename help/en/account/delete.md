@@ -7,7 +7,7 @@ keywords: delete account, remove account, close account, cancel deletion, restor
 routes: /settings/profile
 tryIt: /settings/profile
 since: 1.0.0
-updated: 2026-12-03
+updated: 2026-12-10
 order: 6
 media: account-delete
 related: account-download-data, family-roles, vault-where, account-safety
@@ -18,17 +18,17 @@ Want your data? Download it first.
 
 1. Open **Settings** and tap your name. No family yet? Tap the person icon.
 2. Under **Account**, tap **Delete account**.
-3. Pick a reason if you like, and add a note.
-4. Type **DELETE** and tap **Delete my account**.
-5. daili signs you out and emails a cancellation link.
+3. Tap why you're leaving, or **Skip this question**.
+4. Tell us more on the next screen if you like, then tap **Continue**.
+5. Type **DELETE** and tap **Delete my account**.
 
-On app.daili.app, click your name, then **Delete account**.
+A goodbye screen shows the dates. Changed your mind? For 30 days, sign in and tap **Restore my account**, or use the link in our email.
 
-Some reasons offer **Email me once when this gets better**: one email when we add or fix it.
+Own a family with other members? First tap **Choose the new owner**, or delete the family.
 
-Changed your mind? For 30 days, sign in and tap **Restore my account**, or the link in our email. Then it's deleted for good.
+On app.daili.app: click your name, then **Delete account**.
 
-Own a family? Make someone else the owner, or delete it, first.
+Some answers offer **Email me once when this gets better**.
 
 Deleting doesn't cancel Daili Plus: cancel it first in the App Store, Google Play or, on app.daili.app, **Manage billing**.
 

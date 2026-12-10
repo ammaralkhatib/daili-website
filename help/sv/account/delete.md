@@ -3,7 +3,7 @@ id: account-delete
 title: Radera ditt konto (och ångra dig inom 30 dagar)
 summary: Ditt konto raderas för gott efter 30 dagar. Fram till dess får du tillbaka det genom att logga in eller via länken i vårt mejl.
 keywords: radera konto, ta bort konto, stänga konto, avbryta radering, återställa konto, 30 dagar, lämna daili, gdpr
-translatedFrom: 2026-12-03
+translatedFrom: 2026-12-10
 ---
 Vill du ha dina uppgifter? Ladda ner dem först.
 
@@ -11,17 +11,17 @@ Vill du ha dina uppgifter? Ladda ner dem först.
 
 1. Öppna **Inställningar** och tryck på ditt namn. Ingen familj än? Tryck på personikonen.
 2. Tryck på **Radera konto** under **Konto**.
-3. Välj ett skäl om du vill, och skriv några ord.
-4. Skriv **RADERA** och tryck på **Radera mitt konto**.
-5. daili loggar ut dig och mejlar en länk för att avbryta.
+3. Tryck på varför du lämnar, eller på **Hoppa över frågan**.
+4. Berätta mer på nästa skärm om du vill, och tryck sedan på **Fortsätt**.
+5. Skriv **RADERA** och tryck på **Radera mitt konto**.
 
-På app.daili.app klickar du på ditt namn och sedan på **Radera konto**.
+En avskedsskärm visar datumen. Ångrat dig? I 30 dagar kan du logga in och trycka på **Återställ mitt konto**, eller använda länken i vårt mejl.
 
-Vid vissa skäl finns **Mejla mig en gång när det här blir bättre**: ett mejl när vi lägger till eller fixar det.
+Äger du en familj med andra medlemmar? Tryck först på **Välj ny ägare**, eller ta bort familjen.
 
-Ångrat dig? I 30 dagar kan du logga in och trycka på **Återställ mitt konto**, eller på länken i vårt mejl. Sedan är det raderat för gott.
+På app.daili.app: klicka på ditt namn och sedan på **Radera konto**.
 
-Äger du en familj? Gör någon annan till ägare, eller ta bort den, först.
+Vissa svar erbjuder **Mejla mig en gång när det här blir bättre**.
 
 Att radera kontot säger inte upp Daili Plus: säg upp det först i App Store, Google Play eller, på app.daili.app, under **Hantera fakturering**.
 

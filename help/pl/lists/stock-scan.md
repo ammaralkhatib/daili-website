@@ -3,7 +3,7 @@ id: lists-stock-scan
 title: Listy zapasów: skanowanie, daty ważności i miejsca
 summary: Sortuj zapasy według lodówki, zamrażarki lub spiżarni, zobacz, co zużyć wkrótce, i skanuj kody kreskowe, żeby szybko dodać jedzenie.
 keywords: kod kreskowy, skanowanie, data ważności, termin ważności, najlepiej spożyć przed, należy spożyć do, termin przydatności, lodówka, zamrażarka, spiżarnia, miejsca, open food facts
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
 Posortuj listę zapasów według miejsc, np. Lodówka albo Zamrażarka: użyj karty **Gdzie trzymacie rzeczy?** albo dotknij **⋯** → **Miejsca**.
 
@@ -13,8 +13,8 @@ Rano dostajesz powiadomienie, gdy jedzenie przechodzi do sekcji **Zużyj wkrótc
 
 1. Dotknij **Skanuj** i trzymaj kod kreskowy w ramce.
 2. Znaleziono? Nazwa jest już wpisana. Wybierz miejsce i datę, a potem dotknij **Zapisz · dalej**.
-3. Nieznany kod? Wpisz nazwę. Daili zapamięta kod na następny raz.
+3. Nieznany kod? Wpisz nazwę. daili zapamięta kod na następny raz.
 
 Już jest na liście? Dotknij **Zużyte** (trafi na listę zakupów) albo **Kupione ponownie**.
 
-> Note: Skanowanie działa tylko na telefonach i wymaga internetu. Na app.daili.app możesz zmieniać miejsca i daty.
+> Note: Skanowanie działa na telefonach i tabletach i wymaga internetu. Na app.daili.app możesz zmieniać miejsca i daty.

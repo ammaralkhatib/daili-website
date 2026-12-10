@@ -3,7 +3,7 @@ id: account-delete
 title: Excluir sua conta (e mudar de ideia em até 30 dias)
 summary: Sua conta é excluída para sempre depois de 30 dias. Até lá, entrar de novo ou o link do nosso e-mail traz ela de volta.
 keywords: excluir conta, apagar conta, encerrar conta, cancelar exclusão, recuperar conta, 30 dias, sair do daili, lgpd
-translatedFrom: 2026-12-03
+translatedFrom: 2026-12-10
 ---
 Quer seus dados? Baixe eles primeiro.
 
@@ -11,17 +11,17 @@ Quer seus dados? Baixe eles primeiro.
 
 1. Abra **Configurações** e toque no seu nome. Ainda não tem família? Toque no ícone de pessoa.
 2. Em **Conta**, toque em **Excluir a conta**.
-3. Escolha um motivo e escreva uma nota, se quiser.
-4. Digite **EXCLUIR** (a palavra em inglês delete também serve) e toque em **Excluir minha conta**.
-5. O daili desconecta você e envia um link para cancelar por e-mail.
+3. Toque no motivo da sua saída, ou em **Pular pergunta**.
+4. Se quiser, conte mais na próxima tela e toque em **Continuar**.
+5. Digite **EXCLUIR** (a palavra em inglês delete também serve) e toque em **Excluir minha conta**.
 
-No app.daili.app, clique no seu nome e depois em **Excluir a conta**.
+Uma tela de despedida mostra as datas. Mudou de ideia? Durante 30 dias, entre e toque em **Recuperar minha conta**, ou use o link do nosso e-mail.
 
-Alguns motivos oferecem **Quero um e-mail, uma única vez, quando isso melhorar**: um e-mail quando adicionarmos ou corrigirmos isso.
+Você é proprietário de uma família com outros membros? Primeiro toque em **Escolher o novo proprietário**, ou exclua a família.
 
-Mudou de ideia? Durante 30 dias, entre e toque em **Recuperar minha conta**, ou no link do nosso e-mail. Depois, ela é excluída para sempre.
+No app.daili.app: clique no seu nome e depois em **Excluir a conta**.
 
-Você é proprietário de uma família? Primeiro passe a propriedade para outra pessoa, ou exclua a família.
+Algumas respostas oferecem **Quero um e-mail, uma única vez, quando isso melhorar**.
 
 Excluir não cancela o Daili Plus: cancele antes na App Store, no Google Play ou, no app.daili.app, em **Gerenciar cobrança**.
 

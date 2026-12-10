@@ -3,7 +3,7 @@ id: account-feedback
 title: Inviare un feedback o valutare daili
 summary: Scrivici direttamente dall'app, oppure lascia una valutazione nell'App Store o su Google Play.
 keywords: feedback, contatto, assistenza, scriverci, bug, idea, problema, valutare, recensione, stelle, app store, play store
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
 Hai trovato un bug o hai un'idea? Leggiamo ogni messaggio.
 
@@ -15,5 +15,7 @@ Hai trovato un bug o hai un'idea? Leggiamo ogni messaggio.
 4. Per parlarne a un amico, tocca **Condividi Daili**. Si apre il menu di condivisione con un breve messaggio e un link a daili.
 
 In fondo all'e-mail ci sono già la versione dell'app, il sistema del tuo telefono e la tua lingua. Così possiamo rispondere prima.
+
+Dopo un aggiornamento, daili può mostrare un pannello con **Valuta Daili**, **Invia un feedback** e **Non ora**, al massimo una volta ogni 120 giorni.
 
 > Note: Non hai un'app di posta sul telefono? daili mostra il nostro indirizzo, support@daili.app, con **Copia indirizzo** e **Condividi**.

@@ -10,7 +10,7 @@ since: 1.0.0
 updated: 2026-12-10
 media: lists-shopping
 order: 1
-related: lists-wish-lists, lists-categories, lists-move-items, meals-to-shopping, notifications-choose, budget-bills, lists-stock
+related: lists-wish-lists, lists-customer-cards, lists-categories, lists-move-items, meals-to-shopping, notifications-choose, budget-bills, lists-stock
 checklist: 2
 checklistDoneIf: hasListItem
 ---

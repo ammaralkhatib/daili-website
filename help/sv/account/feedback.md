@@ -3,7 +3,7 @@ id: account-feedback
 title: Skicka feedback eller betygsätt daili
 summary: Mejla oss direkt från appen, eller lämna ett betyg i App Store eller Google Play.
 keywords: feedback, kontakt, support, fel, bugg, idé, problem, betygsätt, recension, stjärnor, app store, play store
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
 Hittat ett fel, eller har du en idé? Vi läser varje meddelande.
 
@@ -15,5 +15,7 @@ Hittat ett fel, eller har du en idé? Vi läser varje meddelande.
 4. Vill du tipsa en vän? Tryck på **Dela Daili**. Då öppnas delningsmenyn med ett kort meddelande och en länk till daili.
 
 Längst ned i mejlet står redan din appversion, telefonens system och ditt språk. Det hjälper oss att svara snabbare.
+
+Efter en uppdatering kan daili visa en ruta med **Betygsätt Daili**, **Skicka feedback** och **Inte nu**, högst en gång per 120 dagar.
 
 > Note: Ingen mejlapp på telefonen? Då visar daili vår adress, support@daili.app, med **Kopiera adress** och **Dela**.

@@ -3,7 +3,7 @@ id: account-delete
 title: Hesabını sil (ve 30 gün içinde fikrini değiştir)
 summary: Hesabın 30 gün sonra kalıcı olarak silinir. O zamana kadar giriş yapmak ya da e-postamızdaki bağlantı onu geri getirir.
 keywords: hesabı sil, hesabı kaldır, hesabı kapat, silmeyi iptal et, hesabı geri yükle, 30 gün, daili'den ayrıl, kvkk, gdpr
-translatedFrom: 2026-12-03
+translatedFrom: 2026-12-10
 ---
 Verilerini mi istiyorsun? Önce indir.
 
@@ -11,17 +11,17 @@ Verilerini mi istiyorsun? Önce indir.
 
 1. **Ayarlar** ekranını aç ve adına dokun. Henüz ailen yok mu? Kişi simgesine dokun.
 2. **Hesap** altında **Hesabı sil** seçeneğine dokun.
-3. İstersen bir neden seç ve bir not ekle.
-4. **SİL** yaz (İngilizce delete de olur) ve **Hesabımı sil** düğmesine dokun.
-5. daili oturumunu kapatır ve bir iptal bağlantısı e-postayla gönderir.
+3. Neden ayrıldığına ya da **Soruyu atla** seçeneğine dokun.
+4. İstersen sonraki ekranda bize biraz daha anlat, sonra **Devam et** düğmesine dokun.
+5. **SİL** yaz (İngilizce delete de olur) ve **Hesabımı sil** düğmesine dokun.
 
-app.daili.app'te adına, sonra **Hesabı sil** seçeneğine tıkla.
+Bir veda ekranı tarihleri gösterir. Fikrini mi değiştirdin? 30 gün boyunca giriş yap ve **Hesabımı geri al** düğmesine dokun ya da e-postamızdaki bağlantıyı kullan.
 
-Bazı nedenler **Bu düzeldiğinde bana bir kez e-posta atın** seçeneğini sunar: bunu eklediğimizde ya da düzelttiğimizde tek bir e-posta.
+Başka üyeleri olan bir ailenin sahibi misin? Önce **Yeni sahibi seç** seçeneğine dokun ya da aileyi sil.
 
-Fikrini mi değiştirdin? 30 gün boyunca giriş yap ve **Hesabımı geri al** düğmesine ya da e-postamızdaki bağlantıya dokun. Sonra kalıcı olarak silinir.
+app.daili.app'te: adına, sonra **Hesabı sil** seçeneğine tıkla.
 
-Bir ailenin sahibi misin? Önce başka birini sahip yap ya da aileyi sil.
+Bazı yanıtlar **Bu düzeldiğinde bana bir kez e-posta atın** seçeneğini sunar.
 
 Silmek Daili Plus'ı iptal etmez: önce App Store'da, Google Play'de ya da app.daili.app'te **Faturalandırmayı yönet** bölümünde iptal et.
 

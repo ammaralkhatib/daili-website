@@ -3,7 +3,7 @@ id: lists-stock-scan
 title: Listes de stock : scanner, dates limites et emplacements
 summary: Range ton stock par réfrigérateur, congélateur ou placard, vois ce qu'il faut consommer vite et scanne les codes-barres pour ajouter tes aliments en un instant.
 keywords: code-barres, scanner, date limite, dlc, ddm, date de péremption, réfrigérateur, frigo, congélateur, placard, emplacements, open food facts
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
 Range une liste de stock par emplacement, comme Réfrigérateur ou Congélateur : utilise la carte **Où rangez-vous vos affaires ?** ou touche **⋯** → **Emplacements**.
 
@@ -13,8 +13,8 @@ Le matin, une notification arrive quand un aliment passe dans **À consommer vit
 
 1. Touche **Scanner** et place le code-barres dans le cadre.
 2. Trouvé ? Le nom est déjà rempli. Choisis un emplacement et une date, puis touche **Enregistrer · suivant**.
-3. Inconnu ? Saisis le nom. Daili garde le code pour la prochaine fois.
+3. Inconnu ? Saisis le nom. daili garde le code pour la prochaine fois.
 
 Déjà dans la liste ? Touche **Épuisé** (il va sur ta liste de courses) ou **Racheté**.
 
-> Note: Le scan ne marche que sur téléphone et demande internet. Sur app.daili.app, tu peux changer les emplacements et les dates.
+> Note: Le scan marche sur téléphone et sur tablette, et demande internet. Sur app.daili.app, tu peux changer les emplacements et les dates.

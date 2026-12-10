@@ -3,7 +3,7 @@ id: lists-stock-scan
 title: Stok listeleri: tarama, son tüketim tarihleri ve yerler
 summary: Stokunu buzdolabı, dondurucu veya kilere göre sırala, yakında tüketilmesi gerekenleri gör ve barkod tarayarak yiyecekleri hızlıca ekle.
 keywords: barkod, tara, son tüketim tarihi, son kullanma tarihi, tavsiye edilen tüketim tarihi, buzdolabı, dondurucu, kiler, yerler, open food facts
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
 Bir stok listesini buzdolabı veya dondurucu gibi yerlere göre sırala: **Eşyalarınızı nerede saklıyorsunuz?** kartını kullan ya da **⋯** → **Yerler** seçeneğine dokun.
 
@@ -13,8 +13,8 @@ Yiyecek **Yakında tüket** bölümüne geçtiğinde ve tarihinin geldiği gün 
 
 1. **Tara** düğmesine dokun ve barkodu çerçevenin içinde tut.
 2. Bulundu mu? Ad kendiliğinden doldurulur. Bir yer ve tarih seç, sonra **Kaydet · sonraki** düğmesine dokun.
-3. Tanınmadı mı? Adı yaz. Daili kodu bir dahaki sefer için hatırlar.
+3. Tanınmadı mı? Adı yaz. daili kodu bir dahaki sefer için hatırlar.
 
 Zaten listede mi? **Bitti** (alışveriş listene eklenir) veya **Yeniden alındı** seçeneğine dokun.
 
-> Note: Tarama yalnızca telefonlarda çalışır ve internet gerektirir. app.daili.app üzerinde yerleri ve tarihleri değiştirebilirsin.
+> Note: Tarama telefonlarda ve tabletlerde çalışır ve internet gerektirir. app.daili.app üzerinde yerleri ve tarihleri değiştirebilirsin.

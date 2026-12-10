@@ -3,7 +3,7 @@ id: account-delete
 title: Poista tilisi (ja peru 30 päivän sisällä)
 summary: Tilisi poistetaan lopullisesti 30 päivän kuluttua. Siihen asti kirjautuminen tai sähköpostimme linkki palauttaa sen.
 keywords: poista tili, tilin poisto, sulje tili, peru poisto, palauta tili, 30 päivää, lopeta daili, gdpr, tietosuoja
-translatedFrom: 2026-12-03
+translatedFrom: 2026-12-10
 ---
 Haluatko tietosi? Lataa ne ensin.
 
@@ -11,17 +11,17 @@ Haluatko tietosi? Lataa ne ensin.
 
 1. Avaa **Asetukset** ja napauta nimeäsi. Eikö sinulla ole vielä perhettä? Napauta henkilökuvaketta.
 2. Napauta **Poista tili** kohdassa **Tili**.
-3. Valitse halutessasi syy ja kirjoita muutama sana.
-4. Kirjoita **POISTA** (myös delete käy) ja napauta **Poista tilini**.
-5. daili kirjaa sinut ulos ja lähettää sähköpostilla peruutuslinkin.
+3. Napauta syytä, miksi lähdet, tai **Ohita kysymys**.
+4. Kerro halutessasi lisää seuraavassa näkymässä ja napauta sitten **Jatka**.
+5. Kirjoita **POISTA** (myös delete käy) ja napauta **Poista tilini**.
 
-Osoitteessa app.daili.app napsauta nimeäsi ja sitten **Poista tili**.
+Hyvästinäkymä näyttää päivämäärät. Muutitko mielesi? Kirjaudu 30 päivän sisällä sisään ja napauta **Palauta tilini** tai käytä sähköpostimme linkkiä.
 
-Joidenkin syiden kohdalla voit valita **Lähettäkää minulle kerran sähköpostia, kun tämä paranee**: yksi sähköposti, kun lisäämme tai korjaamme sen.
+Omistatko perheen, jossa on muitakin jäseniä? Napauta ensin **Valitse uusi omistaja** tai poista perhe.
 
-Muutitko mielesi? Kirjaudu 30 päivän sisällä sisään ja napauta **Palauta tilini** tai sähköpostimme linkkiä. Sen jälkeen tili poistetaan lopullisesti.
+Osoitteessa app.daili.app: napsauta nimeäsi ja sitten **Poista tili**.
 
-Omistatko perheen? Tee ensin joku muu omistajaksi tai poista se.
+Joidenkin vastausten kohdalla voit valita **Lähettäkää minulle kerran sähköpostia, kun tämä paranee**.
 
 Poistaminen ei peru Daili Plus -tilausta: peru se ensin App Storessa, Google Playssa tai osoitteessa app.daili.app kohdassa **Hallitse laskutusta**.
 

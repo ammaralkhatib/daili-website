@@ -6,7 +6,7 @@ summary: Keep your shops' customer cards in Daili and show the barcode at the ti
 keywords: customer card, loyalty card, store card, membership card, barcode, qr code, scan, till, checkout, payback, wallet
 routes: /customer-cards, /customer-cards/:id
 tryIt: /customer-cards
-since: 99.0.0
+since: 1.19.0
 updated: 2026-12-09
 mediaPending: pictures come with the release help sync
 order: 13

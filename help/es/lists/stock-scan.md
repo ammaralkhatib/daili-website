@@ -3,7 +3,7 @@ id: lists-stock-scan
 title: Listas de despensa: escanear, fechas de consumo y lugares
 summary: Ordena tu despensa por nevera, congelador o alacena, mira qué hay que consumir pronto y escanea códigos de barras para añadir alimentos rápido.
 keywords: código de barras, escanear, fecha de caducidad, consumo preferente, caducidad, nevera, frigorífico, congelador, alacena, despensa, lugares, open food facts
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
 Ordena una lista de despensa por lugares, como Nevera o Congelador: usa la tarjeta **¿Dónde guardáis las cosas?** o toca **⋯** → **Lugares**.
 
@@ -13,8 +13,8 @@ Por la mañana recibes una notificación cuando un alimento pasa a **Consumir pr
 
 1. Toca **Escanear** y mantén el código de barras dentro del marco.
 2. ¿Encontrado? El nombre ya está puesto. Elige un lugar y una fecha y toca **Guardar · siguiente**.
-3. ¿No se conoce? Escribe el nombre. Daili guarda el código para la próxima vez.
+3. ¿No se conoce? Escribe el nombre. daili guarda el código para la próxima vez.
 
 ¿Ya está en la lista? Toca **Se acabó** (va a tu lista de la compra) o **Comprado otra vez**.
 
-> Note: Escanear solo funciona en móviles y necesita internet. En app.daili.app puedes cambiar lugares y fechas.
+> Note: Escanear funciona en móviles y tabletas y necesita internet. En app.daili.app puedes cambiar lugares y fechas.

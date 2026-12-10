@@ -3,7 +3,7 @@ id: account-delete
 title: Usuń konto (i zmień zdanie w ciągu 30 dni)
 summary: Twoje konto zostaje usunięte na zawsze po 30 dniach. Do tego czasu przywraca je zalogowanie się albo link z naszego e-maila.
 keywords: usuń konto, usunięcie konta, zamknij konto, anuluj usunięcie, przywróć konto, 30 dni, odejście z daili, rodo
-translatedFrom: 2026-12-03
+translatedFrom: 2026-12-10
 ---
 Chcesz mieć swoje dane? Najpierw je pobierz.
 
@@ -11,17 +11,17 @@ Chcesz mieć swoje dane? Najpierw je pobierz.
 
 1. Otwórz **Ustawienia** i dotknij swojego imienia. Nie masz jeszcze rodziny? Dotknij ikony osoby.
 2. W sekcji **Konto** dotknij **Usuń konto**.
-3. Jeśli chcesz, wybierz powód i dopisz kilka słów.
-4. Wpisz **USUŃ** (angielskie delete też zadziała) i dotknij **Usuń moje konto**.
-5. daili cię wyloguje i wyśle e-mail z linkiem do anulowania.
+3. Dotknij powodu, dla którego odchodzisz, albo **Pomiń pytanie**.
+4. Jeśli chcesz, napisz więcej na następnym ekranie, a potem dotknij **Dalej**.
+5. Wpisz **USUŃ** (angielskie delete też zadziała) i dotknij **Usuń moje konto**.
 
-Na app.daili.app kliknij swoje imię, a potem **Usuń konto**.
+Ekran pożegnania pokazuje daty. Zmieniłeś zdanie? Przez 30 dni zaloguj się i dotknij **Przywróć moje konto** albo użyj linku z naszego e-maila.
 
-Niektóre powody oferują **Napiszcie do mnie raz, gdy to się poprawi**: jeden e-mail, gdy to dodamy albo naprawimy.
+Jesteś właścicielem rodziny z innymi członkami? Najpierw dotknij **Wybierz nowego właściciela** albo usuń rodzinę.
 
-Zmieniłeś zdanie? Przez 30 dni zaloguj się i dotknij **Przywróć moje konto** albo linku w naszym e-mailu. Potem konto zostaje usunięte na zawsze.
+Na app.daili.app: kliknij swoje imię, a potem **Usuń konto**.
 
-Jesteś właścicielem rodziny? Najpierw przekaż własność komuś innemu albo usuń rodzinę.
+Niektóre odpowiedzi oferują **Napiszcie do mnie raz, gdy to się poprawi**.
 
 Usunięcie konta nie anuluje Daili Plus: najpierw anuluj go w App Store, Google Play albo, na app.daili.app, w **Zarządzaj płatnościami**.
 
