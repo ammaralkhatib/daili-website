@@ -5,14 +5,14 @@ summary: Mostre os calendários do celular, o Google, o Outlook ou a Apple ao la
 keywords: calendário do celular, google agenda, outlook, adicionar calendário, assinar, link, calendário da escola, calendário do trabalho, só eu, editar no daili, vinculado, cor
 tipTitle: Veja os calendários do celular no daili
 tipBody: Calendários do trabalho, da escola ou do esporte podem aparecer ao lado dos eventos da família.
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-1. Abra o **Calendário**, toque na engrenagem, em **Adicionar um calendário**, em **Outros calendários**.
+1. Abra o **Calendário**, toque na engrenagem, role até **Adicionar um calendário** e toque em uma linha:
 2. **Calendários neste iPhone** ou **Calendários do celular** (Android).
-3. **Google Agenda** ou **Outlook**: toque em **Conectar**, entre, escolha os calendários. Até 3 contas de cada. **Só eu** deixa um deles privado.
-4. **Calendário da Apple (iCloud)**: veja **Conectar seu calendário da Apple (iCloud)**.
-5. **Assinar com um link**: um calendário da escola ou do trabalho, para todos (admins) ou **Só eu**.
-6. **Importar um arquivo (.ics)**: copia eventos uma única vez.
+3. **Conectar o Google Agenda** ou **Conectar o Outlook**: entre, escolha os calendários. **Só eu** deixa um deles privado.
+4. **Conectar o Calendário da Apple (iCloud)**: veja **Conectar seu calendário da Apple (iCloud)**.
+5. **Adicionar por um link**: um calendário da escola ou do trabalho, para todos (admins) ou **Só eu**.
+6. **Importar de um arquivo (.ics)**: copia eventos uma única vez.
 
 ![Adicionar calendário (link) com nome, endereço e cor. A chave Só eu está circulada.](calendar-link-only-me)
 

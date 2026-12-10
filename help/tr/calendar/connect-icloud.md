@@ -3,11 +3,9 @@ id: calendar-connect-icloud
 title: Apple takvimini bağla (iCloud)
 summary: iCloud takvimlerini Apple'dan alacağın uygulamaya özgü bir parolayla daili'ye getir. Onları ailenle paylaş, web'de de.
 keywords: icloud, apple takvim, apple, iphone takvimi, uygulamaya özgü parola, uygulama parolası, çift yönlü, senkronizasyon, bağlan, yeniden bağlan, erişim sona erdi
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-iCloud takvimlerini ailenle paylaş.
-
-1. **Takvim** ekranını aç, dişliye dokun, sonra **Takvim ekle** ve **Apple Takvim (iCloud)** seçeneğine dokun.
+1. **Takvim** ekranını aç, dişliye dokun, **Takvim ekle** bölümüne kaydır ve **Apple Takvim'i (iCloud) bağla** seçeneğine dokun.
 2. **account.apple.com adresini aç** düğmesine dokun ve giriş yap.
 3. **Giriş Yapma ve Güvenlik**, sonra **Uygulamaya Özgü Parolalar** bölümünü aç.
 4. **Uygulamaya özgü parola oluştur** seçeneğine dokun, adını “Daili” koy ve kopyala.

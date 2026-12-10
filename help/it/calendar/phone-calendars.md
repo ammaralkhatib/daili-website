@@ -5,14 +5,14 @@ summary: Mostra i calendari del telefono, Google, Outlook o Apple accanto agli e
 keywords: calendario del telefono, google calendar, outlook, aggiungere calendario, iscriversi, link, calendario scolastico, calendario di lavoro, solo io, modifica in daili, collegato, colore
 tipTitle: Vedi in daili i calendari del telefono
 tipBody: I calendari di lavoro, scuola o sport possono comparire accanto agli eventi di famiglia.
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-1. Apri **Calendario**, tocca l'ingranaggio, **Aggiungi un calendario** sotto **Altri calendari**.
+1. Apri **Calendario**, tocca l'ingranaggio, scorri fino ad **Aggiungi un calendario** e tocca una riga:
 2. **Calendari su questo iPhone** o **Calendari del telefono** (Android).
-3. **Google Calendar** o **Outlook**: tocca **Collega**, accedi, scegli i calendari. Fino a 3 account ciascuno. **Solo io** ne tiene uno privato.
-4. **Calendario Apple (iCloud)**: vedi **Collegare il tuo calendario Apple (iCloud)**.
-5. **Iscriviti con un link**: un calendario della scuola o del lavoro, per tutti (amministratori) o **Solo io**.
-6. **Importa un file (.ics)**: copia gli eventi una volta sola.
+3. **Collega Google Calendar** o **Collega Outlook**: accedi, scegli i calendari. **Solo io** ne tiene uno privato.
+4. **Collega Calendario Apple (iCloud)**: vedi **Collegare il tuo calendario Apple (iCloud)**.
+5. **Aggiungi da un link**: un calendario della scuola o del lavoro, per tutti (amministratori) o **Solo io**.
+6. **Importa da un file (.ics)**: copia gli eventi una volta sola.
 
 ![Aggiungi un calendario (link) con nome, indirizzo e colore. L'interruttore Solo io è cerchiato.](calendar-link-only-me)
 

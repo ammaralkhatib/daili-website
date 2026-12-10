@@ -514,140 +514,140 @@ already say that Stripe's checkout may show "Link".
 
 ### List items
 
-#### [ ] #538 Help at the release help sync: start-today - gear opens Today settings (#529) + round 2 new look of the Today sheet (#288) + new picture
+#### [x] #538 Help at the release help sync: start-today - gear opens Today settings (#529) + round 2 new look of the Today sheet (#288) + new picture
 
 From app 2026-12-02/007 Help impact. Article start-today: a gear next to the X on the Today sheet opens Today settings: how often Today shows, weather on Today, temperature unit. Each saved at once; 'All settings' opens the big Settings screen.
 2026-12-09 (chat 73.10) - round 2, Help impact of app 2026-12-09/018-020 (rides 1.19.0, only if phone check #814 passes): the Today sheet has a new look. Today's birthdays are a line on top, above the day. Free time shows between plans ('1 h 30 min free', from 30 min) and 'Free now · 50 min' when nothing is on. What is on now says how long it still lasts ('Now · 1 h 20 min left'). Meal rows show a picture (the recipe photo, or the meal drawing). To-dos without a time are chips in one row you swipe sideways: tap the circle = done, tap the words = open. Habits stay a group; Shopping is one row 'Shopping · N things to buy'. No 'Any time today' heading any more. The start-today PICTURE must be shot new.
 
-#### [ ] #686 Help: reminder notifications have Snooze buttons (15 min, 1 hour) - calendar-reminders + to-do reminders articles; on Android also with the app closed (#633, at the release help sync)
+#### [x] #686 Help: reminder notifications have Snooze buttons (15 min, 1 hour) - calendar-reminders + to-do reminders articles; on Android also with the app closed (#633, at the release help sync)
 
 Calendar reminders article: an event reminder notification has two buttons, Snooze 15 min and Snooze 1 hour; a snoozed reminder can come after the event has started, until it ends; on iPhone the countdown island has no Snooze yet (#641). To-do reminders article: Done, Snooze 15 min, Snooze 1 hour. Both: on Android the buttons show with the app closed too. On iPhone: long-press the notification to see the buttons.
 
-#### [ ] #774 Release: help for Lucas fixes - drag to sort calendar categories, celebration chips + holiday row in the month view (#745 #746 #744)
+#### [x] #774 Release: help for Lucas fixes - drag to sort calendar categories, celebration chips + holiday row in the month view (#745 #746 #744)
 
 Articles: calendar-categories (drag a category by its handle into your own order; same order for the whole family; it is the order in the event form's picker and the calendar filter). calendar-views (month view: birthdays, anniversaries and other celebrations show as a chip with emoji + name in their colour, no small cake next to the date; a long event keeps its line on a public holiday). birthdays-add (if it says where a birthday shows: a chip with the name in the month view).
 
-#### [ ] #792 Help: Calendar settings has no 'Add a calendar' sheet any more - re-shoot 3 help shots + new steps in the help articles
+#### [x] #792 Help: Calendar settings has no 'Add a calendar' sheet any more - re-shoot 3 help shots + new steps in the help articles
 
 From app 2026-12-09/005 (#765). Re-shoot help shots calendar-link-only-me, calendar-other-calendars, calendar-phone-calendars. Articles (connect Google, Outlook, Apple iCloud, link 'Only me', .ics import, phone calendars): steps now 'Calendar settings > scroll to Add a calendar > tap the row'. Row names: 'Add from a link' (was 'Subscribe with a link'), 'Import from a file (.ics)'. Release help sync.
 
-#### [ ] #701 Help at the release help sync: Home invite card 'Still only you in …?' in the family-invite article + help shot for help.family.homeInviteCard (#648)
+#### [x] #701 Help at the release help sync: Home invite card 'Still only you in …?' in the family-invite article + help shot for help.family.homeInviteCard (#648)
 
 Help impact (app 044): family-invite gets the new Home card 'Still only you in …?' with Invite (opens the invite screen) and 'I use Daili alone' (stays away for this family on this phone; X = away 7 days). New anchor help.family.homeInviteCard on the Invite button. Its shot needs a new help-shots state 'admin alone in a family older than 24 h'; then drop the key from _waitingForShots in test/tool/help_shots_keys_test.dart.
 
 ### Report lines
 
-#### [ ] app 2026-12-02/007-settings-in-place-today-gear.md
+#### [x] app 2026-12-02/007-settings-in-place-today-gear.md
 
 `start-today`: a gear next to the X opens Today settings: how often Today shows, weather on
 Today, temperature unit (each saved at once; "All settings" opens the big Settings screen).
 
-#### [ ] app 2026-12-07/011-reminder-snooze-buttons.md
+#### [x] app 2026-12-07/011-reminder-snooze-buttons.md
 
 - calendar reminders article: a reminder notification has Snooze buttons (15 min, 1 hour)
 - to-do reminders article: a reminder notification has Snooze buttons (15 min, 1 hour)
 
-#### [ ] app 2026-12-07/013-reminders-android-draws-them.md
+#### [x] app 2026-12-07/013-reminders-android-draws-them.md
 
 - Calendar reminders article: on Android the buttons (Snooze 15 min, Snooze 1 hour) show with
   the app closed too.
 - To-do reminders article: on Android the buttons (Done, Snooze) show with the app closed too.
 
-#### [ ] app 2026-12-07/035-delete-account-owner-first-and-goodbye.md
+#### [=] app 2026-12-07/035-delete-account-owner-first-and-goodbye.md — already true (e9e6cde4: account-delete "First tap Choose the new owner", goodbye screen with the dates)
 
 account-delete: the owner of a family with other members now sees "First hand over your family" before the
 steps; the end is a goodbye screen (signed out today, back until <date>, deleted after) (list #656).
 
-#### [ ] app 2026-12-07/044-starter-alone-card-home-card-full-suite.md
+#### [x] app 2026-12-07/044-starter-alone-card-home-card-full-suite.md
 
 `family-invite`: a new Home card "Still only you in …?" with **Invite** (opens the invite screen)
 and **I use Daili alone** (the card stays away for this family on this phone; ✕ = away for 7
 days). New help anchor `help.family.homeInviteCard` (on the Invite button). It has no screenshot yet
 (see Open items).
 
-#### [ ] app 2026-12-07/060-home-ask-cards-seen-and-take-turns-full-suite.md
+#### [-] app 2026-12-07/060-home-ask-cards-seen-and-take-turns-full-suite.md — skipped: optional; start-home stays true and is at 149 of 150 words
 
 `start-home`: still true ("After your first day, a card says so. X hides it for 30 days."). It
 could add one sentence: "A card you leave alone for 3 app opens steps aside for 7 days, so the
 next one gets its turn." Optional.
 
-#### [ ] app 2026-12-07/070-birthday-import-picker-plugin-and-gateway.md
+#### [-] app 2026-12-07/070-birthday-import-picker-plugin-and-gateway.md — skipped: its Help impact is "none" (no screen changed; 071 carries the line)
 
 none. No screen changed. The import screen switches in 071, and that report carries the Help line.
 
-#### [ ] app 2026-12-07/091-shift-types-24-hours-no-double-save-reorder-heals.md
+#### [-] app 2026-12-07/091-shift-types-24-hours-no-double-save-reorder-heals.md — skipped: its Help impact is "none"; calendar-shift-plan never says start and end must differ
 
 none — the article `calendar-shift-plan` (`daili-website/help/<loc>/calendar/shift-plan.md`) never
 says start and end must differ, so it stays true. It could later mention 24-hour shifts, but nothing
 in it is wrong now.
 
-#### [ ] app 2026-12-08/011-delete-account-hand-over-inside.md
+#### [=] app 2026-12-08/011-delete-account-hand-over-inside.md — already true (e9e6cde4: account-delete, Choose the new owner inside Delete account)
 
 account-delete: an owner hands over the family right inside Delete account ("Choose the new owner"); a plain member is made admin first (list #656).
 
-#### [ ] app 2026-12-08/016-month-grid-holidays-and-celebration-chips.md
+#### [x] app 2026-12-08/016-month-grid-holidays-and-celebration-chips.md
 
 `calendar-views`: in the month view, birthdays, anniversaries and other celebrations now show as
 a chip with their emoji and name (in the celebration's colour), no longer as a small cake next to
 the day number. A long event keeps its line on a public holiday. `birthdays-add`: if it says where
 a birthday shows in the calendar, it now appears as a chip with the name in the month view.
 
-#### [ ] app 2026-12-08/017-event-categories-drag-to-sort.md
+#### [x] app 2026-12-08/017-event-categories-drag-to-sort.md
 
 `calendar-categories`: new — on the Categories screen you can drag a category by its handle (⋮⋮ at
 the end of the row) into your own order; the order is the same for the whole family and is the
 order in the event form's category picker and the calendar filter.
 
-#### [ ] app 2026-12-08/026-app-colour-pick-a-color.md
+#### [=] app 2026-12-08/026-app-colour-pick-a-color.md — already true (e9e6cde4: account-preferences, Pick a color)
 
 `help.account.appColour` (Appearance → App color): a third choice "Pick a color" — any of the 15 family
 colours, only on this phone; it does not change your member colour.
 
-#### [ ] app 2026-12-09/005-calendar-settings-add-rows-with-icons.md
+#### [x] app 2026-12-09/005-calendar-settings-add-rows-with-icons.md
 
 - `calendar-link-only-me` (help shot): its tap is now `["add-calendar-link"]` (the runner scrolls to the row by itself). **Re-shoot it.** The row is now called "Add from a link" (was "Subscribe with a link").
 - `calendar-other-calendars` and `calendar-phone-calendars` (help shots on `/calendar/settings`): the screen layout changed (two cards, tiles), so **re-shoot them** too.
 - Help articles whose steps say "tap Add a calendar, then …" need new steps: now "Calendar settings → scroll to Add a calendar → tap the row". By topic: connect Google Calendar, connect Outlook, Apple Calendar (iCloud), subscribe to a calendar link ("Only me" link), import an .ics file, show phone calendars. The link row's new title is "Add from a link"; the file row's is "Import from a file (.ics)".
 - New UX shots in `tool/ux-shots.json`: `calendar-settings-add`, `calendar-settings-add-dark`. No `calendar-settings-add-linked`: no harness variant has a linked Google account (`otherCalendars` only offers Google, nothing connected).
 
-#### [ ] app 2026-12-09/015-stock-barcode-data-places-switch.md
+#### [=] app 2026-12-09/015-stock-barcode-data-places-switch.md — already true (e9e6cde4: lists-stock-scan places card, ⋯ Places, Best-before reminders switch)
 
 `lists-stock`: places (starter card, ⋯ Places, the sheet); new switch row in Notifications.
 
-#### [ ] app 2026-12-09/018-today-sheet-free-time-and-time-left.md
+#### [x] app 2026-12-09/018-today-sheet-free-time-and-time-left.md
 
 `start-today`: the Today sheet now shows free time between things ("1 h 30 min free", "Free now · 50 min") and
 how long the running thing still lasts ("Now · 1 h 20 min left").
 
-#### [ ] app 2026-12-09/019-today-sheet-birthday-line-todo-chips-shopping-row.md
+#### [x] app 2026-12-09/019-today-sheet-birthday-line-todo-chips-shopping-row.md
 
 `start-today`: birthdays now show as their own line at the top of the Today sheet, above the day.
 To-dos without a time are chips in one row that you swipe sideways: tap the circle = done, tap the
 words = open the to-do. Shopping is one row "Shopping · N things to buy". There is no "Any time today"
 heading any more.
 
-#### [ ] app 2026-12-09/020-today-sheet-meal-picture-full-suite.md
+#### [x] app 2026-12-09/020-today-sheet-meal-picture-full-suite.md
 
 Today help article (and its picture): the Today sheet has a new look — today's birthdays as a line on top,
 "… free" rows between plans and "Free now · …", "Now · … left" on what is on now, a picture on meal rows
 (recipe photo or meal drawing), to-dos as chips (tick the circle, tap the words to open), Habits as a group,
 Shopping as one row, and no "Any time today" label any more.
 
-#### [ ] api 2026-12-09/006-mcp-change-delete-tools.md
+#### [=] api 2026-12-09/006-mcp-change-delete-tools.md — already true (4a71c022: AI apps change and delete)
 
 `AI apps (daili.app help) + FAQ: the AI can now change or delete one event, to-do or shopping item at a time (it asks first); repeating things, shifts and synced calendars stay untouched` — the website prompt (004) covers it.
 
-#### [ ] web 2026-12-07/005-invite-page-tap-the-link-again.md
+#### [x] web 2026-12-07/005-invite-page-tap-the-link-again.md
 
 family-invite: the invite page now says to tap the link again after the install
 
-#### [ ] web 2026-12-07/015-tips-switch-adults-only-new-hint.md
+#### [-] web 2026-12-07/015-tips-switch-adults-only-new-hint.md — skipped: its Help impact is "none"; notifications-tips stays true
 
 none. `notifications-tips` (`../daili-website/help/en/notifications/tips.md`) does not quote the old hint and does not
 say the web shows the switch to everyone. Its line "On app.daili.app, it's in the notification settings too." is still
 true for adults. Optional later: add "Only adults see this switch."
 
-#### [ ] web 2026-12-07/017-delete-account-dialog-three-steps.md
+#### [=] web 2026-12-07/017-delete-account-dialog-three-steps.md — already true (e9e6cde4: account-delete web line)
 
 account-delete (list #656 rewrites it with the app release): on the web, Profile → Account → Delete account is the
 same three steps as the phone (reason or skip → a screen for that reason → confirm with the typed word). An owner of
@@ -655,19 +655,19 @@ a family with other people sees "First hand over your family" first. Help and fe
 web Plus buyer is reminded to cancel in Manage billing. The end is a goodbye with the date the account is gone for
 good, and OK signs out.
 
-#### [ ] web 2026-12-08/002-app-colour-pick-a-colour.md
+#### [=] web 2026-12-08/002-app-colour-pick-a-colour.md — already true (e9e6cde4: account-preferences "on app.daili.app too")
 
 `help.account.appColour`: a third choice "Pick a colour" — any of the 15 family colours, only in
 this browser; it does not change your member colour.
 
 ### Moved here
 
-#### [ ] (from Part 004) app 2026-12-07/071-birthday-import-picker-screen-full-suite.md
+#### [x] (from Part 004) app 2026-12-07/071-birthday-import-picker-screen-full-suite.md
 
 `birthdays-import`: on Android 17+ the import opens the phone's contact picker, no permission;
 pick people, "Pick more people".
 
-#### [ ] (from Part 004, #698 round 2 + app 2026-12-08/007 + web 2026-12-08/001) Birthdays article: "Whose birthday?"
+#### [x] (from Part 004, #698 round 2 + app 2026-12-08/007 + web 2026-12-08/001) Birthdays article: "Whose birthday?"
 
 The birthday form has a new field "Whose birthday?" (Nobody by default / a member / a child without login; birthdays
 only; the name stays free text). A birthday with a person shows "See <name>'s wishes" (or "No wishes yet · Add a gift

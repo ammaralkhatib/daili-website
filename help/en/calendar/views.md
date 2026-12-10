@@ -3,24 +3,22 @@ id: calendar-views
 topic: calendar
 title: Calendar views: month, week, day, agenda, people and year
 summary: Switch between month, week, 3 days, day, agenda, people and year, and filter by person, category or calendar.
-keywords: view, month, week, agenda, filter, people, year, hide calendar, all events, stripes, week number
+keywords: view, month, week, agenda, filter, people, year, hide calendar, all events, stripes, week number, birthday chip
 routes: /calendar, /calendar/settings
 tryIt: /calendar
 since: 1.0.0
-updated: 2026-11-29
+updated: 2026-12-10
 media: calendar-views
 order: 1
 related: calendar-add-event, calendar-search, calendar-categories, calendar-phone-calendars, budget-bills, calendar-shift-plan, meals-meal-times
 ---
-The calendar has seven views.
-
 ![The calendar in Month view. The View button in the bottom bar is circled.](calendar-views)
 
 1. On Home, tap the week card, then **View** at the bottom.
 2. Pick **Month**, **Week**, **3 days**, **Day**, **Agenda**, **People** or **Year**. **Shift plan** plans your shifts.
-3. To see only some people or categories, tap **Filter** and pick them.
+3. For only some people or categories, tap **Filter**.
 
-An event's coloured stripes show who it's for (up to three), else the creator's colour.
+Coloured stripes show who an event is for (up to three), else who made it.
 
 ![Today's day sheet. Family dinner has three coloured stripes and three faces. The card is circled.](calendar-stripes)
 
@@ -28,7 +26,7 @@ An event's coloured stripes show who it's for (up to three), else the creator's 
 
 ![The People view with a column each for Lena, Marco and Emma. The column headers are circled.](calendar-people-view)
 
-**Year** shows all-day and multi-day events. **All events** adds events with a time, as one-day bars.
+**Year** shows all-day and multi-day events; **All events** adds the rest as one-day bars.
 
 ![The Year view with holidays and trips. The All events chip is circled.](calendar-year-view)
 
@@ -36,6 +34,6 @@ Under **Calendars** in **Filter**, hide **Family calendar** or a linked or phone
 
 ![Filter the calendar. The Calendars section with Family calendar, School and Work is circled.](calendar-filter-calendars)
 
-The gear → **Show on calendar** adds birthdays, meals, to-dos and more, and **Week numbers**. **Meals at their time** shows meals at their hour.
+The gear → **Show on calendar** adds birthdays, meals, to-dos and more, and **Week numbers**. **Meals at their time** shows meals at their hour. In **Month**, celebrations like birthdays are coloured chips with emoji and name. A long event keeps its line on a holiday.
 
-On app.daili.app, keys P and Y open People and Year. Hidden calendars, categories and **All events** stay in that browser.
+On app.daili.app, hidden calendars, categories and **All events** stay per browser.

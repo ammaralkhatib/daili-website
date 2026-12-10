@@ -3,11 +3,9 @@ id: calendar-connect-icloud
 title: Hubungkan kalender Apple Anda (iCloud)
 summary: Bawa kalender iCloud ke daili dengan kata sandi khusus app dari Apple. Bagikan dengan keluarga Anda, juga di web.
 keywords: icloud, kalender apple, apple, kalender iphone, kata sandi khusus app, kata sandi app, dua arah, sinkronisasi, hubungkan, hubungkan ulang, akses kedaluwarsa
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-Bagikan kalender iCloud dengan keluarga Anda.
-
-1. Buka **Kalender**, ketuk roda gigi, lalu **Tambah kalender** dan **Apple Calendar (iCloud)**.
+1. Buka **Kalender**, ketuk roda gigi, gulir ke **Tambah kalender**, lalu ketuk **Hubungkan Apple Calendar (iCloud)**.
 2. Ketuk **Buka account.apple.com**, lalu masuk.
 3. Buka **Sign-In and Security**, lalu **App-Specific Passwords**.
 4. Ketuk **Buat kata sandi khusus app**, beri nama “Daili”, lalu salin.

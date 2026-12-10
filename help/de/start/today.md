@@ -2,22 +2,23 @@
 id: start-today
 title: Der Bildschirm Heute
 summary: Alles, was heute ansteht, auf einem Blatt: Termine, Aufgaben, Gewohnheiten, Einkäufe, Essen und Geburtstage.
-keywords: heute, tagesplan, täglich, übersicht, was steht an, zeitplan, heute fällig, tagesblatt, irgendwann heute, wetter
-translatedFrom: 2026-11-29
+keywords: heute, tagesplan, täglich, übersicht, was steht an, zeitplan, heute fällig, tagesblatt, freie zeit, wetter, einstellungen für heute
+translatedFrom: 2026-12-10
 ---
-Heute zeigt, was bei deiner Familie ansteht. Auf dem Handy öffnet es sich als Blatt über dem Startbildschirm.
+Heute zeigt den Tag deiner Familie. Auf dem Handy ist es ein Blatt über dem Startbildschirm.
 
 ![Der Bildschirm Heute. Die Wetterkarte oben ist eingekreist.](start-today)
 
-1. Auf dem Handy öffnet es sich einmal am Tag von selbst. Oder tippe oben auf dem Startbildschirm auf das Kalender-Symbol.
-2. Oben steht alles mit Uhrzeit: Termine, Aufgaben mit Uhrzeit und Essen. Unter **Irgendwann heute**: **Geburtstage**, **Aufgaben**, **Gewohnheiten** und **Einkaufen**.
-3. Hake Aufgaben und Gewohnheiten direkt dort ab. Die meisten Zeilen öffnen sich mit einem Tipp.
-4. Wisch nach unten, tippe auf den Startbildschirm darüber oder auf das X, um es zu schließen.
+1. Es öffnet sich einmal am Tag von selbst, oder du tippst auf dem Startbildschirm auf das Kalender-Symbol.
+2. Zuerst kommen die Geburtstage von heute. Dann Termine, Aufgaben mit Uhrzeit und Essen.
+3. Freie Zeit (30 Min. oder mehr) steht dazwischen. Was gerade läuft, zeigt die verbleibende Zeit.
+4. Aufgaben ohne Uhrzeit sind Chips, die du seitlich wischst: Tippe auf den Kreis zum Abhaken, auf den Text zum Öffnen. Danach kommen **Gewohnheiten** und **Einkaufen**.
+5. Wisch nach unten, tippe auf den Startbildschirm darüber oder auf das X, um es zu schließen.
 
-Ist ein Ort gewählt und **Wetter auf Heute** an, öffnet die Wetterzeile unter dem Titel **Wetter**.
+Das Zahnrad neben dem X öffnet **Einstellungen für Heute**: **Heute zeigen, wenn ich Daili öffne**, **Wetter auf Heute** und **Temperatureinheit**, jeweils sofort gespeichert, und **Alle Einstellungen**.
 
-Wann es sich öffnet, wählst du in **Einstellungen** → **Heute zeigen, wenn ich Daili öffne**: **Einmal am Tag**, **Jedes Mal** oder **Nie**.
+Ist ein Ort gewählt, öffnet die Wetterzeile **Wetter**.
 
-Leere Gruppen bleiben ausgeblendet. An einem freien Tag siehst du **Heute steht nichts an**.
+An einem freien Tag siehst du **Heute steht nichts an**.
 
 Auf dem Tablet ist Heute ein ganzer Bildschirm, mit der Wetterkarte und **Essen heute**.

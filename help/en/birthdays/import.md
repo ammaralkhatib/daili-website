@@ -7,7 +7,7 @@ keywords: import, contacts, address book, phone, birthdays, bulk, add many, cont
 routes: /celebrations/import
 tryIt: /celebrations
 since: 1.2.0
-updated: 2026-09-24
+updated: 2026-12-10
 media: birthdays-import
 order: 2
 related: birthdays-add, birthdays-reminders
@@ -25,6 +25,8 @@ Your phone may already know your family's birthdays. Bring them in, in one go.
 3. Tick the birthdays you want, or tap **Select all**.
 4. Leave **Remind me on the day** on if you'd like a reminder.
 5. Tap **Import**.
+
+On Android 17 or newer, there is no access to allow: tap **Pick people** and pick them in your phone's list. **Pick more people** adds more.
 
 With no birthdays yet, you'll also find **Import from contacts** right on the Birthdays screen.
 

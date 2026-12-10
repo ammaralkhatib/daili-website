@@ -2,22 +2,23 @@
 id: start-today
 title: Obrazovka Dnes
 summary: Všetko, čo je na dnes, na jednom paneli: udalosti, úlohy, návyky, nákupy, jedlá a narodeniny.
-keywords: dnes, program, prehľad, čo je dnes, rozvrh, termín dnes, panel, dnes kedykoľvek, počasie
-translatedFrom: 2026-11-29
+keywords: dnes, program, prehľad, čo je dnes, rozvrh, termín dnes, panel, voľný čas, počasie, nastavenia pre dnes
+translatedFrom: 2026-12-10
 ---
-Dnes ukazuje, čo má tvoja rodina na programe. V telefóne sa otvorí ako panel nad domovskou obrazovkou.
+Dnes ukazuje deň tvojej rodiny. V telefóne je to panel nad domovskou obrazovkou.
 
 ![Obrazovka Dnes. Zakrúžkovaná je karta počasia navrchu.](start-today)
 
-1. V telefóne sa otvorí sám raz denne. Alebo ťukni na ikonu kalendára navrchu domovskej obrazovky.
-2. Hore je všetko s časom: udalosti, úlohy s časom a jedlá. Pod **Dnes kedykoľvek**: **Narodeniny**, **Úlohy**, **Návyky** a **Nákupy**.
-3. Úlohy a návyky tu môžeš odškrtnúť. Väčšina riadkov sa otvorí ťuknutím.
-4. Zatvoríš ho potiahnutím nadol, ťuknutím na domovskú obrazovku nad ním alebo na X.
+1. Otvorí sa sám raz denne, alebo ťukni na ikonu kalendára na domovskej obrazovke.
+2. Prvé sú dnešné narodeniny. Potom udalosti, úlohy s časom a jedlá.
+3. Medzi nimi sa ukáže voľný čas (30 min a viac). Pri tom, čo práve prebieha, vidíš zostávajúci čas.
+4. Úlohy bez času sú čipy, ktoré posúvaš do strany: ťukni na krúžok a odškrtneš, na text a otvoríš. Potom **Návyky** a **Nákupy**.
+5. Zatvoríš ho potiahnutím nadol, ťuknutím na domovskú obrazovku nad ním alebo na X.
 
-Keď máš nastavené miesto a zapnuté **Počasie v Dnes**, riadok s počasím pod názvom otvorí **Počasie**.
+Ozubené koliesko vedľa X otvorí **Nastavenia pre Dnes**: **Zobraziť Dnes pri otvorení Daili**, **Počasie v Dnes** a **Jednotka teploty**, každé sa uloží hneď, a **Všetky nastavenia**.
 
-Kedy sa má otvárať, vyberieš v **Nastavenia** → **Zobraziť Dnes pri otvorení Daili**: **Raz denne**, **Zakaždým** alebo **Nikdy**.
+Keď máš nastavené miesto, riadok s počasím otvorí **Počasie**.
 
-Prázdne skupiny zostanú skryté. Vo voľný deň uvidíš **Dnes nemáš nič**.
+Vo voľný deň uvidíš **Dnes nemáš nič**.
 
 Na tablete je Dnes celá obrazovka s kartou počasia a časťou **Dnešné jedlá**.

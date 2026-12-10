@@ -5,7 +5,7 @@ summary: Vyber narozeniny uložené v kontaktech telefonu a přidej je všechny 
 keywords: import, importovat, kontakty, adresář, telefon, narozeniny, hromadně, přidat více, seznam kontaktů
 tipTitle: Přenes narozeniny z kontaktů
 tipBody: Tvůj telefon je možná už zná. Zaškrtni ty, které chceš přidat, a daili ti v ten den připomene.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-10
 ---
 Tvůj telefon možná už zná narozeniny tvé rodiny. Přenes je všechny najednou.
 
@@ -16,6 +16,8 @@ Tvůj telefon možná už zná narozeniny tvé rodiny. Přenes je všechny najed
 3. Zaškrtni narozeniny, které chceš, nebo klepni na **Vybrat vše**.
 4. Pokud chceš připomenutí, nech zapnuté **Připomenout mi v ten den**.
 5. Klepni na **Importovat**.
+
+Na Androidu 17 nebo novějším nemusíš povolovat přístup: klepni na **Vybrat lidi** a vyber je v seznamu v telefonu. **Vybrat další lidi** přidá další.
 
 Když ještě nemáš žádné narozeniny, najdeš **Importovat z kontaktů** i přímo na obrazovce Narozeniny.
 

@@ -5,14 +5,14 @@ summary: Visa telefonens kalendrar, Google, Outlook eller Apple bredvid familjen
 keywords: telefonens kalender, google kalender, outlook, lägg till kalender, prenumerera, länk, skolkalender, jobbkalender, bara jag, redigera i daili, länkad, färg
 tipTitle: Se telefonens kalendrar i daili
 tipBody: Kalendrar för jobb, skola eller sport kan visas bredvid familjens händelser.
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-1. Öppna **Kalender**, tryck på kugghjulet, **Lägg till en kalender** under **Andra kalendrar**.
+1. Öppna **Kalender**, tryck på kugghjulet, scrolla till **Lägg till en kalender** och tryck på en rad:
 2. **Kalendrar på den här iPhone-enheten** eller **Telefonens kalendrar** (Android).
-3. **Google Kalender** eller **Outlook**: tryck på **Anslut**, logga in, välj kalendrar. Upp till 3 konton för varje. **Bara jag** håller en kalender privat.
-4. **Apple Kalender (iCloud)**: se **Anslut din Apple-kalender (iCloud)**.
-5. **Prenumerera med en länk**: en skol- eller jobbkalender, för alla (admins) eller **Bara jag**.
-6. **Importera en fil (.ics)**: kopierar in händelser en gång.
+3. **Anslut Google Kalender** eller **Anslut Outlook**: logga in, välj kalendrar. **Bara jag** håller en kalender privat.
+4. **Anslut Apple Kalender (iCloud)**: se **Anslut din Apple-kalender (iCloud)**.
+5. **Lägg till via en länk**: en skol- eller jobbkalender, för alla (admins) eller **Bara jag**.
+6. **Importera från en fil (.ics)**: kopierar in händelser en gång.
 
 ![Lägg till kalender (länk) med namn, adress och färg. Reglaget Bara jag är inringat.](calendar-link-only-me)
 

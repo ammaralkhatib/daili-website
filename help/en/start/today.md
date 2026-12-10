@@ -3,28 +3,29 @@ id: start-today
 topic: start
 title: The Today screen
 summary: Everything that's on today, on one sheet: events, to-dos, habits, shopping, meals and birthdays.
-keywords: today, agenda, daily, overview, what's on, schedule, due today, sheet, any time today, weather
+keywords: today, agenda, daily, overview, what's on, schedule, due today, sheet, free time, weather, today settings
 routes: /today
 tryIt: /today
 since: 1.1.0
-updated: 2026-11-29
+updated: 2026-12-10
 media: start-today
 order: 6
 related: start-home, calendar-views, start-weather, start-read-aloud
 ---
-Today shows what's on for your family. On a phone, it opens as a sheet over Home.
+Today shows your family's day. On a phone, it's a sheet over Home.
 
 ![The Today screen. The weather card at the top is circled.](start-today)
 
-1. On a phone, it opens by itself once a day. Or tap the calendar icon at the top of Home.
-2. At the top come the day's times: events, timed to-dos and meals. Under **Any time today**: **Birthdays**, **To-dos**, **Habits** and **Shopping**.
-3. Tick to-dos and habits there. Most rows open with a tap.
-4. Swipe down, tap Home above it, or tap the X to close it.
+1. It opens once a day by itself, or tap the calendar icon on Home.
+2. Today's birthdays come first. Then events, timed to-dos and meals.
+3. Free time (30 min or more) shows between them. What's on now shows the time left.
+4. To-dos without a time are chips you swipe sideways: tap the circle to tick, the words to open. Then **Habits** and **Shopping**.
+5. Swipe down, tap Home above it, or tap the X to close it.
 
-With a place set and **Weather on Today** on, the weather line under the title opens **Weather**.
+The gear next to the X opens **Today settings**: **Show Today when I open Daili**, **Weather on Today** and **Temperature unit**, each saved at once, and **All settings**.
 
-Choose when it opens in **Settings** → **Show Today when I open Daili**: **Once a day**, **Every time** or **Never**.
+With a place set, the weather line opens **Weather**.
 
-Empty groups stay hidden. On a free day you see **Nothing on for today**.
+On a free day you see **Nothing on for today**.
 
 On a tablet, Today is a full screen with the weather card and **Meals today**.

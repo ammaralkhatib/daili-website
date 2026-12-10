@@ -3,9 +3,9 @@ id: birthdays-add
 title: Einen Geburtstag oder Jahrestag hinzufügen
 summary: Sammle die Geburtstage, Jahrestage und jährlichen Feiern der Familie in einer Liste, mit einem Countdown zu jedem.
 keywords: geburtstag, jahrestag, feier, geburtstag hinzufügen, datum, alter, hochzeitstag, oma, erinnern, jährlich, teilen, kalenderdatei
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-Nie wieder einen Geburtstag vergessen. Alle in deiner Familie sehen dieselbe Liste, mit dem nächsten ganz oben.
+Alle in deiner Familie sehen dieselbe Liste, mit dem nächsten ganz oben.
 
 ![Der Bildschirm Geburtstage mit dem nächsten Geburtstag und einem Countdown. Der Button + unten rechts ist eingekreist.](birthdays-add)
 
@@ -14,6 +14,8 @@ Nie wieder einen Geburtstag vergessen. Alle in deiner Familie sehen dieselbe Lis
 3. Gib unter **Name** den Namen ein. Tippe auf **Datum** und dreh die Räder auf Monat und Tag.
 4. Du kennst das Jahr? Schalte **Jahr anzeigen** ein und tippe dann noch einmal auf **Datum** für das Jahr. daili zeigt dann, wie alt die Person wird.
 5. Tippe auf **Erstellen**.
+
+Wähle bei einem Geburtstag unter **Wessen Geburtstag?** eine Person aus, dann zeigt er ihre Wünsche. Siehe **Wunschlisten und Geschenkideen**.
 
 Zum Ändern oder Löschen öffnest du den Eintrag und tippst oben auf den Menü-Button.
 

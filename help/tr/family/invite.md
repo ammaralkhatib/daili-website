@@ -2,22 +2,22 @@
 id: family-invite
 title: Ailene birini davet et
 summary: 6 haneli bir kod, bir QR kodu ya da bir bağlantı paylaş. Saniyeler içinde katılırlar.
-keywords: davet, davet et, üye ekle, eş, partner, kod, qr, katıl, bağlantı, paylaş, yeni kod
+keywords: davet et, üye ekle, eş, partner, kod, qr, katıl, bağlantı, paylaş, yeni kod, tek başına, ana ekran kartı
 tipTitle: Birlikte planlayın
 tipBody: Eşini davet et. İkiniz de aynı takvimi ve listeleri görürsünüz.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-Ailendeki herkes aynı takvimi, listeleri ve doğum günlerini görür.
-
-1. Ana ekranda **Aile** kutucuğuna dokun. Geçerli kodun **Üye davet et** altında görünür.
+1. Ana ekranda **Aile** kutucuğuna dokun. Kodun **Üye davet et** altında görünür.
 2. **Üye davet et** düğmesine dokun.
-3. **Bu kodu paylaş** altındaki 6 haneli kodu paylaş, QR kodunu göster ya da **Bağlantıyı paylaş** düğmesine dokun.
-4. Karşı taraf daili'yi açar, **Aile veya gruba katıl** düğmesine dokunup kodu yazar ya da bağlantıyı yapıştırır, veya **QR kodu tara** düğmesine dokunur.
+3. **Bu kodu paylaş** altındaki kodu paylaş, QR kodunu göster ya da **Bağlantıyı paylaş** düğmesine dokun.
+4. Karşı taraf daili'yi açar, **Aile veya gruba katıl** düğmesine dokunur, sonra kodu yazar, bağlantıyı yapıştırır ya da **QR kodu tara** düğmesine dokunur. Yeni mi? Uygulamayı yükledikten sonra bağlantıya yeniden dokunur.
 
 ![Aile ekranı. Altında geçerli kod ve bitiş tarihi olan Üye davet et daire içine alınmış.](family-invite)
 
-Aileyi yeni mi oluşturdun? Bu ekran bir kez kendiliğinden açılır; şu seçeneklerle: **Hesabı olmayan bir çocuk ekle** ve **Daha sonra**.
+Aileyi yeni mi oluşturdun? Bu ekran bir kez açılır; şu seçeneklerle: **Hesabı olmayan bir çocuk ekle** ve **Daha sonra**.
 
-Kod ve bağlantı, e-postan doğrulanmadan önce de çalışır. E-postayla davet (**Bunun yerine e-postayla gönder**) için onun adresi ve senin doğrulanmış e-postan gerekir. Apple bazen iCloud'a giden e-postalarımızı engeller, bu yüzden kodu da gönder.
+Ailede hâlâ sadece sen mi varsın? 2. günden itibaren ana ekrandaki bir kart **Davet et** seçeneğini sunar. **Tek başıma kullanıyorum** kartı bu telefonda gizler, X ise 7 günlüğüne gizler.
 
-> Note: Bir kod 7 gün ve tek bir kişi için geçerlidir. Yanlış kişiye mi gönderdin? **Üye davet et** ekranında **Yeni kod al** düğmesine dokun. Tüm eski kodlar artık çalışmaz; e-posta davetleri geçerli kalır.
+E-postayla davet (**Bunun yerine e-postayla gönder**) için doğrulanmış e-postan gerekir; kod ve bağlantı için gerekmez. Apple bazen iCloud'a giden e-postaları engeller; kodu da gönder.
+
+> Note: Bir kod 7 gün ve tek bir kişi için geçerlidir. Yanlış kişi mi? **Üye davet et** ekranında **Yeni kod al** düğmesine dokun; eski kodlar artık çalışmaz.

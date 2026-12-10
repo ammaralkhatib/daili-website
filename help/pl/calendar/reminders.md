@@ -2,21 +2,23 @@
 id: calendar-reminders
 title: Przypomnienia i domyślne przypomnienie
 summary: Dostań przypomnienie przed wydarzeniem i wybierz przypomnienia, z którymi zaczyna każde nowe wydarzenie.
-keywords: przypomnienie, przypomnij, alert, powiadomienie, przed wydarzeniem, domyślne przypomnienie, alarm, cały dzień, twoje przypomnienie, moje przypomnienie
-translatedFrom: 2026-11-29
+keywords: przypomnienie, przypomnij, alert, powiadomienie, przed wydarzeniem, domyślne przypomnienie, alarm, odłóż, twoje przypomnienie, moje przypomnienie
+translatedFrom: 2026-12-10
 ---
 Wydarzenie może mieć do 5 przypomnień.
 
 ![Formularz wydarzenia. Zakreślony jest wiersz Przypomnienie z dwoma przypomnieniami.](calendar-reminders)
 
 1. W nowym wydarzeniu dotknij wiersza **Przypomnienie**.
-2. Zaznacz jeden albo kilka czasów, na przykład 15 minut albo 1 dzień wcześniej. Po inny czas dotknij **Własne…**.
-3. Dotknij **Gotowe**, a potem **Zapisz** w wydarzeniu.
+2. Zaznacz czasy, na przykład 1 dzień wcześniej, albo dotknij **Własne…**.
+3. Dotknij **Gotowe**, a potem **Zapisz**.
 
-Formularz ustawia przypomnienia dla wszystkich. Tylko dla siebie: otwórz wydarzenie i dotknij jego przypomnienia (też na app.daili.app). W **Twoje przypomnienie** zaznacz swoje czasy albo żaden i dotknij **Zapisz**.
+Przypomnienia z formularza są dla wszystkich. Tylko twoje: otwórz wydarzenie, dotknij jego przypomnienia, zaznacz czasy w **Twoje przypomnienie** i dotknij **Zapisz**.
 
-Te same przypomnienia przy każdym nowym wydarzeniu? **Kalendarz** → zębatka → **Domyślne przypomnienie**, zaznacz do 5. Zostaw tam włączone **Przypomnienia o wydarzeniach**, bo inaczej żadne nie dotrą.
+Te same przypomnienia przy każdym nowym wydarzeniu? **Kalendarz** → zębatka → **Domyślne przypomnienie**. Zostaw tam włączone **Przypomnienia o wydarzeniach**, bo inaczej żadne nie dotrą.
 
-Na iPhonie (iOS 17.2+, z włączonymi Aktywnościami na żywo) przypomnienie do 1 godziny przed wydarzeniem pojawia się na ekranie blokady i w Dynamic Island zamiast banera. Przełącznik: **Następne wydarzenie na ekranie blokady i w Dynamic Island** w **Ustawienia** → **Powiadomienia**.
+Przypomnienie ma przyciski **Odłóż o 15 min** i **Odłóż o 1 godz.** (na iPhonie przytrzymaj je; na Androidzie działają też przy zamkniętym daili). Odłożone może przyjść po początku wydarzenia, aż do jego końca.
+
+Na iPhonie (iOS 17.2+) przypomnienie do 1 godziny przed wydarzeniem to odliczanie na ekranie blokady i w Dynamic Island. Nie da się go jeszcze odłożyć. Wyłączysz je w **Ustawienia** → **Powiadomienia**.
 
 > Note: Wspólne wydarzenie przypomina osobom, dla których jest. Prywatne wydarzenie przypomina tylko tobie.

@@ -3,11 +3,9 @@ id: calendar-connect-icloud
 title: Apple 캘린더 연결하기 (iCloud)
 summary: Apple의 앱 암호로 iCloud 캘린더를 daili에 가져오세요. 가족과 공유하고 웹에서도 볼 수 있어요.
 keywords: icloud, 애플 캘린더, apple, 아이폰 캘린더, 앱 암호, 앱 전용 암호, 양방향, 동기화, 연결, 다시 연결, 접근 권한 만료
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-iCloud 캘린더를 가족과 공유하세요.
-
-1. **캘린더**를 열고 톱니바퀴를 누른 다음, **캘린더 추가**, **Apple 캘린더 (iCloud)**를 차례로 누르세요.
+1. **캘린더**를 열고 톱니바퀴를 누른 다음, **캘린더 추가**까지 스크롤해서 **Apple 캘린더 (iCloud) 연결**을 누르세요.
 2. **account.apple.com 열기**를 누르고 로그인하세요.
 3. **로그인 및 보안**을 열고, 그다음 **앱 암호**를 여세요.
 4. **앱 암호 생성**을 누르고 이름을 ‘Daili’로 정한 다음 복사하세요.

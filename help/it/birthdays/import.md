@@ -5,7 +5,7 @@ summary: Scegli i compleanni salvati nei contatti del telefono e aggiungili tutt
 keywords: importare, contatti, rubrica, telefono, compleanni, in blocco, aggiungerne tanti, elenco contatti
 tipTitle: Importa i compleanni dai contatti
 tipBody: Forse il tuo telefono li conosce già. Spunta quelli da aggiungere, e daili te li ricorda il giorno stesso.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-10
 ---
 Forse il tuo telefono conosce già i compleanni della tua famiglia. Importali in un colpo solo.
 
@@ -16,6 +16,8 @@ Forse il tuo telefono conosce già i compleanni della tua famiglia. Importali in
 3. Spunta i compleanni che vuoi, oppure tocca **Seleziona tutti**.
 4. Lascia attivo **Ricordamelo il giorno stesso** se vuoi un promemoria.
 5. Tocca **Importa**.
+
+Su Android 17 o più recente non c'è nessun accesso da consentire: tocca **Scegli persone** e sceglile nell'elenco del telefono. **Scegli altre persone** ne aggiunge altre.
 
 Se non hai ancora compleanni, trovi **Importa dai contatti** anche direttamente nella schermata Compleanni.
 

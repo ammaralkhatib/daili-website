@@ -6,7 +6,7 @@ summary: Copy events and to-dos from an .ics file into your family calendar. You
 keywords: import, ics, ical, calendar file, school calendar, club, copy events, attachment, file
 routes: /calendar/settings
 since: 1.10.0
-updated: 2026-11-29
+updated: 2026-12-10
 media: calendar-other-calendars
 order: 10
 related: calendar-phone-calendars
@@ -14,7 +14,7 @@ related: calendar-phone-calendars
 Got a calendar file (.ics) from a school or club? daili copies its events into your family calendar once.
 
 1. Open **Calendar** and tap the gear at the top right.
-2. Under **Other calendars**, tap **Add a calendar**, then **Import a file (.ics)**, and pick the file.
+2. Scroll to **Add a calendar**, tap **Import from a file (.ics)** and pick the file.
 3. On **Import calendar file**, untick what you don't want. Tap a date or time to change it. Under **For all events**, pick one **Category** and who they're **For**.
 4. Tap the add button at the bottom.
 

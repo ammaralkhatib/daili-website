@@ -3,11 +3,9 @@ id: calendar-connect-icloud
 title: Połącz swój kalendarz Apple (iCloud)
 summary: Dodaj kalendarze iCloud do daili za pomocą hasła aplikacji od Apple. Udostępnij je rodzinie, także w przeglądarce.
 keywords: icloud, kalendarz apple, apple, kalendarz iphone, hasło aplikacji, hasło dla aplikacji, dwukierunkowa, synchronizacja, połącz, połącz ponownie, dostęp wygasł
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-Udostępniaj kalendarze iCloud rodzinie.
-
-1. Otwórz **Kalendarz**, dotknij zębatki, a potem **Dodaj kalendarz** i **Kalendarz Apple (iCloud)**.
+1. Otwórz **Kalendarz**, dotknij zębatki, przewiń do **Dodaj kalendarz** i dotknij **Połącz Kalendarz Apple (iCloud)**.
 2. Dotknij **Otwórz account.apple.com** i zaloguj się.
 3. Otwórz **Logowanie i zabezpieczenia**, a potem **Hasła aplikacji**.
 4. Dotknij **Wygeneruj hasło aplikacji**, nazwij je „Daili” i skopiuj.

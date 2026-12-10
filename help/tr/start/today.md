@@ -2,22 +2,23 @@
 id: start-today
 title: Bugün ekranı
 summary: Bugün olan her şey tek panelde: etkinlikler, görevler, alışkanlıklar, alışveriş, öğünler ve doğum günleri.
-keywords: bugün, ajanda, günlük, genel bakış, bugün ne var, program, bugün yapılacaklar, panel, bugün herhangi bir zaman, hava durumu
-translatedFrom: 2026-11-29
+keywords: bugün, ajanda, günlük, genel bakış, bugün ne var, program, bugün yapılacaklar, panel, boş zaman, hava durumu, bugün ayarları
+translatedFrom: 2026-12-10
 ---
-Bugün, ailenin bugün neyi olduğunu gösterir. Telefonda ana ekranın üzerinde bir panel olarak açılır.
+Bugün, ailenin gününü gösterir. Telefonda ana ekranın üzerinde bir paneldir.
 
 ![Bugün ekranı. Üstteki hava durumu kartı daire içine alınmış.](start-today)
 
-1. Telefonda günde bir kez kendiliğinden açılır. Ya da ana ekranın üstündeki takvim simgesine dokun.
-2. En üstte günün saatli şeyleri gelir: etkinlikler, saatli görevler ve öğünler. **Bugün herhangi bir zaman** altında: **Doğum günleri**, **Görevler**, **Alışkanlıklar** ve **Alışveriş**.
-3. Görevleri ve alışkanlıkları orada işaretle. Çoğu satır dokununca açılır.
-4. Kapatmak için aşağı kaydır, üstündeki ana ekrana ya da X'e dokun.
+1. Günde bir kez kendiliğinden açılır ya da ana ekrandaki takvim simgesine dokun.
+2. Önce bugünün doğum günleri gelir. Sonra etkinlikler, saatli görevler ve öğünler.
+3. Aralarında boş zaman (30 dk. veya daha fazla) görünür. Şu an süren şeyde kalan süre yazar.
+4. Saati olmayan görevler, yana kaydırdığın çiplerdir: işaretlemek için daireye, açmak için yazıya dokun. Sonra **Alışkanlıklar** ve **Alışveriş** gelir.
+5. Kapatmak için aşağı kaydır, üstündeki ana ekrana ya da X'e dokun.
 
-Bir yer seçiliyse ve **Bugün ekranında hava durumu** açıksa, başlığın altındaki hava durumu satırı **Hava durumu** ekranını açar.
+X'in yanındaki dişli **Bugün ayarları** panelini açar: **Daili açılınca Bugün'ü göster**, **Bugün'de hava durumu** ve **Sıcaklık birimi**, her biri anında kaydedilir, ayrıca **Tüm ayarlar**.
 
-Ne zaman açılacağını **Ayarlar** → **Daili açılınca Bugün'ü göster** içinde seç: **Günde bir kez**, **Her seferinde** ya da **Asla**.
+Bir yer seçiliyse hava durumu satırı **Hava durumu** ekranını açar.
 
-Boş gruplar gizli kalır. Boş bir günde **Bugün için bir şey yok** yazısını görürsün.
+Boş bir günde **Bugün için bir şey yok** yazısını görürsün.
 
 Tablette Bugün, hava durumu kartı ve **Bugünün öğünleri** ile tam ekrandır.

@@ -7,14 +7,12 @@ keywords: icloud, apple calendar, apple, iphone calendar, app-specific password,
 routes: /calendar/settings, /calendar/external-edit
 tryIt: /calendar/settings
 since: 1.18.0
-updated: 2026-12-09
+updated: 2026-12-10
 mediaPending: the connect screen with the five steps; Apple's page with the new password
 order: 14
 related: calendar-two-way, calendar-phone-calendars, calendar-repeating, calendar-two-way-outlook
 ---
-Share iCloud calendars with your family.
-
-1. Open **Calendar**, tap the gear, **Add a calendar**, **Apple Calendar (iCloud)**.
+1. Open **Calendar**, tap the gear, scroll to **Add a calendar**, tap **Connect Apple Calendar (iCloud)**.
 2. Tap **Open account.apple.com**, sign in.
 3. **Sign-In and Security**, then **App-Specific Passwords**.
 4. Tap **Generate an app-specific password**, name it "Daili", copy it.

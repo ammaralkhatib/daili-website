@@ -3,11 +3,9 @@ id: calendar-connect-icloud
 title: Pripoj svoj Apple Kalendár (iCloud)
 summary: Pridaj si kalendáre iCloud do daili pomocou osobitného hesla pre aplikáciu od Apple. Zdieľaj ich s rodinou, aj na webe.
 keywords: icloud, apple kalendár, apple, kalendár iphone, osobitné heslo pre aplikáciu, heslo pre apky, obojsmerne, synchronizácia, pripojiť, pripojiť znova, prístup vypršal
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-Zdieľaj kalendáre iCloud s rodinou.
-
-1. Otvor **Kalendár**, ťukni na ozubené koliesko, potom na **Pridať kalendár** a **Apple Kalendár (iCloud)**.
+1. Otvor **Kalendár**, ťukni na ozubené koliesko, prejdi nadol k **Pridať kalendár** a ťukni na **Pripojiť Apple Kalendár (iCloud)**.
 2. Ťukni na **Otvoriť account.apple.com** a prihlás sa.
 3. Otvor **Prihlásenie a zabezpečenie**, potom **Osobitné heslá pre apky**.
 4. Ťukni na **Generovať osobitné heslo pre aplikáciu**, pomenuj ho „Daili“ a skopíruj ho.

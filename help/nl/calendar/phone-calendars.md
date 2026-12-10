@@ -5,14 +5,14 @@ summary: Toon de agenda’s van je telefoon, Google, Outlook of Apple naast de a
 keywords: telefoonagenda, google agenda, outlook, agenda toevoegen, abonneren, link, schoolagenda, werkagenda, alleen ik, bewerken in daili, gekoppeld, kleur
 tipTitle: Zie de agenda’s van je telefoon in daili
 tipBody: Agenda’s van werk, school of sport kunnen naast de afspraken van het gezin staan.
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-1. Open de **Agenda**, tik op het tandwiel, onder **Andere agenda's** op **Agenda toevoegen**.
+1. Open de **Agenda**, tik op het tandwiel, scrol naar **Agenda toevoegen** en tik op een regel:
 2. **Agenda's op deze iPhone** of **Telefoonagenda's** (Android).
-3. **Google Agenda** of **Outlook**: tik op **Koppelen**, log in, kies agenda’s. Tot 3 accounts per dienst. **Alleen ik** houdt er een privé.
-4. **Apple Agenda (iCloud)**: zie **Je Apple Agenda koppelen (iCloud)**.
-5. **Abonneren met een link**: een school- of werkagenda, voor iedereen (beheerders) of **Alleen ik**.
-6. **Bestand importeren (.ics)**: kopieert afspraken één keer naar binnen.
+3. **Google Agenda koppelen** of **Outlook koppelen**: log in, kies agenda’s. **Alleen ik** houdt er een privé.
+4. **Apple Agenda (iCloud) koppelen**: zie **Je Apple Agenda koppelen (iCloud)**.
+5. **Toevoegen via een link**: een school- of werkagenda, voor iedereen (beheerders) of **Alleen ik**.
+6. **Importeren uit een bestand (.ics)**: kopieert afspraken één keer naar binnen.
 
 ![Agenda toevoegen (link) met naam, adres en kleur. De schakelaar Alleen ik is omcirkeld.](calendar-link-only-me)
 

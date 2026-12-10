@@ -3,11 +3,9 @@ id: calendar-connect-icloud
 title: Je Apple Agenda koppelen (iCloud)
 summary: Haal je iCloud-agenda's in daili met een app-specifiek wachtwoord van Apple. Deel ze met je gezin, ook op het web.
 keywords: icloud, apple agenda, apple, iphone agenda, app-specifiek wachtwoord, app-wachtwoord, tweeweg, synchronisatie, koppelen, opnieuw koppelen, toegang verlopen
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-Deel iCloud-agenda's met je gezin.
-
-1. Open de **Agenda**, tik op het tandwiel, dan op **Agenda toevoegen** en **Apple Agenda (iCloud)**.
+1. Open de **Agenda**, tik op het tandwiel, scrol naar **Agenda toevoegen** en tik op **Apple Agenda (iCloud) koppelen**.
 2. Tik op **account.apple.com openen** en log in.
 3. Open **Login en beveiliging** en dan **App-specifieke wachtwoorden**.
 4. Tik op **Genereer een app-specifiek wachtwoord**, noem het „Daili” en kopieer het.

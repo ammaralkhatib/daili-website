@@ -5,7 +5,7 @@ summary: Wybierz urodziny zapisane w kontaktach telefonu i dodaj je wszystkie na
 keywords: import, importuj, kontakty, książka adresowa, telefon, urodziny, hurtem, dodaj wiele, lista kontaktów
 tipTitle: Przenieś urodziny z kontaktów
 tipBody: Twój telefon może już je znać. Zaznacz te do dodania, a daili przypomni ci w dniu urodzin.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-10
 ---
 Twój telefon może już znać urodziny twojej rodziny. Przenieś je za jednym razem.
 
@@ -16,6 +16,8 @@ Twój telefon może już znać urodziny twojej rodziny. Przenieś je za jednym r
 3. Zaznacz urodziny, które chcesz dodać, albo dotknij **Zaznacz wszystkie**.
 4. Zostaw włączone **Przypomnij mi tego dnia**, jeśli chcesz dostać przypomnienie.
 5. Dotknij **Importuj**.
+
+Na Androidzie 17 lub nowszym nie musisz zezwalać na dostęp: dotknij **Wybierz osoby** i wybierz je z listy w telefonie. **Wybierz więcej osób** dodaje kolejne.
 
 Jeśli nie masz jeszcze żadnych urodzin, **Importuj z kontaktów** znajdziesz też od razu na ekranie Urodziny.
 

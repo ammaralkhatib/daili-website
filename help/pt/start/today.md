@@ -2,22 +2,23 @@
 id: start-today
 title: A tela Hoje
 summary: Tudo o que tem para hoje, em uma janela: eventos, tarefas, hábitos, compras, refeições e aniversários.
-keywords: hoje, agenda, diário, visão geral, o que tem hoje, programação, para hoje, janela, a qualquer hora hoje, tempo
-translatedFrom: 2026-11-29
+keywords: hoje, agenda, diário, visão geral, o que tem hoje, programação, para hoje, janela, tempo livre, tempo, configurações de hoje
+translatedFrom: 2026-12-10
 ---
-Hoje mostra o que sua família tem para hoje. No celular, abre como uma janela por cima da tela inicial.
+Hoje mostra o dia da sua família. No celular, é uma janela por cima da tela inicial.
 
 ![A tela Hoje. O cartão do tempo, no alto, está circulado.](start-today)
 
-1. No celular, abre sozinha uma vez por dia. Ou toque no ícone de calendário no alto da tela inicial.
-2. No alto vêm os horários do dia: eventos, tarefas com horário e refeições. Em **A qualquer hora hoje**: **Aniversários**, **Tarefas**, **Hábitos** e **Compras**.
-3. Marque tarefas e hábitos ali mesmo. A maioria das linhas abre com um toque.
-4. Deslize para baixo, toque na tela inicial acima dela ou toque no X para fechar.
+1. Ela abre sozinha uma vez por dia, ou toque no ícone de calendário na tela inicial.
+2. Os aniversários de hoje vêm primeiro. Depois, eventos, tarefas com horário e refeições.
+3. O tempo livre (30 min ou mais) aparece entre eles. O que está acontecendo agora mostra quanto tempo falta.
+4. Tarefas sem horário são chips que você desliza para o lado: toque no círculo para marcar, no texto para abrir. Depois vêm **Hábitos** e **Compras**.
+5. Deslize para baixo, toque na tela inicial acima dela ou toque no X para fechar.
 
-Com um local definido e **Tempo em Hoje** ligado, a linha do tempo embaixo do título abre **Tempo**.
+A engrenagem ao lado do X abre **Configurações de Hoje**: **Mostrar Hoje ao abrir o Daili**, **Tempo em Hoje** e **Unidade de temperatura**, cada uma salva na hora, e **Todas as configurações**.
 
-Escolha quando ela abre em **Configurações** → **Mostrar Hoje ao abrir o Daili**: **Uma vez por dia**, **Sempre** ou **Nunca**.
+Com um local definido, a linha do tempo abre **Tempo**.
 
-Os grupos vazios ficam escondidos. Em um dia livre, você vê **Hoje não tem nada marcado**.
+Em um dia livre, você vê **Hoje não tem nada marcado**.
 
 No tablet, Hoje é uma tela inteira, com o cartão do tempo e **Refeições de hoje**.

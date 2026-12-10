@@ -5,14 +5,14 @@ summary: Tampilkan kalender ponsel, Google, Outlook, atau Apple di samping acara
 keywords: kalender ponsel, google calendar, outlook, tambah kalender, berlangganan, tautan, kalender sekolah, kalender kerja, hanya saya, edit di daili, tertaut, warna
 tipTitle: Lihat kalender ponsel Anda di daili
 tipBody: Kalender kerja, sekolah, atau olahraga bisa tampil di samping acara keluarga.
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-1. Buka **Kalender**, ketuk roda gigi, **Tambah kalender** di bawah **Kalender lain**.
+1. Buka **Kalender**, ketuk roda gigi, gulir ke **Tambah kalender**, lalu ketuk sebuah baris:
 2. **Kalender di iPhone ini** atau **Kalender ponsel** (Android).
-3. **Google Calendar** atau **Outlook**: ketuk **Hubungkan**, masuk, pilih kalender. Masing-masing hingga 3 akun. **Hanya saya** membuat satu kalender tetap pribadi.
-4. **Apple Calendar (iCloud)**: lihat **Hubungkan kalender Apple Anda (iCloud)**.
-5. **Berlangganan lewat tautan**: kalender sekolah atau kerja, untuk semua orang (admin) atau **Hanya saya**.
-6. **Impor file (.ics)**: menyalin acara satu kali.
+3. **Hubungkan Google Calendar** atau **Hubungkan Outlook**: masuk, pilih kalender. **Hanya saya** membuat satu kalender tetap pribadi.
+4. **Hubungkan Apple Calendar (iCloud)**: lihat **Hubungkan kalender Apple Anda (iCloud)**.
+5. **Tambah dari tautan**: kalender sekolah atau kerja, untuk semua orang (admin) atau **Hanya saya**.
+6. **Impor dari file (.ics)**: menyalin acara satu kali.
 
 ![Tambah kalender (tautan) dengan nama, alamat, dan warna. Tombol Hanya saya dilingkari.](calendar-link-only-me)
 

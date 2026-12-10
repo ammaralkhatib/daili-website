@@ -5,14 +5,14 @@ summary: Zobraz kalendáře z telefonu, Google, Outlook nebo Apple vedle rodinn�
 keywords: kalendář v telefonu, google kalendář, outlook, přidat kalendář, odebírat, odkaz, školní kalendář, pracovní kalendář, jen já, upravit v daili, propojený, barva
 tipTitle: Kalendáře z telefonu v daili
 tipBody: Pracovní, školní nebo sportovní kalendáře se můžou zobrazovat vedle rodinných událostí.
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-1. Otevři **Kalendář**, klepni na ozubené kolečko, v sekci **Další kalendáře** na **Přidat kalendář**.
+1. Otevři **Kalendář**, klepni na ozubené kolečko, sjeď k **Přidat kalendář** a klepni na řádek:
 2. **Kalendáře v tomto iPhonu** nebo **Kalendáře telefonu** (Android).
-3. **Google Kalendář** nebo **Outlook**: klepni na **Připojit**, přihlas se, vyber kalendáře. Od každého až 3 účty. Přepínač **Jen já** nechá kalendář soukromý.
-4. **Apple Kalendář (iCloud)**: viz **Připojit svůj Apple Kalendář (iCloud)**.
-5. **Odebírat přes odkaz**: kalendář školy nebo práce, pro všechny (správci) nebo **Jen já**.
-6. **Importovat soubor (.ics)**: jednou zkopíruje události do daili.
+3. **Připojit Google Kalendář** nebo **Připojit Outlook**: přihlas se, vyber kalendáře. Přepínač **Jen já** nechá kalendář soukromý.
+4. **Připojit Apple Kalendář (iCloud)**: viz **Připojit svůj Apple Kalendář (iCloud)**.
+5. **Přidat z odkazu**: kalendář školy nebo práce, pro všechny (správci) nebo **Jen já**.
+6. **Importovat ze souboru (.ics)**: jednou zkopíruje události do daili.
 
 ![Přidat kalendář (odkaz) s názvem, adresou a barvou. Zakroužkovaný je přepínač Jen já.](calendar-link-only-me)
 

@@ -5,7 +5,7 @@ summary: Choisis les anniversaires enregistrés dans les contacts de ton télép
 keywords: importer, contacts, carnet d'adresses, téléphone, anniversaires, en masse, ajouter plusieurs, liste de contacts
 tipTitle: Importe les anniversaires de tes contacts
 tipBody: Ton téléphone les connaît peut-être déjà. Coche ceux à ajouter, et daili te le rappelle le jour même.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-10
 ---
 Ton téléphone connaît peut-être déjà les anniversaires de ta famille. Importe-les en une fois.
 
@@ -16,6 +16,8 @@ Ton téléphone connaît peut-être déjà les anniversaires de ta famille. Impo
 3. Coche les anniversaires que tu veux, ou touche **Tout sélectionner**.
 4. Laisse **Me le rappeler le jour même** activé si tu veux un rappel.
 5. Touche **Importer**.
+
+Sur Android 17 ou plus récent, il n'y a pas d'accès à autoriser : touche **Choisir des personnes** et choisis-les dans la liste de ton téléphone. **Choisir d'autres personnes** en ajoute d'autres.
 
 S'il n'y a encore aucun anniversaire, tu trouves aussi **Importer depuis les contacts** directement sur l'écran Anniversaires.
 

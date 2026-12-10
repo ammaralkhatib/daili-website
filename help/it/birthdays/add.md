@@ -3,9 +3,9 @@ id: birthdays-add
 title: Aggiungere un compleanno o un anniversario
 summary: Tieni compleanni, anniversari e ricorrenze della famiglia in un'unica lista, con il conto alla rovescia per ognuno.
 keywords: compleanno, anniversario, ricorrenza, aggiungere compleanno, data, età, matrimonio, nonna, ricordare, ogni anno, condividere, file calendario
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-Non dimenticare più un compleanno. Tutta la famiglia vede la stessa lista, con il prossimo in cima.
+Tutta la famiglia vede la stessa lista, con il prossimo in cima.
 
 ![La schermata Compleanni con il prossimo compleanno e il conto alla rovescia. Il pulsante + in basso a destra è cerchiato.](birthdays-add)
 
@@ -14,6 +14,8 @@ Non dimenticare più un compleanno. Tutta la famiglia vede la stessa lista, con 
 3. Inserisci il **Nome**. Tocca **Data** e gira le rotelle fino al mese e al giorno.
 4. Sai l'anno? Attiva **Mostra l'anno**, poi tocca di nuovo **Data** per l'anno. daili mostra allora quanti anni compie.
 5. Tocca **Crea**.
+
+In un compleanno, scegli qualcuno sotto **Di chi è il compleanno?** e vedrai i suoi desideri. Vedi **Liste dei desideri e idee regalo**.
 
 Per modificarne o eliminarne uno, aprilo e tocca il pulsante del menu in alto.
 

@@ -3,12 +3,12 @@ id: calendar-import
 title: Importar un archivo de calendario (.ics)
 summary: Copia eventos y tareas de un archivo .ics a tu calendario familiar. Tú eliges cuáles.
 keywords: importar, ics, ical, archivo de calendario, calendario escolar, colegio, club, copiar eventos, adjunto, archivo
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
 ¿Te ha llegado un archivo de calendario (.ics) del colegio o de un club? daili copia sus eventos a tu calendario familiar una vez.
 
 1. Abre **Calendario** y toca la rueda dentada arriba a la derecha.
-2. En **Otros calendarios**, toca **Añadir un calendario**, luego **Importar un archivo (.ics)**, y elige el archivo.
+2. Desplázate hasta **Añadir un calendario**, toca **Importar desde un archivo (.ics)** y elige el archivo.
 3. En **Importar calendario**, desmarca lo que no quieras. Toca una fecha o una hora para cambiarla. En **Para todos los eventos**, elige una **Categoría** y para quién son (**Para**).
 4. Toca el botón de añadir abajo.
 

@@ -3,9 +3,9 @@ id: birthdays-add
 title: Dodaj urodziny albo rocznicę
 summary: Trzymaj rodzinne urodziny, rocznice i coroczne okazje na jednej liście, z odliczaniem do każdej z nich.
 keywords: urodziny, rocznica, okazja, dodaj urodziny, data, wiek, ślub, babcia, pamiętać, co roku, udostępnij, plik kalendarza
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-Już nigdy nie przegapisz urodzin. Każdy w rodzinie widzi tę samą listę, z najbliższymi na górze.
+Każdy w rodzinie widzi tę samą listę, z najbliższymi na górze.
 
 ![Ekran Urodziny z najbliższymi urodzinami i odliczaniem. Zakreślony jest przycisk + w prawym dolnym rogu.](birthdays-add)
 
@@ -14,6 +14,8 @@ Już nigdy nie przegapisz urodzin. Każdy w rodzinie widzi tę samą listę, z n
 3. Wypełnij pole **Nazwa**. Dotknij **Data** i obróć kółka na miesiąc i dzień.
 4. Znasz rok? Włącz **Pokaż rok**, a potem dotknij znowu **Data**, żeby ustawić rok. Wtedy daili pokaże, ile lat ktoś kończy.
 5. Dotknij **Utwórz**.
+
+W urodzinach wybierz kogoś w polu **Czyje urodziny?**, a zobaczysz życzenia tej osoby. Zobacz **Listy życzeń i pomysły na prezenty**.
 
 Żeby coś zmienić albo usunąć, otwórz wpis i dotknij przycisku menu na górze.
 

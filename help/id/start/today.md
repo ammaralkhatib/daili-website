@@ -2,22 +2,23 @@
 id: start-today
 title: Layar Hari ini
 summary: Semua yang ada hari ini dalam satu lembar: acara, tugas, kebiasaan, belanja, menu makan, dan ulang tahun.
-keywords: hari ini, agenda, harian, ringkasan, ada apa hari ini, jadwal, jatuh tempo hari ini, lembar, kapan saja hari ini, cuaca
-translatedFrom: 2026-11-29
+keywords: hari ini, agenda, harian, ringkasan, ada apa hari ini, jadwal, jatuh tempo hari ini, lembar, waktu luang, cuaca, pengaturan hari ini
+translatedFrom: 2026-12-10
 ---
-Hari ini menampilkan agenda keluarga Anda. Di ponsel, Hari ini terbuka sebagai lembar di atas Beranda.
+Hari ini menampilkan hari keluarga Anda. Di ponsel, Hari ini adalah lembar di atas Beranda.
 
 ![Layar Hari ini. Kartu cuaca di bagian atas dilingkari.](start-today)
 
-1. Di ponsel, lembar ini terbuka sendiri sekali sehari. Atau ketuk ikon kalender di bagian atas Beranda.
-2. Di atas ada jadwal hari itu: acara, tugas berjam, dan menu makan. Di bawah **Kapan saja hari ini**: **Ulang tahun**, **Tugas**, **Kebiasaan**, dan **Belanja**.
-3. Centang tugas dan kebiasaan di sana. Sebagian besar baris terbuka dengan sekali ketuk.
-4. Geser ke bawah, ketuk Beranda di atasnya, atau ketuk X untuk menutupnya.
+1. Lembar ini terbuka sendiri sekali sehari, atau ketuk ikon kalender di Beranda.
+2. Ulang tahun hari ini muncul paling atas. Lalu acara, tugas berjam, dan menu makan.
+3. Waktu luang (30 mnt atau lebih) muncul di antaranya. Yang sedang berlangsung menampilkan sisa waktunya.
+4. Tugas tanpa jam adalah chip yang bisa Anda geser ke samping: ketuk lingkaran untuk mencentang, ketuk tulisannya untuk membuka. Lalu **Kebiasaan** dan **Belanja**.
+5. Geser ke bawah, ketuk Beranda di atasnya, atau ketuk X untuk menutupnya.
 
-Jika lokasi sudah diatur dan **Cuaca di Hari ini** menyala, baris cuaca di bawah judul membuka **Cuaca**.
+Roda gigi di sebelah X membuka **Pengaturan Hari ini**: **Tampilkan Hari ini saat saya membuka Daili**, **Cuaca di Hari ini**, dan **Satuan suhu**, masing-masing langsung tersimpan, serta **Semua pengaturan**.
 
-Pilih kapan lembar ini terbuka di **Pengaturan** → **Tampilkan Hari ini saat saya membuka Daili**: **Sekali sehari**, **Setiap kali**, atau **Tidak pernah**.
+Jika lokasi sudah diatur, baris cuaca membuka **Cuaca**.
 
-Kelompok yang kosong disembunyikan. Di hari yang bebas, Anda melihat **Tidak ada agenda hari ini**.
+Di hari yang bebas, Anda melihat **Tidak ada agenda hari ini**.
 
 Di tablet, Hari ini adalah layar penuh dengan kartu cuaca dan **Menu hari ini**.

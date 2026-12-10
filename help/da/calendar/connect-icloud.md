@@ -3,11 +3,9 @@ id: calendar-connect-icloud
 title: Forbind din Apple-kalender (iCloud)
 summary: Få dine iCloud-kalendere ind i daili med en app-specifik adgangskode fra Apple. Del dem med familien, også på nettet.
 keywords: icloud, apple kalender, apple, iphone kalender, app-specifik adgangskode, app-adgangskode, tovejs, synkronisering, forbind, forbind igen, adgang udløbet
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-Del iCloud-kalendere med din familie.
-
-1. Åbn **Kalender**, tryk på tandhjulet og så på **Tilføj en kalender** og **Apple Kalender (iCloud)**.
+1. Åbn **Kalender**, tryk på tandhjulet, rul ned til **Tilføj en kalender**, og tryk på **Forbind Apple Kalender (iCloud)**.
 2. Tryk på **Åbn account.apple.com**, og log ind.
 3. Åbn **Log på og sikkerhed**, så **App-specifikke adgangskoder**.
 4. Tryk på **Generer en app-specifik adgangskode**, giv den navnet „Daili“, og kopiér den.

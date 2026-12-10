@@ -5,14 +5,14 @@ summary: Arată calendarele telefonului, Google, Outlook sau Apple lângă eveni
 keywords: calendarul telefonului, google calendar, outlook, adaugă calendar, abonare, link, calendarul școlii, calendar de serviciu, doar eu, editează în daili, conectat, culoare
 tipTitle: Vezi calendarele telefonului în daili
 tipBody: Calendarele de serviciu, de școală sau de sport pot apărea lângă evenimentele familiei.
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-1. Deschide **Calendar**, apasă pe rotiță, pe **Adaugă un calendar** la **Alte calendare**.
+1. Deschide **Calendar**, apasă pe rotiță, derulează la **Adaugă un calendar** și apasă pe un rând:
 2. **Calendarele de pe acest iPhone** sau **Calendarele telefonului** (Android).
-3. **Google Calendar** sau **Outlook**: apasă pe **Conectează**, autentifică-te, alege calendarele. Până la 3 conturi din fiecare. **Doar eu** păstrează unul privat.
-4. **Calendar Apple (iCloud)**: vezi **Conectează calendarul Apple (iCloud)**.
-5. **Abonează-te printr-un link**: un calendar de la școală sau de la serviciu, pentru toată lumea (administratorii) sau **Doar eu**.
-6. **Importă un fișier (.ics)**: copiază evenimente o singură dată.
+3. **Conectează Google Calendar** sau **Conectează Outlook**: autentifică-te, alege calendarele. **Doar eu** păstrează unul privat.
+4. **Conectează Calendar Apple (iCloud)**: vezi **Conectează calendarul Apple (iCloud)**.
+5. **Adaugă dintr-un link**: un calendar de la școală sau de la serviciu, pentru toată lumea (administratorii) sau **Doar eu**.
+6. **Importă dintr-un fișier (.ics)**: copiază evenimente o singură dată.
 
 ![Adaugă un calendar (link) cu nume, adresă și culoare. Comutatorul Doar eu este încercuit.](calendar-link-only-me)
 

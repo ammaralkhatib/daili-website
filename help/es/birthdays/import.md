@@ -5,7 +5,7 @@ summary: Elige los cumpleaños guardados en los contactos del teléfono y añád
 keywords: importar, contactos, agenda, teléfono, cumpleaños, en bloque, añadir muchos, lista de contactos
 tipTitle: Trae los cumpleaños de tus contactos
 tipBody: Puede que tu teléfono ya los sepa. Marca los que quieras añadir, y daili te los recuerda el mismo día.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-10
 ---
 Puede que tu teléfono ya sepa los cumpleaños de tu familia. Tráelos de una vez.
 
@@ -16,6 +16,8 @@ Puede que tu teléfono ya sepa los cumpleaños de tu familia. Tráelos de una ve
 3. Marca los cumpleaños que quieras, o toca **Seleccionar todos**.
 4. Deja activado **Recordármelo el mismo día** si quieres un recordatorio.
 5. Toca **Importar**.
+
+En Android 17 o posterior, no hay acceso que permitir: toca **Elegir personas** y elígelas en la lista de tu teléfono. **Elegir más personas** añade más.
 
 Si aún no tienes cumpleaños, también encuentras **Importar de los contactos** directamente en la pantalla Cumpleaños.
 

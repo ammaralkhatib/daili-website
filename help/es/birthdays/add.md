@@ -3,9 +3,9 @@ id: birthdays-add
 title: Añadir un cumpleaños o un aniversario
 summary: Guarda los cumpleaños, aniversarios y celebraciones anuales de la familia en una sola lista, con una cuenta atrás para cada uno.
 keywords: cumpleaños, aniversario, celebración, añadir cumpleaños, fecha, edad, boda, abuela, recordar, cada año, compartir, archivo de calendario
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-No vuelvas a olvidar un cumpleaños. Toda tu familia ve la misma lista, con el próximo arriba.
+Toda tu familia ve la misma lista, con el próximo arriba.
 
 ![La pantalla Cumpleaños con el próximo cumpleaños y una cuenta atrás. El botón + abajo a la derecha está marcado con un círculo.](birthdays-add)
 
@@ -14,6 +14,8 @@ No vuelvas a olvidar un cumpleaños. Toda tu familia ve la misma lista, con el p
 3. Escribe el **Nombre**. Toca **Fecha** y gira las ruedas hasta el mes y el día.
 4. ¿Sabes el año? Activa **Mostrar el año** y luego toca otra vez **Fecha** para el año. Así daili muestra cuántos años cumple.
 5. Toca **Crear**.
+
+En un cumpleaños, elige a alguien en **¿De quién es el cumpleaños?** y verás sus deseos. Consulta **Listas de deseos e ideas de regalo**.
 
 Para cambiar o eliminar uno, ábrelo y toca el botón de menú de arriba.
 

@@ -3,12 +3,12 @@ id: calendar-import
 title: Tuo kalenteritiedosto (.ics)
 summary: Kopioi tapahtumat ja tehtävät .ics-tiedostosta perheen kalenteriin. Sinä valitset, mitkä.
 keywords: tuo, ics, ical, kalenteritiedosto, koulun kalenteri, kerho, seura, kopioi tapahtumat, liite, tiedosto
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
 Saitko kalenteritiedoston (.ics) koulusta tai seurasta? daili kopioi sen tapahtumat perheen kalenteriin kerran.
 
 1. Avaa **Kalenteri** ja napauta oikeassa yläkulmassa ratasta.
-2. Napauta osiossa **Muut kalenterit** kohtaa **Lisää kalenteri**, sitten **Tuo tiedosto (.ics)**, ja valitse tiedosto.
+2. Vieritä kohtaan **Lisää kalenteri**, napauta **Tuo tiedostosta (.ics)** ja valitse tiedosto.
 3. Poista näkymässä **Tuo kalenteritiedosto** valinta kohdista, joita et halua. Napauta päivämäärää tai aikaa, jos haluat muuttaa sitä. Valitse kohdassa **Kaikille tapahtumille** yksi **Luokka** ja kohdassa **Kenelle**, kenelle ne ovat.
 4. Napauta alhaalla olevaa lisäyspainiketta.
 

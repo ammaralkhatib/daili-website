@@ -3,11 +3,9 @@ id: calendar-connect-icloud
 title: Collegare il tuo calendario Apple (iCloud)
 summary: Porta i tuoi calendari iCloud in daili con una password specifica per l'app di Apple. Condividili con la famiglia, anche sul web.
 keywords: icloud, calendario apple, apple, calendario iphone, password specifica per l'app, password per app, bidirezionale, sincronizzazione, collegare, ricollegare, accesso scaduto
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-Condividi i calendari iCloud con la tua famiglia.
-
-1. Apri **Calendario**, tocca l'ingranaggio, poi **Aggiungi un calendario** e **Calendario Apple (iCloud)**.
+1. Apri **Calendario**, tocca l'ingranaggio, scorri fino ad **Aggiungi un calendario** e tocca **Collega Calendario Apple (iCloud)**.
 2. Tocca **Apri account.apple.com** e accedi.
 3. Apri **Accesso e sicurezza**, poi **Password specifiche per le app**.
 4. Tocca **Genera una password specifica per l'app**, chiamala «Daili» e copiala.

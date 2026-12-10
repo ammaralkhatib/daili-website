@@ -3,11 +3,9 @@ id: calendar-connect-icloud
 title: Yhdistä Apple-kalenterisi (iCloud)
 summary: Tuo iCloud-kalenterisi dailiin Applen appikohtaisella salasanalla. Jaa ne perheesi kanssa, myös verkossa.
 keywords: icloud, apple kalenteri, apple, iphone kalenteri, appikohtainen salasana, sovelluskohtainen salasana, kaksisuuntainen, synkronointi, yhdistä, yhdistä uudelleen, käyttöoikeus vanheni
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-Jaa iCloud-kalentereita perheesi kanssa.
-
-1. Avaa **Kalenteri**, napauta ratasta ja sitten **Lisää kalenteri** ja **Apple Kalenteri (iCloud)**.
+1. Avaa **Kalenteri**, napauta ratasta, vieritä kohtaan **Lisää kalenteri** ja napauta **Yhdistä Apple Kalenteri (iCloud)**.
 2. Napauta **Avaa account.apple.com** ja kirjaudu sisään.
 3. Avaa **Kirjautuminen ja suojaus** ja sitten **Appikohtaiset salasanat**.
 4. Napauta **Luo appikohtainen salasana**, anna sille nimeksi ”Daili” ja kopioi se.

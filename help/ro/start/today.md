@@ -2,22 +2,23 @@
 id: start-today
 title: Ecranul Azi
 summary: Tot ce e azi, pe o singură fișă: evenimente, sarcini, obiceiuri, cumpărături, mese și zile de naștere.
-keywords: azi, astăzi, agendă, zilnic, prezentare, ce e azi, program, scadent azi, fișă, oricând azi, vremea
-translatedFrom: 2026-11-29
+keywords: azi, astăzi, agendă, zilnic, prezentare, ce e azi, program, scadent azi, fișă, timp liber, vremea, setări pentru azi
+translatedFrom: 2026-12-10
 ---
-Azi arată ce are familia ta de făcut. Pe telefon, se deschide ca o fișă peste ecranul principal.
+Azi arată ziua familiei tale. Pe telefon, e o fișă peste ecranul principal.
 
 ![Ecranul Azi. Cardul cu vremea din partea de sus este încercuit.](start-today)
 
-1. Pe telefon, se deschide singur o dată pe zi. Sau apasă pe pictograma calendar din partea de sus a ecranului principal.
-2. Sus vin orele zilei: evenimente, sarcini cu oră și mese. La **Oricând azi**: **Zile de naștere**, **Sarcini**, **Obiceiuri** și **Cumpărături**.
-3. Bifează acolo sarcini și obiceiuri. Majoritatea rândurilor se deschid cu o atingere.
-4. Glisează în jos, apasă pe ecranul principal de deasupra sau apasă pe X ca să-l închizi.
+1. Se deschide singur o dată pe zi, sau apasă pe pictograma calendar de pe ecranul principal.
+2. Întâi vin zilele de naștere de azi. Apoi evenimentele, sarcinile cu oră și mesele.
+3. Între ele apare timpul liber (30 min sau mai mult). La ce e acum în desfășurare vezi cât timp a mai rămas.
+4. Sarcinile fără oră sunt etichete pe care le glisezi lateral: apasă pe cerc ca să bifezi, pe text ca să deschizi. Apoi **Obiceiuri** și **Cumpărături**.
+5. Glisează în jos, apasă pe ecranul principal de deasupra sau apasă pe X ca să-l închizi.
 
-Cu un loc setat și **Vremea pe Azi** pornită, rândul cu vremea de sub titlu deschide **Vremea**.
+Rotița de lângă X deschide **Setări pentru Azi**: **Arată Azi când deschid Daili**, **Vremea pe Azi** și **Unitate de temperatură**, fiecare salvată pe loc, și **Toate setările**.
 
-Alege când se deschide în **Setări** → **Arată Azi când deschid Daili**: **O dată pe zi**, **De fiecare dată** sau **Niciodată**.
+Cu un loc setat, rândul cu vremea deschide **Vremea**.
 
-Grupurile goale rămân ascunse. Într-o zi liberă vezi **Nimic pentru azi**.
+Într-o zi liberă vezi **Nimic pentru azi**.
 
 Pe tabletă, Azi e un ecran întreg, cu cardul cu vremea și **Mesele de azi**.

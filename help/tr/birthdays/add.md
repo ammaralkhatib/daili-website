@@ -3,9 +3,9 @@ id: birthdays-add
 title: Doğum günü ya da yıl dönümü ekle
 summary: Ailenin doğum günlerini, yıl dönümlerini ve yıllık kutlamalarını geri sayımla birlikte tek listede tut.
 keywords: doğum günü, yıl dönümü, kutlama, doğum günü ekle, tarih, yaş, düğün, büyükanne, hatırla, yıllık, paylaş, takvim dosyası
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-Bir daha hiçbir doğum gününü kaçırma. Ailendeki herkes aynı listeyi görür, sıradaki en üstte.
+Ailendeki herkes aynı listeyi görür, sıradaki en üstte.
 
 ![Sıradaki doğum günü ve geri sayımla Doğum günleri ekranı. Sağ alttaki + düğmesi daire içine alınmış.](birthdays-add)
 
@@ -14,6 +14,8 @@ Bir daha hiçbir doğum gününü kaçırma. Ailendeki herkes aynı listeyi gör
 3. **Ad** alanına adı yaz. **Tarih** alanına dokun ve çarkları aya ve güne çevir.
 4. Yılı biliyor musun? **Yılı göster** seçeneğini aç, sonra yıl için yeniden **Tarih** alanına dokun. daili o zaman kaç yaşına girdiğini gösterir.
 5. **Oluştur** düğmesine dokun.
+
+Bir doğum gününde **Kimin doğum günü?** altında birini seç; o kişinin dilekleri görünür. Bkz. **Dilek listeleri ve hediye fikirleri**.
 
 Birini değiştirmek ya da silmek için onu aç ve üstteki menü düğmesine dokun.
 

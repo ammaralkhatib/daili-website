@@ -5,14 +5,14 @@ summary: Vis telefonens kalendere, Google, Outlook eller Apple ved siden av fami
 keywords: telefonkalender, google kalender, outlook, legg til kalender, abonner, lenke, skolekalender, jobbkalender, bare meg, rediger i daili, tilknyttet, farge
 tipTitle: Se telefonens kalendere i daili
 tipBody: Jobb-, skole- eller idrettskalendere kan vises ved siden av familiens hendelser.
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-1. Åpne **Kalender**, trykk på tannhjulet, **Legg til en kalender** under **Andre kalendere**.
+1. Åpne **Kalender**, trykk på tannhjulet, rull ned til **Legg til en kalender**, og trykk på en rad:
 2. **Kalendere på denne iPhone-en** eller **Telefonens kalendere** (Android).
-3. **Google Kalender** eller **Outlook**: trykk på **Koble til**, logg inn, velg kalendere. Opptil 3 kontoer hver. **Bare meg** holder en kalender privat.
-4. **Apple Kalender (iCloud)**: se **Koble til Apple-kalenderen din (iCloud)**.
-5. **Abonner med en lenke**: en skole- eller jobbkalender, for alle (administratorer) eller **Bare meg**.
-6. **Importer en fil (.ics)**: kopierer hendelser inn én gang.
+3. **Koble til Google Kalender** eller **Koble til Outlook**: logg inn, velg kalendere. **Bare meg** holder en kalender privat.
+4. **Koble til Apple Kalender (iCloud)**: se **Koble til Apple-kalenderen din (iCloud)**.
+5. **Legg til fra en lenke**: en skole- eller jobbkalender, for alle (administratorer) eller **Bare meg**.
+6. **Importer fra en fil (.ics)**: kopierer hendelser inn én gang.
 
 ![Legg til kalender (lenke) med navn, adresse og farge. Bryteren Bare meg er ringet inn.](calendar-link-only-me)
 

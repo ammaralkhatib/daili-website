@@ -5,7 +5,7 @@ summary: Escolha os aniversários salvos nos contatos do celular e adicione todo
 keywords: importar, contatos, agenda, celular, aniversários, em massa, adicionar vários, lista de contatos
 tipTitle: Traga aniversários dos seus contatos
 tipBody: Seu celular talvez já saiba as datas. Marque as que quer adicionar, e o daili avisa você no dia.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-10
 ---
 Seu celular talvez já saiba os aniversários da sua família. Traga todos de uma vez.
 
@@ -16,6 +16,8 @@ Seu celular talvez já saiba os aniversários da sua família. Traga todos de um
 3. Marque os aniversários que você quer, ou toque em **Selecionar todos**.
 4. Deixe **Me lembrar no próprio dia** ligado se quiser um lembrete.
 5. Toque em **Importar**.
+
+No Android 17 ou mais novo, não há acesso para permitir: toque em **Escolher pessoas** e escolha na lista do seu celular. **Escolher mais pessoas** adiciona mais.
 
 Se ainda não tiver nenhum aniversário, **Importar dos contatos** também aparece direto na tela Aniversários.
 

@@ -5,14 +5,14 @@ summary: Pokaż kalendarze z telefonu, Google, Outlook albo Apple obok rodzinnyc
 keywords: kalendarz w telefonie, kalendarz google, outlook, dodaj kalendarz, subskrypcja, link, kalendarz szkolny, kalendarz z pracy, tylko ja, edytuj w daili, połączony, kolor
 tipTitle: Zobacz kalendarze z telefonu w daili
 tipBody: Kalendarze z pracy, szkoły albo zajęć sportowych mogą się pojawiać obok rodzinnych wydarzeń.
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-10
 ---
-1. Otwórz **Kalendarz**, dotknij zębatki, **Dodaj kalendarz** w sekcji **Inne kalendarze**.
+1. Otwórz **Kalendarz**, dotknij zębatki, przewiń do **Dodaj kalendarz** i dotknij wiersza:
 2. **Kalendarze na tym iPhonie** albo **Kalendarze telefonu** (Android).
-3. **Kalendarz Google** albo **Outlook**: dotknij **Połącz**, zaloguj się, wybierz kalendarze. Do 3 kont każdego rodzaju. Przełącznik **Tylko ja** zostawia kalendarz prywatnym.
-4. **Kalendarz Apple (iCloud)**: zobacz **Połącz swój kalendarz Apple (iCloud)**.
-5. **Subskrybuj przez link**: kalendarz szkoły albo z pracy, dla wszystkich (admini) albo tylko dla ciebie (**Tylko ja**).
-6. **Importuj plik (.ics)**: jednorazowo kopiuje wydarzenia.
+3. **Połącz Kalendarz Google** albo **Połącz Outlook**: zaloguj się, wybierz kalendarze. Przełącznik **Tylko ja** zostawia kalendarz prywatnym.
+4. **Połącz Kalendarz Apple (iCloud)**: zobacz **Połącz swój kalendarz Apple (iCloud)**.
+5. **Dodaj z linku**: kalendarz szkoły albo z pracy, dla wszystkich (admini) albo tylko dla ciebie (**Tylko ja**).
+6. **Importuj z pliku (.ics)**: jednorazowo kopiuje wydarzenia.
 
 ![Dodaj kalendarz przez link, z nazwą, adresem i kolorem. Zakreślony jest przełącznik Tylko ja.](calendar-link-only-me)
 
