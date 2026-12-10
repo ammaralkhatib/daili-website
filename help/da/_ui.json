@@ -28,6 +28,7 @@
   "topics": {
     "start": { "title": "Kom i gang", "summary": "Dine første minutter i daili: startskærmen og det grundlæggende." },
     "family": { "title": "Familie & grupper", "summary": "Inviter folk, tilføj børn uden telefon, og skift mellem grupper." },
+    "chat": { "title": "Chat", "summary": "Snak med din familie, hvor dine planer er — låst, kun din familie kan læse den." },
     "calendar": { "title": "Kalender", "summary": "Begivenheder, påmindelser, gentagelser og de kalendere, du allerede bruger." },
     "lists": { "title": "Lister & opgaver", "summary": "Indkøbslister, alle kan sætte flueben i, og opgaver med et navn på." },
     "meals": { "title": "Mad & opskrifter", "summary": "Planlæg ugens mad, og saml familiens opskrifter ét sted." },

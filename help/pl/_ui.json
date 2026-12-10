@@ -30,6 +30,7 @@
   "topics": {
     "start": { "title": "Pierwsze kroki", "summary": "Twoje pierwsze minuty w daili: ekran główny i podstawy." },
     "family": { "title": "Rodzina i grupy", "summary": "Zapraszaj bliskich, dodawaj dzieci bez telefonu i przełączaj się między grupami." },
+    "chat": { "title": "Czat", "summary": "Rozmawiaj z rodziną tam, gdzie są wasze plany — zablokowany, czytać może tylko rodzina." },
     "calendar": { "title": "Kalendarz", "summary": "Wydarzenia, przypomnienia, powtórzenia i kalendarze, których już używasz." },
     "lists": { "title": "Listy i zadania", "summary": "Listy zakupów, które każdy może odhaczać, i zadania z czyimś imieniem." },
     "meals": { "title": "Posiłki i przepisy", "summary": "Zaplanuj posiłki na tydzień i trzymaj rodzinne przepisy w jednym miejscu." },

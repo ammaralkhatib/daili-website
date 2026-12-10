@@ -1,0 +1,20 @@
+---
+id: chat-edit-delete-report
+title: Rediger, slet, anmeld og skjul i chatten
+summary: Ret eller slet en besked, anmeld en, der ikke er i orden, skjul en person og gem en kopi af en chat.
+keywords: rediger besked, slet besked, anmelde, skjule, blokere, gem kopi, eksporter chat, notifikationstekst, vis beskedtekst, admin, forælder
+translatedFrom: 2026-12-10
+---
+Hold en besked nede for at se, hvad du kan gøre.
+
+**Rediger:** du kan ændre din besked i 15 minutter. Derefter forsvinder **Rediger**.
+
+**Slet for alle:** fjerner din besked fra alle telefoner. En forælder (admin) kan slette alle beskeder i en chat, vedkommende er med i.
+
+**Anmeld:** vælg en grund og send. Daili får en kopi af den besked og de 5 før den, og ingen andre. Personen får det ikke at vide. Vores privatlivspolitik forklarer det i afsnittet om chatten.
+
+**Skjul beskeder fra …:** du holder op med at se den persons beskeder. Vis dem igen under **Skjulte personer** i chatinfoen.
+
+Vil du gemme en chat, så åbn dens info og tryk på **Gem en kopi af denne chat**. Filen bliver på din telefon.
+
+Notifikationer kan vise beskedteksten. Slå det til under **Indstillinger** → **Notifikationer** → **Vis beskedtekst**.

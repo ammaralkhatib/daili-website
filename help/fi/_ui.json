@@ -28,6 +28,7 @@
   "topics": {
     "start": { "title": "Aloittaminen", "summary": "Ensimmäiset minuuttisi dailissa: aloitusnäyttö ja perusasiat." },
     "family": { "title": "Perhe ja ryhmät", "summary": "Kutsu ihmisiä, lisää lapset ilman puhelinta ja vaihda ryhmästä toiseen." },
+    "chat": { "title": "Chat", "summary": "Puhu perheesi kanssa siellä, missä suunnitelmasi ovat: lukittu, vain perheesi voi lukea sen." },
     "calendar": { "title": "Kalenteri", "summary": "Tapahtumat, muistutukset, toistot ja kalenterit, joita jo käytät." },
     "lists": { "title": "Listat ja tehtävät", "summary": "Ostoslistat, joista kaikki voivat merkitä ostetut, ja tehtävät, joissa on nimi." },
     "meals": { "title": "Ateriat ja reseptit", "summary": "Suunnittele viikon ateriat ja pidä perheen reseptit yhdessä paikassa." },

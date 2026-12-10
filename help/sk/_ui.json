@@ -30,6 +30,7 @@
   "topics": {
     "start": { "title": "Prvé kroky", "summary": "Tvoje prvé minúty v daili: domovská obrazovka a základy." },
     "family": { "title": "Rodina a skupiny", "summary": "Pozvi ostatných, pridaj deti bez telefónu a prepínaj medzi skupinami." },
+    "chat": { "title": "Chat", "summary": "Píš si s rodinou tam, kde máte plány — zamknutý, čítať ho môže iba vaša rodina." },
     "calendar": { "title": "Kalendár", "summary": "Udalosti, pripomienky, opakovanie a kalendáre, ktoré už používaš." },
     "lists": { "title": "Zoznamy a úlohy", "summary": "Nákupné zoznamy, ktoré môže odškrtávať každý, a úlohy s menom." },
     "meals": { "title": "Jedlá a recepty", "summary": "Naplánuj jedlá na týždeň a maj rodinné recepty na jednom mieste." },

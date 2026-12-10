@@ -29,6 +29,7 @@
   "topics": {
     "start": { "title": "Primii pași", "summary": "Primele tale minute în daili: ecranul principal și lucrurile de bază." },
     "family": { "title": "Familie și grupuri", "summary": "Invită oameni, adaugă copii fără telefon și treci de la un grup la altul." },
+    "chat": { "title": "Chat", "summary": "Vorbește cu familia ta unde sunt planurile voastre — blocat, doar familia ta îl poate citi." },
     "calendar": { "title": "Calendar", "summary": "Evenimente, mementouri, repetări și calendarele pe care le folosești deja." },
     "lists": { "title": "Liste și sarcini", "summary": "Liste de cumpărături pe care le poate bifa oricine și sarcini cu un nume pe ele." },
     "meals": { "title": "Mese și rețete", "summary": "Planifică mesele săptămânii și ține rețetele familiei într-un singur loc." },

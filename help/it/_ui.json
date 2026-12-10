@@ -29,6 +29,7 @@
   "topics": {
     "start": { "title": "Primi passi", "summary": "I tuoi primi minuti in daili: la schermata iniziale e le basi." },
     "family": { "title": "Famiglia e gruppi", "summary": "Invita persone, aggiungi bambini senza telefono e passa da un gruppo all’altro." },
+    "chat": { "title": "Chat", "summary": "Parla con la tua famiglia dove sono i tuoi piani: bloccata, solo la tua famiglia può leggerla." },
     "calendar": { "title": "Calendario", "summary": "Eventi, promemoria, ripetizioni e i calendari che usi già." },
     "lists": { "title": "Liste e attività", "summary": "Liste della spesa che tutti possono spuntare, e attività con un nome sopra." },
     "meals": { "title": "Pasti e ricette", "summary": "Pianifica i pasti della settimana e tieni le ricette di famiglia in un solo posto." },

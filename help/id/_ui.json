@@ -27,6 +27,7 @@
   "topics": {
     "start": { "title": "Memulai", "summary": "Menit pertama Anda di daili: Beranda dan dasar-dasarnya." },
     "family": { "title": "Keluarga & grup", "summary": "Undang orang, tambahkan anak tanpa ponsel, dan pindah antar grup." },
+    "chat": { "title": "Chat", "summary": "Ngobrol dengan keluarga di tempat rencana Anda berada — terkunci, hanya keluarga Anda yang bisa membaca." },
     "calendar": { "title": "Kalender", "summary": "Acara, pengingat, pengulangan, dan kalender yang sudah Anda pakai." },
     "lists": { "title": "Daftar & tugas", "summary": "Daftar belanja yang bisa dicentang semua orang, dan tugas dengan nama penanggung jawab." },
     "meals": { "title": "Menu & resep", "summary": "Rencanakan menu seminggu dan simpan resep keluarga di satu tempat." },

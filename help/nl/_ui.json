@@ -28,6 +28,7 @@
   "topics": {
     "start": { "title": "Aan de slag", "summary": "Je eerste minuten in daili: het startscherm en de basis." },
     "family": { "title": "Gezin & groepen", "summary": "Mensen uitnodigen, kinderen zonder telefoon toevoegen en wisselen tussen groepen." },
+    "chat": { "title": "Chat", "summary": "Praat met je gezin waar je plannen zijn — vergrendeld, alleen je gezin kan het lezen." },
     "calendar": { "title": "Agenda", "summary": "Afspraken, herinneringen, herhalingen en de agenda’s die je al gebruikt." },
     "lists": { "title": "Lijsten & taken", "summary": "Boodschappenlijsten die iedereen kan afvinken, en taken met een naam erop." },
     "meals": { "title": "Maaltijden & recepten", "summary": "Plan de maaltijden van de week en bewaar de recepten van het gezin op één plek." },

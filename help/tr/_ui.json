@@ -28,6 +28,7 @@
   "topics": {
     "start": { "title": "Başlarken", "summary": "daili'deki ilk dakikaların: ana ekran ve temel bilgiler." },
     "family": { "title": "Aile ve gruplar", "summary": "İnsanları davet et, telefonu olmayan çocukları ekle ve gruplar arasında geçiş yap." },
+    "chat": { "title": "Sohbet", "summary": "Planlarının olduğu yerde ailenle konuş — kilitli, yalnızca ailen okuyabilir." },
     "calendar": { "title": "Takvim", "summary": "Etkinlikler, hatırlatıcılar, tekrarlar ve zaten kullandığın takvimler." },
     "lists": { "title": "Listeler ve görevler", "summary": "Herkesin işaretleyebildiği alışveriş listeleri ve üzerinde isim olan görevler." },
     "meals": { "title": "Yemekler ve tarifler", "summary": "Haftanın yemeklerini planla ve ailenin tariflerini tek yerde tut." },

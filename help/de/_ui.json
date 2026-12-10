@@ -28,6 +28,7 @@
   "topics": {
     "start": { "title": "Erste Schritte", "summary": "Deine ersten Minuten in daili: der Startbildschirm und die Grundlagen." },
     "family": { "title": "Familie & Gruppen", "summary": "Leute einladen, Kinder ohne Handy hinzufügen und zwischen Gruppen wechseln." },
+    "chat": { "title": "Chat", "summary": "Schreib mit deiner Familie dort, wo eure Pläne sind – verschlüsselt, nur ihr könnt es lesen." },
     "calendar": { "title": "Kalender", "summary": "Termine, Erinnerungen, Wiederholungen und die Kalender, die du schon nutzt." },
     "lists": { "title": "Listen & Aufgaben", "summary": "Einkaufslisten, die alle abhaken können, und Aufgaben mit Namen dran." },
     "meals": { "title": "Essen & Rezepte", "summary": "Plane das Essen der Woche und sammle die Rezepte der Familie an einem Ort." },

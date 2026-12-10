@@ -1484,7 +1484,8 @@ export const HELP_ICONS = ['start', 'people', 'calendar', 'list', 'meal', 'cake'
 export const HELP_TOPICS = {
   start:         { icon: 'start' },
   family:        { icon: 'people' },
-  calendar:      { icon: 'calendar' },
+  chat:          { icon: 'people' },
+  calendar:     { icon: 'calendar' },
   lists:         { icon: 'list' },
   meals:         { icon: 'meal' },
   notes:         { icon: 'note' },

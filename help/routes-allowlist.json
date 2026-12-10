@@ -8,9 +8,5 @@
     "/onboarding/you": "One-time step shown to a new user right after sign-up (avatar + name); nobody opens it on purpose.",
     "/onboarding/features": "One-time step shown to a new user during sign-up (pick features); nobody opens it on purpose."
   },
-  "pending": {
-    "/chat": "Family chat — not released yet (behind chatEnabledProvider); article comes with the release help sync.",
-    "/chat/:id": "Family chat — not released yet (behind chatEnabledProvider); article comes with the release help sync.",
-    "/chat-off": "Family chat — the child's side when a parent switched \"May use chat\" off; not released yet, article comes with the release help sync."
-  }
+  "pending": {}
 }

@@ -1,0 +1,21 @@
+---
+id: chat-photos-cards
+title: Foto's, antwoorden, emoji en kaarten in de chat
+summary: Stuur foto's, beantwoord een bericht, reageer met een emoji en deel een afspraak, een lijst of een recept.
+keywords: foto, plaatje, beantwoorden, emoji, reactie, kaart, delen, afspraak, boodschappenlijst, recept, opslaan op telefoon, naar chat sturen
+translatedFrom: 2026-12-10
+---
+**Foto's:** tik op **+**, dan op **Foto maken** of **Foto's kiezen**. Je kunt er tot 10 tegelijk sturen, met één tekst. Foto's zijn vergrendeld zoals berichten, en de plek waar een foto is genomen wordt verwijderd.
+
+Wil je er een bewaren, open hem dan en tik op **Opslaan op telefoon**. Op Android 10 en ouder opent dit het deelmenu.
+
+**Beantwoorden:** houd een bericht ingedrukt en tik op **Beantwoorden**.
+
+**Emoji:** houd een bericht ingedrukt en kies een emoji. Iedereen kan er één per bericht geven. Tik op je emoji om hem weg te halen.
+
+**Kaarten:** deel een afspraak, een boodschappen-, to-do- of voorraadlijst, of een recept.
+
+1. Open het item en tik op **Naar chat sturen** (bij een lijst of recept in het ⋮-menu).
+2. Kies een chat en voeg een bericht toe als je wilt.
+
+Wensenlijstjes, Budget, Cyclus, Kluis en Notities kun je niet sturen. Iets privés toont **Dit kun je niet zien** aan mensen die het niet mogen zien.
