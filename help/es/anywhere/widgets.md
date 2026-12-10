@@ -5,19 +5,21 @@ summary: Mira tus planes, marca tareas y compras o añade algo nuevo — directa
 keywords: widget, widgets, pantalla de inicio, pantalla de bloqueo, iphone, android, hábitos, cena, añadir rápido, cumpleaños, marcar, añadir widget
 tipTitle: Tu plan en la pantalla de inicio
 tipBody: Añade un widget de daili y mira lo próximo sin abrir la app.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-daili tiene widgets para tu agenda (**Calendario**, **Lo próximo**), **Compras**, **Tareas**, **Hábitos**, la cuenta atrás de cumpleaños, la cena de esta noche, **Añadir rápido** (4 botones que tú eliges) y **Nota rápida**.
+daili tiene widgets para tu agenda (**Calendario**, **Lo próximo**, **Mes**), **Compras**, **Tareas**, **Hábitos**, **Cuenta atrás de cumpleaños**, **La cena de esta noche**, **Añadir rápido** y **Nota rápida**.
 
 1. Mantén pulsado un hueco vacío de tu pantalla de inicio.
 2. En el iPhone, toca **Editar** y luego **Añadir widget**. En Android, toca **Widgets**.
 3. Busca daili, elige un widget y un tamaño.
 4. En el iPhone, toca **Añadir widget**. En Android, arrástralo a su sitio.
 
-Marca tareas, compras y hábitos directamente en el widget. Sin conexión, las tareas y compras marcadas siguen marcadas y se envían después. **+** añade algo; toca en otro sitio para abrir daili.
+Marca tareas, compras y hábitos directamente en el widget. **+** añade algo; toca en otro sitio para abrir daili.
 
-El widget **Calendario** también muestra los calendarios vinculados y los del teléfono. Un evento nuevo del teléfono aparece cuando abres daili.
+En Android, los widgets Calendario, Lo próximo, Compras, Tareas y Hábitos más grandes se desplazan.
 
-En el iPhone, la pantalla de bloqueo puede mostrar **Lo próximo**, un botón **Nueva nota** y contadores. Los títulos quedan ocultos hasta que desbloqueas.
+El widget **Calendario** también muestra los calendarios vinculados y los del teléfono, y oculta los eventos ya terminados. Un evento nuevo del teléfono aparece cuando abres daili.
+
+En el iPhone, la pantalla de bloqueo también tiene widgets de daili. Consulta **Widgets en la pantalla de bloqueo del iPhone**.
 
 > Note: Un widget muestra tu familia activa, o la que elegiste en sus ajustes. ¿Está desactualizado? Abre daili.

@@ -3,20 +3,20 @@ id: vault-documents
 title: Dokumenty: složky a přidávání souborů
 summary: Roztřiď papíry do složek. Přidávej soubory, obrázky nebo fotky z fotoaparátu a pak je otevírej, posílej, přesouvej nebo přejmenovávej.
 keywords: dokumenty, soubory, složka, pdf, papíry, sken, pojištění, účtenky, přidat soubor, přesunout, přejmenovat, zobrazit v
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
-Měj pojistky, dopisy ze školy a účtenky ve složkách.
-
-![Dokumenty s kartami složek a řádkem o soukromí pod nimi. Zakroužkované je tlačítko ⋮ u první složky.](vault-documents)
+![Dokumenty se skleněnými složkami a řádkem o soukromí pod nimi. Zakroužkované je tlačítko ⋮ u první složky.](vault-documents)
 
 1. Na domovské obrazovce klepni na **Dokumenty** a pak na složku.
-2. Pro novou složku klepni vpravo dole na tlačítko se složkou (**Nová složka**). Vyplň **Název složky**, v části **Barva** vyber barvu a klepni na **Uložit**.
-3. Ve složce klepni na **+** a vyber **Soubor**, **Z galerie** nebo **Vyfotit**.
-4. Klepnutím na soubor ho otevřeš. Klepni vedle něj na **⋮** a vyber **Přejmenovat**, **Přesunout**, **Poslat do jiné aplikace** nebo **Smazat**.
-5. Pokud chceš složku změnit nebo smazat, klepni na její **⋮** a pak na **Upravit** nebo **Smazat**.
+2. Novou složku vytvoříš tlačítkem se složkou vpravo dole (**Nová složka**). Vyplň **Název složky**, v části **Barva** vyber barvu a klepni na **Uložit**.
+3. Ve složce klepni na **+** a vyber **Soubor**, **Z galerie**, **Vyfotit** nebo **Naskenovat dokument**.
+4. Klepnutím na soubor ho otevřeš, přes jeho **⋮** ho můžeš **Přejmenovat**, **Přesunout**, **Poslat do jiné aplikace** nebo **Smazat**.
+5. **⋮** složky nabízí **Upravit** a **Smazat**.
 
-Když jsi ve dvou nebo více rodinách či skupinách, u volby **Zobrazit v** vybereš **Všechny mé rodiny**, nebo jednu rodinu. Malý štítek označuje složky, které se ukazují jen v této rodině.
+Skenuj jedním klepnutím: malé tlačítko nad **+** nebo nad tlačítkem se složkou, pak vyber složku. Skener najde okraje, narovná každou stránku a uloží jedno PDF.
 
-**Poslat do jiné aplikace** pošle kopii, třeba do e-mailu nebo messengeru. daili si drží vlastní, takže smazání jedné nikdy nesmaže tu druhou.
+Když máš víc než jednu rodinu nebo skupinu, u volby **Zobrazit v** vybereš **Všechny mé rodiny**, nebo jednu. Malý štítek označuje složky, které se ukazují jen v této rodině.
 
-> Note: Smazáním složky smažeš i její soubory. Nejde to vrátit zpět.
+**Poslat do jiné aplikace** pošle kopii; smazání jedné nikdy nesmaže tu druhou.
+
+> Note: Smazáním složky smažeš i její soubory, natrvalo.

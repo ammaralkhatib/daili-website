@@ -3,17 +3,17 @@ id: vault-photos
 title: Billeder og album
 summary: Lav album, tilføj billeder fra kamerarullen eller kameraet, og se alle billeder ét sted.
 keywords: billeder, fotos, album, kamerarulle, galleri, tag et billede, alle billeder, del billede, vis i
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-10
 ---
 Hold familiens billeder sorteret i album.
 
-![Billeder med albumkort og privatlivslinjen under dem. Knappen ⋮ på det første album er markeret med en cirkel.](vault-photos)
+![Billeder med glasmapper, Alle billeder først, og privatlivslinjen under dem. Knappen ⋮ på det første album er markeret med en cirkel.](vault-photos)
 
-1. Tryk på **Billeder** på startskærmen, og tryk så på et album.
+1. Tryk på **Billeder** på startskærmen og så på et album.
 2. Vil du have et nyt album, så tryk på knappen nederst til højre (**Nyt album**). Skriv et **Albumnavn**, og tryk på **Gem**.
 3. Tryk på **+** i et album, og vælg **Fra kamerarullen** eller **Tag et billede**.
 4. Tryk på et billede for at se det stort, og stryg for at se det næste. Øverst: **Send til en anden app** eller **Slet**.
-5. **Alle billeder** viser billederne fra alle album samlet.
+5. **Alle billeder**, den første mappe, viser billederne fra alle album samlet.
 
 Vil du ændre eller slette et album, så tryk på dets **⋮** og så på **Rediger** eller **Slet**.
 

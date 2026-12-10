@@ -3,11 +3,11 @@ id: start-create-family
 title: Aileni ya da grubunu oluştur
 summary: Yeni bir aile ya da grup kur, böylece herkes tek bir takvimi ve aynı listeleri paylaşsın.
 keywords: aile oluştur, yeni aile, başla, kurulum, grup, hane, aile adı, renk, resim
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-10
 ---
 Giriş yaptıktan sonra daili senden bir aile ya da grup oluşturmanı veya birine katılmanı ister.
 
-![Yeni kullanıcılar için karşılama ekranı. Aile veya grup oluştur düğmesi daire içine alınmış.](start-create-family)
+![Giriş yaptıktan sonraki Hoş geldin ekranı. Aile veya grup oluştur düğmesi daire içine alınmış.](start-create-family)
 
 1. **Aile veya grup oluştur** düğmesine dokun.
 2. **Aile veya grup adı** alanına bir ad yaz, örneğin "Yılmaz Ailesi" ya da "Futbol takımı".

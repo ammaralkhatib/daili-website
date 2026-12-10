@@ -3,11 +3,11 @@ id: start-create-family
 title: Załóż rodzinę albo grupę
 summary: Załóż nową rodzinę albo grupę, żeby wszyscy mieli jeden kalendarz i te same listy.
 keywords: załóż rodzinę, nowa rodzina, start, konfiguracja, grupa, gospodarstwo domowe, nazwa rodziny, kolor, zdjęcie
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-10
 ---
 Po zalogowaniu daili poprosi cię, żeby założyć rodzinę albo grupę, albo do jakiejś dołączyć.
 
-![Ekran powitalny dla nowych użytkowników. Zakreślony jest przycisk Załóż rodzinę lub grupę.](start-create-family)
+![Ekran powitalny po zalogowaniu. Zakreślony jest przycisk Załóż rodzinę lub grupę.](start-create-family)
 
 1. Dotknij **Załóż rodzinę lub grupę**.
 2. Wpisz nazwę w polu **Nazwa rodziny lub grupy**, na przykład „Kowalscy” albo „Drużyna piłkarska”.

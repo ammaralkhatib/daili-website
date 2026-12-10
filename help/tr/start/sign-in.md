@@ -3,13 +3,13 @@ id: start-sign-in
 title: Google, Apple ya da e-postayla giriş yap
 summary: Hesap oluştur ya da yeniden giriş yap, şifreni unuttuysan sıfırla.
 keywords: giriş yap, oturum aç, giriş, kaydol, kayıt, hesap oluştur, google, apple, e-posta, şifre, şifremi unuttum, şifre sıfırlama
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-10
 ---
 daili'yi kullanmak için bir hesaba ihtiyacın var.
 
 ![Üstte Google ve Apple bulunan Giriş yap ekranı. Alttaki Kaydol çubuğu daire içine alınmış.](start-sign-in)
 
-1. daili'yi aç ve **Başla** düğmesine dokun. Yeni bir telefonda **Hesap oluştur** ekranı açılır.
+1. daili'yi aç. İlk seferde **Başla** ya da **Zaten bir hesabım var** seçeneğine dokun.
 2. Alttaki çubuk ekranlar arasında geçiş yapar: **Kaydol** ya da **Giriş yap**.
 3. Üstteki **Google ile devam et** ya da **Apple ile devam et** düğmesine dokun. Ya da **veya e-posta ile** altında e-postanı ve şifreni yaz ve **Giriş yap** düğmesine dokun.
 4. E-postayla yeni mi kaydoluyorsun? Adını, e-postanı ve iki kez şifreni gir, sonra **Hesap oluştur** düğmesine dokun.

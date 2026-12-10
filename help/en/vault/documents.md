@@ -7,23 +7,23 @@ keywords: documents, files, folder, pdf, papers, scan, insurance, receipts, add 
 routes: /documents, /documents/:folderId
 tryIt: /documents
 since: 1.0.0
-updated: 2026-11-30
+updated: 2026-12-10
 order: 1
 media: vault-documents
 related: vault-where, vault-photos
 ---
-Keep insurance papers, school letters and receipts in folders.
-
-![Documents with folder cards and the privacy line under them. The ⋮ button on the first folder is circled.](vault-documents)
+![Documents with glass folders and the privacy line under them. The ⋮ button on the first folder is circled.](vault-documents)
 
 1. On Home, tap **Documents**, then a folder.
 2. For a new folder, tap the folder button at the bottom right (**New folder**). Type a **Folder name**, pick a **Color** and tap **Save**.
-3. In a folder, tap **+** and choose **File**, **From camera roll** or **Take photo**.
-4. Tap a file to open it. Tap **⋮** next to it to **Rename**, **Move**, **Send to another app** or **Delete** it.
-5. To change or delete a folder, tap its **⋮**, then **Edit** or **Delete**.
+3. In a folder, tap **+** and choose **File**, **From camera roll**, **Take photo** or **Scan document**.
+4. Tap a file to open it, or its **⋮** to **Rename**, **Move**, **Send to another app** or **Delete** it.
+5. A folder's **⋮** has **Edit** and **Delete**.
 
-In two or more families or groups, **Show in** picks **All my families** or one family. A small tag marks folders shown only in this one.
+Scan in one tap: the small button above **+**, or above the folder button, then pick a folder. It finds the edges, straightens each page and saves one PDF.
 
-**Send to another app** sends a copy, like to email or a messenger. daili keeps its own, so deleting one never deletes the other.
+In two or more families or groups, **Show in** picks **All my families** or one. A small tag marks folders shown only in this one.
 
-> Note: Deleting a folder deletes its files too. This can't be undone.
+**Send to another app** sends a copy; deleting one never deletes the other.
+
+> Note: Deleting a folder deletes its files, for good.

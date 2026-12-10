@@ -5,19 +5,21 @@ summary: Planlarını gör, görevleri ve alışverişi işaretle ya da yeni bir
 keywords: widget, widget'lar, ana ekran, kilit ekranı, iphone, android, alışkanlıklar, akşam yemeği, hızlı ekle, doğum günü, işaretle, widget ekle
 tipTitle: Planın ana ekranında
 tipBody: Bir daili widget'ı ekle ve uygulamayı açmadan sırada ne olduğunu gör.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-daili'nin takvimin için (**Takvim**, **Sıradaki**), **Alışveriş**, **Görevler**, **Alışkanlıklar**, doğum günü geri sayımı, bu akşamın yemeği, **Hızlı ekle** (seçtiğin 4 düğme) ve **Hızlı not** için widget'ları var.
+daili'nin takvimin (**Takvim**, **Sıradaki**, **Ay**), **Alışveriş**, **Görevler**, **Alışkanlıklar**, **Doğum günü geri sayımı**, **Bu akşamın yemeği**, **Hızlı ekle** ve **Hızlı not** için widget'ları var.
 
 1. Ana ekranında boş bir yere basılı tut.
 2. iPhone'da **Düzenle**, sonra **Widget Ekle** seçeneğine dokun. Android'de **Widget'lar** seçeneğine dokun.
 3. daili'yi bul, bir widget ve bir boyut seç.
 4. iPhone'da **Widget Ekle** düğmesine dokun. Android'de onu yerine sürükle.
 
-Görevleri, alışverişi ve alışkanlıkları doğrudan widget'ta işaretle. Çevrimdışıyken görev ve alışveriş işaretleri kalır, sonra gönderilir. **+** bir şey ekler; başka bir yere dokunursan daili açılır.
+Görevleri, alışverişi ve alışkanlıkları doğrudan widget'ta işaretle. **+** bir şey ekler; başka bir yere dokunursan daili açılır.
 
-**Takvim** widget'ı bağlı takvimleri ve telefon takvimlerini de gösterir. Yeni bir telefon etkinliği, daili'yi açtığında görünür.
+Android'de daha büyük Takvim, Sıradaki, Alışveriş, Görevler ve Alışkanlıklar widget'ları kaydırılabilir.
 
-iPhone'da kilit ekranı sıradaki etkinliğini, yeni not düğmesini ve sayaçları gösterebilir. Kilidi açana kadar başlıklar gizli kalır.
+**Takvim** widget'ı bağlı takvimleri ve telefon takvimlerini de gösterir, biten etkinlikleri gizler. Yeni bir telefon etkinliği, daili'yi açtığında görünür.
+
+iPhone'da kilit ekranında da daili widget'ları var. Bkz. **iPhone kilit ekranındaki widget'lar**.
 
 > Note: Bir widget etkin aileni ya da ayarlarında seçileni gösterir. Eski mi görünüyor? daili'yi aç.

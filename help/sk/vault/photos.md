@@ -3,17 +3,17 @@ id: vault-photos
 title: Fotky a albumy
 summary: Vytváraj albumy, pridávaj obrázky z galérie alebo fotoaparátu a pozri si všetky fotky na jednom mieste.
 keywords: fotky, obrázky, album, albumy, galéria, fotoaparát, odfotiť, všetky fotky, zdieľať fotku, zobraziť v
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-10
 ---
 Maj rodinné fotky roztriedené v albumoch.
 
-![Fotky s kartami albumov a riadkom o súkromí pod nimi. Zakrúžkované je tlačidlo ⋮ na prvom albume.](vault-photos)
+![Fotky so sklenenými priečinkami, prvý je Všetky fotky, a riadkom o súkromí pod nimi. Zakrúžkované je tlačidlo ⋮ na prvom albume.](vault-photos)
 
 1. Na domovskej obrazovke ťukni na **Fotky** a potom na album.
 2. Pre nový album ťukni na tlačidlo vpravo dole (**Nový album**). Napíš **Názov albumu** a ťukni na **Uložiť**.
 3. V albume ťukni na **+** a vyber **Z galérie** alebo **Odfotiť**.
 4. Ťukni na fotku a uvidíš ju vo veľkom, potiahnutím prejdeš na ďalšiu. Hore: **Poslať do inej aplikácie** alebo **Vymazať**.
-5. **Všetky fotky** ukáže fotky zo všetkých albumov spolu.
+5. **Všetky fotky**, prvý priečinok, ukáže fotky zo všetkých albumov spolu.
 
 Ak chceš album zmeniť alebo vymazať, ťukni na jeho **⋮** a potom na **Upraviť** alebo **Vymazať**.
 

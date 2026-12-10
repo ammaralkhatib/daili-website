@@ -3,13 +3,13 @@ id: start-sign-in
 title: Entrar com o Google, a Apple ou o e-mail
 summary: Crie uma conta ou entre de novo, e redefina sua senha se tiver esquecido.
 keywords: entrar, login, fazer login, cadastrar, criar conta, conta, google, apple, e-mail, senha, esqueci a senha, redefinir senha
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-10
 ---
 Você precisa de uma conta para usar o daili.
 
 ![A tela Entrar com Google e Apple no alto. A barra Criar conta, embaixo, está circulada.](start-sign-in)
 
-1. Abra o daili e toque em **Começar**. Num celular novo, abre a tela **Criar conta**.
+1. Abra o daili. Na primeira vez, toque em **Começar** ou em **Já tenho uma conta**.
 2. A barra de baixo troca de tela: **Criar conta** ou **Entrar**.
 3. Toque em **Continuar com o Google** ou **Continuar com a Apple**, no alto. Ou digite seu e-mail e sua senha abaixo de **ou com e-mail** e toque em **Entrar**.
 4. É novo por aqui e vai usar o e-mail? Preencha seu nome, seu e-mail e uma senha duas vezes, e toque em **Criar conta**.

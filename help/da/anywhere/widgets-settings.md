@@ -1,28 +1,26 @@
 ---
 id: anywhere-widgets-settings
 title: Vælg, hvad en widget viser
-summary: Vælg, hvilken familie og indkøbsliste en widget viser, hvis opgaver og vaner, ugestriben og knapperne i Tilføj hurtigt.
+summary: Vælg, hvilken familie en widget viser, hvis begivenheder, opgaver og vaner, indkøbslisten, ugestriben og knapperne i Tilføj hurtigt.
 keywords: widget, widgetindstillinger, rediger widget, omkonfigurer, familie, indkøbsliste, opgaver, vaner, kun mine, vis ugen, tilføj hurtigt, hjemmeskærm
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-Alle widgets på hjemmeskærmen har indstillinger.
-
 1. Hold fingeren på widgetten.
 2. På iPhone trykker du på **Rediger widget**. På Android 12 eller nyere trykker du på blyanten eller på Omkonfigurer. Ældre Android: når du tilføjer den.
 3. Vælg, hvad den skal vise. På Android trykker du så på **Færdig**.
 
-**Familie eller gruppe**: **Aktiv familie** følger daili, eller vælg én familie.
+**Familie eller gruppe**: **Aktiv familie** følger daili, eller vælg én.
 
-**Indkøb**: under **Liste** vælger du **Seneste** eller en af dine lister.
+**Kalender**: **Vis** er **Alle**, **Mine + ikke tildelt** eller **Kun mine**. På en stor widget slår du **Vis ugen** fra for at se flere begivenheder.
 
-**Opgaver**: under **Vis** vælger du **Mine** eller **Alle**. **Periode**: **I dag**, **Denne uge** eller **Alt**. **Tilføj til**: hvilken liste **+** åbner, **Senest brugte liste** eller en, du vælger.
+**Indkøb**: **Liste** er **Seneste** eller en af dine lister.
 
-**Vaner**: under **Vis** vælger du **Familie** eller **Kun mine**.
+**Opgaver**: **Vis** er **Mine** eller **Alle**. **Periode**: **I dag**, **Denne uge** eller **Alt**. **Tilføj til**: den liste, **+** åbner, **Senest brugte liste** eller en, du vælger.
 
-På den store **Kalender**-widget slår du **Vis ugen** fra for at se flere begivenheder.
+**Vaner**: **Vis** er **Familie** eller **Kun mine**.
 
 **Tilføj hurtigt**: **Knap 1** til **Knap 4**, hver **Begivenhed**, **Opgave**, **Punkt**, **Note**, **Vane** eller **Måltid**.
 
-Widgets på låseskærmen, **Tilføj hurtigt** og uret følger altid den aktive familie.
+Widgets på låseskærmen, **Tilføj hurtigt** og uret følger den aktive familie.
 
 > Note: På iPhone kræver indstillingerne og afkrydsning på widgetten iOS 17 eller nyere.

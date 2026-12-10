@@ -3,11 +3,11 @@ id: start-create-family
 title: Skapa din familj eller grupp
 summary: Starta en ny familj eller grupp så att alla delar en kalender och samma listor.
 keywords: skapa familj, ny familj, starta, ställa in, grupp, hushåll, familjenamn, färg, bild
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-10
 ---
 När du har loggat in ber daili dig att skapa en familj eller grupp, eller gå med i en.
 
-![Välkomstskärmen för nya användare. Knappen Skapa en familj eller grupp är inringad.](start-create-family)
+![Skärmen Välkommen efter att du har loggat in. Knappen Skapa en familj eller grupp är inringad.](start-create-family)
 
 1. Tryck på **Skapa en familj eller grupp**.
 2. Skriv ett namn under **Namn på familj eller grupp**, till exempel ”Familjen Lind” eller ”Fotbollslaget”.

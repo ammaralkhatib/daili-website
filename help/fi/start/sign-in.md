@@ -3,13 +3,13 @@ id: start-sign-in
 title: Kirjaudu Googlella, Applella tai sähköpostilla
 summary: Luo tili tai kirjaudu takaisin, ja nollaa salasana, jos olet unohtanut sen.
 keywords: kirjaudu, kirjautuminen, sisäänkirjautuminen, rekisteröidy, luo tili, tili, google, apple, sähköposti, salasana, unohtunut salasana, nollaa salasana
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-10
 ---
 Tarvitset tilin, jotta voit käyttää dailia.
 
 ![Kirjautumisnäyttö, jonka yläosassa ovat Google ja Apple. Alareunan Rekisteröidy-palkki on ympyröity.](start-sign-in)
 
-1. Avaa daili ja napauta **Aloita**. Uudessa puhelimessa avautuu näkymä **Luo tili**.
+1. Avaa daili. Napauta ensimmäisellä kerralla **Aloita** tai **Minulla on jo tili**.
 2. Alareunan palkki vaihtaa näkymää: **Rekisteröidy** tai **Kirjaudu sisään**.
 3. Napauta yläosassa **Jatka Googlella** tai **Jatka Applella**. Tai kirjoita kohdan **tai sähköpostilla** alle sähköpostiosoitteesi ja salasanasi ja napauta **Kirjaudu sisään**.
 4. Uusi käyttäjä sähköpostilla? Täytä nimi, sähköposti ja salasana kahdesti ja napauta sitten **Luo tili**.

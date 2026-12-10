@@ -1,28 +1,26 @@
 ---
 id: anywhere-widgets-settings
 title: Wybierz, co pokazuje widżet
-summary: Wybierz rodzinę dla widżetu, jego listę zakupów, czyje zadania i nawyki pokazuje, pasek tygodnia i przyciski szybkiego dodawania.
+summary: Wybierz rodzinę dla widżetu, czyje wydarzenia, zadania i nawyki pokazuje, listę zakupów, pasek tygodnia i przyciski szybkiego dodawania.
 keywords: widżet, ustawienia widżetu, edytuj widżet, rodzina, lista zakupów, zadania, nawyki, tylko moje, pokaż tydzień, szybkie dodawanie, ekran główny
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-Każdy widżet na ekranie głównym ma ustawienia.
-
 1. Przytrzymaj widżet.
-2. Na iPhonie dotknij opcji edycji widżetu. Na Androidzie 12 lub nowszym dotknij ołówka albo opcji ponownej konfiguracji. Starszy Android: gdy dodajesz widżet.
+2. Na iPhonie dotknij **Edytuj widżet**. Na Androidzie 12 lub nowszym dotknij ołówka albo opcji ponownej konfiguracji. Starszy Android: gdy dodajesz widżet.
 3. Wybierz, co ma pokazywać. Na Androidzie dotknij potem **Gotowe**.
 
-**Rodzina lub grupa**: **Aktywna rodzina** pokazuje rodzinę otwartą w daili. Możesz też wybrać jedną rodzinę.
+**Rodzina lub grupa**: **Aktywna rodzina** pokazuje rodzinę otwartą w daili. Możesz też wybrać jedną.
 
-**Zakupy**: w **Lista** wybierz **Najnowsza** albo jedną ze swoich list.
+**Kalendarz**: **Pokaż** to **Wszyscy**, **Moje + nieprzypisane** albo **Tylko moje**. Na dużym widżecie wyłącz **Pokaż tydzień**, żeby widzieć więcej wydarzeń.
 
-**Zadania**: w **Pokaż** wybierz **Moje** albo **Wszyscy**. **Okres**: **Dziś**, **Ten tydzień** albo **Wszystko**. **Dodaj do**: którą listę otwiera **+**, **Ostatnio używana lista** albo wybraną przez ciebie.
+**Zakupy**: **Lista** to **Najnowsza** albo jedna z twoich list.
 
-**Nawyki**: w **Pokaż** wybierz **Rodzina** albo **Tylko moje**.
+**Zadania**: **Pokaż** to **Moje** albo **Wszyscy**. **Okres**: **Dziś**, **Ten tydzień** albo **Wszystko**. **Dodaj do**: lista, którą otwiera **+**, czyli **Ostatnio używana lista** albo wybrana przez ciebie.
 
-Na dużym widżecie **Kalendarz** wyłącz **Pokaż tydzień**, żeby widzieć więcej wydarzeń.
+**Nawyki**: **Pokaż** to **Rodzina** albo **Tylko moje**.
 
 **Szybkie dodawanie**: od **Przycisk 1** do **Przycisk 4**, każdy to **Wydarzenie**, **Zadanie**, **Element**, **Notatka**, **Nawyk** albo **Posiłek**.
 
-Widżety na ekranie blokady, **Szybkie dodawanie** i zegarek zawsze pokazują aktywną rodzinę.
+Widżety na ekranie blokady, **Szybkie dodawanie** i zegarek pokazują aktywną rodzinę.
 
 > Note: Na iPhonie ustawienia i odhaczanie na widżecie wymagają iOS 17 lub nowszego.

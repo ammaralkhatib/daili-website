@@ -3,11 +3,11 @@ id: start-create-family
 title: Criar sua família ou grupo
 summary: Crie uma família ou um grupo novo para todo mundo compartilhar um calendário e as mesmas listas.
 keywords: criar família, nova família, começar, configurar, grupo, casa, nome da família, cor, foto
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-10
 ---
 Depois que você entra, o daili pede para você criar uma família ou um grupo, ou entrar em um.
 
-![A tela de boas-vindas para novos usuários. O botão Criar uma família ou um grupo está circulado.](start-create-family)
+![A tela de boas-vindas depois que você entra. O botão Criar uma família ou um grupo está circulado.](start-create-family)
 
 1. Toque em **Criar uma família ou um grupo**.
 2. Digite um nome em **Nome da família ou do grupo**, como “Família Silva” ou “Time de futebol”.

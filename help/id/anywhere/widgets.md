@@ -5,19 +5,21 @@ summary: Lihat rencana Anda, centang tugas dan belanjaan, atau tambahkan sesuatu
 keywords: widget, layar utama, layar kunci, iphone, android, kebiasaan, makan malam, tambah cepat, ulang tahun, centang, tambah widget, hitung mundur
 tipTitle: Rencana Anda di layar utama
 tipBody: Tambahkan widget daili dan lihat apa yang berikutnya tanpa membuka aplikasi.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-daili punya widget untuk kalender Anda (**Kalender**, **Berikutnya**), **Belanja**, **Tugas**, **Kebiasaan**, **Hitung mundur ulang tahun**, **Makan malam hari ini**, **Tambah cepat** (4 tombol pilihan Anda), dan **Catatan cepat**.
+daili punya widget untuk kalender Anda (**Kalender**, **Berikutnya**, **Bulan**), **Belanja**, **Tugas**, **Kebiasaan**, **Hitung mundur ulang tahun**, **Makan malam hari ini**, **Tambah cepat**, dan **Catatan cepat**.
 
 1. Tekan lama tempat kosong di layar utama.
 2. Di iPhone, ketuk **Edit**, lalu **Tambah Widget**. Di Android, ketuk **Widget**.
 3. Cari daili, pilih widget dan ukurannya.
 4. Di iPhone, ketuk **Tambah Widget**. Di Android, seret ke tempatnya.
 
-Centang tugas, belanjaan, dan kebiasaan langsung di widget. Saat offline, centang tugas dan belanjaan tetap ada dan dikirim nanti. **+** menambahkan sesuatu; ketuk di tempat lain untuk membuka daili.
+Centang tugas, belanjaan, dan kebiasaan langsung di widget. **+** menambahkan sesuatu; ketuk di tempat lain untuk membuka daili.
 
-Widget **Kalender** juga menampilkan kalender tertaut dan kalender ponsel. Acara ponsel yang baru muncul setelah Anda membuka daili.
+Di Android, widget Kalender, Berikutnya, Belanja, Tugas, dan Kebiasaan yang lebih besar bisa digulir.
 
-Di iPhone, layar kunci bisa menampilkan acara berikutnya, tombol catatan baru, dan penghitung. Judul tetap tersembunyi sampai Anda membuka kunci ponsel.
+Widget **Kalender** juga menampilkan kalender tertaut dan kalender ponsel, dan menyembunyikan acara yang sudah lewat. Acara ponsel yang baru muncul setelah Anda membuka daili.
+
+Di iPhone, layar kunci juga punya widget daili. Lihat **Widget di layar kunci iPhone Anda**.
 
 > Note: Widget menampilkan keluarga Anda yang aktif, atau yang dipilih di pengaturannya. Terlihat usang? Buka daili.

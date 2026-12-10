@@ -5,19 +5,21 @@ summary: Zie je planning, vink taken en boodschappen af of voeg iets toe — gew
 keywords: widget, widgets, beginscherm, toegangsscherm, iphone, android, gewoontes, avondeten, snel toevoegen, verjaardag, afvinken, widget toevoegen
 tipTitle: Je planning op je beginscherm
 tipBody: Voeg een daili-widget toe en zie wat er aankomt zonder de app te openen.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-daili heeft widgets voor je agenda (**Agenda**, **Eerstvolgend**), **Boodschappen**, **Taken**, **Gewoontes**, een verjaardagsaftelling, het avondeten van vanavond, **Snel toevoegen** (4 knoppen die je zelf kiest) en **Snelle notitie**.
+daili heeft widgets voor je agenda (**Agenda**, **Eerstvolgend**, **Maand**), **Boodschappen**, **Taken**, **Gewoontes**, **Aftellen naar verjaardag**, **Avondeten vanavond**, **Snel toevoegen** en **Snelle notitie**.
 
 1. Houd een lege plek op je beginscherm ingedrukt.
 2. Tik op iPhone op **Wijzig** en dan op **Voeg widget toe**. Tik op Android op **Widgets**.
 3. Zoek daili, kies een widget en een formaat.
 4. Tik op iPhone op **Voeg widget toe**. Sleep hem op Android op zijn plek.
 
-Vink taken, boodschappen en gewoontes direct op de widget af. Offline blijven vinkjes bij taken en boodschappen staan en worden ze later verstuurd. **+** voegt iets toe; tik ergens anders om daili te openen.
+Vink taken, boodschappen en gewoontes direct op de widget af. **+** voegt iets toe; tik ergens anders om daili te openen.
 
-De widget **Agenda** toont ook gekoppelde agenda's en de agenda's van je telefoon. Een nieuwe afspraak op je telefoon verschijnt zodra je daili opent.
+Op Android kun je in de grotere widgets Agenda, Eerstvolgend, Boodschappen, Taken en Gewoontes scrollen.
 
-Op de iPhone kan het toegangsscherm je volgende afspraak tonen, een knop voor een nieuwe notitie en tellers. Titels blijven verborgen tot je ontgrendelt.
+De widget **Agenda** toont ook gekoppelde agenda's en de agenda's van je telefoon, en verbergt afspraken die voorbij zijn. Een nieuwe afspraak op je telefoon verschijnt zodra je daili opent.
+
+Op de iPhone heeft het toegangsscherm ook daili-widgets. Zie **Widgets op het toegangsscherm van je iPhone**.
 
 > Note: Een widget toont je actieve gezin, of het gezin dat je in de instellingen koos. Verouderd? Open daili.

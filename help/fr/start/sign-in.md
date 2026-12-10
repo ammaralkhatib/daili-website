@@ -3,13 +3,13 @@ id: start-sign-in
 title: Se connecter avec Google, Apple ou un e-mail
 summary: Crée un compte ou reconnecte-toi, et réinitialise ton mot de passe si tu l'as oublié.
 keywords: se connecter, connexion, s'identifier, s'inscrire, créer un compte, compte, google, apple, e-mail, mot de passe, mot de passe oublié, réinitialiser
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-10
 ---
 Il te faut un compte pour utiliser daili.
 
 ![L'écran Connexion avec Google et Apple en haut. La barre Créer un compte en bas est entourée.](start-sign-in)
 
-1. Ouvre daili et touche **Commencer**. Sur un nouveau téléphone, l'écran **Créer un compte** s'ouvre.
+1. Ouvre daili. La première fois, touche **Commencer** ou **J’ai déjà un compte**.
 2. La barre en bas change d'écran : **Créer un compte** ou **Se connecter**.
 3. Touche **Continuer avec Google** ou **Continuer avec Apple** en haut. Ou, sous **ou par e-mail**, saisis ton e-mail et ton mot de passe, puis touche **Se connecter**.
 4. Nouveau avec un e-mail ? Remplis ton nom, ton e-mail et deux fois un mot de passe, puis touche **Créer un compte**.

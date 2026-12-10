@@ -5,19 +5,21 @@ summary: Näe suunnitelmasi, kuittaa tehtävät ja ostokset tai lisää jotain u
 keywords: widget, widgetit, kotinäyttö, lukitusnäyttö, iphone, android, tavat, illallinen, pikalisäys, syntymäpäivä, kuittaa, lisää widget
 tipTitle: Suunnitelmasi kotinäytöllä
 tipBody: Lisää daili-widget ja näe seuraavat menot avaamatta sovellusta.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-dailissa on widgetit kalenterille (**Kalenteri**, **Seuraavaksi**), **Ostokset**, **Tehtävät**, **Tavat**, syntymäpäivien lähtölaskenta, tämän illan illallinen, **Pikalisäys** (4 itse valitsemaasi painiketta) ja **Pikamuistiinpano**.
+dailissa on widgetit kalenterille (**Kalenteri**, **Seuraavaksi**, **Kuukausi**), **Ostokset**, **Tehtävät**, **Tavat**, **Syntymäpäivälaskuri**, **Tämän illan päivällinen**, **Pikalisäys** ja **Pikamuistiinpano**.
 
 1. Paina pitkään tyhjää kohtaa kotinäytöllä.
 2. Napauta iPhonessa **Muokkaa** ja sitten **Lisää widget**. Napauta Androidilla **Widgetit**.
 3. Etsi daili, valitse widget ja koko.
 4. Napauta iPhonessa **Lisää widget**. Vedä Androidilla widget paikalleen.
 
-Kuittaa tehtävät, ostokset ja tavat suoraan widgetissä. Ilman yhteyttä tehtävien ja ostosten kuittaukset säilyvät ja lähetetään myöhemmin. **+** lisää jotain; napauta muualle, niin daili avautuu.
+Kuittaa tehtävät, ostokset ja tavat suoraan widgetissä. **+** lisää jotain; napauta muualle, niin daili avautuu.
 
-**Kalenteri**-widget näyttää myös linkitetyt kalenterit ja puhelimen kalenterit. Uusi puhelimen tapahtuma näkyy, kun olet avannut dailin.
+Androidilla isompia Kalenteri-, Seuraavaksi-, Ostokset-, Tehtävät- ja Tavat-widgetejä voi vierittää.
 
-iPhonessa lukitusnäyttö voi näyttää seuraavan tapahtumasi, uuden muistiinpanon painikkeen ja laskureita. Otsikot pysyvät piilossa, kunnes avaat lukituksen.
+**Kalenteri**-widget näyttää myös linkitetyt kalenterit ja puhelimen kalenterit ja piilottaa menneet tapahtumat. Uusi puhelimen tapahtuma näkyy, kun olet avannut dailin.
+
+iPhonessa lukitusnäytöllä on myös daili-widgetejä. Katso **Widgetit iPhonen lukitusnäytöllä**.
 
 > Note: Widget näyttää aktiivisen perheesi tai sen, joka on valittu sen asetuksissa. Näyttääkö se vanhentuneelta? Avaa daili.

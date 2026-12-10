@@ -6,24 +6,26 @@ summary: See what's next, tick off shopping, to-dos and habits, and add things b
 keywords: apple watch, watch, wrist, complication, watch face, smart stack, shopping list, voice, dictation, quick note, to-dos, habits
 routes: /
 since: 1.8.0
-updated: 2026-11-10
+updated: 2026-12-10
 order: 2
 media: watch-up-next
 related: anywhere-widgets, lists-shopping, lists-todos, habits-tick
 ---
-Swipe between four pages: **Up next** with your next events, tonight's dinner and next birthday, your shopping list, **To-dos**, and **Habits**.
+Swipe between four pages: **Up next** (next events, tonight's dinner, next birthday), **Shopping**, **To-dos** and **Habits**.
 
 ![Up next on the watch: a birthday today, Pizza for tonight, and Emma's birthday in 4 days.](watch-up-next)
 
-1. daili usually appears on your watch by itself with the iPhone app. If not, in the iPhone's **Watch** app, tap **My Watch**, then **Install** next to daili under **Available Apps**.
-2. Open daili on your iPhone once, so the watch gets your sign-in.
+1. daili usually comes to your watch with the iPhone app. If not, in the iPhone's **Watch** app, tap **My Watch**, then **Install** next to daili.
+2. Open daili on your iPhone once to sign the watch in.
 3. Open daili on the watch.
 
-Tap a row to tick it off. On the shopping list and to-dos, tap again within 3 seconds to undo.
+**Shopping** shows all your lists; a dot marks the last one opened. **To-dos** shows yours and nobody's, dated or not.
+
+Tap a row to tick it off. On lists and to-dos, tap again within 3 seconds to undo.
 
 ![The To-dos page on the watch with two open tasks, due today and tomorrow.](watch-todos)
 
-By voice: tap the pencil on **Up next** for a quick note, or **Add item** on the shopping list.
+By voice: the pencil on **Up next** for a quick note, or **Add item** in a list.
 
 ![The Groceries list on the watch, with Add item at the top.](watch-shopping)
 
@@ -31,4 +33,4 @@ By voice: tap the pencil on **Up next** for a quick note, or **Add item** on the
 
 Press and hold the watch face, tap **Edit**, swipe to **Complications** and pick daili: **Next up** (also in the Smart Stack) or **Quick note**.
 
-> Note: The watch needs a paired iPhone with daili. After an update, open daili on your iPhone once.
+> Note: The watch needs a paired iPhone with daili, opened once after each update.

@@ -5,19 +5,21 @@ summary: Se planene dine, kryss av oppgaver og innkjøp, eller legg til noe nytt
 keywords: widget, widgeter, hjem-skjerm, låseskjerm, iphone, android, vaner, middag, hurtig legg til, bursdag, kryss av, legg til widget
 tipTitle: Planen din på Hjem-skjermen
 tipBody: Legg til en daili-widget, og se hva som skjer nå, uten å åpne appen.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-daili har widgeter for kalenderen (**Kalender**, **Neste**), **Innkjøp**, **Oppgaver**, **Vaner**, nedtelling til bursdager, kveldens middag, **Legg til raskt** (4 knapper du velger selv) og **Hurtignotat**.
+daili har widgeter for kalenderen (**Kalender**, **Neste**, **Måned**), **Innkjøp**, **Oppgaver**, **Vaner**, **Bursdagsnedtelling**, **Middag i kveld**, **Legg til raskt** og **Hurtignotat**.
 
 1. Hold fingeren på et tomt sted på Hjem-skjermen.
 2. På iPhone trykker du på **Rediger** og så på **Legg til widget**. På Android trykker du på **Moduler**.
 3. Finn daili, velg en widget og en størrelse.
 4. På iPhone trykker du på **Legg til widget**. På Android drar du den på plass.
 
-Kryss av oppgaver, innkjøp og vaner rett på widgeten. Uten nett blir avkryssinger av oppgaver og innkjøp stående og sendes senere. **+** legger til noe; trykk et annet sted, så åpnes daili.
+Kryss av oppgaver, innkjøp og vaner rett på widgeten. **+** legger til noe; trykk et annet sted, så åpnes daili.
 
-Widgeten **Kalender** viser også tilknyttede kalendere og telefonens kalendere. En ny hendelse på telefonen vises når du har åpnet daili.
+På Android kan du rulle i de større widgetene Kalender, Neste, Innkjøp, Oppgaver og Vaner.
 
-På iPhone kan låseskjermen vise **Neste**, en knapp for et nytt notat og tellere. Titler er skjult til du låser opp.
+Widgeten **Kalender** viser også tilknyttede kalendere og telefonens kalendere, og skjuler hendelser som er over. En ny hendelse på telefonen vises når du har åpnet daili.
+
+På iPhone har låseskjermen også daili-widgeter. Se **Widgeter på låseskjermen på iPhone**.
 
 > Note: En widget viser den aktive familien din, eller den som er valgt i innstillingene for widgeten. Ser den utdatert ut? Åpne daili.

@@ -3,13 +3,13 @@ id: start-sign-in
 title: Masuk dengan Google, Apple, atau email
 summary: Buat akun atau masuk lagi, dan atur ulang kata sandi kalau Anda lupa.
 keywords: masuk, login, daftar, registrasi, buat akun, google, apple, email, kata sandi, lupa kata sandi, atur ulang kata sandi
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-10
 ---
 Anda perlu akun untuk memakai daili.
 
 ![Layar Masuk dengan Google dan Apple di atas. Bilah Daftar di bawah dilingkari.](start-sign-in)
 
-1. Buka daili dan ketuk **Mulai**. Di ponsel baru, layar **Buat akun** yang terbuka.
+1. Buka daili. Saat pertama kali, ketuk **Mulai** atau **Saya sudah punya akun**.
 2. Bilah di bawah berpindah layar: **Daftar** atau **Masuk**.
 3. Ketuk **Lanjutkan dengan Google** atau **Lanjutkan dengan Apple** di atas. Atau, di bawah **atau dengan email**, ketik email dan kata sandi Anda, lalu ketuk **Masuk**.
 4. Baru dengan email? Isi nama, email, dan kata sandi dua kali, lalu ketuk **Buat akun**.

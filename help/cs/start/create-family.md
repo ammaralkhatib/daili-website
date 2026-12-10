@@ -3,11 +3,11 @@ id: start-create-family
 title: Vytvořit rodinu nebo skupinu
 summary: Založ novou rodinu nebo skupinu, aby všichni sdíleli jeden kalendář a stejné seznamy.
 keywords: vytvořit rodinu, nová rodina, začít, nastavit, skupina, domácnost, název rodiny, barva, obrázek
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-10
 ---
 Po přihlášení tě daili nabídne vytvoření rodiny nebo skupiny, nebo připojení k nějaké existující.
 
-![Uvítací obrazovka pro nové uživatele. Zakroužkované je tlačítko Vytvořit rodinu nebo skupinu.](start-create-family)
+![Obrazovka Vítej po přihlášení. Zakroužkované je tlačítko Vytvořit rodinu nebo skupinu.](start-create-family)
 
 1. Klepni na **Vytvořit rodinu nebo skupinu**.
 2. Napiš název do pole **Název rodiny nebo skupiny**, třeba „Novákovi“ nebo „Fotbalový tým“.

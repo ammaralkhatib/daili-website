@@ -3,17 +3,17 @@ id: vault-photos
 title: Foton och album
 summary: Skapa album, lägg till bilder från bildbiblioteket eller kameran, och se alla foton på ett ställe.
 keywords: foton, bilder, album, bildbibliotek, galleri, kamerarulle, ta foto, alla foton, dela foto, visa i
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-10
 ---
 Förvara familjens foton sorterade i album.
 
-![Foton med albumkort och integritetsraden under dem. Knappen ⋮ på det första albumet är inringad.](vault-photos)
+![Foton med glasmappar, Alla foton först, och integritetsraden under dem. Knappen ⋮ på det första albumet är inringad.](vault-photos)
 
-1. Tryck på **Foton** på startskärmen och sedan på ett album.
+1. Tryck på **Foton** på startskärmen, sedan på ett album.
 2. För ett nytt album trycker du på knappen längst ned till höger (**Nytt album**). Skriv ett **Albumnamn** och tryck på **Spara**.
 3. Tryck på **+** i ett album och välj **Från bildbiblioteket** eller **Ta foto**.
 4. Tryck på ett foto för att se det i stort format, och svep till nästa. Högst upp: **Skicka till en annan app** eller **Ta bort**.
-5. **Alla foton** visar fotona från alla album tillsammans.
+5. **Alla foton**, den första mappen, visar fotona från alla album tillsammans.
 
 För att ändra eller ta bort ett album trycker du på dess **⋮** och sedan på **Redigera** eller **Ta bort**.
 

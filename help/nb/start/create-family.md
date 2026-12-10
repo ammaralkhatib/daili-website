@@ -3,11 +3,11 @@ id: start-create-family
 title: Opprett familien eller gruppen din
 summary: Start en ny familie eller gruppe, så alle deler én kalender og de samme listene.
 keywords: opprett familie, ny familie, kom i gang, sett opp, gruppe, husstand, familienavn, farge, bilde
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-10
 ---
 Når du har logget inn, ber daili deg opprette en familie eller gruppe, eller bli med i en.
 
-![Velkomstskjermen for nye brukere. Knappen Opprett en familie eller gruppe er ringet inn.](start-create-family)
+![Skjermen Velkommen etter at du har logget inn. Knappen Opprett en familie eller gruppe er ringet inn.](start-create-family)
 
 1. Trykk på **Opprett en familie eller gruppe**.
 2. Skriv et navn under **Navn på familie eller gruppe**, for eksempel «Familien Hansen» eller «Fotballaget».

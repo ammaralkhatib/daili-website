@@ -3,13 +3,13 @@ id: start-sign-in
 title: Logg inn med Google, Apple eller e-post
 summary: Lag en konto eller logg inn igjen, og tilbakestill passordet hvis du har glemt det.
 keywords: logg inn, innlogging, registrer, opprett konto, konto, google, apple, e-post, passord, glemt passord, tilbakestill passord
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-10
 ---
 Du trenger en konto for å bruke daili.
 
 ![Skjermen Logg inn med Google og Apple øverst. Linjen Opprett konto nederst er ringet inn.](start-sign-in)
 
-1. Åpne daili, og trykk på **Kom i gang**. På en ny telefon åpnes skjermen **Opprett konto**.
+1. Åpne daili. Første gang trykker du på **Kom i gang** eller **Jeg har allerede en konto**.
 2. Linjen nederst bytter skjerm: **Opprett konto** eller **Logg inn**.
 3. Trykk på **Fortsett med Google** eller **Fortsett med Apple** øverst. Eller skriv inn e-post og passord under **eller med e-post**, og trykk på **Logg inn**.
 4. Ny med e-post? Fyll inn navn, e-post og et passord to ganger, og trykk så på **Opprett konto**.

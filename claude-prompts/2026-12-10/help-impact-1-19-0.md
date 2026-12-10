@@ -679,78 +679,78 @@ link from a birthdays article to `lists-wish-lists` would fit (Part 004 left bir
 
 ### List items
 
-#### [ ] #709 Release: widgets help article (new look, Month, scroll lists, calendar Show filter), store shots, Android picker PNGs (#455 #402 #80 #429)
+#### [x] #709 Release: widgets help article (new look, Month, scroll lists, calendar Show filter), store shots, Android picker PNGs (#455 #402 #80 #429)
 
 Home widgets got a new look (13 sizes) and the lock screen got 3 new widgets (Today, Dinner, Birthday) + box sizes for To-dos and Shopping. Help impact lines are in reports 2026-12-07/047-059 and 099-103. Android preview PNGs: calendar, habits, shopping, todo, meals in drawable-nodpi + drawable-night-nodpi. Do it after Ammar's phone checks say the look is right.
 2026-12-09 (#402 Month widget, app 2026-12-08/018-021): help article gets the Month widget - iPhone Large (iPad also Extra Large); Android 4x4, resizable down to 3x3 (dots on a narrow tile); '<' '>' switch the month inside the widget (last month ... 3 ahead), 'Today' or the month name goes back; tap a day opens it in the calendar; '+' adds an event; Android only: 'Background' 100/75/50/25/0 % in the widget settings. Exact text: report 021 'Help impact'. Also: Android 8-11 picker preview PNG for the Month widget + store shots of it.
 2026-12-09 (#80 scroll lists, app 2026-12-09/008-012, chat 73.6): on Android the medium and tall Calendar, To-dos, Shopping, Habits widgets (and the narrow tall To-dos, Shopping, Habits) and the medium Next up widget now scroll - swipe through every item, no '+N more'; tick right in the list in To-dos, Shopping, Habits. Small widgets do not change. iPhone: nothing changes (Apple widgets cannot scroll). Exact text: report 012 'Help impact'. Picker previews (XML + PNG) of Calendar, To-dos, Shopping, Habits, Next up still show the old fixed look - redo them.
 2026-12-09 (#429 calendar filter, app 2026-12-09/013-014): the Calendar widget hides events that are over, and has a 'Show' setting (Everyone / Mine + no one assigned / Only mine) - iPhone: touch and hold the widget, Edit widget; Android: long-press the widget, settings. Exact text: report 014 'Help impact'. Do it after phone check #799.
 
-#### [ ] #682 Help at the release help sync: Apple Watch - shopping page lists all shopping lists, My to-dos shows mine + nobody's with any date (#649) + new watch pictures (tool/watch-shots.sh)
+#### [x] #682 Help at the release help sync: Apple Watch - shopping page lists all shopping lists, My to-dos shows mine + nobody's with any date (#649) + new watch pictures (tool/watch-shots.sh)
 
 (no note — the title says it)
 
-#### [ ] #533 Help pictures: new shots for vault-photos and vault-documents (glass folders), alt text 'folder cards' becomes 'glass folders'
+#### [x] #533 Help pictures: new shots for vault-photos and vault-documents (glass folders), alt text 'folder cards' becomes 'glass folders' — alt texts now say "glass folders" (vault-documents, vault-photos), all locales; pictures owed
 
 The texts stay true. Only the pictures show the old white cards. Do it at the next release help sync. Optional text: 'All photos is the first folder and shows ...'.
 
 ### Report lines
 
-#### [ ] app 2026-11-30/007-welcome-floating-tiles.md
+#### [x] app 2026-11-30/007-welcome-floating-tiles.md
 
 none (nothing shipped). When the screen ships: first start: 4 slides → one welcome screen.
 
-#### [ ] app 2026-11-30/009-welcome-floating-tiles-own-tilt.md
+#### [x] app 2026-11-30/009-welcome-floating-tiles-own-tilt.md
 
 first start: 4 slides → one welcome screen (tap a tile to see what a feature does; "Get started"
 and "I already have an account").
 
-#### [ ] app 2026-11-30/010-welcome-old-slides-cleanup.md
+#### [=] app 2026-11-30/010-welcome-old-slides-cleanup.md — already true (no article describes the tablet sign-in panel)
 
 tablet sign-in panel picture → still feature tiles (no article text changes).
 
-#### [ ] app 2026-11-30/012-welcome-all-tiles-scroll.md
+#### [=] app 2026-11-30/012-welcome-all-tiles-scroll.md — already true (its Help impact is "none")
 
 none (no Help article talks about the welcome screen; Planning Claude checked this on 2026-11-30)
 
-#### [ ] app 2026-12-02/003-glass-folders-photos.md
+#### [x] app 2026-12-02/003-glass-folders-photos.md
 
 `vault-photos`: the text stays true ("All photos shows the photos of every album together";
 ⋮ → Edit / Delete), but its picture `vault-photos` shows the old white album cards — it needs a
 new screenshot at the release help sync. Optional text tweak: "**All photos** is the first
 folder and shows …".
 
-#### [ ] app 2026-12-02/004-glass-folders-documents.md
+#### [x] app 2026-12-02/004-glass-folders-documents.md
 
 `vault-documents`: the text stays true (folders, ⋮ → Edit / Delete), but its picture shows the
 old white folder cards and its alt text says "folder cards" — new screenshot (and alt text
 "glass folders") at the release help sync. `vault-photos` needs its new picture too (report 003).
 
-#### [ ] app 2026-12-02/006-fixup-glass-folders.md
+#### [P] app 2026-12-02/006-fixup-glass-folders.md — picture only (#533)
 
 pictures only (#533). The help text stays true: `vault-photos` / `vault-documents` say "A small
 tag marks albums / folders shown only in this one" and never say where the tag sits. Their
 pictures (and the alt texts "album cards" / "folder cards") are already owed in #533. The new
 shots should show the tag inside the folder and a document picture.
 
-#### [ ] app 2026-12-02/009-fixup-glass-folders-front-line.md
+#### [P] app 2026-12-02/009-fixup-glass-folders-front-line.md — picture only (#533)
 
 pictures only (#533) — the new folder shots should show the thin line on the front photo. No
 help text changes.
 
-#### [ ] app 2026-12-06/002-vault-share-from-inside.md
+#### [x] app 2026-12-06/002-vault-share-from-inside.md
 
 `vault-sharing`: "Share with family" and "Stop sharing" are also in the ⋮ menu inside the folder / album.
 
-#### [ ] app 2026-12-06/003-vault-loading-sign.md
+#### [x] app 2026-12-06/003-vault-loading-sign.md
 
 `vault-sharing`: a shared file shows a loading sign while this phone loads it; the clock means "waits for a family phone".
 
-#### [ ] app 2026-12-06/004-vault-sync-on-open-and-pull.md
+#### [x] app 2026-12-06/004-vault-sync-on-open-and-pull.md
 
 `vault-sharing`: pull down in a shared folder / album to check for new files.
 
-#### [ ] app 2026-12-06/031-nutrition-setup-entry-points.md
+#### [-] skipped: not on in 1.19.0 (Nutrition stays hidden, its 5 articles keep `since: 99.0.0`) app 2026-12-06/031-nutrition-setup-entry-points.md
 
 - new screen `/nutrition` (the setup, Welcome back, the simple Today) — hidden behind the release switch
 - new screen `/nutrition/settings` — hidden behind the release switch
@@ -759,26 +759,26 @@ help text changes.
 - The help rows link to the article ids `nutrition-scan` (web `nutrition/scan`) and
   `nutrition-support` (web `nutrition/support`). These articles must exist before the release.
 
-#### [ ] app 2026-12-06/032-nutrition-today.md
+#### [-] skipped: not on in 1.19.0 (Nutrition stays hidden, its 5 articles keep `since: 99.0.0`) app 2026-12-06/032-nutrition-today.md
 
 - new screen `/nutrition` (the diary day: week strip, ring, meals, + sheet, quick add, care card).
   Hidden behind the release switch.
 
-#### [ ] app 2026-12-06/033-nutrition-camera-barcode.md
+#### [-] skipped: not on in 1.19.0 (Nutrition stays hidden, its 5 articles keep `since: 99.0.0`) app 2026-12-06/033-nutrition-camera-barcode.md
 
 new screen `/nutrition/scan` (hidden behind the release switch).
 
-#### [ ] app 2026-12-06/034-nutrition-result.md
+#### [-] skipped: not on in 1.19.0 (Nutrition stays hidden, its 5 articles keep `since: 99.0.0`) app 2026-12-06/034-nutrition-result.md
 
 new screen `/nutrition/entry/:id` (hidden behind the release switch). The help article
 `nutrition-scan` should explain: the range and "Changed by you", the swap chips, "Often
 forgotten", and "Report this result" (sends what the AI answered, never the photo).
 
-#### [ ] app 2026-12-06/035-nutrition-meal-plan-recipes.md
+#### [-] skipped: not on in 1.19.0 (Nutrition stays hidden, its 5 articles keep `since: 99.0.0`) app 2026-12-06/035-nutrition-meal-plan-recipes.md
 
 recipe page — a "Nutrition per portion" card; meal plan — a "Log" button on today's meals; both only on a phone with Nutrition on (hidden behind the release switch).
 
-#### [ ] app 2026-12-06/036-nutrition-polish.md
+#### [-] skipped: not on in 1.19.0 (Nutrition stays hidden, its 5 articles keep `since: 99.0.0`) app 2026-12-06/036-nutrition-polish.md
 
 - new screens `/nutrition`, `/nutrition/scan`, `/nutrition/entry/:id`, `/nutrition/settings`;
 - a "Nutrition per portion" card on the recipe page;
@@ -786,23 +786,23 @@ recipe page — a "Nutrition per portion" card; meal plan — a "Log" button on 
 
 All of them are hidden until the release switch is on. Help articles: website prompt `005-nutrition-help`. The app's Nutrition `help.*` keys have no help shots yet. They are listed in `test/tool/help_shots_keys_test.dart` `_waitingForShots`, and the release that turns the switch on must add the shots and remove that entry.
 
-#### [ ] app 2026-12-07/006-fixup-nutrition-round-1.md
+#### [-] skipped: not on in 1.19.0 (Nutrition stays hidden, its 5 articles keep `since: 99.0.0`) app 2026-12-07/006-fixup-nutrition-round-1.md
 
 `nutrition-estimates`: the Nutrition settings row "How the estimates work" now opens the estimates
 article (web `nutrition/estimates`) instead of the scan article.
 
-#### [ ] app 2026-12-07/008-documents-scan-document.md
+#### [x] app 2026-12-07/008-documents-scan-document.md
 
 `vault-documents`: the Add sheet has a new 4th row, "Scan document". It opens the phone's scanner and
 saves all pages as one PDF in the folder. The article needs one line about it.
 
-#### [ ] app 2026-12-07/031-watch-todos-mine-and-nobodys-any-date.md
+#### [x] app 2026-12-07/031-watch-todos-mine-and-nobodys-any-date.md
 
 watch / to-dos help (if an article describes the watch's "My to-dos"): the page now also shows to-dos
 without a date that belong to nobody, and to-dos due later than a week (with a short date), up to 50,
 then "+N".
 
-#### [ ] app 2026-12-07/032-watch-shopping-list-of-lists.md
+#### [x] app 2026-12-07/032-watch-shopping-list-of-lists.md
 
 - Apple Watch help article: the shopping page now starts with all your shopping lists — tap one to
   open it, "‹ Shopping" goes back; the list opened last has a dot; Siri's "Add to my Daili list"
@@ -812,49 +812,49 @@ then "+N".
   `shopping` shot is now level 1; `-DailiWatchDemoPage shopping-list` shows an opened list if a
   picture of level 2 is wanted — it is not in the script's shot list).
 
-#### [ ] app 2026-12-07/048-widgets-ios-calendar.md
+#### [=] app 2026-12-07/048-widgets-ios-calendar.md — already true (no article describes the "Today / Coming up" columns or a widget size)
 
 `none` for the in-app Help screens — the widget look changed (one list in the medium size, green bar
 for the running event), but nothing a user does is different. If the Help center has a widget
 picture or describes the "Today / Coming up" columns, that text is now out of date.
 
-#### [ ] app 2026-12-07/049-widgets-ios-habits.md
+#### [=] app 2026-12-07/049-widgets-ios-habits.md — already true (no article describes the Habits widget look)
 
 `widgets` (Habits widget article, if it describes the look): medium now shows a big ring on the
 left and one list of habits on the right; when all habits are done the widget shows a full ring
 with a check and confetti; the words "All done for today!" are no longer on the iPhone widget.
 
-#### [ ] app 2026-12-07/050-widgets-ios-shopping-todos.md
+#### [-] app 2026-12-07/050-widgets-ios-shopping-todos.md — skipped: optional "Family" group line; anywhere-widgets-settings is at the 150-word cap (listed in report 007)
 
 `none` for the in-app Help screens: nothing a user does is different (ticks, "+", settings all
 work as before). New for the user to see: the large To-dos widget on a "Mine" setting now also
 shows the family's to-dos in a "Family" group. If the Help center describes what the To-dos
 widget shows, add that line.
 
-#### [ ] app 2026-12-07/051-widgets-ios-nextup-dinner.md
+#### [=] app 2026-12-07/051-widgets-ios-nextup-dinner.md — already true (its Help impact is "none")
 
 `none` — only the widget look changed; nothing a user does is different.
 
-#### [ ] app 2026-12-07/052-widgets-android-calendar.md
+#### [=] app 2026-12-07/052-widgets-android-calendar.md — already true (no article describes the columns)
 
 `none` for the in-app Help screens — the widget looks different (one list in the medium size, green
 bar for the running event), but nothing a user does is different. If the Help center shows a widget
 picture or describes the "Today / Coming up" columns, that text is out of date (same note as 048).
 
-#### [ ] app 2026-12-07/053-widgets-android-habits.md
+#### [=] app 2026-12-07/053-widgets-android-habits.md — already true (no article describes the Habits widget look)
 
 `widgets` (Habits widget article, if it describes the look): on Android too, the medium size now
 shows a big ring on the left and one list of habits on the right, and when all habits are done
 the widget shows a full ring with a check and a little confetti.
 
-#### [ ] app 2026-12-07/058-widgets-android-shopping-todos.md
+#### [-] app 2026-12-07/058-widgets-android-shopping-todos.md — skipped: same optional "Family" line as 050 (word cap)
 
 `none` for the in-app Help screens: ticks, "+" and settings all work as before. New for the user
 to see: the large To-dos widget set to "Mine" now also shows the family's to-dos in a "Family"
 group (on both phones now). If the Help center describes what the To-dos widget shows, add that
 line.
 
-#### [ ] app 2026-12-07/059-widgets-android-nextup-dinner-full-suite.md
+#### [P] app 2026-12-07/059-widgets-android-nextup-dinner-full-suite.md — picture only (anywhere-widgets hand-made home-screen shot, new look)
 
 For the whole series 047–059: no Help article shows a picture of a widget size. `anywhere-widgets`
 only has a planned picture (`mediaPending: hand-made screenshot of the phone home screen with daili
@@ -864,36 +864,36 @@ also shows the family's to-dos in a "Family" group — `anywhere-widgets` or
 `anywhere-widgets-settings` could add one line about it. Everything users DO (ticks, "+",
 settings) is unchanged.
 
-#### [ ] app 2026-12-07/090-weather-texts-unused-keys-sheet-x-save-to-row.md
+#### [=] app 2026-12-07/090-weather-texts-unused-keys-sheet-x-save-to-row.md — already true (start-weather checked sentence by sentence at the tag)
 
 none — no help article quotes the weather setting; the texts only appear in Settings, the Today
 settings sheet, the setting's info sheet and the Weather screen.
 
-#### [ ] app 2026-12-07/100-lock-widgets-circles-and-signed-out.md
+#### [x] app 2026-12-07/100-lock-widgets-circles-and-signed-out.md
 
 `widgets` help article: the lock-screen circles look different — To-dos shows a small list and
 the number, Shopping a cart and the number, Habits a ring with "4/9"; signed out they show a dash.
 If the article describes or shows the old circles, it needs the new look.
 
-#### [ ] app 2026-12-07/101-lock-widgets-next-up-box-and-line.md
+#### [x] app 2026-12-07/101-lock-widgets-next-up-box-and-line.md
 
 `widgets` article (lock-screen part): the Next up box now shows the time big on the left and the
 name on two lines; the Next up line by the date starts with a calendar icon and the time.
 
-#### [ ] app 2026-12-07/102-lock-widgets-boxes-today-todos-shopping.md
+#### [x] app 2026-12-07/102-lock-widgets-boxes-today-todos-shopping.md
 
 `widgets` article (lock-screen part): three new lock-screen boxes — Today (next three events of
 today), To-dos (how many are due + the first two names) and Shopping (the list, the number, the
 things). To-dos and Shopping now come in two sizes in the lock-screen gallery (circle and box).
 
-#### [ ] app 2026-12-07/103-lock-widgets-boxes-dinner-birthday-full-suite.md
+#### [x] app 2026-12-07/103-lock-widgets-boxes-dinner-birthday-full-suite.md
 
 `widgets` article (lock-screen part): five new lock-screen boxes on the iPhone — Today, To-dos,
 Shopping, Dinner (tonight's dinner) and Birthday (the next birthday, how many days, "turns 8") —
 and the new look of the circles (To-dos list sign, Shopping cart, Habits ring; dimmed with "–"
 when signed out). To-dos and Shopping come in two sizes (circle and box).
 
-#### [ ] app 2026-12-08/021-month-widget-android-background-full-suite.md
+#### [x] app 2026-12-08/021-month-widget-android-background-full-suite.md
 
 widgets help article: add the Month widget — iPhone Large (and Extra Large on the iPad);
 Android 4×4, resizable down to 3×3 (dots on a narrow tile); "<" ">" switch the month inside the
@@ -901,29 +901,29 @@ widget (last month … 3 ahead), "Today" or the month name goes back; tap a day 
 calendar; "+" adds an event; Android only: "Background" (100 / 75 / 50 / 25 / 0 %) in the
 widget's settings (long-press → settings / Reconfigure).
 
-#### [ ] app 2026-12-08/030-documents-scan-buttons-and-edge-cut-xml-ok.md
+#### [x] app 2026-12-08/030-documents-scan-buttons-and-edge-cut-xml-ok.md
 
 `vault-documents`: Scan buttons on the Documents screen (it asks for the folder after the scan)
 and inside a folder (above +); scanned pages are trimmed a little at every edge.
 
-#### [ ] app 2026-12-09/008-widgets-scroll-data-helper-calendar.md
+#### [x] app 2026-12-09/008-widgets-scroll-data-helper-calendar.md
 
 widgets article: on Android the medium and tall Calendar widget scrolls — swipe through every event of
 the next two weeks; no "+N more" on those sizes.
 
-#### [ ] app 2026-12-09/009-widgets-scroll-todos.md
+#### [x] app 2026-12-09/009-widgets-scroll-todos.md
 
 widgets article: on Android the medium and tall To-dos widget scrolls — swipe to your last to-do; ticking a to-do works right inside the list.
 
-#### [ ] app 2026-12-09/010-widgets-scroll-shopping.md
+#### [x] app 2026-12-09/010-widgets-scroll-shopping.md
 
 widgets article: on Android the medium and tall Shopping widget scrolls — swipe to the last item; tick items right in the list. The medium Shopping widget shows one column now (it had two).
 
-#### [ ] app 2026-12-09/011-widgets-scroll-habits.md
+#### [x] app 2026-12-09/011-widgets-scroll-habits.md
 
 widgets article: on Android the medium and tall Habits widget scrolls — swipe to your last habit; ticking a habit works right inside the list.
 
-#### [ ] app 2026-12-09/012-widgets-scroll-nextup-full-suite.md
+#### [x] app 2026-12-09/012-widgets-scroll-nextup-full-suite.md
 
 widgets article: on Android the medium and tall Calendar, To-dos, Shopping and Habits widgets (and
 the narrow tall ones for To-dos, Shopping and Habits), plus the medium Next up widget, now scroll:
@@ -931,19 +931,19 @@ swipe through every item instead of "+N more". In To-dos, Shopping and Habits yo
 the list without opening the app. The small widgets do not change. On the iPhone nothing changes:
 widgets there cannot scroll, so they still show what fits and "+N more".
 
-#### [ ] app 2026-12-09/013-calendar-widget-filter-data-android.md
+#### [x] app 2026-12-09/013-calendar-widget-filter-data-android.md
 
 widgets article (Android part): the Calendar widget hides events that are over, and has a "Show"
 setting (Everyone · Mine + no one assigned · Only mine) in its settings (long-press → settings /
 "Reconfigure").
 
-#### [ ] app 2026-12-09/014-calendar-widget-filter-iphone-full-suite.md
+#### [x] app 2026-12-09/014-calendar-widget-filter-iphone-full-suite.md
 
 widgets article: the Calendar widget hides events that are over, and has a "Show" setting (Everyone ·
 Mine + no one assigned · Only mine) — iPhone: touch and hold the widget → Edit widget; Android:
 long-press the widget → settings.
 
-#### [ ] api 2026-12-07/040-shift-types-allow-24-hours.md
+#### [=] api 2026-12-07/040-shift-types-allow-24-hours.md — already true (calendar-shift-plan never says start and end must differ)
 
 none — no help text in this repo says start and end must differ (searched `resources/` and
 `lang/`). The help center on daili.app lives in another repo; Planning Claude should check its

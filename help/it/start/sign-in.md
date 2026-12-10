@@ -3,13 +3,13 @@ id: start-sign-in
 title: Accedere con Google, Apple o e-mail
 summary: Crea un account o accedi di nuovo, e reimposta la password se l'hai dimenticata.
 keywords: accedere, accesso, login, registrarsi, registrazione, creare account, google, apple, e-mail, password, password dimenticata, reimpostare password
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-10
 ---
 Ti serve un account per usare daili.
 
 ![La schermata Accedi con Google e Apple in alto. La barra Registrati in basso è cerchiata.](start-sign-in)
 
-1. Apri daili e tocca **Inizia**. Su un telefono nuovo si apre la schermata **Crea un account**.
+1. Apri daili. La prima volta, tocca **Inizia** o **Ho già un account**.
 2. La barra in basso cambia schermata: **Registrati** o **Accedi**.
 3. Tocca **Continua con Google** o **Continua con Apple** in alto. Oppure, sotto **oppure con l'email**, inserisci e-mail e password e tocca **Accedi**.
 4. Sei nuovo e usi l'e-mail? Inserisci nome, e-mail e due volte una password, poi tocca **Crea un account**.

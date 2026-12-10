@@ -3,11 +3,11 @@ id: start-create-family
 title: Je gezin of groep aanmaken
 summary: Begin een nieuw gezin of een nieuwe groep, zodat iedereen één agenda en dezelfde lijsten deelt.
 keywords: gezin aanmaken, nieuw gezin, beginnen, instellen, groep, huishouden, gezinsnaam, kleur, familie, foto
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-10
 ---
 Na het inloggen vraagt daili of je een gezin of groep wilt aanmaken, of je bij een bestaande wilt aansluiten.
 
-![Het welkomstscherm voor nieuwe gebruikers. De knop Gezin of groep aanmaken is omcirkeld.](start-create-family)
+![Het scherm Welkom na het inloggen. De knop Gezin of groep aanmaken is omcirkeld.](start-create-family)
 
 1. Tik op **Gezin of groep aanmaken**.
 2. Typ een naam onder **Naam van gezin of groep**, zoals „Familie De Vries” of „Voetbalteam”.

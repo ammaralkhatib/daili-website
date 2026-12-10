@@ -3,11 +3,11 @@ id: start-create-family
 title: Buat keluarga atau grup Anda
 summary: Mulai keluarga atau grup baru supaya semua orang berbagi satu kalender dan daftar yang sama.
 keywords: buat keluarga, keluarga baru, mulai, siapkan, grup, rumah tangga, nama keluarga, warna, foto profil
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-10
 ---
 Setelah Anda masuk, daili meminta Anda membuat keluarga atau grup, atau bergabung ke salah satunya.
 
-![Layar sambutan untuk pengguna baru. Tombol Buat keluarga atau grup dilingkari.](start-create-family)
+![Layar Selamat datang setelah Anda masuk. Tombol Buat keluarga atau grup dilingkari.](start-create-family)
 
 1. Ketuk **Buat keluarga atau grup**.
 2. Ketik nama di **Nama keluarga atau grup**, seperti "Keluarga Wijaya" atau "Tim Sepak Bola".

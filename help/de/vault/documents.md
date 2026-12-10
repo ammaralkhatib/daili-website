@@ -3,20 +3,20 @@ id: vault-documents
 title: Dokumente: Ordner und Dateien hinzufügen
 summary: Sortiere Papiere in Ordner. Füg Dateien, Bilder oder Kamerafotos hinzu, und öffne, sende, verschieb oder benenne sie um.
 keywords: dokumente, dateien, ordner, pdf, papiere, scan, versicherung, belege, datei hinzufügen, verschieben, umbenennen, zeigen in
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-10
 ---
-Bewahre Versicherungspapiere, Elternbriefe und Belege in Ordnern auf.
+![Dokumente mit Glasordnern und dem Datenschutzhinweis darunter. Der Button ⋮ am ersten Ordner ist eingekreist.](vault-documents)
 
-![Dokumente mit Ordnerkarten und dem Datenschutzhinweis darunter. Der Button ⋮ am ersten Ordner ist eingekreist.](vault-documents)
-
-1. Tippe auf dem Startbildschirm auf **Dokumente** und dann auf einen Ordner.
+1. Tippe auf dem Startbildschirm auf **Dokumente**, dann auf einen Ordner.
 2. Für einen neuen Ordner tippst du unten rechts auf den Ordner-Button (**Neuer Ordner**). Gib unter **Ordnername** einen Namen ein, wähle eine **Farbe** und tippe auf **Speichern**.
-3. Tippe in einem Ordner auf **+** und wähle **Datei**, **Aus dem Fotoalbum** oder **Foto aufnehmen**.
-4. Tippe auf eine Datei, um sie zu öffnen. Tippe auf **⋮** daneben für **Umbenennen**, **Verschieben**, **An andere App senden** oder **Löschen**.
-5. Um einen Ordner zu ändern oder zu löschen, tippe auf sein **⋮** und dann auf **Bearbeiten** oder **Löschen**.
+3. Tippe in einem Ordner auf **+** und wähle **Datei**, **Aus dem Fotoalbum**, **Foto aufnehmen** oder **Dokument scannen**.
+4. Tippe auf eine Datei, um sie zu öffnen, oder auf ihr **⋮** für **Umbenennen**, **Verschieben**, **An andere App senden** oder **Löschen**.
+5. Das **⋮** eines Ordners hat **Bearbeiten** und **Löschen**.
 
-Bist du in zwei oder mehr Familien oder Gruppen, wählst du bei **Zeigen in** entweder **In allen Familien** oder eine einzelne Familie. Ein kleines Etikett markiert Ordner, die nur in dieser Familie erscheinen.
+Scannen mit einem Tipp: der kleine Button über **+** oder über dem Ordner-Button, dann wählst du einen Ordner. daili findet die Ränder, richtet jede Seite gerade aus und speichert ein PDF.
 
-**An andere App senden** schickt eine Kopie, etwa an E-Mail oder einen Messenger. daili behält seine eigene: Löschst du eine, bleibt die andere.
+Bist du in zwei oder mehr Familien oder Gruppen, wählst du bei **Zeigen in** entweder **In allen Familien** oder eine. Ein kleines Etikett markiert Ordner, die nur in dieser Familie erscheinen.
 
-> Note: Wenn du einen Ordner löschst, werden auch seine Dateien gelöscht. Das lässt sich nicht rückgängig machen.
+**An andere App senden** schickt eine Kopie; löschst du eine, bleibt die andere.
+
+> Note: Wenn du einen Ordner löschst, sind auch seine Dateien endgültig gelöscht.

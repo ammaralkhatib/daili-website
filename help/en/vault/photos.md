@@ -7,20 +7,20 @@ keywords: photos, pictures, album, albums, camera roll, gallery, take photo, all
 routes: /photos, /photos/all, /photos/:albumId
 tryIt: /photos
 since: 1.0.0
-updated: 2026-12-07
+updated: 2026-12-10
 order: 3
 media: vault-photos
 related: vault-where, vault-documents
 ---
 Keep family photos sorted in albums.
 
-![Photos with album cards and the privacy line under them. The ⋮ button on the first album is circled.](vault-photos)
+![Photos with glass folders, All photos first, and the privacy line under them. The ⋮ button on the first album is circled.](vault-photos)
 
-1. On Home, tap **Photos**, then tap an album.
+1. On Home, tap **Photos**, then an album.
 2. For a new album, tap the button at the bottom right (**New album**). Type an **Album name** and tap **Save**.
 3. In an album, tap **+** and choose **From camera roll** or **Take photo**.
 4. Tap a photo to see it big, and swipe for the next. At the top: **Send to another app** or **Delete**.
-5. **All photos** shows the photos of every album together.
+5. **All photos**, the first folder, shows every album's photos together.
 
 To change or delete an album, tap its **⋮**, then **Edit** or **Delete**.
 

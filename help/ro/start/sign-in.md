@@ -3,13 +3,13 @@ id: start-sign-in
 title: Conectează-te cu Google, Apple sau e-mail
 summary: Fă-ți un cont sau conectează-te din nou și resetează-ți parola dacă ai uitat-o.
 keywords: conectare, autentificare, login, înregistrare, creează cont, cont, google, apple, e-mail, parolă, am uitat parola, resetare parolă
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-10
 ---
 Ai nevoie de un cont ca să folosești daili.
 
 ![Ecranul Conectare cu Google și Apple sus. Bara Înregistrează-te de jos este încercuită.](start-sign-in)
 
-1. Deschide daili și apasă pe **Începe**. Pe un telefon nou se deschide **Creează cont**.
+1. Deschide daili. Prima dată, apasă pe **Începe** sau pe **Am deja un cont**.
 2. Bara de jos schimbă ecranul: **Înregistrează-te** sau **Conectează-te**.
 3. Apasă sus pe **Continuă cu Google** sau **Continuă cu Apple**. Sau, sub **sau cu e-mail**, scrie-ți e-mailul și parola și apasă pe **Conectează-te**.
 4. Nou și vrei e-mail? Completează numele, e-mailul și parola de două ori, apoi apasă pe **Creează cont**.

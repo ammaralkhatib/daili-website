@@ -3,17 +3,17 @@ id: vault-photos
 title: Zdjęcia i albumy
 summary: Twórz albumy, dodawaj zdjęcia z galerii albo aparatu i oglądaj wszystkie zdjęcia w jednym miejscu.
 keywords: zdjęcia, fotki, album, albumy, galeria, rolka aparatu, zrób zdjęcie, wszystkie zdjęcia, udostępnij zdjęcie, pokaż w
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-10
 ---
 Trzymaj rodzinne zdjęcia poukładane w albumach.
 
-![Zdjęcia z kartami albumów i informacją o prywatności pod nimi. Zakreślony jest przycisk ⋮ przy pierwszym albumie.](vault-photos)
+![Zdjęcia ze szklanymi folderami, na początku Wszystkie zdjęcia, i informacją o prywatności pod nimi. Zakreślony jest przycisk ⋮ przy pierwszym albumie.](vault-photos)
 
 1. Na ekranie głównym dotknij **Zdjęcia**, a potem albumu.
 2. Żeby utworzyć nowy album, dotknij przycisku w prawym dolnym rogu (**Nowy album**). Wypełnij pole **Nazwa albumu** i dotknij **Zapisz**.
 3. W albumie dotknij **+** i wybierz **Z galerii** albo **Zrób zdjęcie**.
 4. Dotknij zdjęcia, żeby zobaczyć je w dużym rozmiarze, i przesuń palcem do następnego. Na górze: **Wyślij do innej aplikacji** albo **Usuń**.
-5. **Wszystkie zdjęcia** pokazuje zdjęcia ze wszystkich albumów razem.
+5. **Wszystkie zdjęcia**, pierwszy folder, pokazuje razem zdjęcia ze wszystkich albumów.
 
 Żeby zmienić albo usunąć album, dotknij jego **⋮**, a potem **Edytuj** albo **Usuń**.
 

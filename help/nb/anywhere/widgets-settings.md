@@ -1,28 +1,26 @@
 ---
 id: anywhere-widgets-settings
 title: Velg hva en widget viser
-summary: Velg hvilken familie en widget viser, hvilken handleliste, hvem sine oppgaver og vaner, ukestripen og knappene i Legg til raskt.
+summary: Velg hvilken familie en widget viser, hvem sine hendelser, oppgaver og vaner, handlelisten, ukestripen og knappene i Legg til raskt.
 keywords: widget, widgetinnstillinger, rediger widget, konfigurer på nytt, familie, handleliste, oppgaver, vaner, bare mine, vis uken, legg til raskt, hjem-skjerm
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-10
 ---
-Alle widgetene på Hjem-skjermen har innstillinger.
-
 1. Hold fingeren på widgeten.
 2. På iPhone trykker du på **Rediger widget**. På Android 12 eller nyere trykker du på blyanten, eller på Konfigurer på nytt. Eldre Android: når du legger den til.
 3. Velg hva den skal vise. På Android trykker du så på **Ferdig**.
 
-**Familie eller gruppe**: **Aktiv familie** følger daili, eller velg én familie.
+**Familie eller gruppe**: **Aktiv familie** følger daili, eller velg én.
 
-**Innkjøp**: under **Liste** velger du **Nyeste** eller en av listene dine.
+**Kalender**: **Vis** er **Alle**, **Mine + ikke tildelt** eller **Bare mine**. På en stor widget slår du av **Vis uken** for flere hendelser.
 
-**Oppgaver**: under **Vis** velger du **Mine** eller **Alle**. **Periode**: **I dag**, **Denne uken** eller **Alt**. **Legg til i**: hvilken liste **+** åpner, **Sist brukte liste** eller en du velger.
+**Innkjøp**: **Liste** er **Nyeste** eller en av listene dine.
 
-**Vaner**: under **Vis** velger du **Familie** eller **Bare mine**.
+**Oppgaver**: **Vis** er **Mine** eller **Alle**. **Periode**: **I dag**, **Denne uken** eller **Alt**. **Legg til i**: listen **+** åpner, **Sist brukte liste** eller en du velger.
 
-På den store widgeten **Kalender** slår du av **Vis uken** for flere hendelser.
+**Vaner**: **Vis** er **Familie** eller **Bare mine**.
 
 **Legg til raskt**: **Knapp 1** til **Knapp 4**, hver av dem **Hendelse**, **Oppgave**, **Punkt**, **Notat**, **Vane** eller **Måltid**.
 
-Widgeter på låseskjermen, **Legg til raskt** og klokken følger alltid den aktive familien.
+Widgeter på låseskjermen, **Legg til raskt** og klokken følger den aktive familien.
 
 > Note: På iPhone krever innstillingene og avkryssing på widgeten iOS 17 eller nyere.
