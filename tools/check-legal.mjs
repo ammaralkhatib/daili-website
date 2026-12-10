@@ -325,6 +325,15 @@ const CHAT_MUST_CONTAIN = { terms: ['id="chat"'], privacy: ['id="chat"'] };
 const CHAT_WHY = 'the chat (locked on the phone, what our server sees, reports, kept until deleted) is in every locale — see claude-prompts/2026-12-10/001';
 
 /**
+ * Voice commands (#642, app 1.19.0): the spoken sentence goes as text to our
+ * server and Gemini with names and ids only, no audio reaches Daili, the
+ * command record is deleted after one to two days, 5 / 50 a day, adults only.
+ * The paragraph must be in every privacy locale before the store submit.
+ */
+const VOICE_COMMANDS_MUST_CONTAIN = { terms: [], privacy: ['id="voice-commands"'] };
+const VOICE_COMMANDS_WHY = 'voice commands (the sentence as text to Gemini, what is stored and for how long) are in every locale — see claude-prompts/2026-12-10/003';
+
+/**
  * The old vault sentence said every vault file stays on the phone and is
  * never uploaded. Since vault sharing is live that is false for a shared
  * folder or album, so the old wording must not come back (English and the
@@ -511,6 +520,10 @@ for (const id of LEGAL_IDS) {
 
     for (const must of CHAT_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${CHAT_WHY}`);
+    }
+
+    for (const must of VOICE_COMMANDS_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${VOICE_COMMANDS_WHY}`);
     }
 
     if (id === 'privacy' && VAULT_OLD_SENTENCE[loc] && src.includes(VAULT_OLD_SENTENCE[loc])) {
