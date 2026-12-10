@@ -315,6 +315,16 @@ const VAULT_SHARING_MUST_CONTAIN = { terms: [], privacy: ['id="vault-sharing"'] 
 const VAULT_SHARING_WHY = 'shared folders and albums (locked files through our Hetzner storage, at most 30 days) are in every locale — see claude-prompts/2026-12-06/001';
 
 /**
+ * The chat (#824 #663): end-to-end locked messages and photos that stay on
+ * our server until deleted, what the server can read, the report copy (the
+ * one way Daili sees chat text, 90 days). The privacy paragraph and the
+ * terms' chat rules must be in every locale. The anchor is on a <p>,
+ * invisible to the <h2> id comparison below.
+ */
+const CHAT_MUST_CONTAIN = { terms: ['id="chat"'], privacy: ['id="chat"'] };
+const CHAT_WHY = 'the chat (locked on the phone, what our server sees, reports, kept until deleted) is in every locale — see claude-prompts/2026-12-10/001';
+
+/**
  * The old vault sentence said every vault file stays on the phone and is
  * never uploaded. Since vault sharing is live that is false for a shared
  * folder or album, so the old wording must not come back (English and the
@@ -497,6 +507,10 @@ for (const id of LEGAL_IDS) {
 
     for (const must of VAULT_SHARING_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${VAULT_SHARING_WHY}`);
+    }
+
+    for (const must of CHAT_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${CHAT_WHY}`);
     }
 
     if (id === 'privacy' && VAULT_OLD_SENTENCE[loc] && src.includes(VAULT_OLD_SENTENCE[loc])) {
