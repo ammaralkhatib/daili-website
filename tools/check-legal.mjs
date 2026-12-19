@@ -334,6 +334,18 @@ const VOICE_COMMANDS_MUST_CONTAIN = { terms: [], privacy: ['id="voice-commands"'
 const VOICE_COMMANDS_WHY = 'voice commands (the sentence as text to Gemini, what is stored and for how long) are in every locale — see claude-prompts/2026-12-10/003';
 
 /**
+ * App 1.20.0: location sharing, photos and documents on events (Plus), voice
+ * messages + files + group photos in the chat, sharing a cycle with a partner
+ * (health data, explicit consent). Each says what our server can and cannot
+ * read and must be in every privacy locale before the store submit.
+ */
+const V120_MUST_CONTAIN = {
+  terms: [],
+  privacy: ['id="family-location"', 'id="event-files"', 'id="chat-files"', 'id="cycle-partner"', 'href="#cycle-partner"'],
+};
+const V120_WHY = 'the 1.20.0 parts (location, event files, chat voice + files, cycle partner) are in every locale — lane release-1-20-privacy';
+
+/**
  * The old vault sentence said every vault file stays on the phone and is
  * never uploaded. Since vault sharing is live that is false for a shared
  * folder or album, so the old wording must not come back (English and the
@@ -427,6 +439,10 @@ for (const id of LEGAL_IDS) {
 
     for (const must of V112_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${V112_WHY}`);
+    }
+
+    for (const must of V120_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${V120_WHY}`);
     }
 
     for (const must of V113_MUST_CONTAIN[id]) {
