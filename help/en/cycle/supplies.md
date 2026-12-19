@@ -4,7 +4,7 @@ topic: cycle
 title: Supplies before your period
 summary: A few days before your period, add pads or other supplies to a shopping list only you see.
 keywords: supplies, pads, tampons, period underwear, pain relief, shopping list, private list, before period
-routes: /lists/supplies
+routes: /cycle/supplies
 tryIt: /cycle
 since: 1.11.0
 updated: 2026-11-13
