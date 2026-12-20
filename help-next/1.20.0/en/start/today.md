@@ -16,7 +16,7 @@ Your family's day, on a phone as a sheet over Home.
 
 ![The Today screen. The weather card at the top is circled.](start-today)
 
-1. It opens once a day by itself, or tap the calendar icon at the bottom of Home.
+1. Opens once a day by itself, or tap the calendar icon at the bottom of Home.
 2. First the hourly weather. Then a card for each event, meal and to-do with a time.
 3. A blinking green dot marks what's on now. Free time (30 min or more) shows in between.
 4. **Any time today** has **To-dos**, **Habits** (later ones wait in "2 later today"), **Shopping** and birthdays. Tap a circle to tick, the card to open.
@@ -26,4 +26,4 @@ On a phone, the pin at the top puts today on Home. The gear next to the X opens 
 
 A tap on the weather opens **Weather**.
 
-On a tablet, Today is a full screen with the weather card and **Meals today**.
+On a tablet, Today is full screen with the weather card and **Meals today**.
