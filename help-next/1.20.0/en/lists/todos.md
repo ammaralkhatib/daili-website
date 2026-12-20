@@ -18,7 +18,7 @@ related: lists-assign, lists-due-reminders, lists-repeating, lists-steps
 2. Type the task in **Add item**, or tap the microphone. Paste several lines: each becomes a to-do.
 3. Tap a task to give it an **Assignee**, a **Due date**, a **Category**, a **Note** or steps.
 4. Done? Tap its box. It moves to **Completed**.
-5. To sort the list, tap **⋯**, then **Group by**.
+5. To sort, tap **⋯**, then **Group by**.
 
 ![The Household to-do list. In the add bar, the small arrow button before the send arrow is circled.](lists-add-details-button)
 
@@ -26,11 +26,11 @@ Or set them first: tap the small arrow (**Add with details**).
 
 ![The New task sheet with Name, Private task, Assignee, Category, Due date and Repeat.](lists-add-details)
 
-Nobody has it yet? Tap the small dashed circle on its row, and it's yours.
+Nobody has it yet? Tap the dashed circle on its row: it's yours.
 
 To-dos with a due date come first. Swipe a task left to delete it. Press and hold one without a date to move it.
 
-The lock in the add bar makes your next tasks private.
+The lock in the add bar makes your next tasks private until you leave.
 
 Offline, you can add and tick tasks, except repeating ones.
 

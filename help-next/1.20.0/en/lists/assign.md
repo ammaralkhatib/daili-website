@@ -25,6 +25,6 @@ The task now shows their pictures, and it counts for each of them.
 
 Nobody has it yet? Tap the small dashed circle with a plus on its row, and it's yours. Whoever added it gets a notification. To give it back, tap your face, then **Not me any more**. Both need internet.
 
-On the same sheet, **Private task** means only you can see it. Only you or children without a login can have it.
+On the task's sheet, **Private task** means only you can see it. Only you or children without a login can have it.
 
 > Note: A reminder only goes to people with a login. A task given only to a child reminds everyone.

@@ -21,7 +21,7 @@ tipPriority: 46
 1. On Home, tap **Meal plan**, then the stars at the bottom (**AI plan**; on a tablet, at the top).
 2. Pick filters: **Quick (under 30 min)**, **Kid-friendly**, **Vegetarian**, **Only my recipes**. Type what to use up or avoid.
 3. Tap **Suggest dinners**.
-4. On **Your week, suggested**, untick days you skip. **Swap** gives another idea. **Try again** asks for new ideas (one more suggestion).
+4. On **Your week, suggested**, untick days you skip. **Swap** gives another idea. **Try again** reopens the filters (costs one more suggestion).
 5. Tap the add button, like **Add 3 dinners**. **Add to shopping list** adds the ingredients.
 
 Only open evenings from today are filled. With family wishes, a switch puts them in first.

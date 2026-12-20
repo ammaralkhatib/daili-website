@@ -11,15 +11,15 @@ updated: 2026-12-20
 mediaPending: the Family map with the list; My sharing with How exact
 related: family-places, family-location-children, family-location-ask, account-safety
 ---
-It's free, and off until you turn it on. Only people who share see each other.
+Free, and off until you turn it on. Only people who share see each other.
 
 1. On Home, tap **Family map**.
-2. Tap **Share my location**, then **Continue**, and allow location. Members first need a request from an admin.
+2. Tap **Share my location**, then **Continue**, and allow location. Members need an admin's request first.
 3. **My sharing** opens. Under **How exact**, pick **Exact** or **Only the town**.
-4. If you see **Check this phone**, tap **Fix** and pick Always (iPhone) or Allow all the time (Android). Otherwise you share only while daili is open.
+4. If you see **Check this phone**, tap **Fix** and pick Always (iPhone) or Allow all the time (Android). If not, you share only while daili is open.
 
-Others see your place, the time, your battery level and, with **Keep my path**, where you were.
+Others see your place, the time, your battery and, with **Keep my path**, where you were.
 
-Under **Pause**, tap a time. **Stop sharing** deletes your position and path from our server.
+Later, find it in **Settings** → **Location sharing**. **Pause** stops it for a while. **Stop sharing** deletes your position and path.
 
-> Note: Your position, path and place names are locked; daili can't read them. Our server sees who shares, and when you reach or leave a place with an alert. **Show my place name** (for the wall screen) lets daili read that name.
+> Note: Your position, path and place names are locked; daili can't read them. Our server sees who shares, and when you reach or leave a place with alerts. **Show my place name** (wall screen) lets daili read that name.

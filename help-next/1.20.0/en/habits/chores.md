@@ -32,6 +32,6 @@ Only admins add and change chores.
 
 ![The Habits screen with No chores yet — add one under Chores. The card is circled.](habits-chores-empty)
 
-Only whoever's job it is gets the reminder. **This month** shows who did it. The pencil opens **Edit chore**, with **Archive** and **Delete**.
+Only whoever's job it is gets the reminder. Tap a chore: **This month** shows who did it. The pencil opens **Edit chore**, with **Archive** and **Delete**.
 
 > Note: Everyone ticks their own; with **Take turns**, whoever's turn it is. A parent can undo a child's done chore with **Not done**; its stars go back. On a wall screen, kids tick them too.

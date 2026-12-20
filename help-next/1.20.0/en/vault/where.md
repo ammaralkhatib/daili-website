@@ -23,6 +23,6 @@ Documents and Photos are your private drawer, kept on this phone.
 
 Shared files travel end-to-end encrypted: daili can't open them; they wait on our server for 30 days at most. See **Share folders and albums with your family**.
 
-daili keeps its own copy: deleting a file here never deletes the original. Keep important originals elsewhere.
+daili keeps its own copy: deleting a file here never deletes the original. Keep originals elsewhere.
 
-> Note: With Daili Plus, your family sees files you attach to an event. Without it, they stay **Only on this device**.
+> Note: With Daili Plus, your family sees files you attach to a shared event. Without it, they stay **Only on this device**.

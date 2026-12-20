@@ -12,7 +12,7 @@ order: 1
 media: start-home
 related: start-pin-home, start-edit-home, start-today, start-voice-commands, family-invite, start-weather, start-read-aloud
 ---
-At the top, your picture opens **Settings** and the bold line switches family or group. Next to it: the weather, and a location icon if you share yours.
+At the top, your picture opens **Settings** and the bold line switches family or group. Next to it: the weather. Members who share their location also see a pin.
 
 1. The top card lists today's next events. Tap the events for the whole week, or the days for the calendar.
 2. Each tile opens one area; its small round button shows a summary.

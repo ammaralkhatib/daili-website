@@ -24,7 +24,7 @@ A buddy animal cheers with you. On **Rewards**, tap **Your buddy**. Pick an anim
 
 ![The Pick your buddy sheet with twelve animals and No buddy, just stars.](habits-buddy)
 
-With **Game look** on (top of that sheet), your buddy stands at the bottom of the screen and hops when you tick. All done? A party opens. On mobile data, tap **Load moving clips** there.
+With **Game look** on (top of that sheet), your buddy stands at the bottom of the screen and hops when you tick. All done? A party opens. On mobile data, tap **Load moving clips** on that sheet.
 
 ![The All done for today! card with the bunny, 4 done · +2 stars today and Yay!](habits-all-done)
 

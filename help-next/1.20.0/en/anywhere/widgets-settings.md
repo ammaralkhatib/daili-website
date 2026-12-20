@@ -17,7 +17,7 @@ related: anywhere-widgets, anywhere-widgets-month, family-groups, lists-shopping
 
 **Family or group**: **Active family** or another one.
 
-**Calendar**: **Show** is **Everyone**, **Mine + no one assigned** or **Only mine**. **Show the week** off: more events.
+**Calendar**: **Show** is **Everyone**, **Mine + no one assigned** or **Only mine**. Turn off **Show the week** for more events.
 
 **Month**: **View** is **Month**, **Week** or **Day**. Android also has **Background**.
 
