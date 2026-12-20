@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Kalendarz w widoku miesiąca. Zakreślony jest przycisk Widok na dolnym pasku.](calendar-views)
 
-1. Na ekranie głównym dotknij dni na karcie tygodnia (gdy tydzień jest przypięty: jego ikony kalendarza). Na dole (na tablecie: na górze) dotknij ikony **Widok** obok lupy.
+1. Na ekranie głównym dotknij dni na karcie tygodnia (gdy tydzień jest przypięty: jego ikony kalendarza). Na dole (na tablecie: na górze) dotknij ikony **Widok**.
 2. Wybierz **Miesiąc**, **Tydzień**, **3 dni**, **Dzień**, **Lista**, **Osoby** albo **Rok**. **Grafik zmian** planuje twoje zmiany.
 3. Tylko niektóre osoby albo kategorie? Dotknij ikony **Filtr**.
 

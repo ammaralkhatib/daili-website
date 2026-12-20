@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Kalenderen i visningen Måned. Knappen Visning i bjælken forneden er markeret med en cirkel.](calendar-views)
 
-1. Tryk på dagene på ugekortet på startskærmen (er ugen fastgjort: på dens kalenderikon). Forneden (tablet: øverst) trykker du på ikonet **Visning** efter forstørrelsesglasset.
+1. Tryk på dagene på ugekortet på startskærmen (er ugen fastgjort: på dens kalenderikon). Forneden (tablet: øverst) trykker du på ikonet **Visning**.
 2. Vælg **Måned**, **Uge**, **3 dage**, **Dag**, **Liste**, **Personer** eller **År**. **Vagtplan** planlægger dine vagter.
 3. Kun nogle personer eller kategorier? Tryk på ikonet **Filter**.
 

@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Ay görünümünde takvim. Alt çubuktaki Görünüm düğmesi daire içine alınmış.](calendar-views)
 
-1. Ana ekranda hafta kartındaki günlere dokun (hafta sabitlenmişse: takvim simgesine). Altta (tablette üstte), büyütecin yanındaki **Görünüm** simgesine dokun.
+1. Ana ekranda hafta kartındaki günlere dokun (hafta sabitlenmişse: takvim simgesine). Altta (tablette üstte), **Görünüm** simgesine dokun.
 2. **Ay**, **Hafta**, **3 gün**, **Gün**, **Ajanda**, **Kişiler** ya da **Yıl** seçeneğini seç. **Vardiya planı** vardiyalarını planlar.
 3. Yalnızca bazı kişiler ya da kategoriler mi? **Filtre** simgesine dokun.
 

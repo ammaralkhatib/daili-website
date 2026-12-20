@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Calendarul în vizualizarea Lună. Butonul Vizualizare din bara de jos este încercuit.](calendar-views)
 
-1. Pe ecranul principal, apasă pe zilele de pe cardul săptămânii (dacă e fixată săptămâna: pe pictograma ei de calendar). Jos (pe tabletă: sus), apasă pe pictograma **Vizualizare**, de după lupă.
+1. Pe ecranul principal, apasă pe zilele de pe cardul săptămânii (dacă e fixată săptămâna: pe pictograma ei de calendar). Jos (pe tabletă: sus), apasă pe pictograma **Vizualizare**.
 2. Alege **Lună**, **Săptămână**, **3 zile**, **Zi**, **Agendă**, **Persoane** sau **An**. **Plan de ture** îți planifică turele.
 3. Doar unele persoane sau categorii? Apasă pe pictograma **Filtru**.
 

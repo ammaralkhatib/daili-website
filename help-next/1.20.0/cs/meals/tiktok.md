@@ -5,7 +5,7 @@ summary: Sdílej nebo vlož veřejné video z TikToku a daili přečte recept z 
 keywords: tiktok, video, příspěvek, popisek, recept, sdílet, uložit recept, krátký odkaz, ai, snímky obrazovky, vložit
 translatedFrom: 2026-12-20
 ---
-Našel jsi recept na TikToku? daili ti ho uloží na iPhonu i na Androidu.
+Zaujal tě recept na TikToku? daili ti ho uloží na iPhonu i na Androidu.
 
 1. V TikToku klepni u videa na Sdílet, pak na **daili** a pak na **Pokračovat**. Na iPhonu je daili poprvé pod **Další**.
 2. Nebo zkopíruj odkaz na video. Na domovské obrazovce klepni na **Recepty**, pak na **+** a pak na **Z videa na YouTube** (i pro TikTok). Vlož odkaz a klepni na **Přečíst**.

@@ -11,7 +11,7 @@ translatedFrom: 2026-12-20
 
 **Na twoim telefonie.** **Cykl**, **Dokumenty**, **Zdjęcia** i kalendarze z telefonu trafiają do nas tylko wtedy, gdy coś skopiujesz albo udostępnisz.
 
-**Zablokowane.** Czat, udostępnione foldery, udostępnione części cyklu i twoja pozycja na mapie są szyfrowane end-to-end.
+**Zaszyfrowane.** Czat, udostępnione foldery, udostępnione części cyklu i twoja pozycja na mapie są szyfrowane end-to-end.
 
 **Najpierw pytamy.** daili mówi dlaczego, zanim telefon zapyta o powiadomienia, lokalizację, mikrofon, kalendarz albo kontakty.
 

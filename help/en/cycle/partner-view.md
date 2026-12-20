@@ -21,7 +21,7 @@ Your partner can share parts of their cycle with you, so you know how they are.
 
 You see only what your partner switched on, up to the last 90 days.
 
-To share back, tap **How I feel today**. Pick a mood and your energy, then switch on **Mood** or **Energy**. It is only for today. If you use Cycle, that page shows **Share with partner** instead.
+To share back, tap **How I feel today**. Pick a mood and your energy, then switch on **Mood** or **Energy**. It is only for today. Using Cycle? Your partner's page shows **Share with partner** instead.
 
 To stop, tap the red text at the bottom, then **Stop seeing**. The shared cycle leaves your phone. If your partner stops, a card on Home tells you.
 

@@ -2,7 +2,7 @@
 id: account-plus
 title: Daili Plus: mehr KI-Aktionen und Daili Cloud
 summary: Ein Jahresabo für die ganze Familie: 50 KI-Aktionen im Monat und 5 GB Daili Cloud. Alles andere bleibt kostenlos.
-keywords: upgrade, link, bezahlen, kaufen, abonnieren, kostenpflichtig, gebühr, wie viel, abrechnung, kündigen, erstattung, rechnung
+keywords: upgrade, preise, bezahlen, kaufen, abonnieren, kostenpflichtig, gebühr, wie viel, abrechnung, kündigen, erstattung, rechnung
 translatedFrom: 2026-12-20
 ---
 Kostenlos: 3 KI-Aktionen im Monat. Plus: 50 für die Familie, 5 GB Daili Cloud. Sprachbefehle: 50 am Tag pro Person statt 5. Deine Familie sieht Fotos und Dokumente an Terminen.

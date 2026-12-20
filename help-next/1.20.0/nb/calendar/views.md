@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Kalenderen i visningen Måned. Knappen Visning i linjen nederst er ringet inn.](calendar-views)
 
-1. Trykk på dagene på ukekortet på startskjermen (er uken festet: på kalenderikonet). Nederst (nettbrett: øverst) trykker du på ikonet **Visning** etter forstørrelsesglasset.
+1. Trykk på dagene på ukekortet på startskjermen (er uken festet: på kalenderikonet på kortet). Nederst (nettbrett: øverst) trykker du på ikonet **Visning**.
 2. Velg **Måned**, **Uke**, **3 dager**, **Dag**, **Liste**, **Personer** eller **År**. **Vaktplan** planlegger vaktene dine.
 3. Bare noen personer eller kategorier? Trykk på ikonet **Filter**.
 

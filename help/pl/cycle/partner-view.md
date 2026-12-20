@@ -14,7 +14,7 @@ Bliska osoba może udostępnić ci części swojego cyklu i wtedy wiesz, jak si�
 
 Widzisz tylko to, co ta osoba włączyła, najwyżej z ostatnich 90 dni.
 
-Żeby też coś udostępnić, dotknij **Jak się dziś czuję**. Wybierz nastrój i energię, a potem włącz **Nastrój** albo **Energia**. Dotyczy to tylko dzisiejszego dnia. Jeśli używasz Cyklu, znajdziesz tam zamiast tego **Udostępnij bliskiej osobie**.
+Żeby też coś udostępnić, dotknij **Jak się dziś czuję**. Wybierz nastrój i energię, a potem włącz **Nastrój** albo **Energia**. Dotyczy to tylko dzisiejszego dnia. Jeśli używasz Cyklu, na stronie udostępnionego cyklu zobaczysz zamiast tego **Udostępnij bliskiej osobie**.
 
 Żeby to zakończyć, dotknij czerwonego tekstu na dole, a potem **Przestań oglądać**. Udostępniony cykl zniknie z twojego telefonu. Jeśli to druga osoba zakończy udostępnianie, powie ci o tym karta na ekranie głównym.
 

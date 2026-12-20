@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![O calendário na visualização Mês. O botão Visualização, na barra de baixo, está circulado.](calendar-views)
 
-1. Na tela inicial, toque nos dias do cartão da semana (se a semana estiver fixada: no ícone de calendário dela). Embaixo (no tablet: em cima), toque no ícone **Visualização**, depois da lupa.
+1. Na tela inicial, toque nos dias do cartão da semana (se a semana estiver fixada: no ícone de calendário dela). Embaixo (no tablet: em cima), toque no ícone **Visualização**.
 2. Escolha **Mês**, **Semana**, **3 dias**, **Dia**, **Lista**, **Pessoas** ou **Ano**. **Escala de turnos** planeja seus turnos.
 3. Só algumas pessoas ou categorias? Toque no ícone **Filtro**.
 

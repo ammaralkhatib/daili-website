@@ -5,7 +5,7 @@ summary: Dotknij zadania, produktu z listy zakupów, nawyku albo obowiązku na e
 keywords: ekran ścienny, ekran rodzinny, tablet, odhaczyć, zaznaczyć, kto to zrobił, cofnij, dodaj, nagrody, dzieci, obowiązki
 translatedFrom: 2026-12-20
 ---
-Dotknij zadania, produktu z listy zakupów, nawyku albo obowiązku, żeby je odhaczyć. Zakupy, zadania bez przypisanej osoby albo dla kilku osób i wspólne nawyki pytają **Kto to zrobił?** Dzieci bez własnego logowania dostają zasługę.
+Dotknij zadania, produktu z listy zakupów, nawyku albo obowiązku, żeby je odhaczyć. Zakupy, zadania bez przypisanej osoby albo dla kilku osób i wspólne nawyki pytają **Kto to zrobił?** Dzieciom bez własnego logowania też się to zalicza.
 
 **Obowiązki**: **Twoja kolej** widać tylko u osoby, której kolej jest dziś, a **Kto pierwszy** u wszystkich, dopóki ktoś go nie weźmie.
 

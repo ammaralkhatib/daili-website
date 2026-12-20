@@ -13,7 +13,7 @@ Döngünün bazı bölümlerini ailendeki bir partnerle paylaş.
 4. Neleri görebileceğini aç. Başlangıçta her şey kapalıdır.
 5. Daveti gönder. Partnerin ana ekranda **Kabul et** düğmesine dokunur.
 
-Onu seçemiyor musun? İkinizin de telefonunda kurulu sohbete ihtiyacı var. **18+ henüz onaylanmadı** mı yazıyor? Sohbeti açıksa partnerin daili'yi günceller ve **Ayarlar** içinde **18 yaşında veya büyüğüm** seçeneğine dokunur.
+Onu seçemiyor musun? İkinizin de telefonunda sohbetin kurulu olması gerekir. **18+ henüz onaylanmadı** mı yazıyor? Sohbeti açıksa partnerin daili'yi günceller ve **Ayarlar** içinde **18 yaşında veya büyüğüm** seçeneğine dokunur.
 
 Son 90 günü görür; notlarını ya da reglinin ne kadar yoğun olduğunu asla görmez. daili bunları okuyamaz.
 

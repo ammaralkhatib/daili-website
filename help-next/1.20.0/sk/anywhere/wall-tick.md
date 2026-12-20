@@ -5,7 +5,7 @@ summary: Ťukni na úlohu, položku nákupu, návyk alebo domácu prácu na rodi
 keywords: nástenný displej, rodinný displej, tablet, odškrtnúť, splnené, kto to urobil, späť, pridať, odmeny, deti, domáce práce
 translatedFrom: 2026-12-20
 ---
-Ťukni na úlohu, položku nákupu, návyk alebo domácu prácu a odškrtneš ho osobe, ktorej patrí. Nákupy, úlohy bez osoby alebo pre viacerých a spoločné návyky sa spýtajú **Kto to urobil?** Deti bez prihlásenia dostanú zásluhu.
+Ťukni na úlohu, položku nákupu, návyk alebo domácu prácu a odškrtneš ho osobe, ktorej patrí. Nákupy, úlohy bez osoby alebo pre viacerých a spoločné návyky sa spýtajú **Kto to urobil?** Započíta sa to aj deťom bez prihlásenia.
 
 **Domáce práce**: **Si na rade** sa ukáže len tomu, kto je dnes na rade, **Kto prv** všetkým, kým si ju niekto nevezme.
 

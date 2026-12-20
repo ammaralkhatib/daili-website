@@ -5,7 +5,7 @@ summary: Zdieľaj alebo vlož verejné video z TikToku a daili prečíta recept 
 keywords: tiktok, video, príspevok, popis, recept, zdieľať, uložiť recept, krátky odkaz, ai, snímky obrazovky, vložiť
 translatedFrom: 2026-12-20
 ---
-Našiel si recept na TikToku? daili ti ho uloží na iPhone aj v Androide.
+Zaujal ťa recept na TikToku? daili ti ho uloží na iPhone aj v Androide.
 
 1. V TikToku ťukni pri videu na Zdieľať, potom na **daili** a potom na **Pokračovať**. Na iPhone je daili prvýkrát pod **Viac**.
 2. Alebo skopíruj odkaz na video. Na domovskej obrazovke ťukni na **Recepty**, potom na **+** a potom na **Z videa na YouTube** (aj pre TikTok). Vlož odkaz a ťukni na **Prečítať**.

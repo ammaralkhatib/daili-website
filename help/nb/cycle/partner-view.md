@@ -14,7 +14,7 @@ Partneren din kan dele deler av syklusen med deg, så du vet hvordan partneren d
 
 Du ser bare det partneren din har slått på, opptil de siste 90 dagene.
 
-Vil du dele tilbake, trykker du på **Hvordan jeg har det i dag**. Velg et humør og energien din, og slå på **Humør** eller **Energi**. Det gjelder bare for i dag. Bruker du Syklus selv, finner du **Del med partner** der i stedet.
+Vil du dele tilbake, trykker du på **Hvordan jeg har det i dag**. Velg et humør og energien din, og slå på **Humør** eller **Energi**. Det gjelder bare for i dag. Bruker du Syklus selv, viser siden med den delte syklusen **Del med partner** i stedet.
 
 Vil du slutte, trykker du på den røde teksten nederst, og så på **Slutt å se**. Den delte syklusen forsvinner fra telefonen din. Slutter partneren din, sier et kort på startskjermen fra.
 

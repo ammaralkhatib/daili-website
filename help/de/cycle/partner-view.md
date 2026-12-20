@@ -14,7 +14,7 @@ Dein Partner oder deine Partnerin kann Teile des Zyklus mit dir teilen, damit du
 
 Du siehst nur, was für dich eingeschaltet wurde, höchstens die letzten 90 Tage.
 
-Um selbst etwas zu teilen, tippe auf **Wie es mir heute geht**. Wähle eine Stimmung und deine Energie und schalte dann **Stimmung** oder **Energie** ein. Das gilt nur für heute. Nutzt du selbst Zyklus, findest du dort stattdessen **Mit Partner teilen**.
+Um selbst etwas zu teilen, tippe auf **Wie es mir heute geht**. Wähle eine Stimmung und deine Energie und schalte dann **Stimmung** oder **Energie** ein. Das gilt nur für heute. Nutzt du selbst Zyklus, steht auf der Seite mit dem geteilten Zyklus stattdessen **Mit Partner teilen**.
 
 Zum Beenden tippe unten auf den roten Text und dann auf **Nicht mehr sehen**. Der geteilte Zyklus verschwindet von deinem Handy. Beendet die andere Person das Teilen, sagt es dir eine Karte auf dem Startbildschirm.
 

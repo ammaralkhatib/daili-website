@@ -15,6 +15,6 @@ daili no sabe la edad de tu hijo. Al pedirlo, das tu consentimiento como padre o
 
 Mientras tu hijo comparte, en su pantalla de inicio se queda un pin con un punto verde. Un toque muestra quién lo ve. Ahí también puede pausar o parar. Tú no puedes activarlo por él ni terminar su pausa.
 
-Los admins reciben un aviso cuando un miembro pausa o para. Tras un no o una parada, puedes volver a pedirlo 24 horas después.
+Los admins reciben un aviso cuando un miembro pausa o para. Si dice que no o deja de compartir, puedes volver a pedirlo 24 horas después.
 
 > Note: Todo esto vale también para los adultos que son miembros, no admins.

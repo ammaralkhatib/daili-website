@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![El calendario en vista Mes. El botón Vista de la barra inferior está marcado con un círculo.](calendar-views)
 
-1. En la pantalla de inicio, toca los días de la tarjeta de la semana (si está fijada: su icono de calendario). Abajo (tableta: arriba), toca el icono **Vista**, después de la lupa.
+1. En la pantalla de inicio, toca los días de la tarjeta de la semana (si la semana está fijada: su icono de calendario). Abajo (tableta: arriba), toca el icono **Vista**.
 2. Elige **Mes**, **Semana**, **3 días**, **Día**, **Lista**, **Personas** o **Año**. **Plan de turnos** planifica tus turnos.
 3. ¿Solo algunas personas o categorías? Toca el icono **Filtro**.
 

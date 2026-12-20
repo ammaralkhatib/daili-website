@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![L'agenda en vue Mois. Le bouton Affichage dans la barre du bas est entouré.](calendar-views)
 
-1. Sur l'écran d'accueil, touche les jours de la carte de la semaine (si elle est épinglée : son icône de calendrier). En bas (tablette : en haut), touche l'icône **Affichage** après la loupe.
+1. Sur l'écran d'accueil, touche les jours de la carte de la semaine (si une semaine est épinglée : son icône de calendrier). En bas (tablette : en haut), touche l'icône **Affichage**.
 2. Choisis **Mois**, **Semaine**, **3 jours**, **Jour**, **Liste**, **Personnes** ou **Année**. **Planning des postes** planifie tes postes.
 3. Seulement certaines personnes ou catégories ? Touche l'icône **Filtre**.
 

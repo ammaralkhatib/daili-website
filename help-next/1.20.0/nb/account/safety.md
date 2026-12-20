@@ -15,7 +15,7 @@ translatedFrom: 2026-12-20
 
 **Først en forklaring.** daili sier hvorfor før telefonen spør om varsler, posisjon, mikrofon, kalender eller kontakter.
 
-**Ingen annonser, ingen sporing, ingen salg av data.** Innebygd KI (bare for voksne) sender data til Google (Gemini) bare når du starter den, ikke til trening.
+**Ingen annonser, ingen sporing, ikke noe salg av data.** Innebygd KI (bare for voksne) sender data til Google (Gemini) bare når du starter den, ikke til trening.
 
 **Du bestemmer.** **Last ned dataene mine** og **Slett konto** finner du i profilen din.
 

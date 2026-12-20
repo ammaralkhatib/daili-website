@@ -14,7 +14,7 @@ Persoana iubită poate partaja cu tine părți din ciclul ei, ca să știi cum �
 
 Vezi doar ce a pornit persoana iubită, cel mult din ultimele 90 de zile.
 
-Ca să partajezi și tu, apasă pe **Cum mă simt azi**. Alege o stare și energia, apoi pornește **Stare** sau **Energie**. E doar pentru azi. Dacă folosești Ciclu, găsești acolo în schimb **Partajează cu persoana iubită**.
+Ca să partajezi și tu, apasă pe **Cum mă simt azi**. Alege o stare și energia, apoi pornește **Stare** sau **Energie**. E doar pentru azi. Dacă folosești Ciclu, pagina ciclului partajat arată în schimb **Partajează cu persoana iubită**.
 
 Ca să te oprești, apasă pe textul roșu de jos, apoi pe **Nu mai vedea**. Ciclul partajat dispare de pe telefonul tău. Dacă se oprește persoana iubită, îți spune un card de pe ecranul principal.
 

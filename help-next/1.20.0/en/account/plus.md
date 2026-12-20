@@ -3,7 +3,7 @@ id: account-plus
 topic: account
 title: Daili Plus: more AI actions and Daili cloud
 summary: One yearly plan for the whole family: 50 AI actions a month and 5 GB of Daili cloud. Everything else stays free.
-keywords: pricing, how much, upgrade, link, subscribe, charge, billing, stripe, web, cancel, refund, invoice
+keywords: pricing, how much, upgrade, link, subscribe, charge, billing, costs, web, cancel, refund, invoice
 routes: /settings
 tryIt: /settings
 since: 1.9.0

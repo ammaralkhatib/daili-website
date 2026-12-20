@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Kalendár v zobrazení Mesiac. Zakrúžkované je tlačidlo Zobrazenie v dolnej lište.](calendar-views)
 
-1. Na domovskej obrazovke ťukni na dni na karte týždňa (ak je pripnutý týždeň: na jeho ikonu kalendára). Dole (na tablete hore) ťukni na ikonu **Zobrazenie** za lupou.
+1. Na domovskej obrazovke ťukni na dni na karte týždňa (ak je pripnutý týždeň: na jeho ikonu kalendára). Dole (na tablete hore) ťukni na ikonu **Zobrazenie**.
 2. Vyber **Mesiac**, **Týždeň**, **3 dni**, **Deň**, **Agenda**, **Ľudia** alebo **Rok**. **Plán zmien** plánuje tvoje zmeny.
 3. Len niektorí ľudia alebo kategórie? Ťukni na ikonu **Filter**.
 

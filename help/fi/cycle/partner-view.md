@@ -14,7 +14,7 @@ Kumppanisi voi jakaa osia kierrostaan sinulle, niin tiedät, mitä hänelle kuul
 
 Näet vain sen, minkä kumppanisi on ottanut käyttöön, enintään viimeisten 90 päivän ajalta.
 
-Jos haluat jakaa takaisin, napauta **Miltä minusta tuntuu tänään**. Valitse mieliala ja energiasi ja laita sitten **Mieliala** tai **Energia** päälle. Se koskee vain tätä päivää. Jos käytät itse Kiertoa, löydät sieltä sen sijaan kohdan **Jaa kumppanille**.
+Jos haluat jakaa takaisin, napauta **Miltä minusta tuntuu tänään**. Valitse mieliala ja energiasi ja laita sitten **Mieliala** tai **Energia** päälle. Se koskee vain tätä päivää. Jos käytät itse Kiertoa, jaetun kierron sivulla on sen sijaan **Jaa kumppanille**.
 
 Jos haluat lopettaa, napauta alareunan punaista tekstiä ja sitten **Lopeta näkeminen**. Jaettu kierto poistuu puhelimestasi. Jos kumppanisi lopettaa, aloitusnäytön kortti kertoo siitä.
 

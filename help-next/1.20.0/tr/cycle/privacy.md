@@ -14,6 +14,6 @@ Döngü'de dişli simgesine dokun.
 
 ![Olağan sürelerin, ihtiyaç anahtarıyla Hatırlatıcılar ve Gizlilik bölümüyle Döngü ayarları. Döngü'yü kilitle daire içine alınmış.](cycle-settings)
 
-Verilerin bu telefonda ve yedeğinde kalır. iCloud ya da Google yedeğini açık tut. Partnerinle paylaştığın bölümler kilitli gönderilir: daili onları okuyamaz.
+Partnerinle paylaştığın bölümler dışında verilerin bu telefonda ve yedeğinde kalır. Paylaştığın bölümler kilitli gönderilir: daili onları okuyamaz. Bu yedeği açık tut.
 
 > Note: Çıkış yapmak hatırlatıcıları durdurur. Hesabını uygulamada silmek bu telefondaki verileri siler. Gizlilik politikamıza bak.

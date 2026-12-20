@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![De agenda in de maandweergave. De knop Weergave in de balk onderaan is omcirkeld.](calendar-views)
 
-1. Tik op het startscherm op de dagen van de weekkaart (vastgezet: op het agenda-icoon). Tik onderaan (tablet: bovenaan) op het icoon **Weergave** na het vergrootglas.
+1. Tik op het startscherm op de dagen van de weekkaart (bij een vastgezette week: op het agenda-icoon ervan). Tik onderaan (tablet: bovenaan) op het icoon **Weergave**.
 2. Kies **Maand**, **Week**, **3 dagen**, **Dag**, **Lijst**, **Personen** of **Jaar**. Met **Dienstrooster** plan je je diensten.
 3. Alleen bepaalde mensen of categorieën? Tik op het icoon **Filter**.
 

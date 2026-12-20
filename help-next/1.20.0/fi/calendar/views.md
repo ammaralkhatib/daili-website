@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Kalenteri kuukausinäkymässä. Alapalkin Näkymä-painike on ympyröity.](calendar-views)
 
-1. Napauta aloitusnäytöllä viikkokortin päiviä (kiinnitettynä: sen kalenterikuvaketta). Napauta alhaalla (tabletilla: ylhäällä) suurennuslasin jälkeen olevaa kuvaketta **Näkymä**.
+1. Napauta aloitusnäytöllä viikkokortin päiviä (jos viikko on kiinnitetty: sen kalenterikuvaketta). Napauta alhaalla (tabletilla: ylhäällä) kuvaketta **Näkymä**.
 2. Valitse **Kuukausi**, **Viikko**, **3 päivää**, **Päivä**, **Agenda**, **Henkilöt** tai **Vuosi**. **Vuorolista** suunnittelee vuorosi.
 3. Vain osa henkilöistä tai luokista? Napauta kuvaketta **Suodata**.
 

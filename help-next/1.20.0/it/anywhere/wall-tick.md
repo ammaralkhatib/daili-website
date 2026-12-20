@@ -5,7 +5,7 @@ summary: Tocca un'attività, un articolo della spesa, un'abitudine o una faccend
 keywords: parete, schermo a parete, schermo di famiglia, tablet, spuntare, chi l'ha fatto, annulla, aggiungere, premi, bambini, faccende
 translatedFrom: 2026-12-20
 ---
-Tocca un'attività, un articolo della spesa, un'abitudine o una faccenda per spuntarlo. La spesa, le attività senza nessuno o con più persone e le abitudini comuni chiedono **Chi l’ha fatto?** I bambini senza account ricevono il merito.
+Tocca un'attività, un articolo della spesa, un'abitudine o una faccenda per spuntarlo. La spesa, le attività senza nessuno o con più persone e le abitudini comuni chiedono **Chi l’ha fatto?** Vale anche per i bambini senza account.
 
 **Faccende**: **Tocca a te** compare solo per la persona di turno oggi, **Chi prima** per tutti finché qualcuno non la prende.
 

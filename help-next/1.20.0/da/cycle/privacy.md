@@ -14,6 +14,6 @@ Tryk på tandhjulet i Cyklus.
 
 ![Indstillinger for cyklus med dine sædvanlige længder, Påmindelser med kontakten for forsyninger og afsnittet Privatliv. Lås Cyklus er ringet ind.](cycle-settings)
 
-Dine data bliver på denne telefon og i dens sikkerhedskopi. Hold sikkerhedskopiering til iCloud eller Google slået til. De dele, du deler med din partner, sendes låst: daili kan ikke læse dem.
+Dine data bliver på denne telefon og i dens sikkerhedskopi, undtagen de dele, du deler med din partner. De sendes låst: daili kan ikke læse dem. Hold den sikkerhedskopiering slået til.
 
 > Note: Når du logger ud, stopper påmindelserne. Sletter du din konto i appen, slettes dataene på denne telefon. Se vores privatlivspolitik.

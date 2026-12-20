@@ -14,6 +14,6 @@ Tippe in Zyklus auf das Zahnrad.
 
 ![Zyklus-Einstellungen mit deinen üblichen Längen, den Erinnerungen mit dem Schalter für Vorräte und dem Bereich Privatsphäre. Zyklus sperren ist eingekreist.](cycle-settings)
 
-Deine Daten bleiben auf diesem Handy und in seinem Backup. Lass das iCloud- oder Google-Backup an. Teile, die du mit deinem Partner oder deiner Partnerin teilst, werden verschlüsselt gesendet: daili kann sie nicht lesen.
+Deine Daten bleiben auf diesem Handy und in seinem Backup, außer den Teilen, die du mit deinem Partner oder deiner Partnerin teilst. Sie werden verschlüsselt gesendet: daili kann sie nicht lesen. Lass dieses Backup an.
 
 > Note: Wenn du dich abmeldest, stoppen die Erinnerungen. Wenn du dein Konto in der App löschst, werden die Daten auf diesem Handy gelöscht. Siehe unsere Datenschutzerklärung.

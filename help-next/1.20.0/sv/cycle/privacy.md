@@ -14,6 +14,6 @@ Tryck på kugghjulet i Menscykel.
 
 ![Inställningar för menscykel med dina vanliga längder, Påminnelser med reglaget för förnödenheter och avsnittet Integritet. Lås Menscykel är inringat.](cycle-settings)
 
-Dina data stannar på den här telefonen och i dess säkerhetskopia. Ha iCloud- eller Google-säkerhetskopiering påslagen. Delar som du delar med din partner skickas låsta: daili kan inte läsa dem.
+Dina data stannar på den här telefonen och i dess säkerhetskopia, utom de delar som du delar med din partner. De skickas låsta: daili kan inte läsa dem. Ha den säkerhetskopieringen påslagen.
 
 > Note: Om du loggar ut slutar påminnelserna. Om du raderar ditt konto i appen raderas data på den här telefonen. Se vår integritetspolicy.

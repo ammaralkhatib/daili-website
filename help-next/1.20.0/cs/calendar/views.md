@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Kalendář v zobrazení Měsíc. Zakroužkované je tlačítko Zobrazení na spodní liště.](calendar-views)
 
-1. Na domovské obrazovce klepni na dny na kartě týdne (když je týden připnutý: na jeho ikonu kalendáře). Dole (na tabletu nahoře) klepni na ikonu **Zobrazení** vedle lupy.
+1. Na domovské obrazovce klepni na dny na kartě týdne (když je týden připnutý: na jeho ikonu kalendáře). Dole (na tabletu nahoře) klepni na ikonu **Zobrazení**.
 2. Vyber **Měsíc**, **Týden**, **3 dny**, **Den**, **Agenda**, **Lidé** nebo **Rok**. **Plán směn** naplánuje tvoje směny.
 3. Jen někteří lidé nebo kategorie? Klepni na ikonu **Filtr**.
 

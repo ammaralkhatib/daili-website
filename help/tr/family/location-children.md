@@ -15,6 +15,6 @@ daili çocuğunun yaşını bilmez. İstek göndererek, 16 yaşından küçük b
 
 Çocuğun paylaştığı sürece ana ekranında yeşil noktalı bir iğne durur. Dokununca onu kimin gördüğü görünür. Orada duraklatabilir ya da durdurabilir de. Sen onun yerine açamazsın ve duraklatmasını bitiremezsin.
 
-Bir üye duraklattığında ya da durdurduğunda yöneticilere haber gider. Hayır dedikten ya da durdurduktan 24 saat sonra yeniden isteyebilirsin.
+Bir üye duraklattığında ya da durdurduğunda yöneticilere haber gider. Biri hayır derse ya da durdurursa, 24 saat sonra yeniden isteyebilirsin.
 
 > Note: Bunların hepsi, yönetici değil üye olan yetişkinler için de geçerlidir.

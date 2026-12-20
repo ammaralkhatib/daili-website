@@ -14,6 +14,6 @@ Napauta Kierrossa ratasta.
 
 ![Kierron asetukset, joissa ovat tavalliset pituutesi, Muistutukset ja tarvikkeiden kytkin sekä Yksityisyys-osio. Lukitse Kierto on ympyröity.](cycle-settings)
 
-Tietosi pysyvät tässä puhelimessa ja sen varmuuskopiossa. Pidä iCloudin tai Googlen varmuuskopiointi päällä. Kumppanillesi jakamasi osat lähetetään lukittuina: daili ei voi lukea niitä.
+Tietosi pysyvät tässä puhelimessa ja sen varmuuskopiossa, paitsi ne osat, jotka jaat kumppanillesi. Ne lähetetään lukittuina: daili ei voi lukea niitä. Pidä tämä varmuuskopiointi päällä.
 
 > Note: Uloskirjautuminen lopettaa muistutukset. Tilin poistaminen sovelluksessa poistaa tiedot tästä puhelimesta. Katso tietosuojaselosteemme.

@@ -14,6 +14,6 @@ En Ciclo, toca el engranaje.
 
 ![Ajustes del ciclo con tus duraciones habituales, los Recordatorios con el interruptor de suministros y la sección Privacidad. Bloquear Ciclo está marcado con un círculo.](cycle-settings)
 
-Tus datos se quedan en este teléfono y en su copia de seguridad. Mantén activada la copia de seguridad de iCloud o de Google. Las partes que compartes con tu pareja se envían bloqueadas: daili no puede leerlas.
+Tus datos se quedan en este teléfono y en su copia de seguridad, excepto las partes que compartes con tu pareja. Esas se envían bloqueadas: daili no puede leerlas. Mantén activada esa copia de seguridad.
 
 > Note: Si cierras sesión, los recordatorios se detienen. Si borras tu cuenta en la app, se borran los datos de este teléfono. Consulta nuestra política de privacidad.

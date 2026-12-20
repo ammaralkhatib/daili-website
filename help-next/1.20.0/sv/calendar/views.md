@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Kalendern i månadsvyn. Knappen Vy i fältet längst ned är inringad.](calendar-views)
 
-1. Tryck på dagarna i veckokortet på startskärmen (fäst: på kalenderikonen). Längst ned (surfplatta: högst upp) trycker du på ikonen **Vy** efter förstoringsglaset.
+1. Tryck på dagarna i veckokortet på startskärmen (med en fäst vecka: på dess kalenderikon). Längst ned (surfplatta: högst upp) trycker du på ikonen **Vy**.
 2. Välj **Månad**, **Vecka**, **3 dagar**, **Dag**, **Lista**, **Personer** eller **År**. Med **Skiftschema** planerar du dina skift.
 3. Bara vissa personer eller kategorier? Tryck på ikonen **Filter**.
 

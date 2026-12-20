@@ -5,7 +5,7 @@ summary: Toca una tarea, un artículo de la compra, un hábito o un quehacer en 
 keywords: pantalla de pared, pantalla familiar, tableta, marcar, quién lo hizo, deshacer, añadir, premios, niños, tareas de casa
 translatedFrom: 2026-12-20
 ---
-Toca una tarea, un artículo de la compra, un hábito o un quehacer para marcarlo. La compra, las tareas sin nadie asignado o con varias personas, y los hábitos conjuntos preguntan **¿Quién lo hizo?** Los niños sin cuenta propia reciben el mérito.
+Toca una tarea, un artículo de la compra, un hábito o un quehacer para marcarlo. La compra, las tareas sin nadie asignado o con varias personas, y los hábitos conjuntos preguntan **¿Quién lo hizo?** También cuenta para los niños sin cuenta propia.
 
 **Quehaceres**: **Te toca** solo aparece para la persona a la que le toca hoy, **El primero** para todos hasta que alguien lo tome.
 

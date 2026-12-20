@@ -14,8 +14,8 @@ Ton ou ta partenaire peut partager des parties de son cycle avec toi, pour que t
 
 Tu vois seulement ce que ton ou ta partenaire a activé, sur les 90 derniers jours au maximum.
 
-Pour partager en retour, touche **Comment je me sens aujourd'hui**. Choisis une humeur et ton énergie, puis active **Humeur** ou **Énergie**. Ça ne vaut que pour aujourd'hui. Si tu utilises Cycle, tu y trouves **Partager avec ton/ta partenaire** à la place.
+Pour partager en retour, touche **Comment je me sens aujourd'hui**. Choisis une humeur et ton énergie, puis active **Humeur** ou **Énergie**. Ça ne vaut que pour aujourd'hui. Si tu utilises Cycle, la page du cycle partagé affiche **Partager avec ton/ta partenaire** à la place.
 
 Pour arrêter, touche le texte rouge en bas, puis **Ne plus voir**. Le cycle partagé disparaît de ton téléphone. Si ton ou ta partenaire arrête, une carte sur l'écran d'accueil te le dit.
 
-> Note: Vous seuls pouvez lire ce que vous partagez. daili ne le peut pas.
+> Note: Seuls vous deux pouvez lire ce que vous partagez. daili ne le peut pas.

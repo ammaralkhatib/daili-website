@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Der Kalender in der Monatsansicht. Der Button Ansicht in der unteren Leiste ist eingekreist.](calendar-views)
 
-1. Tippe auf dem Startbildschirm auf die Tage der Wochenkarte (angeheftet: auf ihr Kalender-Symbol). Tippe unten (Tablet: oben) auf das Symbol **Ansicht** nach der Lupe.
+1. Tippe auf dem Startbildschirm auf die Tage der Wochenkarte (bei angehefteter Woche: auf ihr Kalender-Symbol). Tippe unten (Tablet: oben) auf das Symbol **Ansicht**.
 2. Wähle **Monat**, **Woche**, **3 Tage**, **Tag**, **Liste**, **Personen** oder **Jahr**. Mit **Dienstplan** planst du deine Schichten.
 3. Nur bestimmte Personen oder Kategorien? Tippe auf das Symbol **Filter**.
 

@@ -16,7 +16,7 @@ translatedFrom: 2026-12-20
 
 Klepni ve zprávě na **Otevřít seznam** a uvidíš je.
 
-**Přidat vše do seznamu** pod surovinami receptu udělá totéž. Pokud jsi změnil počet porcí, na seznam půjdou nová množství. Dílčí recepty půjdou taky, každý ve vlastní skupině.
+**Přidat vše do seznamu** pod surovinami receptu udělá totéž. Pokud změníš počet porcí, na seznam půjdou nová množství. Dílčí recepty půjdou taky, každý ve vlastní skupině.
 
 Z obrazovky **Jídelníček** se množství řídí polem **Porce** u každého jídla. Recept pro 4 naplánovaný pro 8 ukazuje „pro 8“ a jeho množství se zdvojnásobí. Řádek bez množství dostane „2×“.
 

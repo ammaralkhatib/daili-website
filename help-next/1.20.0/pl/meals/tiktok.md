@@ -5,7 +5,7 @@ summary: Udostępnij albo wklej publiczny film z TikToka, a daili odczyta przepi
 keywords: tiktok, film, wideo, post, opis, przepis, udostępnij, zapisz przepis, krótki link, ai, zrzuty ekranu, wklej
 translatedFrom: 2026-12-20
 ---
-Znalazłeś przepis na TikToku? daili zapisze go na iPhonie i na Androidzie.
+Widzisz przepis na TikToku? daili zapisze go na iPhonie i na Androidzie.
 
 1. W TikToku dotknij Udostępnij przy filmie, potem **daili**, a potem **Dalej**. Na iPhonie za pierwszym razem daili jest w sekcji **Więcej**.
 2. Albo skopiuj link do filmu. Na ekranie głównym dotknij **Przepisy**, potem **+**, a potem **Z filmu na YouTube** (TikTok też). Wklej link i dotknij **Przeczytaj**.

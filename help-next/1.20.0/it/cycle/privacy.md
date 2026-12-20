@@ -14,6 +14,6 @@ In Ciclo, tocca l'ingranaggio.
 
 ![Impostazioni del ciclo con le tue durate abituali, i Promemoria con l'interruttore delle scorte e la sezione Privacy. Blocca Ciclo è cerchiato.](cycle-settings)
 
-I tuoi dati restano su questo telefono e nel suo backup. Tieni attivo il backup di iCloud o di Google. Le parti che condividi con il tuo o la tua partner vengono inviate bloccate: daili non può leggerle.
+I tuoi dati restano su questo telefono e nel suo backup, tranne le parti che condividi con il tuo o la tua partner. Queste vengono inviate bloccate: daili non può leggerle. Tieni attivo quel backup.
 
 > Note: Se esci dall'account, i promemoria si fermano. Se elimini l'account nell'app, i dati su questo telefono vengono cancellati. Vedi la nostra informativa sulla privacy.

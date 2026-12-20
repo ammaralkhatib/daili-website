@@ -14,6 +14,6 @@ V Cyklu klepni na ozubené kolečko.
 
 ![Nastavení cyklu s obvyklými délkami, Připomenutím s přepínačem zásob a částí Soukromí. Zakroužkované je Zamknout Cyklus.](cycle-settings)
 
-Tvoje data zůstávají v tomto telefonu a jeho záloze. Nech zapnutou zálohu na iCloudu nebo u Googlu. Části, které sdílíš s blízkou osobou, se posílají zamčené: daili je nemůže přečíst.
+Tvoje data zůstávají v tomto telefonu a jeho záloze, kromě částí, které sdílíš s blízkou osobou. Ty se posílají zamčené: daili je nemůže přečíst. Nech tuto zálohu zapnutou.
 
 > Note: Odhlášení zastaví připomenutí. Smazáním účtu v aplikaci se data v tomto telefonu vymažou. Podívej se do našich zásad ochrany osobních údajů.

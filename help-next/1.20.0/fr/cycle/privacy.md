@@ -14,6 +14,6 @@ Dans Cycle, touche la roue dentée.
 
 ![Réglages du cycle avec tes durées habituelles, les Rappels avec l'interrupteur des fournitures, et la section Confidentialité. Verrouiller Cycle est entouré.](cycle-settings)
 
-Tes données restent sur ce téléphone et dans sa sauvegarde. Garde la sauvegarde iCloud ou Google activée. Les parties que tu partages avec ton ou ta partenaire sont envoyées verrouillées : daili ne peut pas les lire.
+Tes données restent sur ce téléphone et dans sa sauvegarde, sauf les parties que tu partages avec ton ou ta partenaire. Elles sont envoyées verrouillées : daili ne peut pas les lire. Garde cette sauvegarde activée.
 
 > Note: Te déconnecter arrête les rappels. Supprimer ton compte dans l'app efface les données sur ce téléphone. Voir notre politique de confidentialité.

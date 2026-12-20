@@ -5,7 +5,7 @@ summary: Apasă pe o sarcină, un articol de cumpărături, un obicei sau o trea
 keywords: perete, ecran de perete, ecranul familiei, tabletă, bifează, cine a făcut, anulează, adaugă, recompense, copii, treburi
 translatedFrom: 2026-12-20
 ---
-Apasă pe o sarcină, un articol de cumpărături, un obicei sau o treabă ca să-l bifezi. Cumpărăturile, sarcinile nimănui sau ale mai multor persoane și obiceiurile împreună întreabă **Cine a făcut-o?** Copiii fără cont primesc meritul.
+Apasă pe o sarcină, un articol de cumpărături, un obicei sau o treabă ca să-l bifezi. Cumpărăturile, sarcinile nimănui sau ale mai multor persoane și obiceiurile împreună întreabă **Cine a făcut-o?** Contează și pentru copiii fără cont.
 
 **Treburi**: **Rândul tău** apare doar la persoana de azi, **Primul** apare la toți până o ia cineva.
 

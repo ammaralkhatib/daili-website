@@ -14,7 +14,7 @@ Blízka osoba s tebou môže zdieľať časti svojho cyklu. Vieš tak, ako sa m�
 
 Vidíš len to, čo blízka osoba zapla, najviac za posledných 90 dní.
 
-Ak chceš zdieľať aj ty, ťukni na **Ako sa dnes cítim**. Vyber náladu a energiu a potom zapni **Nálada** alebo **Energia**. Platí to len pre dnešok. Ak používaš Cyklus, nájdeš tam namiesto toho **Zdieľať s blízkou osobou**.
+Ak chceš zdieľať aj ty, ťukni na **Ako sa dnes cítim**. Vyber náladu a energiu a potom zapni **Nálada** alebo **Energia**. Platí to len pre dnešok. Ak používaš Cyklus, na stránke zdieľaného cyklu je namiesto toho **Zdieľať s blízkou osobou**.
 
 Ak chceš prestať, ťukni dole na červený text a potom na **Prestať sledovať**. Zdieľaný cyklus z tvojho telefónu zmizne. Ak prestane blízka osoba, povie ti to karta na domovskej obrazovke.
 

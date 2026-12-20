@@ -14,7 +14,7 @@ Seu parceiro ou sua parceira pode compartilhar partes do ciclo com você, para v
 
 Você só vê o que a pessoa ativou, até os últimos 90 dias.
 
-Para compartilhar de volta, toque em **Como me sinto hoje**. Escolha um humor e sua energia e ative **Humor** ou **Energia**. Vale só para hoje. Se você usa o Ciclo, ali aparece **Compartilhar com parceiro(a)** no lugar disso.
+Para compartilhar de volta, toque em **Como me sinto hoje**. Escolha um humor e sua energia e ative **Humor** ou **Energia**. Vale só para hoje. Se você usa o Ciclo, a página do ciclo compartilhado mostra **Compartilhar com parceiro(a)** no lugar disso.
 
 Para parar, toque no texto vermelho embaixo e depois em **Parar de ver**. O ciclo compartilhado sai do seu celular. Se a outra pessoa parar, um cartão na tela inicial avisa você.
 

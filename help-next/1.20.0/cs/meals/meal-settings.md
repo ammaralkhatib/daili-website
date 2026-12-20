@@ -14,7 +14,7 @@ translatedFrom: 2026-12-20
 3. **Obvyklý počet porcí**: velikost tvé rodiny. Recepty se tomu přizpůsobí.
 4. Klepni na čas vedle jídla, třeba 18:30, a změň ho.
 
-Tyto přepínače určují tvoje hlavní jídlo (večeři, pokud je zapnutá), kterým začíná **+**. **Naplánovat** u receptu a **Přesunout/prohodit** dál nabízejí všechna jídla a týden ukazuje všechno, co jsi naplánoval.
+Tyto přepínače určují tvoje hlavní jídlo (večeři, pokud je zapnutá), kterým začíná **+**. **Naplánovat** u receptu a **Přesunout/prohodit** dál nabízejí všechna jídla a týden ukazuje všechno, co máš naplánované.
 
 Podle času večeře daili najde i rušné večery. Událost s časem, v kterémkoli kalendáři, který daili zobrazuje, od 90 minut před večeří do 30 minut po ní, ten den označí a rychlá jídla jsou pak první.
 

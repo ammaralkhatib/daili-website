@@ -16,4 +16,4 @@ Inni widzą twoje miejsce, godzinę, baterię, a przy opcji **Zachowaj moją tra
 
 Później znajdziesz to w **Ustawienia** → **Udostępnianie lokalizacji**. **Wstrzymaj** zatrzymuje je na jakiś czas. **Zakończ udostępnianie** usuwa twoją pozycję i trasę.
 
-> Note: Twoja pozycja, trasa i nazwy miejsc są zablokowane; daili nie może ich odczytać. Nasz serwer widzi, kto udostępnia i kiedy docierasz do miejsca z powiadomieniami albo je opuszczasz. **Pokazuj nazwę mojego miejsca** (ekran ścienny) pozwala daili odczytać tę nazwę.
+> Note: Twoja pozycja, trasa i nazwy miejsc są zaszyfrowane; daili nie może ich odczytać. Nasz serwer widzi, kto udostępnia i kiedy docierasz do miejsca z powiadomieniami albo je opuszczasz. **Pokazuj nazwę mojego miejsca** (ekran ścienny) pozwala daili odczytać tę nazwę.

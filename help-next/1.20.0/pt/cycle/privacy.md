@@ -14,6 +14,6 @@ No Ciclo, toque na engrenagem.
 
 ![As Configurações do ciclo com as suas durações de costume, os Lembretes com a chave de produtos e a seção Privacidade. Bloquear Ciclo está circulado.](cycle-settings)
 
-Seus dados ficam neste celular e no backup dele. Deixe o iCloud ou o backup do Google ativado. As partes que você compartilha com seu parceiro ou sua parceira são enviadas trancadas: o daili não consegue ler.
+Seus dados ficam neste celular e no backup dele, exceto as partes que você compartilha com seu parceiro ou sua parceira. Elas são enviadas trancadas: o daili não consegue ler. Deixe esse backup ativado.
 
 > Note: Sair da conta interrompe os lembretes. Excluir sua conta no app apaga os dados deste celular. Veja nossa política de privacidade.

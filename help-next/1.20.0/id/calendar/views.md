@@ -7,7 +7,7 @@ translatedFrom: 2026-12-20
 ---
 ![Kalender dalam tampilan Bulan. Tombol Tampilan di bilah bawah dilingkari.](calendar-views)
 
-1. Di Beranda, ketuk hari di kartu minggu (jika disematkan: ikon kalendernya). Di bawah (tablet: di atas), ketuk ikon **Tampilan** setelah kaca pembesar.
+1. Di Beranda, ketuk hari di kartu minggu (jika minggu disematkan: ikon kalendernya). Di bawah (tablet: di atas), ketuk ikon **Tampilan**.
 2. Pilih **Bulan**, **Minggu**, **3 hari**, **Hari**, **Agenda**, **Orang**, atau **Tahun**. **Jadwal shift** merencanakan shift Anda.
 3. Hanya orang atau kategori tertentu? Ketuk ikon **Filter**.
 

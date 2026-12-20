@@ -9,7 +9,7 @@ Podrž zprávu a uvidíš, co s ní můžeš udělat.
 
 **Upravit:** svůj text můžeš měnit 15 minut, ale fotku, hlasovou zprávu ani soubor ne.
 
-**Smazat pro všechny:** odstraní tvou zprávu ze všech telefonů. Rodič (admin) může smazat jakoukoli zprávu v chatu, ve kterém je.
+**Smazat pro všechny:** odstraní tvou zprávu ze všech telefonů. Rodič (správce) může smazat jakoukoli zprávu v chatu, ve kterém je.
 
 **Nahlásit:** vyber důvod a odešli. Jen daili dostane kopii té zprávy a 5 předchozích: slova, nikdy fotku, nahrávku ani soubor. Dotyčný se to nedozví.
 

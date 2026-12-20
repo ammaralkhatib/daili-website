@@ -14,6 +14,6 @@ V Cykle ťukni na ozubené koliesko.
 
 ![Nastavenia cyklu s bežnými dĺžkami, Pripomienkami s prepínačom zásob a časťou Súkromie. Zakrúžkované je Zamknúť Cyklus.](cycle-settings)
 
-Tvoje údaje zostávajú v tomto telefóne a v jeho zálohe. Nechaj zálohu iCloud alebo Google zapnutú. Časti, ktoré zdieľaš s blízkou osobou, sa posielajú zamknuté: daili ich nemôže prečítať.
+Tvoje údaje zostávajú v tomto telefóne a v jeho zálohe, okrem častí, ktoré zdieľaš s blízkou osobou. Tie sa posielajú zamknuté: daili ich nemôže prečítať. Nechaj túto zálohu zapnutú.
 
 > Note: Po odhlásení prestanú pripomienky. Vymazaním účtu v aplikácii sa údaje v tomto telefóne zmažú. Pozri naše zásady ochrany súkromia.

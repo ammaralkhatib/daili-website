@@ -14,6 +14,6 @@ Di Siklus, ketuk ikon roda gigi.
 
 ![Pengaturan siklus dengan lama siklus Anda yang biasa, Pengingat dengan tombol perlengkapan, dan bagian Privasi. Kunci Siklus dilingkari.](cycle-settings)
 
-Data Anda tetap di ponsel ini dan cadangannya. Biarkan cadangan iCloud atau Google tetap menyala. Bagian yang Anda bagikan ke pasangan dikirim dalam keadaan terkunci: daili tidak bisa membacanya.
+Data Anda tetap di ponsel ini dan cadangannya, kecuali bagian yang Anda bagikan ke pasangan. Bagian itu dikirim dalam keadaan terkunci: daili tidak bisa membacanya. Biarkan cadangan itu tetap menyala.
 
 > Note: Keluar dari akun menghentikan pengingat. Menghapus akun di aplikasi akan menghapus data di ponsel ini. Lihat kebijakan privasi kami.

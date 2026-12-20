@@ -14,7 +14,7 @@ Blízká osoba s tebou může sdílet části svého cyklu, takže víš, jak j�
 
 Vidíš jen to, co ta osoba zapnula, nejvýš za posledních 90 dní.
 
-Pokud chceš taky něco sdílet, klepni na **Jak se dnes cítím**. Vyber náladu a energii a pak zapni **Nálada** nebo **Energie**. Platí to jen pro dnešek. Pokud používáš Cyklus, najdeš tam místo toho **Sdílet s blízkou osobou**.
+Pokud chceš taky něco sdílet, klepni na **Jak se dnes cítím**. Vyber náladu a energii a pak zapni **Nálada** nebo **Energie**. Platí to jen pro dnešek. Pokud používáš Cyklus, na stránce sdíleného cyklu je místo toho **Sdílet s blízkou osobou**.
 
 Pokud chceš skončit, klepni dole na červený text a pak na **Přestat sledovat**. Sdílený cyklus zmizí z tvého telefonu. Když sdílení ukončí druhá osoba, řekne ti to karta na domovské obrazovce.
 

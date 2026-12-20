@@ -14,6 +14,6 @@ Trykk på tannhjulet i Syklus.
 
 ![Syklusinnstillinger med de vanlige lengdene dine, Påminnelser med bryteren for forsyninger, og delen Personvern. Lås Syklus er ringet inn.](cycle-settings)
 
-Dataene dine blir på denne telefonen og i sikkerhetskopien av den. La sikkerhetskopiering til iCloud eller Google være på. Deler du deler med partneren din, sendes låst: daili kan ikke lese dem.
+Dataene dine blir på denne telefonen og i sikkerhetskopien av den, unntatt de delene du deler med partneren din. De sendes låst: daili kan ikke lese dem. La den sikkerhetskopieringen være på.
 
 > Note: Logger du ut, stopper påminnelsene. Sletter du kontoen i appen, slettes dataene på denne telefonen. Se personvernerklæringen vår.

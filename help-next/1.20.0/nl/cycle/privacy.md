@@ -14,6 +14,6 @@ Tik in Cyclus op het tandwiel.
 
 ![Cyclusinstellingen met je gebruikelijke lengtes, de Herinneringen met de schakelaar voor voorraad, en het onderdeel Privacy. Cyclus vergrendelen is omcirkeld.](cycle-settings)
 
-Je gegevens blijven op deze telefoon en in de back-up ervan. Laat de iCloud- of Google-back-up aanstaan. Delen die je met je partner deelt, worden vergrendeld verstuurd: daili kan ze niet lezen.
+Je gegevens blijven op deze telefoon en in de back-up ervan, behalve de delen die je met je partner deelt. Die worden vergrendeld verstuurd: daili kan ze niet lezen. Laat die back-up aanstaan.
 
 > Note: Als je uitlogt, stoppen de herinneringen. Verwijder je je account in de app, dan worden de gegevens op deze telefoon gewist. Zie ons privacybeleid.

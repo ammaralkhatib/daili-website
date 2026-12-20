@@ -14,7 +14,7 @@ Partnerin, nasıl olduğunu bilmen için döngüsünün bazı bölümlerini seni
 
 Yalnızca partnerinin açtıklarını görürsün, en fazla son 90 gün için.
 
-Sen de paylaşmak istersen **Bugün nasıl hissediyorum** seçeneğine dokun. Bir ruh hâli ve enerjini seç, sonra **Ruh hâli** ya da **Enerji** anahtarını aç. Bu yalnızca bugün içindir. Döngü'yü kullanıyorsan orada bunun yerine **Partnerle paylaş** bulunur.
+Sen de paylaşmak istersen **Bugün nasıl hissediyorum** seçeneğine dokun. Bir ruh hâli ve enerjini seç, sonra **Ruh hâli** ya da **Enerji** anahtarını aç. Bu yalnızca bugün içindir. Döngü'yü kullanıyorsan paylaşılan döngünün sayfasında bunun yerine **Partnerle paylaş** bulunur.
 
 Bırakmak için alttaki kırmızı yazıya, sonra **Görmeyi bırak** düğmesine dokun. Paylaşılan döngü telefonundan silinir. Partnerin paylaşmayı bırakırsa ana ekrandaki bir kart bunu söyler.
 

@@ -14,7 +14,7 @@ Je partner kan delen van de cyclus met je delen, zodat je weet hoe het gaat.
 
 Je ziet alleen wat je partner heeft aangezet, tot de laatste 90 dagen.
 
-Wil je zelf ook iets delen, tik dan op **Hoe ik me vandaag voel**. Kies een stemming en je energie, en zet dan **Stemming** of **Energie** aan. Het geldt alleen voor vandaag. Gebruik je zelf Cyclus, dan vind je daar **Delen met partner**.
+Wil je zelf ook iets delen, tik dan op **Hoe ik me vandaag voel**. Kies een stemming en je energie, en zet dan **Stemming** of **Energie** aan. Het geldt alleen voor vandaag. Gebruik je zelf Cyclus, dan staat op de pagina met de gedeelde cyclus in plaats daarvan **Delen met partner**.
 
 Wil je stoppen, tik dan onderaan op de rode tekst en op **Niet meer zien**. De gedeelde cyclus verdwijnt van je telefoon. Stopt je partner, dan zegt een kaart op het startscherm dat.
 

@@ -14,7 +14,7 @@ Pasangan Anda bisa membagikan sebagian siklusnya kepada Anda, supaya Anda tahu k
 
 Anda hanya melihat apa yang dinyalakan pasangan Anda, hingga 90 hari terakhir.
 
-Untuk berbagi balik, ketuk **Perasaanku hari ini**. Pilih suasana hati dan energi Anda, lalu nyalakan **Suasana hati** atau **Energi**. Ini hanya untuk hari ini. Jika Anda memakai Siklus, di sana Anda menemukan **Bagikan ke pasangan** sebagai gantinya.
+Untuk berbagi balik, ketuk **Perasaanku hari ini**. Pilih suasana hati dan energi Anda, lalu nyalakan **Suasana hati** atau **Energi**. Ini hanya untuk hari ini. Jika Anda memakai Siklus, halaman siklus yang dibagikan menampilkan **Bagikan ke pasangan** sebagai gantinya.
 
 Untuk berhenti, ketuk teks merah di paling bawah, lalu **Berhenti melihat**. Siklus yang dibagikan hilang dari ponsel Anda. Jika pasangan Anda berhenti, sebuah kartu di Beranda memberi tahu Anda.
 

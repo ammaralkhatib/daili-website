@@ -5,7 +5,7 @@ summary: Sdílej nebo vlož veřejný příspěvek z Instagramu a daili přečte
 keywords: instagram, reel, příspěvek, popisek, recept, sdílet, uložit recept, ai, import, snímky obrazovky
 translatedFrom: 2026-12-20
 ---
-Našel jsi recept na Instagramu? daili ti ho uloží, na iPhonu i na Androidu.
+Zaujal tě recept na Instagramu? daili ti ho uloží, na iPhonu i na Androidu.
 
 ![Obrazovka Recepty s otevřenou nabídkou +. Zakroužkovaná je volba Z YouTube, Instagramu nebo TikToku.](meals-instagram)
 

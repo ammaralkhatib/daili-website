@@ -17,6 +17,6 @@ Non riesci a sceglierlo o sceglierla? Serve la chat a entrambi, configurata sui 
 
 Vede gli ultimi 90 giorni, mai le tue note né quanto è abbondante il flusso. daili non può leggerli.
 
-Con **Giorni di mestruazioni** attivo, **Notifica** può avvisare quando iniziano le tue mestruazioni. Dice solo che il tuo ciclo è stato aggiornato.
+Con **Giorni di mestruazioni** attivo, **Notifica** può avvisare questa persona quando iniziano le tue mestruazioni. Dice solo che il tuo ciclo è stato aggiornato.
 
 Più tardi, cambia le tue scelte in quella pagina o tocca **Interrompi condivisione**. Il tuo ciclo sparisce dal suo telefono la prossima volta che daili si apre lì con internet.

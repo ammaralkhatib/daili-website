@@ -5,7 +5,7 @@ summary: Udostępnij albo wklej publiczny post z Instagrama, a daili odczyta prz
 keywords: instagram, rolka, reels, post, opis, przepis, udostępnij, zapisz przepis, ai, import, zrzuty ekranu
 translatedFrom: 2026-12-20
 ---
-Znalazłeś przepis na Instagramie? daili zapisze go dla ciebie, na iPhonie i na Androidzie.
+Widzisz przepis na Instagramie? daili zapisze go dla ciebie, na iPhonie i na Androidzie.
 
 ![Ekran Przepisy z otwartym menu +. Zakreślona jest opcja Z YouTube, Instagrama lub TikToka.](meals-instagram)
 

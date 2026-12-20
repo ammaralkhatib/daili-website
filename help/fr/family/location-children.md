@@ -13,7 +13,7 @@ Ton enfant a besoin de son propre compte et de son propre téléphone, avec la d
 
 daili ne connaît pas l'âge de ton enfant. En demandant, tu donnes ton accord de parent pour un enfant de moins de 16 ans.
 
-Tant que ton enfant partage, une épingle avec un point vert reste sur son écran d'accueil. Un toucher montre qui le voit. Il peut aussi y mettre en pause ou arrêter. Tu ne peux pas activer le partage à sa place ni mettre fin à sa pause.
+Tant que ton enfant partage, une épingle avec un point vert reste sur son écran d'accueil. Un appui montre qui le voit. Il peut aussi y mettre en pause ou arrêter. Tu ne peux pas activer le partage à sa place ni mettre fin à sa pause.
 
 Les admins sont prévenus quand un membre met en pause ou arrête. Après un non ou un arrêt, tu peux redemander 24 heures plus tard.
 

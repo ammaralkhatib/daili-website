@@ -14,7 +14,7 @@ Il tuo o la tua partner può condividere parti del suo ciclo con te, così sai c
 
 Vedi solo ciò che il tuo o la tua partner ha attivato, al massimo degli ultimi 90 giorni.
 
-Per condividere a tua volta, tocca **Come mi sento oggi**. Scegli un umore e la tua energia, poi attiva **Umore** o **Energia**. Vale solo per oggi. Se usi Ciclo, lì trovi invece **Condividi con il/la partner**.
+Per condividere a tua volta, tocca **Come mi sento oggi**. Scegli un umore e la tua energia, poi attiva **Umore** o **Energia**. Vale solo per oggi. Se usi Ciclo, la pagina del ciclo condiviso mostra invece **Condividi con il/la partner**.
 
 Per smettere, tocca il testo rosso in fondo, poi **Non vedere più**. Il ciclo condiviso sparisce dal tuo telefono. Se smette il tuo o la tua partner, te lo dice una scheda nella schermata iniziale.
 

@@ -14,6 +14,6 @@ translatedFrom: 2026-12-20
 
 ![Setări ciclu cu duratele tale obișnuite, Mementouri cu comutatorul pentru provizii și secțiunea Confidențialitate. Blochează Ciclu este încercuit.](cycle-settings)
 
-Datele tale rămân pe acest telefon și în backupul lui. Ține pornit backupul iCloud sau Google. Părțile pe care le partajezi cu persoana iubită se trimit blocate: daili nu le poate citi.
+Datele tale rămân pe acest telefon și în backupul lui, în afară de părțile pe care le partajezi cu persoana iubită. Acestea se trimit blocate: daili nu le poate citi. Ține pornit acest backup.
 
 > Note: Dacă te deconectezi, mementourile se opresc. Ștergerea contului în aplicație șterge datele de pe acest telefon. Vezi politica noastră de confidențialitate.
