@@ -219,9 +219,46 @@ export function parseArticle(src, rel, translation = null) {
   return { meta, metaLine, blocks, errors, lastLine: lines.length };
 }
 
+/**
+ * The versions that have waiting texts, oldest first: every x.y.z folder in
+ * help-next/. `since` can hide a NEW article until the app is live, but it
+ * cannot hold back a CHANGED one: the old page would vanish. So the changed
+ * text of an article that needs app x.y.z waits in
+ * help-next/x.y.z/<locale>/<topic>/<slug>.md and takes the place of
+ * help/<locale>/<topic>/<slug>.md as soon as LIVE_APP_VERSION reaches x.y.z.
+ */
+export function nextVersions(root) {
+  const dir = path.join(root, 'help-next');
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter((v) => SEMVER.test(v)).sort(compareVersions);
+}
+
 /** Every help/<locale>/<topic>/<slug>.md, plus an error for anything else in
- *  there (other than _ui.json). */
-function articleFiles(root, locale, errors) {
+ *  there (other than _ui.json). With `liveVersion`, an article with a waiting
+ *  text for that version or an older one (see nextVersions) is read from there. */
+function articleFiles(root, locale, errors, liveVersion) {
+  const files = baseArticleFiles(root, locale, errors);
+  if (!liveVersion) return files;
+  const relTo = (f) => path.relative(root, f).split(path.sep).join('/');
+  for (const version of nextVersions(root)) {
+    if (compareVersions(version, liveVersion) > 0) break;
+    const localeDir = path.join(root, 'help-next', version, locale);
+    if (!fs.existsSync(localeDir)) continue;
+    for (const topicDir of fs.readdirSync(localeDir)) {
+      const tdir = path.join(localeDir, topicDir);
+      if (!fs.statSync(tdir).isDirectory()) { errors.push(`${relTo(tdir)}:1  only topic folders belong in help-next/${version}/${locale}/`); continue; }
+      for (const f of fs.readdirSync(tdir)) {
+        const file = path.join(tdir, f);
+        const base = files.find((x) => x.topicDir === topicDir && `${x.slug}.md` === f);
+        if (base) base.file = file;
+        else errors.push(`${relTo(file)}:1  replaces nothing — there is no help/${locale}/${topicDir}/${f} (a NEW article goes there, with since: ${version})`);
+      }
+    }
+  }
+  return files;
+}
+
+function baseArticleFiles(root, locale, errors) {
   const localeDir = path.join(root, 'help', locale);
   const relTo = (f) => path.relative(root, f).split(path.sep).join('/');
   const files = [];
@@ -337,7 +374,7 @@ function loadUi({ root, locale, en, listed, topicIds, errors }) {
  * guard's test can run this against a fixture. The topic names are words, so
  * they live in help/en/_ui.json.
  */
-export function loadHelp({ root, locale = 'en', topics, icons }) {
+export function loadHelp({ root, locale = 'en', topics, icons, liveVersion }) {
   const errors = [], warnings = [];
   const helpDir = path.join(root, 'help');
   const relTo = (f) => path.relative(root, f).split(path.sep).join('/');
@@ -366,7 +403,7 @@ export function loadHelp({ root, locale = 'en', topics, icons }) {
   }
 
   // articles
-  const files = articleFiles(root, locale, errors);
+  const files = articleFiles(root, locale, errors, liveVersion);
 
   const articles = [];
   for (const { topicDir, slug, file } of files) {
@@ -531,7 +568,7 @@ export function loadHelp({ root, locale = 'en', topics, icons }) {
  * translated text, in English order. `media` is help/media.<locale>.json: the
  * pictures this locale has of its own. mediaFor() picks between the two.
  */
-export function loadTranslation({ root, locale, en, listed, gaps = {} }) {
+export function loadTranslation({ root, locale, en, listed, gaps = {}, liveVersion }) {
   const errors = [], warnings = [], notes = [];
   const helpDir = path.join(root, 'help');
   const relTo = (f) => path.relative(root, f).split(path.sep).join('/');
@@ -561,7 +598,7 @@ export function loadTranslation({ root, locale, en, listed, gaps = {} }) {
   const enById = new Map(en.articles.map((a) => [a.id, a]));
   const byId = new Map();
   const stale = [];
-  for (const { topicDir, slug, file } of articleFiles(root, locale, errors)) {
+  for (const { topicDir, slug, file } of articleFiles(root, locale, errors, liveVersion)) {
     const rel = relTo(file);
     const parsed = parseArticle(fs.readFileSync(file, 'utf8'), rel, locale);
     errors.push(...parsed.errors);
@@ -673,13 +710,16 @@ export function mediaFor(help, id) {
 }
 
 /**
+ * `liveVersion` picks the waiting texts that are due (see nextVersions); without
+ * it only help/ is read.
+ *
  * English plus every translation: help/en/ always, then every locale in
  * `helpLocales` and every help/<code>/ folder there is. Returns
  * { en, byLocale, built, errors, warnings, notes } where `built` is the help of
  * each HELP_LOCALES locale, in list order, English first.
  */
-export function loadAllHelp({ root, topics, icons, helpLocales = ['en'], locales }) {
-  const en = loadHelp({ root, topics, icons });
+export function loadAllHelp({ root, topics, icons, helpLocales = ['en'], locales, liveVersion }) {
+  const en = loadHelp({ root, topics, icons, liveVersion });
   const errors = [...en.errors], warnings = [...en.warnings], notes = [];
   if (helpLocales[0] !== 'en') errors.push('site.config.mjs:1  HELP_LOCALES must start with "en" — English is the source every translation is checked against');
   for (const code of helpLocales) {
@@ -710,7 +750,7 @@ export function loadAllHelp({ root, topics, icons, helpLocales = ['en'], locales
       continue;
     }
     const own = gaps[code] && typeof gaps[code] === 'object' && !Array.isArray(gaps[code]) ? gaps[code] : {};
-    const t = loadTranslation({ root, locale: code, en, listed: helpLocales.includes(code), gaps: own });
+    const t = loadTranslation({ root, locale: code, en, listed: helpLocales.includes(code), gaps: own, liveVersion });
     errors.push(...t.errors);
     warnings.push(...t.warnings);
     notes.push(...t.notes);
@@ -763,8 +803,8 @@ export function readAppRoutes(appRepoPath) {
  * skip the route checks (HELP_SKIP_ROUTE_CHECK=1). Routes are English-only data,
  * so they are checked once, on English.
  */
-export function checkHelp({ root, topics, icons, appRoutes, helpLocales = ['en'], locales = ['en'] }) {
-  const all = loadAllHelp({ root, topics, icons, helpLocales, locales });
+export function checkHelp({ root, topics, icons, appRoutes, helpLocales = ['en'], locales = ['en'], liveVersion }) {
+  const all = loadAllHelp({ root, topics, icons, helpLocales, locales, liveVersion });
   const help = all.en;
   const errors = [...all.errors];
   const warnings = [...all.warnings];

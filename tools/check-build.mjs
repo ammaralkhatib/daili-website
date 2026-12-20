@@ -102,7 +102,7 @@ for (const loc of BLOG_INDEX_LOCS) expected.add(`${blogDir(loc)}index.html`);
 for (const post of BLOG_POSTS) for (const loc of postLocs(post)) expected.add(postOut(post.slug, loc));
 // The help pages, from the same parser and the same since-filter build.mjs
 // uses, once per HELP_LOCALES locale under dirFor(loc) + 'help/'.
-const helpShown = visibleHelp(loadAllHelp({ root: ROOT, topics: HELP_TOPICS, icons: HELP_ICONS, helpLocales: HELP_LOCALES, locales: LOCALES }).en, LIVE_APP_VERSION);
+const helpShown = visibleHelp(loadAllHelp({ root: ROOT, topics: HELP_TOPICS, icons: HELP_ICONS, helpLocales: HELP_LOCALES, locales: LOCALES, liveVersion: LIVE_APP_VERSION }).en, LIVE_APP_VERSION);
 const helpOutsFor = (loc) => {
   const d = `${dirFor(loc).slice(1)}help/`;
   return [`${d}index.html`,

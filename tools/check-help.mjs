@@ -14,8 +14,8 @@
 
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { HELP_TOPICS, HELP_ICONS, HELP_LOCALES, LOCALES } from '../site.config.mjs';
-import { checkHelp, readAppRoutes } from './help-lib.mjs';
+import { HELP_TOPICS, HELP_ICONS, HELP_LOCALES, LOCALES, LIVE_APP_VERSION } from '../site.config.mjs';
+import { checkHelp, compareVersions, nextVersions, readAppRoutes } from './help-lib.mjs';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const appRepo = path.resolve(ROOT, process.env.DAILI_APP_REPO || '../familyplanner-app');
@@ -35,9 +35,20 @@ if (process.env.HELP_SKIP_ROUTE_CHECK === '1') {
   }
 }
 
-const { errors, warnings, notes, help, all } = checkHelp({
-  root: ROOT, topics: HELP_TOPICS, icons: HELP_ICONS, appRoutes, helpLocales: HELP_LOCALES, locales: LOCALES,
+const checkAt = (liveVersion) => checkHelp({
+  root: ROOT, topics: HELP_TOPICS, icons: HELP_ICONS, appRoutes, helpLocales: HELP_LOCALES, locales: LOCALES, liveVersion,
 });
+const { errors, warnings, notes, help, all } = checkAt(LIVE_APP_VERSION);
+// The texts waiting in help-next/ must be just as green today, not only on the
+// day LIVE_APP_VERSION lets them out.
+for (const version of nextVersions(ROOT)) {
+  if (compareVersions(version, LIVE_APP_VERSION) <= 0) continue;
+  const next = checkAt(version);
+  for (const e of next.errors) if (!errors.includes(e)) errors.push(`${e}  (with app ${version})`);
+  for (const w of next.warnings) if (!warnings.includes(w)) warnings.push(`${w}  (with app ${version})`);
+  const waiting = next.help.articles.filter((a) => a.rel.startsWith(`help-next/${version}/`));
+  console.log(`help: ${waiting.length} changed article(s) wait for app ${version}: ${waiting.map((a) => a.id).join(', ')}`);
+}
 
 for (const w of warnings) console.warn(`WARN  ${w}`);
 for (const n of notes) console.log(n);

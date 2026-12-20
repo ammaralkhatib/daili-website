@@ -102,6 +102,8 @@ function write(mutate = () => {}) {
     localeMedia: {},              // locale -> media.<locale>.json object
     localeMediaFiles: {},         // locale -> [file names in static/help/media/<locale>/]
     gaps: null,                   // help/media-gaps.json, when a case sets it
+    next: {},                     // 'x.y.z/<locale>/<topic>/<slug>.md' -> source, in help-next/
+    liveVersion: undefined,
   };
   state.ui = { en: uiFor(Object.keys(state.topics)) };
   state.ui.de = markUi(state.ui.en, 'DE');
@@ -111,6 +113,7 @@ function write(mutate = () => {}) {
   w('help/en/start/home.md', article(state.fm.home, state.body.home));
   for (const [rel, s] of state.extra) w(rel, s);
   for (const [loc, files] of Object.entries(state.tr)) for (const [rel, s] of Object.entries(files)) w(`help/${loc}/${rel}`, s);
+  for (const [rel, s] of Object.entries(state.next)) w(`help-next/${rel}`, s);
   for (const [loc, ui] of Object.entries(state.ui)) if (ui) w(`help/${loc}/_ui.json`, JSON.stringify(ui));
   for (const [loc, m] of Object.entries(state.localeMedia)) w(`help/media.${loc}.json`, JSON.stringify(m));
   for (const [loc, fs_] of Object.entries(state.localeMediaFiles)) for (const f of fs_) w(`static/help/media/${loc}/${f}`, 'RIFF');
@@ -125,7 +128,7 @@ function write(mutate = () => {}) {
 
 function check({ root, state }) {
   const appRoutes = readAppRoutes(path.join(root, 'app'));
-  return checkHelp({ root, topics: state.topics, icons: state.icons, appRoutes, helpLocales: state.helpLocales, locales: state.locales });
+  return checkHelp({ root, topics: state.topics, icons: state.icons, appRoutes, helpLocales: state.helpLocales, locales: state.locales, liveVersion: state.liveVersion });
 }
 const run = (mutate) => check(write(mutate)).errors;
 
@@ -387,6 +390,20 @@ expectClean('th title of 98 graphemes (more UTF-16 units)', (st) => {
   }
   if (problems.length) failures.push(`build of a German fixture:\n    ${problems.join('\n    ')}`);
   else passed++;
+}
+
+// ---- texts that wait for an app version (help-next/) -------------------------
+{
+  const waiting = (liveVersion, next) => (st) => {
+    st.liveVersion = liveVersion;
+    st.next = next || { '2.0.0/en/start/home.md': article({ ...BASE_FM.home, title: 'New home', updated: '2026-09-25' }, BASE_BODY.home) };
+  };
+  const titleAt = (v) => check(write(waiting(v))).help.articles.find((a) => a.id === 'start-home').title;
+  const got = ['1.9.0', '2.0.0', '2.1.0'].map(titleAt).join(' | ');
+  if (got === 'Home | New home | New home') passed++;
+  else failures.push(`help-next: expected the new text from 2.0.0 on, got: ${got}`);
+  expectFail('help-next file that replaces nothing', /help-next\/2\.0\.0\/en\/start\/nope\.md:1 +replaces nothing/, waiting('2.0.0', { '2.0.0/en/start/nope.md': 'x' }));
+  expectFail('broken help-next text', /help-next\/2\.0\.0\/en\/start\/home\.md:\d+ +headings/, waiting('2.0.0', { '2.0.0/en/start/home.md': article(BASE_FM.home, `# No\n\n${BASE_BODY.home}`) }));
 }
 
 // ---- the CLI itself: exit codes and the skip switch ---------------------------

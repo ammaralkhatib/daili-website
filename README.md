@@ -105,6 +105,14 @@ writes `help/en.json`, which the app downloads for its Help screen and tips.
   keeps all) and `HELP_PUBLIC` (false = every help page noindex, not in the
   sitemap, no footer link).
 
+**A changed article that needs a newer app.** `since` hides a new article, but
+not a change to an old one. Put the changed text, in every language, at
+`help-next/<x.y.z>/<locale>/<topic>/<slug>.md` (the whole file, same id, newer
+`updated`). Pages and json keep the old text until `LIVE_APP_VERSION` reaches
+x.y.z, then they take the new one; nothing has to be moved that day.
+`check-help` checks the waiting texts on every build. Later, move the files
+over the ones in `help/` and delete the folder.
+
 **Translations.** `help/<code>/` (the site's codes: `de`, `zh-Hans`, …) holds
 a text-only copy of each English article plus its own `_ui.json`. A
 translation's front matter may carry only `id`, `title`, `summary`,

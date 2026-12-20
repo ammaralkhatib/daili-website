@@ -345,7 +345,7 @@ const HELP_ROOT = HELP_TEST ? path.resolve(process.env.HELP_TEST_ROOT) : ROOT;
 const helpLocales = HELP_TEST ? process.env.HELP_TEST_LOCALES.split(',') : HELP_LOCALES;
 if (HELP_TEST) DIST = path.resolve(process.env.HELP_TEST_DIST);
 
-const helpAll = loadAllHelp({ root: HELP_ROOT, topics: HELP_TOPICS, icons: HELP_ICONS, helpLocales, locales: LOCALES });
+const helpAll = loadAllHelp({ root: HELP_ROOT, topics: HELP_TOPICS, icons: HELP_ICONS, helpLocales, locales: LOCALES, liveVersion: LIVE_APP_VERSION });
 if (helpAll.errors.length) {
   throw new Error(`help/ has ${helpAll.errors.length} error(s) — run node tools/check-help.mjs:\n${helpAll.errors.join('\n')}`);
 }
