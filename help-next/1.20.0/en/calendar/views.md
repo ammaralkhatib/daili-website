@@ -14,7 +14,7 @@ related: calendar-add-event, calendar-search, calendar-categories, calendar-phon
 ---
 ![The calendar in Month view. The View button in the bottom bar is circled.](calendar-views)
 
-1. On Home, tap the days on the week card (pinned: its calendar icon). At the bottom (tablet: top), tap the **View** icon after the magnifying glass.
+1. On Home, tap the days on the week card. Is your week pinned there? Tap its calendar icon. At the bottom (tablet: top), tap the **View** icon after the magnifying glass.
 2. Pick **Month**, **Week**, **3 days**, **Day**, **Agenda**, **People** or **Year**. **Shift plan** plans your shifts.
 3. Only some people or categories? Tap the **Filter** icon.
 

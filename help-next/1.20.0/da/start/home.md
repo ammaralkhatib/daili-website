@@ -1,0 +1,21 @@
+---
+id: start-home
+title: En hurtig rundtur på startskærmen
+summary: Familiens uge øverst, et felt for hvert område og en bjælke forneden med I dag, klokken, mikrofonen og +.
+keywords: startskærm, forside, oversigt, felter, uge, start, hovedskærm, vejr, tilføj hurtigt
+translatedFrom: 2026-12-20
+---
+Øverst åbner dit billede **Indstillinger**, og den fede linje skifter familie eller gruppe. Ved siden af: vejret. Medlemmer, der deler deres placering, ser også en nål.
+
+1. Kortet øverst viser dagens næste begivenheder. Tryk på begivenhederne for hele ugen eller på dagene for kalenderen.
+2. Hvert felt åbner ét område; dets lille runde knap viser en oversigt.
+3. Forneden: **I dag** (kalenderikon), **Læs op** (talende ansigt), **Aktivitet** (klokke) og en mikrofon til stemmekommandoer.
+4. Tryk på **+** for en ny begivenhed. Hold den nede for **Kalender**, **Indkøb**, **Opgaver**, **Madplan**, **Note**, **Indtal** eller, med et budget, **Udgift**.
+
+Nye konti får tjeklisten **Kom godt i gang med daili**; **Skjul listen** fjerner den.
+
+Notifikationer slået fra eller e-mail ikke bekræftet? Det siger et kort fra dag 2; X skjuler det i 30 dage.
+
+![Startskærmen med Hej, Lena og familiens navn øverst. Ugekortet viser dagens Tandlæge, Klavertime og Fodboldtræning med tidspunkter og +1 mere og er markeret med en cirkel.](start-home)
+
+I den åbne uge stryger du over begivenhederne for en anden dag, over dagene for en anden uge.

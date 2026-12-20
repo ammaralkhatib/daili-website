@@ -21,6 +21,6 @@ In Cycle, tap the gear.
 
 ![Cycle settings with your usual lengths, the Reminders with the supplies switch, and the Privacy section. Lock Cycle is circled.](cycle-settings)
 
-Your data stays on this phone and its backup. Keep iCloud or Google backup on. Parts you share with your partner are sent locked: daili can't read them.
+Your data stays on this phone and its backup, except the parts you share with your partner. They are sent locked: daili can't read them. Keep iCloud or Google backup on.
 
 > Note: Signing out stops reminders. Deleting your account in the app erases the data on this phone. See our privacy policy.

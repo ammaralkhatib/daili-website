@@ -4,8 +4,8 @@ topic: cycle
 title: Share your cycle with your partner
 summary: Let one partner in your family see the parts you pick. Change it or stop any time.
 keywords: share cycle, partner, husband, boyfriend, wife, invite, stop sharing, hug, 18 or older, private, notification
-routes: /cycle/settings/partner
-tryIt: /cycle/settings
+routes: /cycle
+tryIt: /cycle
 since: 1.20.0
 updated: 2026-12-20
 mediaPending: pictures come with the 1.20.0 picture round
