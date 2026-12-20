@@ -9,18 +9,5 @@
     "/onboarding/features": "One-time step shown to a new user during sign-up (pick features); nobody opens it on purpose."
   },
   "pending": {
-    "/settings/location": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/settings/location/start": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/settings/location/accept": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/location": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/location/places": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/location/places/edit": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/location/alerts/:userId": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/location/path/:userId": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/location/sharing": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/location/places/not-there-by": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/location/places/not-there-by/edit": "Location sharing is switched off on the server until its release; its help articles come with the release help sync (#660).",
-    "/settings/wall-pin": "Wall PIN: its help text comes with the next release help sync.",
-    "/cycle-partner": "Cycle sharing: its help text comes with the next release help sync."
   }
 }
