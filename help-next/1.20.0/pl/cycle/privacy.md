@@ -14,6 +14,6 @@ W Cyklu dotknij koła zębatego.
 
 ![Ustawienia cyklu ze zwykłymi długościami, Przypomnieniami z przełącznikiem zapasów i sekcją Prywatność. Zakreślone jest Zablokuj Cykl.](cycle-settings)
 
-Twoje dane zostają w tym telefonie i jego kopii zapasowej, oprócz części, które udostępniasz bliskiej osobie. Są one wysyłane zablokowane: daili nie może ich odczytać. Nie wyłączaj tej kopii zapasowej.
+Twoje dane zostają w tym telefonie i jego kopii zapasowej, oprócz części, które udostępniasz bliskiej osobie. Są one wysyłane zaszyfrowane: daili nie może ich odczytać. Nie wyłączaj tej kopii zapasowej.
 
 > Note: Wylogowanie zatrzymuje przypomnienia. Usunięcie konta w aplikacji kasuje dane z tego telefonu. Zobacz naszą politykę prywatności.

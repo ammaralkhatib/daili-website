@@ -5,7 +5,7 @@ summary: Wysyłaj zdjęcia, odpowiadaj na wiadomość, reaguj emoji i udostępni
 keywords: zdjęcie, obraz, odpowiedź, emoji, reakcja, karta, udostępnić, wydarzenie, lista zakupów, przepis, zapisz w telefonie, wyślij do czatu
 translatedFrom: 2026-12-20
 ---
-**Zdjęcia:** kliknij **+**, potem **Zrób zdjęcie** lub **Wybierz zdjęcia**. Do 10 naraz, z jednym tekstem. Zdjęcia są zablokowane tak samo jak wiadomości. Miejsce wykonania zdjęcia jest usuwane (nie przy opcji **Wybierz plik**).
+**Zdjęcia:** kliknij **+**, potem **Zrób zdjęcie** lub **Wybierz zdjęcia**. Do 10 naraz, z jednym tekstem. Zdjęcia są zaszyfrowane tak samo jak wiadomości. Miejsce wykonania zdjęcia jest usuwane (nie przy opcji **Wybierz plik**).
 
 Żeby zachować zdjęcie, otwórz je i kliknij **Zapisz w telefonie**. W Androidzie 10 i starszych otworzy się menu udostępniania.
 
