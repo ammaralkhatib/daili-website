@@ -1,0 +1,28 @@
+{
+  "title": "Familiekalender-app for iPhone og Android: de beste (2027)",
+  "description": "Sju familiekalender-apper for iPhone og Android, sammenlignet på de samme fem punktene: pris, reklame, lister og måltider og hvem som kan legge inn hendelser.",
+  "h1": "De beste familiekalender-appene for iPhone og Android",
+  "imageAlt": "En far med et krus som ser på telefonen sin på et kjøkken mens to barn spiser frokost ved bordet",
+  "faq": [
+    {
+      "q": "Finnes det en felleskalender-app for både iPhone og Android?",
+      "a": "Ja, flere. Google Calendar fungerer på begge når alle har en Google-konto. Familieapper som Cozi, TimeTree, FamilyWall, OurCal og daili fungerer også på begge telefonene. Apple Family Sharing omfatter ikke Android."
+    },
+    {
+      "q": "Hva er den beste gratis familiekalender-appen?",
+      "a": "Det kommer an på hva \"gratis\" må inkludere. En felles Google Calendar har ingen pris i seg selv. Cozi og FamilyWall har gratisplaner med reklame, og Cozis gratisplan lar deg legge inn hendelser for de neste 30 dagene (sjekket 21. desember 2026). daili er gratis uten reklame; den betalte planen er hovedsakelig for KI-funksjoner."
+    },
+    {
+      "q": "Er Cozi bedre enn Google Calendar?",
+      "a": "Bare som kalender er Google Calendar enklere når alle har en Google-konto. Cozi legger til handlelister, gjøremål og oppskrifter i samme app, med reklame og en 30-dagersgrense i gratisplanen (sjekket 21. desember 2026)."
+    },
+    {
+      "q": "Må alle i familien ha samme telefon?",
+      "a": "Nei. De trenger det samme kalendersystemet: én felles Google Calendar, eller én familieapp som fungerer på iPhone og Android. Det som ikke går på tvers, er hver telefonprodusents egen familiefunksjon."
+    }
+  ],
+  "cta": {
+    "h2": "Hva daili gjør med dette",
+    "html": "<p>Vi lager daili, så vei synet vårt med det i tankene. Den fungerer på iPhone og Android som den samme appen, alle kan legge inn hendelser, og listene, matplanen og husarbeidet følger med. Ingen reklame i noen plan.</p>\n<p>Det den ikke har: chat og posisjonsdeling. Hvis du trenger det, velg en av appene over som har det.</p>"
+  }
+}

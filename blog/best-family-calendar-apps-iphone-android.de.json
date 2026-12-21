@@ -1,0 +1,28 @@
+{
+  "title": "Familienkalender-App für iPhone und Android: 7 Apps (2027)",
+  "description": "Sieben Familienkalender-Apps für iPhone und Android, verglichen nach denselben fünf Punkten: Preis, Werbung, Listen und Mahlzeiten und wer Termine einträgt.",
+  "h1": "Die besten Familienkalender-Apps für iPhone und Android",
+  "imageAlt": "Ein Vater mit einem Becher, der in einer Küche auf sein Handy schaut, während zwei Kinder am Tisch frühstücken",
+  "faq": [
+    {
+      "q": "Gibt es eine gemeinsame Kalender-App für iPhone und Android?",
+      "a": "Ja, mehrere. Google Calendar funktioniert auf beiden, wenn alle ein Google-Konto haben. Familien-Apps wie Cozi, TimeTree, FamilyWall, OurCal und daili laufen ebenfalls auf beiden Handys. Apple Family Sharing schließt Android nicht ein."
+    },
+    {
+      "q": "Was ist die beste kostenlose Familienkalender-App?",
+      "a": "Das hängt davon ab, was \"kostenlos\" alles enthalten muss. Ein gemeinsamer Google Calendar kostet für sich genommen nichts. Cozi und FamilyWall haben kostenlose Tarife mit Werbung, und im kostenlosen Tarif von Cozi kannst du Termine für die nächsten 30 Tage eintragen (geprüft am 21. Dezember 2026). daili ist kostenlos und ohne Werbung; der bezahlte Tarif ist vor allem für KI-Funktionen da."
+    },
+    {
+      "q": "Ist Cozi besser als Google Calendar?",
+      "a": "Nur als Kalender ist Google Calendar einfacher, wenn alle ein Google-Konto haben. Cozi bringt Einkaufslisten, Aufgaben und Rezepte in derselben App dazu, mit Werbung und einer 30-Tage-Grenze im kostenlosen Tarif (geprüft am 21. Dezember 2026)."
+    },
+    {
+      "q": "Brauchen alle in der Familie dasselbe Handy?",
+      "a": "Nein. Sie brauchen dasselbe Kalendersystem: einen gemeinsamen Google Calendar oder eine Familien-App, die auf iPhone und Android läuft. Was nicht über diese Grenze geht, ist die eigene Familienfunktion jedes Handyherstellers."
+    }
+  ],
+  "cta": {
+    "h2": "Was daili daraus macht",
+    "html": "<p>Wir machen daili, also bewerte unsere Sicht mit diesem Wissen. Es läuft auf iPhone und Android als dieselbe App, alle können Termine eintragen, und die Listen, der Essensplan und die Hausarbeiten sind dabei. Keine Werbung, in keinem Tarif.</p>\n<p>Was es nicht hat: Chat und Standortfreigabe. Wenn du das brauchst, nimm eine der Apps oben, die es hat.</p>"
+  }
+}

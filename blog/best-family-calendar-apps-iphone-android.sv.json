@@ -1,0 +1,28 @@
+{
+  "title": "Bästa familjekalender-apparna för iPhone och Android (2027)",
+  "description": "Sju familjekalender-appar för iPhone och Android, jämförda på samma fem punkter: pris, reklam, listor och matsedel, och vem som kan lägga in händelser.",
+  "h1": "De bästa familjekalender-apparna för iPhone och Android",
+  "imageAlt": "En pappa med en mugg som tittar på telefonen i ett kök medan två barn äter frukost vid bordet",
+  "faq": [
+    {
+      "q": "Finns det en delad kalenderapp för både iPhone och Android?",
+      "a": "Ja, flera. Google Calendar fungerar på båda när alla har ett Google-konto. Familjeappar som Cozi, TimeTree, FamilyWall, OurCal och daili fungerar också på båda telefonerna. Apples Family Sharing omfattar inte Android."
+    },
+    {
+      "q": "Vilken är den bästa gratis familjekalender-appen?",
+      "a": "Det beror på vad \"gratis\" måste omfatta. En delad Google Calendar kostar inget i sig. Cozi och FamilyWall har gratisplaner med reklam, och Cozis gratisplan låter dig lägga in händelser för de kommande 30 dagarna (kontrollerat den 21 december 2026). daili är gratis utan reklam; den betalda planen är främst till för AI-funktioner."
+    },
+    {
+      "q": "Är Cozi bättre än Google Calendar?",
+      "a": "För bara en kalender är Google Calendar enklare när alla har ett Google-konto. Cozi lägger till inköpslistor, uppgifter och recept i samma app, med reklam och en 30-dagarsgräns i gratisplanen (kontrollerat den 21 december 2026)."
+    },
+    {
+      "q": "Behöver alla i familjen samma sorts telefon?",
+      "a": "Nej. De behöver samma kalendersystem: en delad Google Calendar, eller en familjeapp som fungerar på iPhone och Android. Det som inte fungerar mellan systemen är varje telefontillverkares egen familjefunktion."
+    }
+  ],
+  "cta": {
+    "h2": "Vad daili gör med det här",
+    "html": "<p>Vi gör daili, så tänk på det när du väger vår bedömning. Den fungerar på iPhone och Android som samma app, alla kan lägga in händelser, och listorna, matsedeln och sysslorna ingår. Ingen reklam i någon plan.</p>\n<p>Vad den inte har: chatt och platsdelning. Om du behöver det, välj en av apparna ovan som har det.</p>"
+  }
+}
