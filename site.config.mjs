@@ -695,17 +695,25 @@ export const BLOG_POSTS = [
     slug: 'mixed-iphone-android-family-calendar',
     cluster: 'devices',
     features: ['calendar'],
-    title: 'The Mixed iPhone and Android Household: What Works',
-    description: 'Apple Family Sharing stops at Android. Google\'s family group is built for Google accounts. What actually works when half the house is on the other platform.',
-    h1: 'The Mixed iPhone and Android Household',
+    title: 'Shared Calendar for iPhone and Android: What Works for a Family',
+    description: 'A shared calendar for iPhone and Android: Apple Family Sharing stops at Android, Google needs Google accounts. The four options that work, and where each fails.',
+    h1: 'A Shared Family Calendar for iPhone and Android',
     published: '2026-09-13',
-    updated: '2026-09-13',
+    updated: '2026-12-21',
     body: 'mixed-iphone-android-family-calendar.en.html',
     image: '/assets/img/blog/mixed-iphone-android-family-calendar.webp',
     imageAlt: 'A couple sitting together on a sofa at home, each using their own phone',
     imageWidth: 1200,
     imageHeight: 800,
     faq: [
+      {
+        q: 'Can I share my iPhone calendar with someone who has an Android phone?',
+        a: 'Only to look at. A public iCloud calendar link can be opened on Android, but Apple says subscribers can view it and cannot change it. For a calendar both of you can add to, use a shared Google Calendar or a family app that runs on both phones.',
+      },
+      {
+        q: 'What is the simplest shared calendar for a family with iPhone and Android?',
+        a: 'One shared Google Calendar, when everyone has a Google account: it is built into Android and can be added to the iPhone. When a child is under the Google account age in your country, or you also want shared lists, a family app that runs on both phones is simpler.',
+      },
       {
         q: 'Can an Android user join Apple Family Sharing?',
         a: 'No. Apple requires a personal Apple Account signed in to iCloud, and there is no Android client. This is not a setting you have missed.',
@@ -1384,6 +1392,45 @@ export const BLOG_POSTS = [
       h2: 'What daili does with this',
       html: `<p>We make a family planner, so this is an interested view. What we can say plainly: daili has no ads on any plan, and the calendar connections, the meal plan and the budget do not need a subscription.</p>
 <p>And what it does not have: chat and location sharing. If you need those, keep the app that does them.</p>`,
+    },
+  },
+  {
+    slug: 'best-family-calendar-apps-iphone-android',
+    cluster: 'devices',
+    features: ['calendar', 'lists'],
+    title: 'Best Family Calendar Apps for iPhone and Android (2027)',
+    description: 'Seven family calendar apps that work on iPhone and Android, compared on the same five points: price, ads, lists and meals, and who can add events.',
+    h1: 'The Best Family Calendar Apps for iPhone and Android',
+    published: '2026-12-21',
+    updated: '2026-12-21',
+    body: 'best-family-calendar-apps-iphone-android.en.html',
+    image: '/assets/img/blog/best-family-calendar-apps-iphone-android.webp',
+    imageAlt: 'A father with a mug looking at his phone in a kitchen while two children eat breakfast at the table',
+    imageWidth: 1200,
+    imageHeight: 801,
+    storeBadges: true,
+    faq: [
+      {
+        q: 'Is there a shared calendar app for both iPhone and Android?',
+        a: 'Yes, several. Google Calendar works on both when everyone has a Google account. Family apps such as Cozi, TimeTree, FamilyWall, OurCal and daili also run on both phones. Apple Family Sharing does not include Android.',
+      },
+      {
+        q: 'What is the best free family calendar app?',
+        a: 'It depends on what "free" has to include. A shared Google Calendar has no price on its own. Cozi and FamilyWall have free plans with ads, and Cozi\'s free plan lets you enter events for the next 30 days (checked on 21 December 2026). daili is free without ads; its paid plan is mainly for AI features.',
+      },
+      {
+        q: 'Is Cozi better than Google Calendar?',
+        a: 'For a calendar alone, Google Calendar is simpler when everyone has a Google account. Cozi adds shopping lists, to-dos and recipes in the same app, with ads and a 30-day limit on its free plan (checked on 21 December 2026).',
+      },
+      {
+        q: 'Do all family members need the same phone?',
+        a: 'No. They need the same calendar system: one shared Google Calendar, or one family app that runs on iPhone and Android. What does not cross over is each phone maker\'s own family feature.',
+      },
+    ],
+    cta: {
+      h2: 'What daili does with this',
+      html: `<p>We make daili, so weigh our view with that in mind. It runs on iPhone and Android as the same app, everyone can add events, and the lists, the meal plan and the chores come with it. No ads on any plan.</p>
+<p>What it does not have: chat and location sharing. If you need those, pick one of the apps above that has them.</p>`,
     },
   },
 ];
