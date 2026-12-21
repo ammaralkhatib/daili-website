@@ -9,5 +9,6 @@
     "/onboarding/features": "One-time step shown to a new user during sign-up (pick features); nobody opens it on purpose."
   },
   "pending": {
+    "/timetable": "The school timetable (#1071) is not in a store version yet; its article is still to be written."
   }
 }
