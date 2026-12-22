@@ -12,7 +12,7 @@ media: meals-add-recipe
 order: 1
 related: meals-recipe-screen, meals-find, meals-import-link, meals-youtube, meals-instagram, meals-paste, meals-plan-week, meals-cook-mode
 ---
-Grandma's lasagne belongs in the family recipe box, where everyone can find it.
+Grandma's lentil soup belongs in the family recipe box, where everyone can find it.
 
 ![The Recipes screen with the + menu open. New recipe is circled.](meals-add-recipe)
 

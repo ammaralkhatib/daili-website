@@ -11,7 +11,7 @@ Senza idee? Cerca qualsiasi piatto sui siti di ricette senza uscire da daili.
 
 1. Nella schermata iniziale, tocca **Ricette**, poi **+**, poi **Cerca online**.
 2. Prima di scrivere, sfoglia le file di idee, come **Cene veloci**. **Vedi altro** ne mostra altre.
-3. Oppure scrivi cosa ti piacerebbe cucinare, come lasagne, e tocca **Cerca**. Per restringere, tocca **Vegano** o **Vegetariano**.
+3. Oppure scrivi cosa ti piacerebbe cucinare, come zuppa di lenticchie, e tocca **Cerca**. Per restringere, tocca **Vegano** o **Vegetariano**.
 4. Tocca un risultato. daili lo importa per te. Oppure tocca **Salva e pianifica** su un risultato per salvarlo e pianificarlo in un colpo.
 5. Controlla la ricetta e tocca **Salva**.
 

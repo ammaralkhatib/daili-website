@@ -6,7 +6,7 @@ keywords: hlas, hlasový príkaz, mikrofón, hovoriť, povedať, diktovanie, pri
 translatedFrom: 2026-12-20
 ---
 1. Na domovskej obrazovke ťukni na mikrofón vedľa **+**. Alebo podrž **+** a ťukni na **Hovoriť**.
-2. Hovor, napríklad „Pridaj mlieko a rožky do nákupného zoznamu“. Slová opravíš ťuknutím na ne alebo na **Napísať**.
+2. Hovor, napríklad „Pridaj jablká a rožky do nákupného zoznamu“. Slová opravíš ťuknutím na ne alebo na **Napísať**.
 3. Prestaň hovoriť alebo ťukni na **Zastaviť a odoslať**.
 
 Môžeš pridávať udalosti, úlohy, nákupy, poznámky a jedlá alebo odškrtnúť položku. Ukáže to lišta: ťuknutím ju otvoríš, alebo ťukni na **Späť**.

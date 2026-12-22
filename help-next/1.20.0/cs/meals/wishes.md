@@ -5,7 +5,7 @@ summary: Každý si může přát nějaké jídlo. Kdo plánuje týden, přání
 keywords: přání, přání k jídlu, co jíst, oblíbené jídlo, děti, žádost, rodina, plán, večeře, jídelníček
 translatedFrom: 2026-12-20
 ---
-Zase palačinky? Ať každý řekne, co by rád jedl.
+Zase těstoviny? Ať každý řekne, co by rád jedl.
 
 ![Záložka Plán s otevřeným panelem Přání, dvě přání s tlačítky Naplánovat. Zakroužkovaný je seznam přání.](meals-wishes)
 

@@ -11,7 +11,7 @@ Tom for ideer? Søk på oppskriftssider etter hvilken som helst rett uten å for
 
 1. Trykk på **Oppskrifter** på startskjermen, så på **+** og så på **Søk på nett**.
 2. Før du skriver, kan du bla gjennom idéradene, for eksempel **Raske middager**. **Se flere** viser flere.
-3. Eller skriv inn hva du har lyst til å lage, for eksempel lasagne, og trykk på **Søk**. Vil du snevre inn, trykker du på **Vegansk** eller **Vegetarisk**.
+3. Eller skriv inn hva du har lyst til å lage, for eksempel linsesuppe, og trykk på **Søk**. Vil du snevre inn, trykker du på **Vegansk** eller **Vegetarisk**.
 4. Trykk på et resultat. daili importerer det for deg. Eller trykk på **Lagre og planlegg** på et resultat for å lagre og planlegge det med en gang.
 5. Sjekk oppskriften, og trykk på **Lagre**.
 

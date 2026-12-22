@@ -14,6 +14,6 @@ Nem toda noite precisa de fogão. Planeje isso também, para todo mundo saber.
 
 Os planos mudaram para uma refeição já planejada? Toque nela. **Melhor comer fora** passa o prato para o próximo jantar livre. **Melhor sobras** primeiro pergunta de qual refeição são as sobras e depois faz o mesmo. **Cozinhar em dobro** dobra as porções e coloca as sobras no próximo jantar livre depois dele. Um único **Desfazer** desfaz tudo.
 
-Depois, o widget de refeições mostra “Comer fora” ou “Sobras: Lasanha” para hoje à noite.
+Depois, o widget de refeições mostra “Comer fora” ou “Sobras: Sopa de lentilha” para hoje à noite.
 
 No app.daili.app, a adição rápida e o painel da refeição têm os mesmos botões.

@@ -6,7 +6,7 @@ keywords: głos, polecenie głosowe, mikrofon, mów, powiedz, dyktowanie, dodaj 
 translatedFrom: 2026-12-20
 ---
 1. Na ekranie głównym dotknij mikrofonu obok **+**. Albo przytrzymaj **+** i dotknij **Powiedz**.
-2. Mów, na przykład „Dodaj mleko i chleb do listy zakupów”. Aby poprawić słowa, dotknij ich albo **Wpisz**.
+2. Mów, na przykład „Dodaj jabłka i chleb do listy zakupów”. Aby poprawić słowa, dotknij ich albo **Wpisz**.
 3. Przestań mówić albo dotknij **Zatrzymaj i wyślij**.
 
 Możesz dodawać wydarzenia, zadania, zakupy, notatki i posiłki albo odhaczyć pozycję. Pokaże to pasek: dotknij go, żeby otworzyć, albo dotknij **Cofnij**.

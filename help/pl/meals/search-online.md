@@ -11,7 +11,7 @@ Brak pomysłów? Szukaj dowolnej potrawy na stronach z przepisami bez wychodzeni
 
 1. Na ekranie głównym dotknij **Przepisy**, potem **+**, a potem **Szukaj w sieci**.
 2. Zanim zaczniesz pisać, przejrzyj rzędy pomysłów, np. **Szybkie obiady**. **Zobacz więcej** pokazuje więcej.
-3. Albo wpisz, co chcesz ugotować, na przykład lasagne, i dotknij **Szukaj**. Żeby zawęzić wyniki, dotknij **Wegańskie** albo **Wegetariańskie**.
+3. Albo wpisz, co chcesz ugotować, na przykład zupę z soczewicy, i dotknij **Szukaj**. Żeby zawęzić wyniki, dotknij **Wegańskie** albo **Wegetariańskie**.
 4. Dotknij wyniku. daili zaimportuje go za ciebie. Albo dotknij **Zapisz i zaplanuj** przy wyniku, żeby od razu go zapisać i zaplanować.
 5. Sprawdź przepis i dotknij **Zapisz**.
 

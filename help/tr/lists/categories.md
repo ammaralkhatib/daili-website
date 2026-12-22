@@ -5,7 +5,7 @@ summary: Alışveriş listesini reyonlara göre, kendi marketinin sırasıyla gr
 keywords: kategori, kategoriler, reyon, market, süpermarket, grup, sırala, sıra, meyve ve sebze, süt ürünleri, emoji, listeye özel
 translatedFrom: 2026-11-30
 ---
-Yeni öğeler adlarına göre bir kategori alır, böylece süt **Süt ürünleri** altına düşer. Listeyi kategoriye göre grupla, marketi bir kez dolaş.
+Yeni öğeler adlarına göre bir kategori alır, böylece elma **Meyve ve sebze** altına düşer. Listeyi kategoriye göre grupla, marketi bir kez dolaş.
 
 ![Market listesinin ⋯ menüsü. Kategoriye göre grupla anahtarı ve Kategoriler satırı daire içine alınmış.](lists-categories)
 

@@ -5,7 +5,7 @@ summary: Každý si môže priať jedlo. Kto plánuje týždeň, vidí priania a
 keywords: prianie, priania, prianie k jedlu, čo jesť, obľúbené jedlo, deti, želanie, rodina, plánovať, večera
 translatedFrom: 2026-11-10
 ---
-Zase lievance? Nech každý povie, čo by rád jedol.
+Zase cestoviny? Nech každý povie, čo by rád jedol.
 
 ![Karta Plán s otvoreným panelom Priania, v ňom dve priania s tlačidlami Naplánovať. Zakrúžkovaný je zoznam prianí.](meals-wishes)
 

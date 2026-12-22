@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Lapte · 2 l", "s": "Marco e în magazin" },
+            { "t": "Suc de mere · 2 l", "s": "Marco e în magazin" },
             { "t": "Pâine", "s": "Adăugat de Lena" },
             { "t": "Mere · 1 kg", "s": "Cumpărături · 3 din 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Terci de ovăz", "s": "Mic dejun · luni" },
-            { "t": "Salată de pui", "s": "Prânz · luni" },
+            { "t": "Salată de năut", "s": "Prânz · luni" },
             { "t": "Curry de legume", "s": "Cina de diseară" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} din {total}",
       "cards": [
         { "slug": "calendar", "h3": "Calendar", "p": "Un singur calendar comun pentru toată familia, fiecare cu culoarea lui.", "t": "Lecție de pian", "s": "Azi, 16:30 · Emma" },
-        { "slug": "lists", "h3": "Liste", "p": "Adaugi laptele în bucătărie, îl bifezi în magazin. Toată lumea vede imediat.", "t": "Pâine", "s": "Bifat de Marco · acum" },
+        { "slug": "lists", "h3": "Liste", "p": "Adaugi merele în bucătărie, le bifezi în magazin. Toată lumea vede imediat.", "t": "Pâine", "s": "Bifat de Marco · acum" },
         { "slug": "todos", "h3": "Sarcini", "p": "Treburi și comisioane cu un nume pe ele, ca nimic să nu rămână între doi oameni.", "t": "Scoate gunoiul", "s": "Noah · mâine, 08:00" },
         { "slug": "budget", "h3": "Buget", "p": "Vezi cât a rămas luna asta, pe ce s-au dus banii și cine cui datorează.", "t": "Rămas: {amount} pe zi", "s": "Alimente · încă 9 zile" },
         { "slug": "cycle", "h3": "Ciclu", "p": "Un jurnal privat al ciclului, care rămâne pe telefonul tău.", "t": "Menstruația în 8–14 zile", "s": "Doar tu vezi asta" },
@@ -211,7 +211,7 @@
         "h3": "Idei de cină pentru săptămână",
         "p": "Nu mai ai idei? Primești sugestii de cină pentru toată săptămâna și le adaugi în meniu pe cele care îți plac.",
         "hd": "Sugestie pentru joi",
-        "title": "Lasagna cu legume",
+        "title": "Curry de linte",
         "t": "45 min · preferata familiei",
         "s": "Atinge ca s-o pui joi",
         "add": "Adaugă în meniu"
@@ -223,13 +223,13 @@
       "sub": "Patru momente de zi cu zi, de la început la sfârșit.",
       "items": [
         { "t": "Planifică săptămâna", "d": "Adaugi înotul lui Noah marți. Apare pe fiecare telefon din familie, în culoarea lui." },
-        { "t": "Împarte cumpărăturile", "d": "Marco e în magazin și bifează laptele. Acasă vezi imediat, fără cumpărături duble." },
+        { "t": "Împarte cumpărăturile", "d": "Marco e în magazin și bifează merele. Acasă vezi imediat, fără cumpărături duble." },
         { "t": "Bifează sarcinile", "d": "Noah termină rufele și le bifează. Toată familia vede ce mai e de făcut." },
         { "t": "Păstrează un obicei", "d": "Cinci minute de stretching, o bifă, și ziua e gata: încă o stea pentru recompensa familiei." }
       ],
       "toasts": [
         { "t": "Curs de înot adăugat", "s": "Noah · marți 16:30" },
-        { "t": "Marco a luat laptele", "s": "Cumpărături · 2 din 7" },
+        { "t": "Marco a luat merele", "s": "Cumpărături · 2 din 7" },
         { "t": "Noah a spălat rufele", "s": "Casă · încă 1 azi" },
         { "t": "Stretching gata", "s": "+1 stea" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} de cumpărat",
         "habits": "Obiceiuri",
         "groceries": "Cumpărături",
-        "items": ["Lapte", "Ouă", "Mere"]
+        "items": ["Pâine", "Banane", "Mere"]
       },
       "tablet": {
         "h3": "Pe perete, cu orice tabletă",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Întreabă aplicația ta AI",
-        "p": "Conectează Daili la ChatGPT, Claude sau la altă aplicație AI și întreabă ce e în weekend sau pune lapte pe listă, direct în chat.",
+        "p": "Conectează Daili la ChatGPT, Claude sau la altă aplicație AI și întreabă ce e în weekend sau pune mere pe listă, direct în chat.",
         "q": "Ce avem în weekend?",
         "a1": "Sâm. 10:00 · Înotul lui Noah",
         "a2": "Dum. 15:00 · Ziua lui Emma",

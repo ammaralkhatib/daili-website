@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Mælk · 2 l", "s": "Marco er i butikken" },
+            { "t": "Æblejuice · 2 l", "s": "Marco er i butikken" },
             { "t": "Brød", "s": "Tilføjet af Lena" },
             { "t": "Æbler · 1 kg", "s": "Indkøb · 3 af 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Havregrød", "s": "Morgenmad · mandag" },
-            { "t": "Kyllingesalat", "s": "Frokost · mandag" },
+            { "t": "Kikærtesalat", "s": "Frokost · mandag" },
             { "t": "Grøntsagscurry", "s": "Aftensmad i dag" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} af {total}",
       "cards": [
         { "slug": "calendar", "h3": "Kalender", "p": "Én fælles kalender for hele familien, hvor alle har deres egen farve.", "t": "Klavertime", "s": "I dag, 16.30 · Emma" },
-        { "slug": "lists", "h3": "Lister", "p": "Skriv mælk på i køkkenet, sæt flueben i butikken. Alle ser det med det samme.", "t": "Brød", "s": "Afkrydset af Marco · lige nu" },
+        { "slug": "lists", "h3": "Lister", "p": "Skriv æbler på i køkkenet, sæt flueben i butikken. Alle ser det med det samme.", "t": "Brød", "s": "Afkrydset af Marco · lige nu" },
         { "slug": "todos", "h3": "Opgaver", "p": "Pligter og ærinder med et navn på, så intet falder mellem to stole.", "t": "Tage skraldet ud", "s": "Noah · i morgen, 08.00" },
         { "slug": "budget", "h3": "Husholdningsbudget", "p": "Se, hvad der er tilbage denne måned, hvor pengene blev af, og hvem der skylder hvem.", "t": "{amount} tilbage om dagen", "s": "Dagligvarer · 9 dage tilbage" },
         { "slug": "cycle", "h3": "Cyklus", "p": "En privat menstruationskalender, der bliver på din telefon.", "t": "Næste menstruation om 8–14 dage", "s": "Kun du kan se dette" },
@@ -211,7 +211,7 @@
         "h3": "Idéer til ugens aftensmad",
         "p": "Løbet tør for idéer? Få forslag til aftensmad for hele ugen, og læg dem, du kan lide, på madplanen.",
         "hd": "Forslag til torsdag",
-        "title": "Grøntsagslasagne",
+        "title": "Linsekarry",
         "t": "45 min · familiens favorit",
         "s": "Tryk for at lægge den på torsdag",
         "add": "Læg på madplanen"
@@ -223,13 +223,13 @@
       "sub": "Fire øjeblikke fra hverdagen, fra start til slut.",
       "items": [
         { "t": "Planlæg ugen", "d": "Læg svømning ind for Noah om tirsdagen. Det dukker op på hver telefon i familien, i hans farve." },
-        { "t": "Del indkøbene", "d": "Marco er i butikken og sætter flueben ved mælken. Derhjemme ser du det med det samme, så intet bliver købt to gange." },
+        { "t": "Del indkøbene", "d": "Marco er i butikken og sætter flueben ved æblerne. Derhjemme ser du det med det samme, så intet bliver købt to gange." },
         { "t": "Sæt flueben ved opgaverne", "d": "Noah bliver færdig med vasketøjet og sætter flueben. Hele familien kan se, hvad der mangler." },
         { "t": "Hold fast i en vane", "d": "Stræk ud i fem minutter, sæt flueben, og dagen er klaret: endnu en stjerne til familiebelønningen." }
       ],
       "toasts": [
         { "t": "Svømning tilføjet", "s": "Noah · tirsdag 16.30" },
-        { "t": "Marco har købt mælk", "s": "Indkøb · 2 af 7" },
+        { "t": "Marco har købt æbler", "s": "Indkøb · 2 af 7" },
         { "t": "Noah klarede vasketøjet", "s": "Husarbejde · 1 mere i dag" },
         { "t": "Udstrækning klaret", "s": "+1 stjerne" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} at købe",
         "habits": "Vaner",
         "groceries": "Indkøb",
-        "items": ["Mælk", "Æg", "Æbler"]
+        "items": ["Brød", "Bananer", "Æbler"]
       },
       "tablet": {
         "h3": "På væggen med en hvilken som helst tablet",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Spørg din AI-app",
-        "p": "Forbind Daili med ChatGPT, Claude eller en anden AI-app, og spørg, hvad der sker i weekenden, eller sæt mælk på listen, direkte i chatten.",
+        "p": "Forbind Daili med ChatGPT, Claude eller en anden AI-app, og spørg, hvad der sker i weekenden, eller sæt æbler på listen, direkte i chatten.",
         "q": "Hvad sker der i weekenden?",
         "a1": "Lør. 10.00 · Noahs svømmehold",
         "a2": "Søn. 15.00 · Emmas fødselsdag",

@@ -12,7 +12,7 @@ media: meals-wishes
 order: 9
 related: meals-plan-week, meals-suggest, notifications-family
 ---
-Pancakes again? Let everyone say what they'd like to eat.
+Pasta again? Let everyone say what they'd like to eat.
 
 ![The Plan tab with the Wishes sheet open, showing two wishes with Plan buttons. The list of wishes is circled.](meals-wishes)
 

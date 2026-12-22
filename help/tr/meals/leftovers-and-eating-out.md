@@ -14,6 +14,6 @@ Her akşam yemek pişirmek gerekmez. Bunu da planla, herkes bilsin.
 
 Zaten planlanmış bir yemek için planlar mı değişti? Ona dokun. **Dışarıda ye** yemeği bir sonraki boş akşam yemeğine taşır. **Artanları ye** önce hangi yemekten kaldığını sorar, sonra aynısını yapar. **Çift pişir** porsiyonu ikiye katlar ve artanları ondan sonraki ilk boş akşam yemeğine koyar. Tek bir **Geri al** her şeyi geri getirir.
 
-Yemek widget'ı da bu akşam için "Dışarıda yemek" ya da "Artanlar: Lazanya" gösterir.
+Yemek widget'ı da bu akşam için "Dışarıda yemek" ya da "Artanlar: Mercimek çorbası" gösterir.
 
 app.daili.app'te hızlı ekleme ve yemek paneli aynı düğmelere sahiptir.

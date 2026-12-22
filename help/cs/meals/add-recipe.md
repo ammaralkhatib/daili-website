@@ -5,7 +5,7 @@ summary: Měj rodinné recepty na jednom místě, se surovinami, postupem a fotk
 keywords: recept, přidat recept, kuchařka, receptář, suroviny, vaření, jídlo, fotka, rodinné recepty
 translatedFrom: 2026-11-13
 ---
-Babiččiny lasagne patří do rodinného receptáře, kde je najde každý.
+Babiččina čočková polévka patří do rodinného receptáře, kde ji najde každý.
 
 ![Obrazovka Recepty s otevřenou nabídkou +. Zakroužkovaná je volba Nový recept.](meals-add-recipe)
 

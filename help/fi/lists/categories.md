@@ -5,7 +5,7 @@ summary: Ryhmittele ostoslista osastoittain oman kauppasi järjestyksessä, vali
 keywords: kategoria, kategoriat, osasto, kauppa, ruokakauppa, ryhmittele, lajittele, järjestys, hedelmät ja vihannekset, maitotuotteet, emoji, listakohtainen
 translatedFrom: 2026-11-30
 ---
-Uudet ostokset saavat kategorian nimensä perusteella, joten maito menee kategoriaan **Maitotuotteet**. Kun ryhmittelet listan kategorioittain, kuljet kaupan läpi vain kerran.
+Uudet ostokset saavat kategorian nimensä perusteella, joten omenat menevät kategoriaan **Tuoretuotteet**. Kun ryhmittelet listan kategorioittain, kuljet kaupan läpi vain kerran.
 
 ![Ruokaostokset-listan ⋯-valikko. Kytkin Ryhmittele luokittain ja rivi Kategoriat on ympyröity.](lists-categories)
 

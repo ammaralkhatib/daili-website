@@ -5,7 +5,7 @@ summary: Grupează lista de cumpărături pe raioane, în ordinea din supermarke
 keywords: categorie, categorii, raion, supermarket, alimente, grup, sortare, ordine, fructe și legume, lactate, emoji, pe listă
 translatedFrom: 2026-11-30
 ---
-Articolele noi primesc o categorie după nume, așa că laptele ajunge la **Lactate**. Grupează lista pe categorii și treci prin magazin o singură dată.
+Articolele noi primesc o categorie după nume, așa că merele ajung la **Fructe și legume**. Grupează lista pe categorii și treci prin magazin o singură dată.
 
 ![Meniul ⋯ al listei Cumpărături. Comutatorul Grupează după categorie și rândul Categorii sunt încercuite.](lists-categories)
 

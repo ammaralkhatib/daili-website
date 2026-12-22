@@ -5,7 +5,7 @@ summary: Gruppiere eine Einkaufsliste nach Regalen, in der Reihenfolge deines Su
 keywords: kategorie, kategorien, regal, supermarkt, lebensmittel, gruppieren, sortieren, reihenfolge, obst und gemüse, milchprodukte, emoji, pro liste
 translatedFrom: 2026-11-30
 ---
-Neue Einträge bekommen eine Kategorie aus ihrem Namen, so landet Milch bei **Milchprodukte**. Gruppierst du die Liste nach Kategorie, gehst du nur einmal durch den Laden.
+Neue Einträge bekommen eine Kategorie aus ihrem Namen, so landen Äpfel bei **Obst & Gemüse**. Gruppierst du die Liste nach Kategorie, gehst du nur einmal durch den Laden.
 
 ![Das Menü ⋯ der Liste Einkaufen. Der Schalter Nach Kategorie gruppieren und die Zeile Kategorien sind eingekreist.](lists-categories)
 

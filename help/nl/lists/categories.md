@@ -5,7 +5,7 @@ summary: Groepeer een boodschappenlijst per schap, in de volgorde van jouw super
 keywords: categorie, categorieën, schap, supermarkt, boodschappen, groeperen, sorteren, volgorde, groente en fruit, zuivel, emoji, per lijst
 translatedFrom: 2026-11-30
 ---
-Nieuwe items krijgen een categorie op basis van hun naam, dus melk komt bij **Zuivel**. Groepeer de lijst per categorie en je loopt maar één keer door de winkel.
+Nieuwe items krijgen een categorie op basis van hun naam, dus appels komen bij **Groente & fruit**. Groepeer de lijst per categorie en je loopt maar één keer door de winkel.
 
 ![Het menu ⋯ van de lijst Boodschappen. De schakelaar Groeperen op categorie en de regel Categorieën zijn omcirkeld.](lists-categories)
 

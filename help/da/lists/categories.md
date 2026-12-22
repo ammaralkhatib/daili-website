@@ -5,7 +5,7 @@ summary: Grupper en indkøbsliste efter afdeling, i samme rækkefølge som i dit
 keywords: kategori, kategorier, afdeling, supermarked, dagligvarer, gruppér, sortér, rækkefølge, frugt og grønt, mejeri, emoji, pr. liste
 translatedFrom: 2026-11-30
 ---
-Nye varer får en kategori ud fra deres navn, så mælk lander i **Mejeri**. Grupper listen efter kategori, så går du kun én gang gennem butikken.
+Nye varer får en kategori ud fra deres navn, så æbler lander i **Frugt & grønt**. Grupper listen efter kategori, så går du kun én gang gennem butikken.
 
 ![Menuen ⋯ på listen Indkøb. Kontakten Gruppér efter kategori og rækken Kategorier er markeret med en cirkel.](lists-categories)
 

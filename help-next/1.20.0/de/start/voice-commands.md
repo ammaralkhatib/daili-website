@@ -6,7 +6,7 @@ keywords: sprache, sprachbefehl, mikrofon, sprechen, sagen, diktieren, per sprac
 translatedFrom: 2026-12-20
 ---
 1. Tippe auf dem Startbildschirm auf das Mikrofon neben **+**. Oder halte **+** gedrückt und tippe auf **Sagen**.
-2. Sprich, zum Beispiel „Milch und Eier auf die Einkaufsliste“. Um die Wörter zu korrigieren, tippe auf sie oder auf **Tippen**.
+2. Sprich, zum Beispiel „Äpfel und Brot auf die Einkaufsliste“. Um die Wörter zu korrigieren, tippe auf sie oder auf **Tippen**.
 3. Hör auf zu sprechen oder tippe auf **Stoppen und senden**.
 
 Du kannst Termine, Aufgaben, Einkaufsartikel, Notizen und Essen eintragen oder einen Eintrag abhaken. Eine Leiste zeigt es: Tippe darauf, um es zu öffnen, oder tippe auf **Rückgängig**.

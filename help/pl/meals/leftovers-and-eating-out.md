@@ -14,6 +14,6 @@ Nie każdy wieczór wymaga gotowania. To też zaplanuj, żeby wszyscy wiedzieli.
 
 Plany się zmieniły, a posiłek jest już zaplanowany? Dotknij go. **Jednak na mieście** przenosi danie na najbliższą wolną kolację. **Jednak resztki** najpierw pyta, z którego posiłku są resztki, a potem robi to samo. **Ugotuj podwójnie** podwaja porcje i wpisuje resztki na najbliższą wolną kolację po nim. Jedno dotknięcie **Cofnij** przywraca wszystko.
 
-Widżet posiłków pokazuje wtedy na dziś wieczór „Jemy na mieście” albo „Resztki: Lasagne”.
+Widżet posiłków pokazuje wtedy na dziś wieczór „Jemy na mieście” albo „Resztki: Zupa z soczewicy”.
 
 W app.daili.app szybkie dodawanie i panel posiłku mają te same przyciski.

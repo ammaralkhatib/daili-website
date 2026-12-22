@@ -5,7 +5,7 @@ summary: Samle familiens oppskrifter på ett sted, med ingredienser, steg og et 
 keywords: oppskrift, legg til oppskrift, kokebok, oppskriftssamling, ingredienser, matlaging, rett, bilde, familieoppskrifter
 translatedFrom: 2026-11-13
 ---
-Bestemors lasagne hører hjemme i familiens oppskriftssamling, der alle kan finne den.
+Bestemors linsesuppe hører hjemme i familiens oppskriftssamling, der alle kan finne den.
 
 ![Skjermen Oppskrifter med menyen + åpen. Ny oppskrift er ringet inn.](meals-add-recipe)
 

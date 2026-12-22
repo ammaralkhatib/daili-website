@@ -5,7 +5,7 @@ summary: Gruppera en inköpslista efter hylla, i samma ordning som i din butik, 
 keywords: kategori, kategorier, hylla, mataffär, livsmedel, gruppera, sortera, ordning, frukt och grönt, mejeri, emoji, per lista
 translatedFrom: 2026-11-30
 ---
-Nya poster får en kategori utifrån namnet, så mjölk hamnar under **Mejeri**. Gruppera listan efter kategori så går du bara igenom butiken en gång.
+Nya poster får en kategori utifrån namnet, så äpplen hamnar under **Frukt & grönt**. Gruppera listan efter kategori så går du bara igenom butiken en gång.
 
 ![Menyn ⋯ för listan Handla. Reglaget Gruppera efter kategori och raden Kategorier är inringade.](lists-categories)
 

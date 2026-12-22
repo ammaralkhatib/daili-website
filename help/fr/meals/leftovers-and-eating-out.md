@@ -14,6 +14,6 @@ On ne cuisine pas tous les soirs. Prévois-le aussi, pour que tout le monde le s
 
 Changement de programme pour un repas déjà prévu ? Touche-le. **Plutôt dehors** déplace le plat au prochain dîner libre. **Plutôt des restes** demande d'abord de quel repas ils viennent, puis fait pareil. **Cuisiner en double** double les portions et met les restes au prochain dîner libre qui suit. Un seul **Annuler** remet tout en place.
 
-Le widget des repas affiche alors « Repas à l’extérieur » ou « Restes : Lasagnes » pour ce soir.
+Le widget des repas affiche alors « Repas à l’extérieur » ou « Restes : Soupe de lentilles » pour ce soir.
 
 Sur app.daili.app, l'ajout rapide et le panneau du repas ont les mêmes boutons.

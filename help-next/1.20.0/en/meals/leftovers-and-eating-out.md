@@ -23,6 +23,6 @@ Plans changed for a meal that's already planned? Tap it. **Eat out instead** mov
 
 Leftovers can't go before the meal they come from, so **Move or swap** greys out those days.
 
-The meals widget then shows "Eating out" or "Leftovers: Lasagne" for tonight.
+The meals widget then shows "Eating out" or "Leftovers: Lentil soup" for tonight.
 
 On app.daili.app, quick add and the meal panel have the same buttons.

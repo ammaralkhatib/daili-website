@@ -6,7 +6,7 @@ keywords: ses, sesli komut, mikrofon, konuş, söyle, sesle ekle, eller serbest,
 translatedFrom: 2026-12-20
 ---
 1. Ana ekranda **+** simgesinin yanındaki mikrofona dokun. Ya da **+** simgesini basılı tut ve **Söyle** seçeneğine dokun.
-2. Konuş, örneğin “Alışveriş listesine süt ve ekmek ekle”. Kelimeleri düzeltmek için onlara ya da **Yaz** seçeneğine dokun.
+2. Konuş, örneğin “Alışveriş listesine elma ve ekmek ekle”. Kelimeleri düzeltmek için onlara ya da **Yaz** seçeneğine dokun.
 3. Konuşmayı bırak ya da **Durdur ve gönder** düğmesine dokun.
 
 Etkinlik, görev, alışveriş ürünü, not ve yemek ekleyebilir ya da bir öğeyi tamamlandı olarak işaretleyebilirsin. Bir çubuk bunu gösterir: açmak için çubuğa ya da **Geri al** düğmesine dokun.

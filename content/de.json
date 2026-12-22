@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Milch · 2 l", "s": "Marco ist im Supermarkt" },
+            { "t": "Apfelsaft · 2 l", "s": "Marco ist im Supermarkt" },
             { "t": "Brot", "s": "Von Lena hinzugefügt" },
             { "t": "Äpfel · 1 kg", "s": "Einkaufen · 3 von 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Porridge", "s": "Frühstück · Montag" },
-            { "t": "Hähnchensalat", "s": "Mittagessen · Montag" },
+            { "t": "Kichererbsensalat", "s": "Mittagessen · Montag" },
             { "t": "Gemüsecurry", "s": "Heute zum Abendessen" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} von {total}",
       "cards": [
         { "slug": "calendar", "h3": "Kalender", "p": "Ein gemeinsamer Kalender für die ganze Familie, jede Person in ihrer eigenen Farbe.", "t": "Klavierstunde", "s": "Heute, 16:30 · Emma" },
-        { "slug": "lists", "h3": "Listen", "p": "Milch in der Küche eintragen, im Laden abhaken. Alle sehen es sofort.", "t": "Brot", "s": "Von Marco abgehakt · gerade" },
+        { "slug": "lists", "h3": "Listen", "p": "Äpfel in der Küche eintragen, im Laden abhaken. Alle sehen es sofort.", "t": "Brot", "s": "Von Marco abgehakt · gerade" },
         { "slug": "todos", "h3": "Aufgaben", "p": "Haushalt und Erledigungen mit Namen dran, damit keiner denkt, der andere macht es.", "t": "Müll rausbringen", "s": "Noah · morgen, 08:00" },
         { "slug": "budget", "h3": "Budget", "p": "Seht, was diesen Monat noch übrig ist, wohin das Geld gegangen ist und wer wem etwas schuldet.", "t": "Noch {amount} pro Tag", "s": "Lebensmittel · noch 9 Tage" },
         { "slug": "cycle", "h3": "Zyklus", "p": "Ein privater Periodenkalender, der auf deinem Handy bleibt.", "t": "Nächste Periode in 8–14 Tagen", "s": "Nur du kannst das sehen" },
@@ -211,7 +211,7 @@
         "h3": "Essensideen für eure Woche",
         "p": "Keine Idee mehr? Holt euch Vorschläge fürs Abendessen der ganzen Woche und setzt die, die euch gefallen, auf den Essensplan.",
         "hd": "Vorschlag für Donnerstag",
-        "title": "Gemüselasagne",
+        "title": "Linsencurry",
         "t": "45 Min. · Familienliebling",
         "s": "Tippen für Donnerstag",
         "add": "Auf den Essensplan"
@@ -223,13 +223,13 @@
       "sub": "Vier Momente aus dem Familienalltag, von Anfang bis Ende.",
       "items": [
         { "t": "Die Woche planen", "d": "Tragt Schwimmen für Noah am Dienstag ein. Es erscheint auf jedem Handy der Familie, in seiner Farbe." },
-        { "t": "Gemeinsam einkaufen", "d": "Marco ist im Supermarkt und hakt die Milch ab. Zu Hause seht ihr es sofort, nichts wird doppelt gekauft." },
+        { "t": "Gemeinsam einkaufen", "d": "Marco ist im Supermarkt und hakt die Äpfel ab. Zu Hause seht ihr es sofort, nichts wird doppelt gekauft." },
         { "t": "Aufgaben abhaken", "d": "Noah ist mit der Wäsche fertig und hakt sie ab. Die ganze Familie sieht, was noch offen ist." },
         { "t": "Dranbleiben", "d": "Fünf Minuten dehnen, abhaken, und der Tag ist geschafft: ein Stern mehr für die Familienbelohnung." }
       ],
       "toasts": [
         { "t": "Schwimmkurs eingetragen", "s": "Noah · Dienstag 16:30" },
-        { "t": "Marco hat die Milch", "s": "Einkaufen · 2 von 7" },
+        { "t": "Marco hat die Äpfel", "s": "Einkaufen · 2 von 7" },
         { "t": "Noah: Wäsche erledigt", "s": "Haushalt · heute noch 1" },
         { "t": "Dehnen erledigt", "s": "+1 Stern" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} zu kaufen",
         "habits": "Gewohnheiten",
         "groceries": "Einkaufen",
-        "items": ["Milch", "Eier", "Äpfel"]
+        "items": ["Brot", "Bananen", "Äpfel"]
       },
       "tablet": {
         "h3": "An der Wand, mit jedem Tablet",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Frag deine KI-App",
-        "p": "Verbinde Daili mit ChatGPT, Claude oder einer anderen KI-App und frag, was am Wochenende ansteht, oder setz Milch auf die Liste, direkt im Chat.",
+        "p": "Verbinde Daili mit ChatGPT, Claude oder einer anderen KI-App und frag, was am Wochenende ansteht, oder setz Äpfel auf die Liste, direkt im Chat.",
         "q": "Was steht am Wochenende an?",
         "a1": "Sa 10:00 · Noahs Schwimmkurs",
         "a2": "So 15:00 · Emmas Geburtstag",

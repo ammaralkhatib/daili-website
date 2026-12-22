@@ -5,7 +5,7 @@ summary: Guarda las recetas de la familia en un solo sitio, con ingredientes, pa
 keywords: receta, añadir receta, recetario, libro de recetas, ingredientes, cocinar, plato, foto, recetas de familia
 translatedFrom: 2026-11-13
 ---
-La lasaña de la abuela tiene que estar en el recetario de la familia, donde todos puedan encontrarla.
+La sopa de lentejas de la abuela tiene que estar en el recetario de la familia, donde todos puedan encontrarla.
 
 ![La pantalla Recetas con el menú + abierto. Receta nueva está marcado con un círculo.](meals-add-recipe)
 

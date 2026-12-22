@@ -5,7 +5,7 @@ summary: Zoskup nákupný zoznam podľa uličiek, v poradí tvojho obchodu, vybe
 keywords: kategória, kategórie, ulička, supermarket, potraviny, triediť, poradie, mliečne výrobky, emoji, pre každý zoznam
 translatedFrom: 2026-11-30
 ---
-Nové položky dostanú kategóriu podľa názvu, takže mlieko skončí v **Mliečne výrobky**. Zoskup zoznam podľa kategórie a obchodom prejdeš len raz.
+Nové položky dostanú kategóriu podľa názvu, takže jablká skončia v **Ovocie a zelenina**. Zoskup zoznam podľa kategórie a obchodom prejdeš len raz.
 
 ![Ponuka ⋯ zoznamu Nákup. Zakrúžkovaný je prepínač Zoskupiť podľa kategórie a riadok Kategórie.](lists-categories)
 

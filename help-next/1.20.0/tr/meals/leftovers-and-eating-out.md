@@ -16,6 +16,6 @@ Zaten planlanmış bir yemek için planlar mı değişti? Ona dokun. **Dışarı
 
 Artanlar, geldikleri yemekten önceki bir güne konamaz; bu yüzden **Taşı veya değiştir** o günleri gri gösterir.
 
-Yemek widget'ı da bu akşam için "Dışarıda yemek" ya da "Artanlar: Lazanya" gösterir.
+Yemek widget'ı da bu akşam için "Dışarıda yemek" ya da "Artanlar: Mercimek çorbası" gösterir.
 
 app.daili.app'te hızlı ekleme ve yemek paneli aynı düğmelere sahiptir.

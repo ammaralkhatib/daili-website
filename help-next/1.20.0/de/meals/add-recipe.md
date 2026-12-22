@@ -5,7 +5,7 @@ summary: Sammle die Rezepte der Familie an einem Ort, mit Zutaten, Schritten und
 keywords: rezept, rezept hinzufügen, kochbuch, rezeptsammlung, zutaten, kochen, gericht, foto, familienrezepte
 translatedFrom: 2026-12-20
 ---
-Omas Lasagne gehört in die Rezeptsammlung der Familie, wo alle sie finden.
+Omas Linsensuppe gehört in die Rezeptsammlung der Familie, wo alle sie finden.
 
 ![Der Bildschirm Rezepte mit dem geöffneten Menü +. Neues Rezept ist eingekreist.](meals-add-recipe)
 

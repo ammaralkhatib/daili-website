@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Lait · 2 l", "s": "Marco est en magasin" },
+            { "t": "Jus de pomme · 2 l", "s": "Marco est en magasin" },
             { "t": "Pain", "s": "Ajouté par Lena" },
             { "t": "Pommes · 1 kg", "s": "Courses · 3 sur 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Porridge", "s": "Petit-déjeuner · lundi" },
-            { "t": "Salade de poulet", "s": "Déjeuner · lundi" },
+            { "t": "Salade de pois chiches", "s": "Déjeuner · lundi" },
             { "t": "Curry de légumes", "s": "Dîner de ce soir" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} sur {total}",
       "cards": [
         { "slug": "calendar", "h3": "Agenda", "p": "Un seul agenda partagé pour toute la famille, chacun dans sa propre couleur.", "t": "Cours de piano", "s": "Aujourd'hui, 16h30 · Emma" },
-        { "slug": "lists", "h3": "Listes", "p": "Ajoutez le lait dans la cuisine, cochez-le au magasin. Tout le monde le voit aussitôt.", "t": "Pain", "s": "Coché par Marco · à l'instant" },
+        { "slug": "lists", "h3": "Listes", "p": "Ajoutez les pommes dans la cuisine, cochez-les au magasin. Tout le monde le voit aussitôt.", "t": "Pain", "s": "Coché par Marco · à l'instant" },
         { "slug": "todos", "h3": "Tâches", "p": "Corvées et petites missions avec un nom dessus, pour que rien ne reste entre deux chaises.", "t": "Sortir les poubelles", "s": "Noah · demain, 8h00" },
         { "slug": "budget", "h3": "Budget", "p": "Voyez ce qu'il reste ce mois-ci, où est passé l'argent et qui doit quoi à qui.", "t": "Encore {amount} par jour", "s": "Courses · encore 9 jours" },
         { "slug": "cycle", "h3": "Cycle", "p": "Un suivi des règles privé, qui reste sur votre téléphone.", "t": "Règles dans 8–14 jours", "s": "Visible uniquement par vous" },
@@ -211,7 +211,7 @@
         "h3": "Des idées de dîner pour la semaine",
         "p": "À court d'idées ? Recevez des suggestions de dîners pour toute la semaine, puis ajoutez celles qui vous plaisent à vos menus.",
         "hd": "Suggéré pour jeudi",
-        "title": "Lasagnes aux légumes",
+        "title": "Curry de lentilles",
         "t": "45 min · le préféré de tous",
         "s": "Touchez pour l'ajouter jeudi",
         "add": "Ajouter aux menus"
@@ -223,13 +223,13 @@
       "sub": "Quatre moments du quotidien, du début à la fin.",
       "items": [
         { "t": "Planifiez la semaine", "d": "Ajoutez la natation de Noah le mardi. Elle apparaît sur chaque téléphone de la famille, dans sa couleur." },
-        { "t": "Partagez les courses", "d": "Marco est au magasin et coche le lait. À la maison, vous le voyez aussitôt : pas d'achat en double." },
+        { "t": "Partagez les courses", "d": "Marco est au magasin et coche les pommes. À la maison, vous le voyez aussitôt : pas d'achat en double." },
         { "t": "Cochez les tâches", "d": "Noah termine la lessive et la coche. Toute la famille voit ce qui reste à faire." },
         { "t": "Tenez une habitude", "d": "Cinq minutes d’étirements, une coche, et la journée est faite : encore une étoile pour la récompense de la famille." }
       ],
       "toasts": [
         { "t": "Natation ajoutée", "s": "Noah · mardi 16h30" },
-        { "t": "Marco a pris le lait", "s": "Courses · 2 sur 7" },
+        { "t": "Marco a pris les pommes", "s": "Courses · 2 sur 7" },
         { "t": "Noah a fait la lessive", "s": "Maison · encore 1 à faire" },
         { "t": "Étirements faits", "s": "+1 étoile" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} à acheter",
         "habits": "Habitudes",
         "groceries": "Courses",
-        "items": ["Lait", "Œufs", "Pommes"]
+        "items": ["Pain", "Bananes", "Pommes"]
       },
       "tablet": {
         "h3": "Au mur, avec n'importe quelle tablette",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Demandez à votre appli d'IA",
-        "p": "Connectez Daili à ChatGPT, à Claude ou à une autre appli d'IA, puis demandez ce qui est prévu ce week-end ou ajoutez du lait à la liste, directement dans la conversation.",
+        "p": "Connectez Daili à ChatGPT, à Claude ou à une autre appli d'IA, puis demandez ce qui est prévu ce week-end ou ajoutez des pommes à la liste, directement dans la conversation.",
         "q": "Qu'est-ce qui est prévu ce week-end ?",
         "a1": "Sam. 10h00 · Natation de Noah",
         "a2": "Dim. 15h00 · Anniversaire d'Emma",

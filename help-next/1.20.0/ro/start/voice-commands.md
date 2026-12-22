@@ -6,7 +6,7 @@ keywords: voce, comandă vocală, microfon, vorbește, spune, dictare, adaugă c
 translatedFrom: 2026-12-20
 ---
 1. Pe ecranul principal, apasă pe microfonul de lângă **+**. Sau ține apăsat **+** și apasă pe **Vorbește**.
-2. Vorbește, de exemplu „Adaugă lapte și pâine pe lista de cumpărături”. Ca să corectezi cuvinte, apasă pe ele sau pe **Scrie**.
+2. Vorbește, de exemplu „Adaugă mere și pâine pe lista de cumpărături”. Ca să corectezi cuvinte, apasă pe ele sau pe **Scrie**.
 3. Nu mai vorbi sau apasă pe **Oprește și trimite**.
 
 Poți adăuga evenimente, sarcini, articole de cumpărături, notițe și mese sau poți bifa un articol. O bară arată rezultatul: apasă pe ea ca să-l deschizi sau apasă pe **Anulează**.

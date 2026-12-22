@@ -16,6 +16,6 @@ Plany się zmieniły, a posiłek jest już zaplanowany? Dotknij go. **Jednak na 
 
 Resztki nie mogą wypaść przed posiłkiem, z którego pochodzą, więc **Przenieś/zamień** wyszarza te dni.
 
-Widżet posiłków pokazuje wtedy na dziś wieczór „Jemy na mieście” albo „Resztki: Lasagne”.
+Widżet posiłków pokazuje wtedy na dziś wieczór „Jemy na mieście” albo „Resztki: Zupa z soczewicy”.
 
 W app.daili.app szybkie dodawanie i panel posiłku mają te same przyciski.

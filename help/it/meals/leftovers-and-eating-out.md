@@ -14,6 +14,6 @@ Non tutte le sere serve cucinare. Pianifica anche quelle, così tutti lo sanno.
 
 I piani cambiano per un pasto già pianificato? Toccalo. **Meglio fuori** sposta il piatto alla prossima cena libera. **Meglio avanzi** prima chiede da quale pasto vengono, poi fa lo stesso. **Cucina doppio** raddoppia le porzioni e mette gli avanzi alla prossima cena libera dopo. Un solo **Annulla** rimette tutto com'era.
 
-Il widget dei pasti mostra poi «Si mangia fuori» o «Avanzi: Lasagne» per stasera.
+Il widget dei pasti mostra poi «Si mangia fuori» o «Avanzi: Zuppa di lenticchie» per stasera.
 
 Su app.daili.app, l'aggiunta rapida e il pannello del pasto hanno gli stessi pulsanti.

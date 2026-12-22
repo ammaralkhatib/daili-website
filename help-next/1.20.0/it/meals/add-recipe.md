@@ -5,7 +5,7 @@ summary: Tieni le ricette di famiglia in un solo posto, con ingredienti, passagg
 keywords: ricetta, aggiungere ricetta, ricettario, raccolta di ricette, ingredienti, cucinare, piatto, foto, ricette di famiglia
 translatedFrom: 2026-12-20
 ---
-Le lasagne della nonna vanno nel ricettario di famiglia, dove tutti possono trovarle.
+La zuppa di lenticchie della nonna va nel ricettario di famiglia, dove tutti possono trovarla.
 
 ![La schermata Ricette con il menu + aperto. Nuova ricetta è cerchiato.](meals-add-recipe)
 

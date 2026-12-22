@@ -14,6 +14,6 @@ Ne každý večer se musí vařit. Naplánuj i to, ať o tom všichni vědí.
 
 Plány se změnily u jídla, které už je naplánované? Klepni na něj. **Radši venku** přesune jídlo na nejbližší volnou večeři. **Radši zbytky** se nejdřív zeptá, ze kterého jídla zbytky jsou, a pak udělá totéž. **Uvařit dvojnásob** zdvojnásobí porce a dá zbytky na nejbližší volnou večeři po něm. Jediné klepnutí na **Zpět** všechno vrátí.
 
-Widget s jídly pak na dnešní večer ukáže „Jíme venku“ nebo „Zbytky: Lasagne“.
+Widget s jídly pak na dnešní večer ukáže „Jíme venku“ nebo „Zbytky: Čočková polévka“.
 
 Na app.daili.app mají rychlé přidání a panel jídla stejná tlačítka.

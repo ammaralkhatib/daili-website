@@ -14,6 +14,6 @@ Nicht an jedem Abend wird gekocht. Plane auch das, damit alle Bescheid wissen.
 
 Die Pläne für ein schon geplantes Gericht haben sich geändert? Tippe darauf. **Lieber auswärts** schiebt das Gericht zum nächsten freien Abendessen. **Lieber Reste** fragt zuerst, von welchem Gericht die Reste stammen, und macht dann dasselbe. **Doppelt kochen** verdoppelt die Portionen und setzt die Reste auf das nächste freie Abendessen danach. Ein Tipp auf **Rückgängig** stellt alles wieder her.
 
-Das Essens-Widget zeigt dann für heute Abend „Auswärts essen“ oder „Reste: Lasagne“.
+Das Essens-Widget zeigt dann für heute Abend „Auswärts essen“ oder „Reste: Linsensuppe“.
 
 Auf app.daili.app gibt es dieselben Buttons beim schnellen Hinzufügen und im Essensbereich.

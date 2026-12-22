@@ -107,7 +107,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Milk · 2 l", "s": "Marco is at the store" },
+            { "t": "Apple juice · 2 l", "s": "Marco is at the store" },
             { "t": "Bread", "s": "Added by Lena" },
             { "t": "Apples · 1 kg", "s": "Groceries · 3 of 7" }
           ]
@@ -140,7 +140,7 @@
           "id": "meals",
           "cards": [
             { "t": "Porridge", "s": "Breakfast · Monday" },
-            { "t": "Chicken salad", "s": "Lunch · Monday" },
+            { "t": "Chickpea salad", "s": "Lunch · Monday" },
             { "t": "Vegetable curry", "s": "Dinner tonight" }
           ]
         }
@@ -191,7 +191,7 @@
       "counter": "{n} of {total}",
       "cards": [
         { "slug": "calendar", "h3": "Calendar", "p": "One shared calendar for the whole family, every person in their own colour.", "t": "Piano lesson", "s": "Today, 16:30 · Emma" },
-        { "slug": "lists", "h3": "Lists", "p": "Add milk in the kitchen, tick it off in the shop. Everyone sees it straight away.", "t": "Bread", "s": "Ticked by Marco · just now" },
+        { "slug": "lists", "h3": "Lists", "p": "Add apples in the kitchen, tick them off in the shop. Everyone sees it straight away.", "t": "Bread", "s": "Ticked by Marco · just now" },
         { "slug": "todos", "h3": "To-dos", "p": "Chores and errands with a name on them, so nothing falls between two people.", "t": "Take out the bins", "s": "Noah · Tomorrow, 08:00" },
         { "slug": "budget", "h3": "Budget", "p": "See what is left this month, where the money went, and who owes whom.", "t": "{amount} left per day", "s": "Groceries · 9 days to go" },
         { "slug": "cycle", "h3": "Cycle", "p": "A private period tracker that stays on your phone.", "t": "Next period in 8–14 days", "s": "Only you can see this" },
@@ -247,7 +247,7 @@
         "h3": "Dinner ideas for your week",
         "p": "Out of ideas? Get dinner suggestions for the whole week, then add the ones you like to your meal plan.",
         "hd": "Suggested for Thursday",
-        "title": "Veggie lasagne",
+        "title": "Lentil curry",
         "t": "45 min · family favourite",
         "s": "Tap to add it to Thursday",
         "add": "Add to meal plan"
@@ -260,13 +260,13 @@
       "sub": "Four everyday moments, start to finish.",
       "items": [
         { "t": "Plan the week", "d": "Add swimming for Noah on Tuesday. It shows up on every phone in the family, in his colour." },
-        { "t": "Share the shopping", "d": "Marco is at the store and ticks off the milk. At home you see it right away, no double buying." },
+        { "t": "Share the shopping", "d": "Marco is at the store and ticks off the apples. At home you see it right away, no double buying." },
         { "t": "Tick off the to-dos", "d": "Noah finishes the laundry and ticks it. The whole family sees what is still open." },
         { "t": "Keep a habit", "d": "Stretch for five minutes, tick it, and the day is done: one more star for the family reward." }
       ],
       "toasts": [
         { "t": "Swimming class added", "s": "Noah · Tuesday 16:30" },
-        { "t": "Marco got the milk", "s": "Groceries · 2 of 7" },
+        { "t": "Marco got the apples", "s": "Groceries · 2 of 7" },
         { "t": "Noah did the laundry", "s": "Household · 1 left today" },
         { "t": "Stretch done", "s": "+1 star" }
       ],
@@ -312,7 +312,7 @@
         "toBuy": "{count} to buy",
         "habits": "Habits",
         "groceries": "Groceries",
-        "items": ["Milk", "Eggs", "Apples"]
+        "items": ["Bread", "Bananas", "Apples"]
       },
       "@tablet": { "description": "Card about using any old tablet as the family board on the wall. alt = its picture." },
       "tablet": {
@@ -333,7 +333,7 @@
       "@ai": { "description": "Card about using Daili from an AI app (the MCP connector, help article anywhere-ai-apps). \"ChatGPT\" and \"Claude\" stay as written. q/a1/a2/foot = a drawn chat: the user's question, the two lines of the answer (day, time in the locale's format, event; the names are the locale's own Noah and Emma from home.hero.scenes), a small caption. more = the link to the help article, the app's aiAppsHowToTitle where the app has the language." },
       "ai": {
         "h3": "Ask your AI app",
-        "p": "Connect Daili to ChatGPT, Claude or another AI app, then ask what's on this weekend or add milk to the list, right in the chat.",
+        "p": "Connect Daili to ChatGPT, Claude or another AI app, then ask what's on this weekend or add apples to the list, right in the chat.",
         "q": "What's on this weekend?",
         "a1": "Sat 10:00 · Noah's swimming",
         "a2": "Sun 15:00 · Emma's birthday",

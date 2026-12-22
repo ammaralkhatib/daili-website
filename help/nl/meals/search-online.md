@@ -11,7 +11,7 @@ Geen ideeën meer? Zoek op receptensites naar elk gerecht zonder daili te verlat
 
 1. Tik op het startscherm op **Recepten**, dan op **+** en dan op **Online zoeken**.
 2. Blader voor je typt door de ideeënrijen, zoals **Snel avondeten**. **Bekijk meer** toont er meer.
-3. Of typ wat je wilt koken, zoals lasagne, en tik op **Zoeken**. Wil je het beperken, tik dan op **Veganistisch** of **Vegetarisch**.
+3. Of typ wat je wilt koken, zoals linzensoep, en tik op **Zoeken**. Wil je het beperken, tik dan op **Veganistisch** of **Vegetarisch**.
 4. Tik op een resultaat. daili importeert het voor je. Of tik bij een resultaat op **Opslaan en plannen** om het in één keer te bewaren en te plannen.
 5. Controleer het recept en tik op **Opslaan**.
 

@@ -5,7 +5,7 @@ summary: Alle kan ønske sig et måltid. Den, der planlægger ugen, ser ønskern
 keywords: ønske, ønsker, madønske, hvad skal vi spise, livret, børn, forslag, familie, planlæg, aftensmad
 translatedFrom: 2026-11-10
 ---
-Pandekager igen? Lad alle sige, hvad de gerne vil spise.
+Pasta igen? Lad alle sige, hvad de gerne vil spise.
 
 ![Fanen Plan med arket Ønsker åbent og to ønsker med knappen Planlæg. Listen med ønsker er markeret med en cirkel.](meals-wishes)
 

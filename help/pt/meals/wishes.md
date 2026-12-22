@@ -5,7 +5,7 @@ summary: Todo mundo pode pedir uma refeição. Quem planeja a semana vê os dese
 keywords: desejo, desejos, desejo de refeição, o que comer, comida favorita, crianças, pedido, família, planejar, jantar
 translatedFrom: 2026-11-10
 ---
-Panqueca de novo? Deixe cada um dizer o que quer comer.
+Macarrão de novo? Deixe cada um dizer o que quer comer.
 
 ![A aba Cardápio com a janela Desejos aberta, mostrando dois desejos com botões Planear. A lista de desejos está circulada.](meals-wishes)
 

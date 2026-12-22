@@ -5,7 +5,7 @@ summary: Guarde as receitas da família em um só lugar, com ingredientes, passo
 keywords: receita, adicionar receita, livro de receitas, caderno de receitas, ingredientes, cozinhar, prato, foto, receitas da família
 translatedFrom: 2026-12-20
 ---
-A lasanha da vovó merece ficar no caderno de receitas da família, onde todo mundo acha.
+A sopa de lentilha da vovó merece ficar no caderno de receitas da família, onde todo mundo acha.
 
 ![A tela Receitas com o menu + aberto. Receita nova está circulado.](meals-add-recipe)
 

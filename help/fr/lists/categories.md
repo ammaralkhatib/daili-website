@@ -5,7 +5,7 @@ summary: Regroupe une liste de courses par rayon, dans l'ordre de ton supermarch
 keywords: catégorie, catégories, rayon, supermarché, épicerie, grouper, trier, ordre, fruits et légumes, produits laitiers, emoji, par liste
 translatedFrom: 2026-11-30
 ---
-Les nouveaux éléments reçoivent une catégorie d'après leur nom : le lait va dans **Produits laitiers**. Regroupe la liste par catégorie et tu ne traverses le magasin qu'une fois.
+Les nouveaux éléments reçoivent une catégorie d'après leur nom : les pommes vont dans **Fruits & légumes**. Regroupe la liste par catégorie et tu ne traverses le magasin qu'une fois.
 
 ![Le menu ⋯ de la liste Courses. L'interrupteur Grouper par catégorie et la ligne Catégories sont entourés.](lists-categories)
 

@@ -5,7 +5,7 @@ summary: Chacun peut proposer une envie de repas. Celui qui planifie la semaine 
 keywords: envie, envies, envie de repas, quoi manger, plat préféré, enfants, demande, famille, planifier, dîner
 translatedFrom: 2026-11-10
 ---
-Encore des pancakes ? Laisse chacun dire ce qu'il aimerait manger.
+Encore des pâtes ? Laisse chacun dire ce qu'il aimerait manger.
 
 ![L'onglet Planning avec la fiche Envies ouverte et deux envies avec leurs boutons Planifier. La liste des envies est entourée.](meals-wishes)
 

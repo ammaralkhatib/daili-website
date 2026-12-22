@@ -11,7 +11,7 @@ Došly nápady? Prohledávej weby s recepty na jakékoli jídlo přímo v daili.
 
 1. Na domovské obrazovce klepni na **Recepty**, pak na **+** a pak na **Hledat na internetu**.
 2. Než začneš psát, projdi řádky nápadů, třeba **Rychlé večeře**. Klepnutím na **Zobrazit víc** uvidíš další.
-3. Nebo napiš, co chceš uvařit, třeba lasagne, a klepni na **Hledat**. Pokud chceš hledání zúžit, klepni na **Veganské** nebo **Vegetariánské**.
+3. Nebo napiš, co chceš uvařit, třeba čočkovou polévku, a klepni na **Hledat**. Pokud chceš hledání zúžit, klepni na **Veganské** nebo **Vegetariánské**.
 4. Klepni na výsledek. daili ho za tebe naimportuje. Nebo u výsledku klepni na **Uložit a naplánovat** a hned ho uložíš i naplánuješ.
 5. Zkontroluj recept a klepni na **Uložit**.
 

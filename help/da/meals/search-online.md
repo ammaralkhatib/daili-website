@@ -11,7 +11,7 @@ Løbet tør for idéer? Søg på opskriftssider efter en hvilken som helst ret u
 
 1. Tryk på **Opskrifter** på startskærmen, så på **+** og så på **Søg online**.
 2. Før du skriver, kan du kigge i idérækkerne, fx **Hurtig aftensmad**. **Se flere** viser flere.
-3. Eller skriv, hvad du har lyst til at lave, fx lasagne, og tryk på **Søg**. Vil du indsnævre søgningen, så tryk på **Vegansk** eller **Vegetarisk**.
+3. Eller skriv, hvad du har lyst til at lave, fx linsesuppe, og tryk på **Søg**. Vil du indsnævre søgningen, så tryk på **Vegansk** eller **Vegetarisk**.
 4. Tryk på et resultat. daili importerer det for dig. Eller tryk på **Gem og planlæg** på et resultat for at gemme og planlægge det på én gang.
 5. Tjek opskriften, og tryk på **Gem**.
 

@@ -16,6 +16,6 @@ Changement de programme pour un repas déjà prévu ? Touche-le. **Plutôt dehor
 
 Les restes ne peuvent pas passer avant le repas dont ils viennent, donc **Déplacer/échanger** grise ces jours-là.
 
-Le widget des repas affiche alors « Repas à l’extérieur » ou « Restes : Lasagnes » pour ce soir.
+Le widget des repas affiche alors « Repas à l’extérieur » ou « Restes : Soupe de lentilles » pour ce soir.
 
 Sur app.daili.app, l'ajout rapide et le panneau du repas ont les mêmes boutons.

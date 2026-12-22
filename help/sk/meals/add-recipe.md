@@ -5,7 +5,7 @@ summary: Maj rodinné recepty na jednom mieste, so surovinami, postupom a fotkou
 keywords: recept, pridať recept, kuchárka, receptár, suroviny, varenie, jedlo, fotka, rodinné recepty
 translatedFrom: 2026-11-13
 ---
-Babkine lasagne patria do rodinného receptára, kde ich každý nájde.
+Babkina šošovicová polievka patrí do rodinného receptára, kde ju každý nájde.
 
 ![Obrazovka Recepty s otvorenou ponukou +. Zakrúžkovaný je Nový recept.](meals-add-recipe)
 

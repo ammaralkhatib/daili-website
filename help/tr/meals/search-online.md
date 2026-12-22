@@ -11,7 +11,7 @@ Fikrin mi kalmadı? daili'den çıkmadan tarif sitelerinde istediğin yemeği ar
 
 1. Ana ekranda **Tarifler** kutucuğuna, sonra **+** simgesine, sonra **İnternette ara** seçeneğine dokun.
 2. Yazmadan önce fikir satırlarına göz at, örneğin **Pratik akşam yemekleri**. **Daha fazlası** daha fazlasını gösterir.
-3. Ya da ne pişirmek istediğini yaz, örneğin lazanya, ve **Ara** düğmesine dokun. Aramayı daraltmak için **Vegan** ya da **Vejetaryen** seçeneğine dokun.
+3. Ya da ne pişirmek istediğini yaz, örneğin mercimek çorbası, ve **Ara** düğmesine dokun. Aramayı daraltmak için **Vegan** ya da **Vejetaryen** seçeneğine dokun.
 4. Bir sonuca dokun. daili onu senin için içe aktarır. Ya da kaydedip hemen planlamak için bir sonuçtaki **Kaydet ve planla** düğmesine dokun.
 5. Tarifi kontrol et ve **Kaydet** düğmesine dokun.
 

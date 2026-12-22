@@ -5,7 +5,7 @@ summary: Bewaar de recepten van het gezin op één plek, met ingrediënten, stap
 keywords: recept, recept toevoegen, kookboek, receptenbox, ingrediënten, koken, gerecht, foto, familierecepten
 translatedFrom: 2026-12-20
 ---
-Oma’s lasagne hoort in de receptenbox van het gezin, waar iedereen hem kan vinden.
+Oma’s linzensoep hoort in de receptenbox van het gezin, waar iedereen hem kan vinden.
 
 ![Het scherm Recepten met het menu + open. Nieuw recept is omcirkeld.](meals-add-recipe)
 

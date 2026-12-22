@@ -5,7 +5,7 @@ summary: Simpan resep keluarga di satu tempat, dengan bahan, langkah, dan foto.
 keywords: resep, tambah resep, buku resep, kotak resep, bahan, memasak, masakan, foto, resep keluarga
 translatedFrom: 2026-12-20
 ---
-Lasagna buatan Nenek pantas masuk kotak resep keluarga, supaya semua orang bisa menemukannya.
+Sup kacang buatan Nenek pantas masuk kotak resep keluarga, supaya semua orang bisa menemukannya.
 
 ![Layar Resep dengan menu + terbuka. Resep baru dilingkari.](meals-add-recipe)
 

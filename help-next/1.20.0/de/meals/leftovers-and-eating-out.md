@@ -16,6 +16,6 @@ Die Pläne für ein schon geplantes Gericht haben sich geändert? Tippe darauf. 
 
 Reste können nicht vor dem Gericht liegen, aus dem sie stammen, deshalb graut **Verschieben/Tauschen** diese Tage aus.
 
-Das Essens-Widget zeigt dann für heute Abend „Auswärts essen“ oder „Reste: Lasagne“.
+Das Essens-Widget zeigt dann für heute Abend „Auswärts essen“ oder „Reste: Linsensuppe“.
 
 Auf app.daili.app gibt es dieselben Buttons beim schnellen Hinzufügen und im Essensbereich.

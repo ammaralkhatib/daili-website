@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Susu · 2 l", "s": "Andi sedang di toko" },
+            { "t": "Jus apel · 2 l", "s": "Andi sedang di toko" },
             { "t": "Roti", "s": "Ditambahkan Sari" },
             { "t": "Apel · 1 kg", "s": "Belanja · 3 dari 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Bubur", "s": "Sarapan · Senin" },
-            { "t": "Salad ayam", "s": "Makan siang · Senin" },
+            { "t": "Salad kacang", "s": "Makan siang · Senin" },
             { "t": "Kari sayur", "s": "Makan malam hari ini" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} dari {total}",
       "cards": [
         { "slug": "calendar", "h3": "Kalender", "p": "Satu kalender bersama untuk seluruh keluarga, setiap orang dengan warnanya sendiri.", "t": "Les piano", "s": "Hari ini, 16.30 · Putri" },
-        { "slug": "lists", "h3": "Daftar", "p": "Tambahkan susu di dapur, centang di toko. Semua langsung melihatnya.", "t": "Roti", "s": "Dicentang Andi · baru saja" },
+        { "slug": "lists", "h3": "Daftar", "p": "Tambahkan apel di dapur, centang di toko. Semua langsung melihatnya.", "t": "Roti", "s": "Dicentang Andi · baru saja" },
         { "slug": "todos", "h3": "Tugas", "p": "Pekerjaan rumah dan urusan lain, masing-masing dengan nama penanggung jawabnya, jadi tak ada yang terlewat.", "t": "Buang sampah", "s": "Bayu · Besok, 08.00" },
         { "slug": "budget", "h3": "Anggaran", "p": "Lihat sisa uang bulan ini, ke mana uangnya pergi, dan siapa berutang kepada siapa.", "t": "Sisa {amount} per hari", "s": "Belanja dapur · 9 hari lagi" },
         { "slug": "cycle", "h3": "Siklus", "p": "Pelacak haid pribadi yang tetap ada di ponselmu.", "t": "Haid berikutnya dalam 8–14 hari", "s": "Hanya kamu yang bisa melihat ini" },
@@ -211,7 +211,7 @@
         "h3": "Ide makan malam sepekan",
         "p": "Kehabisan ide? Dapatkan saran makan malam untuk sepekan penuh, lalu tambahkan yang kamu suka ke rencana makan.",
         "hd": "Saran untuk Kamis",
-        "title": "Lasagna sayur",
+        "title": "Kari sayur",
         "t": "45 mnt · favorit keluarga",
         "s": "Ketuk untuk hari Kamis",
         "add": "Tambah ke rencana makan"
@@ -223,13 +223,13 @@
       "sub": "Empat momen sehari-hari, dari awal sampai akhir.",
       "items": [
         { "t": "Rencanakan sepekan", "d": "Tambahkan renang untuk Noah hari Selasa. Langsung muncul di semua ponsel keluarga, dengan warnanya." },
-        { "t": "Berbagi belanjaan", "d": "Marco sedang di toko dan mencentang susu. Di rumah kamu langsung melihatnya, tidak ada yang beli dobel." },
+        { "t": "Berbagi belanjaan", "d": "Marco sedang di toko dan mencentang apel. Di rumah kamu langsung melihatnya, tidak ada yang beli dobel." },
         { "t": "Centang tugas", "d": "Noah selesai mencuci baju dan mencentangnya. Seluruh keluarga melihat apa yang masih tersisa." },
         { "t": "Jaga kebiasaan", "d": "Peregangan lima menit, centang, dan harimu selesai: satu bintang lagi untuk hadiah keluarga." }
       ],
       "toasts": [
         { "t": "Les renang ditambahkan", "s": "Noah · Selasa 16.30" },
-        { "t": "Marco sudah beli susu", "s": "Belanja · 2 dari 7" },
+        { "t": "Marco sudah beli apel", "s": "Belanja · 2 dari 7" },
         { "t": "Noah selesai mencuci", "s": "Rumah · sisa 1 hari ini" },
         { "t": "Peregangan selesai", "s": "+1 bintang" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} untuk dibeli",
         "habits": "Kebiasaan",
         "groceries": "Belanja",
-        "items": ["Susu", "Telur", "Apel"]
+        "items": ["Roti", "Pisang", "Apel"]
       },
       "tablet": {
         "h3": "Di dinding, dengan tablet apa pun",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Tanya aplikasi AI-mu",
-        "p": "Hubungkan Daili ke ChatGPT, Claude, atau aplikasi AI lain, lalu tanyakan ada apa akhir pekan ini atau tambahkan susu ke daftar, langsung di chat.",
+        "p": "Hubungkan Daili ke ChatGPT, Claude, atau aplikasi AI lain, lalu tanyakan ada apa akhir pekan ini atau tambahkan apel ke daftar, langsung di chat.",
         "q": "Ada apa akhir pekan ini?",
         "a1": "Sab 10.00 · Renang Bayu",
         "a2": "Min 15.00 · Ulang tahun Putri",

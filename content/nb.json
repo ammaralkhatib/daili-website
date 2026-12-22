@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Melk · 2 l", "s": "Marco er i butikken" },
+            { "t": "Eplejuice · 2 l", "s": "Marco er i butikken" },
             { "t": "Brød", "s": "Lagt til av Lena" },
             { "t": "Epler · 1 kg", "s": "Handleliste · 3 av 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Havregrøt", "s": "Frokost · mandag" },
-            { "t": "Kyllingsalat", "s": "Lunsj · mandag" },
+            { "t": "Kikertsalat", "s": "Lunsj · mandag" },
             { "t": "Grønnsakskarri", "s": "Middag i kveld" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} av {total}",
       "cards": [
         { "slug": "calendar", "h3": "Kalender", "p": "Én felles kalender for hele familien, der alle har sin egen farge.", "t": "Pianotime", "s": "I dag, 16:30 · Emma" },
-        { "slug": "lists", "h3": "Lister", "p": "Skriv opp melk på kjøkkenet, kryss den av i butikken. Alle ser det med en gang.", "t": "Brød", "s": "Krysset av av Marco · nå" },
+        { "slug": "lists", "h3": "Lister", "p": "Skriv opp epler på kjøkkenet, kryss dem av i butikken. Alle ser det med en gang.", "t": "Brød", "s": "Krysset av av Marco · nå" },
         { "slug": "todos", "h3": "Oppgaver", "p": "Gjøremål og ærender med navn på, så ingenting faller mellom to stoler.", "t": "Kaste søppel", "s": "Noah · i morgen, 08:00" },
         { "slug": "budget", "h3": "Husholdningsbudsjett", "p": "Se hva som er igjen denne måneden, hvor pengene ble av, og hvem som skylder hvem.", "t": "{amount} igjen per dag", "s": "Dagligvarer · 9 dager igjen" },
         { "slug": "cycle", "h3": "Syklus", "p": "En privat menskalender som blir på telefonen din.", "t": "Neste mens om 8–14 dager", "s": "Bare du kan se dette" },
@@ -211,7 +211,7 @@
         "h3": "Middagsforslag for uka",
         "p": "Tom for ideer? Få middagsforslag for hele uka, og legg dem du liker inn i matplanen.",
         "hd": "Forslag til torsdag",
-        "title": "Grønnsakslasagne",
+        "title": "Linsekarri",
         "t": "45 min · familiefavoritt",
         "s": "Trykk for å legge til torsdag",
         "add": "Legg i matplanen"
@@ -223,13 +223,13 @@
       "sub": "Fire hverdagsøyeblikk, fra start til mål.",
       "items": [
         { "t": "Planlegg uka", "d": "Legg inn svømming for Noah på tirsdag. Det dukker opp på hver mobil i familien, i hans farge." },
-        { "t": "Del handlingen", "d": "Marco er i butikken og krysser av melken. Hjemme ser du det med en gang, ingen dobbeltkjøp." },
+        { "t": "Del handlingen", "d": "Marco er i butikken og krysser av eplene. Hjemme ser du det med en gang, ingen dobbeltkjøp." },
         { "t": "Kryss av oppgavene", "d": "Noah blir ferdig med klesvasken og krysser den av. Hele familien ser hva som gjenstår." },
         { "t": "Hold på en vane", "d": "Tøy ut i fem minutter, kryss av, og dagen er i boks: enda en stjerne til familiebelønningen." }
       ],
       "toasts": [
         { "t": "Svømming lagt til", "s": "Noah · tirsdag 16:30" },
-        { "t": "Marco kjøpte melk", "s": "Innkjøp · 2 av 7" },
+        { "t": "Marco kjøpte epler", "s": "Innkjøp · 2 av 7" },
         { "t": "Noah tok klesvasken", "s": "Husarbeid · 1 igjen i dag" },
         { "t": "Tøying gjort", "s": "+1 stjerne" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} å kjøpe",
         "habits": "Vaner",
         "groceries": "Innkjøp",
-        "items": ["Melk", "Egg", "Epler"]
+        "items": ["Brød", "Bananer", "Epler"]
       },
       "tablet": {
         "h3": "På veggen med hvilket som helst nettbrett",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Spør AI-appen din",
-        "p": "Koble Daili til ChatGPT, Claude eller en annen AI-app, og spør hva som skjer i helgen, eller legg melk på listen, rett i chatten.",
+        "p": "Koble Daili til ChatGPT, Claude eller en annen AI-app, og spør hva som skjer i helgen, eller legg epler på listen, rett i chatten.",
         "q": "Hva skjer i helgen?",
         "a1": "Lør. 10:00 · Noahs svømmekurs",
         "a2": "Søn. 15:00 · Emmas bursdag",

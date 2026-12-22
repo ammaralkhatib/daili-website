@@ -16,6 +16,6 @@ Plány se změnily u jídla, které už je naplánované? Klepni na něj. **Rad�
 
 Zbytky nemůžou být před jídlem, ze kterého jsou, proto **Přesunout/prohodit** ty dny zašedí.
 
-Widget s jídly pak na dnešní večer ukáže „Jíme venku“ nebo „Zbytky: Lasagne“.
+Widget s jídly pak na dnešní večer ukáže „Jíme venku“ nebo „Zbytky: Čočková polévka“.
 
 Na app.daili.app mají rychlé přidání a panel jídla stejná tlačítka.

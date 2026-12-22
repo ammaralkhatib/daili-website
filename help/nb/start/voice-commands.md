@@ -6,7 +6,7 @@ keywords: tale, talekommando, mikrofon, snakke, si, snakk inn, legg til med stem
 translatedFrom: 2026-12-10
 ---
 1. Trykk på mikrofonen over **+** på startskjermen. Eller hold inne **+** og trykk på **Snakk inn**.
-2. Snakk, for eksempel «Legg melk og brunost på handlelisten». For å rette ord trykker du på dem eller på **Skriv**.
+2. Snakk, for eksempel «Legg epler og brød på handlelisten». For å rette ord trykker du på dem eller på **Skriv**.
 3. Slutt å snakke, eller trykk på **Stopp og send**.
 
 Du kan legge til hendelser, oppgaver, innkjøp, notater og måltider, eller krysse av et punkt. En linje viser det: Trykk på den for å åpne, eller trykk på **Angre**.

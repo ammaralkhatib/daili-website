@@ -5,7 +5,7 @@ summary: Grupper en handleliste etter avdeling, i samme rekkefølge som i butikk
 keywords: kategori, kategorier, avdeling, butikk, dagligvarer, grupper, sorter, rekkefølge, frukt og grønt, meieri, emoji, per liste
 translatedFrom: 2026-11-30
 ---
-Nye varer får en kategori ut fra navnet, så melk havner i **Meieri**. Grupper listen etter kategori, så går du bare én runde i butikken.
+Nye varer får en kategori ut fra navnet, så epler havner i **Frukt & grønt**. Grupper listen etter kategori, så går du bare én runde i butikken.
 
 ![Menyen ⋯ i listen Handleliste. Bryteren Grupper etter kategori og raden Kategorier er ringet inn.](lists-categories)
 

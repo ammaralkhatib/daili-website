@@ -1884,7 +1884,7 @@ export const MOSAIC = [
   { speed: 1, top: 90, photos: [['p_table', 300]] },
   { speed: 3, top: 20, photos: [['p_stretch', 230], ['p_market', 200]] },
   { speed: 3, top: 140, photos: [['p_cake', 300]] },
-  { speed: 3, top: 50, photos: [['p_groc', 230], ['p_balcony', 200]] },
+  { speed: 3, top: 50, photos: [['p_super', 230], ['p_balcony', 200]] },
 ];
 
 /**

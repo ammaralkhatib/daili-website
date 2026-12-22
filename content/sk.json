@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Mlieko · 2 l", "s": "Marco je v obchode" },
+            { "t": "Jablkový džús · 2 l", "s": "Marco je v obchode" },
             { "t": "Chlieb", "s": "Pridala Lena" },
             { "t": "Jablká · 1 kg", "s": "Nákup · 3 zo 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Ovsená kaša", "s": "Raňajky · pondelok" },
-            { "t": "Kurací šalát", "s": "Obed · pondelok" },
+            { "t": "Cícerový šalát", "s": "Obed · pondelok" },
             { "t": "Zeleninové karí", "s": "Dnes na večeru" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} z {total}",
       "cards": [
         { "slug": "calendar", "h3": "Kalendár", "p": "Jeden spoločný kalendár pre celú rodinu, každý vo svojej farbe.", "t": "Hodina klavíra", "s": "Dnes, 16:30 · Emma" },
-        { "slug": "lists", "h3": "Zoznamy", "p": "Mlieko pridáš v kuchyni, odškrtneš v obchode. Všetci to hneď vidia.", "t": "Chlieb", "s": "Odškrtol Marco · práve teraz" },
+        { "slug": "lists", "h3": "Zoznamy", "p": "Jablká pridáš v kuchyni, odškrtneš v obchode. Všetci to hneď vidia.", "t": "Chlieb", "s": "Odškrtol Marco · práve teraz" },
         { "slug": "todos", "h3": "Úlohy", "p": "Domáce práce a vybavovačky s menom, aby nič nezapadlo medzi dvoch ľudí.", "t": "Vyniesť smeti", "s": "Noah · zajtra, 08:00" },
         { "slug": "budget", "h3": "Rozpočet", "p": "Pozri, koľko zostáva tento mesiac, kam išli peniaze a kto komu dlží.", "t": "Zostáva {amount} na deň", "s": "Potraviny · ešte 9 dní" },
         { "slug": "cycle", "h3": "Cyklus", "p": "Súkromný kalendár cyklu, ktorý zostáva v tvojom telefóne.", "t": "Ďalšia menštruácia o 8–14 dní", "s": "Vidíš to len ty" },
@@ -211,7 +211,7 @@
         "h3": "Nápady na večere na celý týždeň",
         "p": "Došli ti nápady? Nechaj si navrhnúť večere na celý týždeň a tie, ktoré sa ti páčia, pridaj do jedálnička.",
         "hd": "Návrh na štvrtok",
-        "title": "Zeleninové lasagne",
+        "title": "Šošovicové karí",
         "t": "45 min · rodinná klasika",
         "s": "Ťukni a pridaj na štvrtok",
         "add": "Pridať do jedálnička"
@@ -223,13 +223,13 @@
       "sub": "Štyri bežné chvíle od začiatku do konca.",
       "items": [
         { "t": "Naplánuj týždeň", "d": "V utorok má Noah plávanie — pridaj ho. Objaví sa na každom telefóne v rodine, v jeho farbe." },
-        { "t": "Nakupujte spolu", "d": "Marco je v obchode a odškrtne mlieko. Doma to hneď vidíš — nič nekúpite dvakrát." },
+        { "t": "Nakupujte spolu", "d": "Marco je v obchode a odškrtne jablká. Doma to hneď vidíš — nič nekúpite dvakrát." },
         { "t": "Odškrtávaj úlohy", "d": "Noah dokončí prádlo a odškrtne ho. Celá rodina vidí, čo ešte zostáva." },
         { "t": "Drž sa návyku", "d": "Päť minút strečingu, odškrtnúť — a deň je splnený: ďalšia hviezda pre rodinnú odmenu." }
       ],
       "toasts": [
         { "t": "Plávanie pridané", "s": "Noah · utorok 16:30" },
-        { "t": "Marco kúpil mlieko", "s": "Nákupy · 2 zo 7" },
+        { "t": "Marco kúpil jablká", "s": "Nákupy · 2 zo 7" },
         { "t": "Noah poskladal prádlo", "s": "Domácnosť · dnes ešte 1" },
         { "t": "Strečing hotový", "s": "+1 hviezda" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} na kúpu",
         "habits": "Návyky",
         "groceries": "Nákupy",
-        "items": ["Mlieko", "Vajcia", "Jablká"]
+        "items": ["Chlieb", "Banány", "Jablká"]
       },
       "tablet": {
         "h3": "Na stenu s akýmkoľvek tabletom",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Opýtaj sa svojej AI aplikácie",
-        "p": "Prepoj Daili s ChatGPT, Claude alebo inou AI aplikáciou a opýtaj sa, čo je cez víkend, alebo pridaj mlieko na zoznam, priamo v chate.",
+        "p": "Prepoj Daili s ChatGPT, Claude alebo inou AI aplikáciou a opýtaj sa, čo je cez víkend, alebo pridaj jablká na zoznam, priamo v chate.",
         "q": "Čo je cez víkend?",
         "a1": "So 10:00 · Noahovo plávanie",
         "a2": "Ne 15:00 · Emmine narodeniny",

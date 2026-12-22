@@ -14,6 +14,6 @@ Tidak setiap malam harus masak. Rencanakan itu juga, supaya semua tahu.
 
 Rencana berubah untuk menu yang sudah direncanakan? Ketuk menunya. **Makan di luar saja** memindahkan hidangannya ke makan malam kosong berikutnya. **Sisa makanan saja** dulu menanyakan sisa dari menu mana, lalu melakukan hal yang sama. **Masak dobel** menggandakan porsi dan menaruh sisanya di makan malam kosong berikutnya. Satu kali **Urungkan** mengembalikan semuanya.
 
-Widget menu lalu menampilkan "Makan di luar" atau "Sisa makanan: Lasagna" untuk malam ini.
+Widget menu lalu menampilkan "Makan di luar" atau "Sisa makanan: Sup kacang" untuk malam ini.
 
 Di app.daili.app, tambah cepat dan panel menu punya tombol yang sama.

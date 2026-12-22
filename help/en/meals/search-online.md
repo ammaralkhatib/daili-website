@@ -18,7 +18,7 @@ Out of ideas? Search recipe sites for any dish without leaving daili.
 
 1. On Home, tap **Recipes**, then **+**, then **Search online**.
 2. Before you type, browse the idea rows, like **Quick dinners**. **See more** shows more.
-3. Or type what you'd like to cook, like lasagne, and tap **Search**. To narrow it down, tap **Vegan** or **Vegetarian**.
+3. Or type what you'd like to cook, like lentil soup, and tap **Search**. To narrow it down, tap **Vegan** or **Vegetarian**.
 4. Tap a result. daili imports it for you. Or tap **Save and plan** on a result to save it and plan it at once.
 5. Check the recipe and tap **Save**.
 

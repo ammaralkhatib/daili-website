@@ -11,7 +11,7 @@ Sem ideias? Busque qualquer prato em sites de receitas sem sair do daili.
 
 1. Na tela inicial, toque em **Receitas**, depois em **+** e depois em **Buscar on-line**.
 2. Antes de digitar, veja as fileiras de ideias, como **Jantares rápidos**. **Ver mais** mostra mais.
-3. Ou digite o que você quer cozinhar, como lasanha, e toque em **Buscar**. Para filtrar, toque em **Vegano** ou **Vegetariano**.
+3. Ou digite o que você quer cozinhar, como sopa de lentilha, e toque em **Buscar**. Para filtrar, toque em **Vegano** ou **Vegetariano**.
 4. Toque em um resultado. O daili importa a receita para você. Ou toque em **Salvar e planejar** em um resultado para salvar e planejar de uma vez.
 5. Confira a receita e toque em **Salvar**.
 

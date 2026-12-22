@@ -5,7 +5,7 @@ summary: Jokainen voi toivoa jotain ruokaa. Viikon suunnittelija näkee toiveet 
 keywords: toive, toiveet, ruokatoive, mitä syödään, lempiruoka, lapset, pyyntö, perhe, suunnittele, päivällinen
 translatedFrom: 2026-11-10
 ---
-Taasko pannukakkuja? Anna jokaisen kertoa, mitä hän haluaisi syödä.
+Taasko pastaa? Anna jokaisen kertoa, mitä hän haluaisi syödä.
 
 ![Suunnitelma-välilehti, jossa Toiveet-paneeli on auki ja siinä kaksi toivetta Suunnittele-painikkeineen. Toiveiden lista on ympyröity.](meals-wishes)
 

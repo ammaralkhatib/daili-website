@@ -5,7 +5,7 @@ summary: Trzymaj rodzinne przepisy w jednym miejscu, ze składnikami, krokami i 
 keywords: przepis, dodaj przepis, książka kucharska, zeszyt z przepisami, składniki, gotowanie, danie, zdjęcie, rodzinne przepisy
 translatedFrom: 2026-11-13
 ---
-Lasagne babci powinna trafić do rodzinnego zeszytu z przepisami, gdzie każdy ją znajdzie.
+Zupa z soczewicy babci powinna trafić do rodzinnego zeszytu z przepisami, gdzie każdy ją znajdzie.
 
 ![Ekran Przepisy z otwartym menu +. Zakreślona jest opcja Nowy przepis.](meals-add-recipe)
 

@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Süt · 2 l", "s": "Marco markette" },
+            { "t": "Elma suyu · 2 l", "s": "Marco markette" },
             { "t": "Ekmek", "s": "Lena ekledi" },
             { "t": "Elma · 1 kg", "s": "Market · 7'de 3" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Yulaf lapası", "s": "Kahvaltı · Pazartesi" },
-            { "t": "Tavuklu salata", "s": "Öğle · Pazartesi" },
+            { "t": "Nohut salatası", "s": "Öğle · Pazartesi" },
             { "t": "Sebzeli köri", "s": "Bu akşamın yemeği" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} / {total}",
       "cards": [
         { "slug": "calendar", "h3": "Takvim", "p": "Tüm aile için tek bir ortak takvim; herkesin kendi rengi var.", "t": "Piyano dersi", "s": "Bugün, 16.30 · Emma" },
-        { "slug": "lists", "h3": "Listeler", "p": "Sütü mutfakta ekleyin, markette işaretleyin. Herkes anında görür.", "t": "Ekmek", "s": "Marco işaretledi · az önce" },
+        { "slug": "lists", "h3": "Listeler", "p": "Elmayı mutfakta ekleyin, markette işaretleyin. Herkes anında görür.", "t": "Ekmek", "s": "Marco işaretledi · az önce" },
         { "slug": "todos", "h3": "Görevler", "p": "Ev işleri ve ayak işleri üzerinde bir isimle; böylece hiçbir şey arada kalmaz.", "t": "Çöpü çıkar", "s": "Noah · Yarın, 08.00" },
         { "slug": "budget", "h3": "Bütçe", "p": "Bu ay ne kaldığını, paranın nereye gittiğini ve kimin kime borçlu olduğunu görün.", "t": "Günde {amount} kaldı", "s": "Market · 9 gün kaldı" },
         { "slug": "cycle", "h3": "Döngü", "p": "Telefonunuzda kalan, size özel bir regl takibi.", "t": "Sonraki regl 8–14 gün içinde", "s": "Bunu yalnızca siz görürsünüz" },
@@ -211,7 +211,7 @@
         "h3": "Haftanız için akşam yemeği fikirleri",
         "p": "Fikir mi kalmadı? Bütün hafta için akşam yemeği önerileri alın, beğendiklerinizi yemek planınıza ekleyin.",
         "hd": "Perşembe için öneri",
-        "title": "Sebzeli lazanya",
+        "title": "Mercimekli köri",
         "t": "45 dk · ailenin favorisi",
         "s": "Dokun, perşembeye ekle",
         "add": "Yemek planına ekle"
@@ -223,13 +223,13 @@
       "sub": "Dört gündelik an, baştan sona.",
       "items": [
         { "t": "Haftayı planlayın", "d": "Salı günü Noah için yüzmeyi ekleyin. Ailedeki her telefonda, onun renginde görünür." },
-        { "t": "Alışverişi paylaşın", "d": "Marco markette, sütü işaretliyor. Evde hemen görürsünüz; kimse iki kez süt almaz." },
+        { "t": "Alışverişi paylaşın", "d": "Marco markette, elmayı işaretliyor. Evde hemen görürsünüz; kimse iki kez elma almaz." },
         { "t": "Görevleri işaretleyin", "d": "Noah çamaşırları bitirip işaretliyor. Bütün aile neyin kaldığını görüyor." },
         { "t": "Alışkanlığı sürdürün", "d": "Beş dakika esneyin, işaretleyin ve gün tamam: aile ödülüne bir yıldız daha." }
       ],
       "toasts": [
         { "t": "Yüzme kursu eklendi", "s": "Noah · Salı 16.30" },
-        { "t": "Marco sütü aldı", "s": "Alışveriş · 7'de 2" },
+        { "t": "Marco elmayı aldı", "s": "Alışveriş · 7'de 2" },
         { "t": "Noah çamaşırı bitirdi", "s": "Ev işleri · bugün 1 kaldı" },
         { "t": "Esneme tamam", "s": "+1 yıldız" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} alınacak",
         "habits": "Alışkanlıklar",
         "groceries": "Alışveriş",
-        "items": ["Süt", "Yumurta", "Elma"]
+        "items": ["Ekmek", "Muz", "Elma"]
       },
       "tablet": {
         "h3": "Her tablet duvarda aile panosu olur",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Yapay zekâ uygulamanıza sorun",
-        "p": "Daili'yi ChatGPT'ye, Claude'a ya da başka bir yapay zekâ uygulamasına bağlayın; bu hafta sonu ne olduğunu sorun ya da listeye süt ekleyin, doğrudan sohbette.",
+        "p": "Daili'yi ChatGPT'ye, Claude'a ya da başka bir yapay zekâ uygulamasına bağlayın; bu hafta sonu ne olduğunu sorun ya da listeye elma ekleyin, doğrudan sohbette.",
         "q": "Bu hafta sonu ne var?",
         "a1": "Cmt 10.00 · Noah'ın yüzme kursu",
         "a2": "Paz 15.00 · Emma'nın doğum günü",

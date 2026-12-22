@@ -16,6 +16,6 @@ Har planerne ændret sig for et måltid, der allerede er planlagt? Tryk på det.
 
 Rester kan ikke komme før det måltid, de stammer fra, så **Flyt/byt** gør de dage grå.
 
-Måltidswidgetten viser så "Spiser ude" eller "Rester: Lasagne" for i aften.
+Måltidswidgetten viser så "Spiser ude" eller "Rester: Linsesuppe" for i aften.
 
 På app.daili.app har hurtig tilføjelse og måltidspanelet de samme knapper.

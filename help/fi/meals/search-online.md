@@ -11,7 +11,7 @@ Ideat lopussa? Hae mitä tahansa ruokaa reseptisivustoilta poistumatta dailista.
 
 1. Napauta aloitusnäytöllä **Reseptit**, sitten **+** ja sitten **Hae verkosta**.
 2. Ennen kuin kirjoitat, selaa idearivejä, kuten **Nopeat päivälliset**. **Näytä lisää** näyttää lisää.
-3. Tai kirjoita, mitä haluaisit kokata, esimerkiksi lasagne, ja napauta **Hae**. Jos haluat rajata hakua, napauta **Vegaani** tai **Kasvis**.
+3. Tai kirjoita, mitä haluaisit kokata, esimerkiksi linssikeitto, ja napauta **Hae**. Jos haluat rajata hakua, napauta **Vegaani** tai **Kasvis**.
 4. Napauta tulosta. daili tuo sen puolestasi. Tai napauta tuloksen kohdalla **Tallenna ja suunnittele**, niin se tallennetaan ja suunnitellaan kerralla.
 5. Tarkista resepti ja napauta **Tallenna**.
 

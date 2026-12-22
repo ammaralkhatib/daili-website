@@ -6,7 +6,7 @@ keywords: voce, comando vocale, microfono, parlare, dire, dettare, aggiungere a 
 translatedFrom: 2026-12-20
 ---
 1. Nella schermata iniziale, tocca il microfono accanto a **+**. Oppure tieni premuto **+** e tocca **Parla**.
-2. Parla, ad esempio «Aggiungi latte e pasta alla lista della spesa». Per correggere le parole, toccale o tocca **Scrivi**.
+2. Parla, ad esempio «Aggiungi mele e pasta alla lista della spesa». Per correggere le parole, toccale o tocca **Scrivi**.
 3. Smetti di parlare o tocca **Ferma e invia**.
 
 Puoi aggiungere eventi, attività, articoli della spesa, note e pasti, oppure spuntare un elemento. Una barra te lo mostra: toccala per aprirlo, oppure tocca **Annulla**.

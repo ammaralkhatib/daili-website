@@ -5,7 +5,7 @@ summary: Agrupe uma lista de compras por seção, na ordem do seu supermercado, 
 keywords: categoria, categorias, seção, corredor, supermercado, mercado, agrupar, ordenar, ordem, laticínios, emoji, por lista
 translatedFrom: 2026-11-30
 ---
-Os itens novos ganham uma categoria pelo nome, então o leite cai em **Laticínios**. Agrupe a lista por categoria e percorra a loja uma vez só.
+Os itens novos ganham uma categoria pelo nome, então as maçãs caem em **Hortifrúti**. Agrupe a lista por categoria e percorra a loja uma vez só.
 
 ![O menu ⋯ da lista Compras. A chave Agrupar por categoria e a linha Categorias estão circuladas.](lists-categories)
 

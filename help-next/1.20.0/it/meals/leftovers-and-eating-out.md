@@ -16,6 +16,6 @@ I piani cambiano per un pasto già pianificato? Toccalo. **Meglio fuori** sposta
 
 Gli avanzi non possono andare prima del pasto da cui vengono, quindi **Sposta o scambia** mette in grigio quei giorni.
 
-Il widget dei pasti mostra poi «Si mangia fuori» o «Avanzi: Lasagne» per stasera.
+Il widget dei pasti mostra poi «Si mangia fuori» o «Avanzi: Zuppa di lenticchie» per stasera.
 
 Su app.daili.app, l'aggiunta rapida e il pannello del pasto hanno gli stessi pulsanti.

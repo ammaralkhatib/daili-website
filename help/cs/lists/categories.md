@@ -5,7 +5,7 @@ summary: Seskup nákupní seznam podle oddělení, v pořadí tvého obchodu, vy
 keywords: kategorie, oddělení, ulička, supermarket, potraviny, seskupit, třídit, pořadí, mléčné výrobky, emoji, pro každý seznam
 translatedFrom: 2026-11-30
 ---
-Nové položky dostanou kategorii podle názvu, takže mléko skončí v kategorii **Mléčné výrobky**. Seskup seznam podle kategorií a obchodem projdeš jen jednou.
+Nové položky dostanou kategorii podle názvu, takže jablka skončí v kategorii **Ovoce a zelenina**. Seskup seznam podle kategorií a obchodem projdeš jen jednou.
 
 ![Nabídka ⋯ seznamu Nákup. Zakroužkovaný je přepínač Seskupit podle kategorie a řádek Kategorie.](lists-categories)
 

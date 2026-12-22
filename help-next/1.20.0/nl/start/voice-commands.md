@@ -6,7 +6,7 @@ keywords: spraak, spraakopdracht, microfoon, spreken, zeggen, inspreken, toevoeg
 translatedFrom: 2026-12-20
 ---
 1. Tik op het startscherm op de microfoon naast **+**. Of houd **+** ingedrukt en tik op **Inspreken**.
-2. Spreek, bijvoorbeeld „Melk en hagelslag op de boodschappenlijst”. Om woorden te verbeteren, tik je erop of op **Typen**.
+2. Spreek, bijvoorbeeld „Appels en brood op de boodschappenlijst”. Om woorden te verbeteren, tik je erop of op **Typen**.
 3. Stop met praten of tik op **Stoppen en versturen**.
 
 Je kunt afspraken, taken, boodschappen, notities en maaltijden toevoegen, of een item afvinken. Een balk laat het zien: tik erop om het te openen, of tik op **Ongedaan maken**.

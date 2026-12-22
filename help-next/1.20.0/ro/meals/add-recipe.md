@@ -5,7 +5,7 @@ summary: Ține rețetele familiei într-un singur loc, cu ingrediente, pași și
 keywords: rețetă, adaugă rețetă, carte de bucate, caiet de rețete, ingrediente, gătit, fel de mâncare, poză, rețetele familiei
 translatedFrom: 2026-12-20
 ---
-Lasagna bunicii își are locul în caietul de rețete al familiei, unde o găsește oricine.
+Supa de linte a bunicii își are locul în caietul de rețete al familiei, unde o găsește oricine.
 
 ![Ecranul Rețete cu meniul + deschis. Rețetă nouă este încercuit.](meals-add-recipe)
 

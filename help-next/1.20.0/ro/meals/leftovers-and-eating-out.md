@@ -16,6 +16,6 @@ S-au schimbat planurile pentru o masă deja planificată? Apasă pe ea. **Mai bi
 
 Resturile nu pot veni înaintea mesei din care provin, așa că **Mută sau schimbă** face gri acele zile.
 
-Widgetul pentru mese arată apoi pentru diseară „Mâncăm în oraș” sau „Resturi: Lasagna”.
+Widgetul pentru mese arată apoi pentru diseară „Mâncăm în oraș” sau „Resturi: Supă de linte”.
 
 Pe app.daili.app, adăugarea rapidă și panoul mesei au aceleași butoane.

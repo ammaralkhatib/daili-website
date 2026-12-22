@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Melk · 2 l", "s": "Marco is in de winkel" },
+            { "t": "Appelsap · 2 l", "s": "Marco is in de winkel" },
             { "t": "Brood", "s": "Toegevoegd door Lena" },
             { "t": "Appels · 1 kg", "s": "Boodschappen · 3 van 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Havermout", "s": "Ontbijt · maandag" },
-            { "t": "Kipsalade", "s": "Lunch · maandag" },
+            { "t": "Kikkererwtensalade", "s": "Lunch · maandag" },
             { "t": "Groentecurry", "s": "Vanavond op tafel" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} van {total}",
       "cards": [
         { "slug": "calendar", "h3": "Agenda", "p": "Eén gedeelde agenda voor het hele gezin, iedereen in een eigen kleur.", "t": "Pianoles", "s": "Vandaag, 16:30 · Emma" },
-        { "slug": "lists", "h3": "Lijsten", "p": "Zet melk op de lijst in de keuken, vink het af in de winkel. Iedereen ziet het meteen.", "t": "Brood", "s": "Afgevinkt door Marco · net" },
+        { "slug": "lists", "h3": "Lijsten", "p": "Zet appels op de lijst in de keuken, vink ze af in de winkel. Iedereen ziet het meteen.", "t": "Brood", "s": "Afgevinkt door Marco · net" },
         { "slug": "todos", "h3": "Taken", "p": "Klusjes en taken met een naam erbij, zodat niemand denkt dat de ander het zou doen.", "t": "Vuilnis buitenzetten", "s": "Noah · morgen, 08:00" },
         { "slug": "budget", "h3": "Budget", "p": "Zie wat er deze maand nog over is, waar het geld heen ging en wie wie wat schuldig is.", "t": "Nog {amount} per dag", "s": "Boodschappen · nog 9 dagen" },
         { "slug": "cycle", "h3": "Cyclus", "p": "Een privé menstruatiekalender die op je eigen telefoon blijft.", "t": "Menstruatie over 8–14 dagen", "s": "Alleen jij kunt dit zien" },
@@ -211,7 +211,7 @@
         "h3": "Ideeën voor het avondeten",
         "p": "Geen inspiratie meer? Krijg voorstellen voor het avondeten van de hele week en zet wat je lekker vindt op je menu.",
         "hd": "Voorstel voor donderdag",
-        "title": "Groentelasagne",
+        "title": "Linzencurry",
         "t": "45 min · gezinsfavoriet",
         "s": "Tik om op donderdag te zetten",
         "add": "Op het menu zetten"
@@ -223,13 +223,13 @@
       "sub": "Vier alledaagse momenten, van begin tot eind.",
       "items": [
         { "t": "Plan de week", "d": "Zet zwemmen voor Noah op dinsdag. Het verschijnt op elke telefoon in het gezin, in zijn kleur." },
-        { "t": "Deel de boodschappen", "d": "Marco is in de winkel en vinkt de melk af. Thuis zie je het meteen, niets wordt dubbel gekocht." },
+        { "t": "Deel de boodschappen", "d": "Marco is in de winkel en vinkt de appels af. Thuis zie je het meteen, niets wordt dubbel gekocht." },
         { "t": "Vink taken af", "d": "Noah is klaar met de was en vinkt het af. Het hele gezin ziet wat er nog openstaat." },
         { "t": "Houd een gewoonte vol", "d": "Vijf minuten rekken, afvinken, en de dag zit erop: weer een ster voor de gezinsbeloning." }
       ],
       "toasts": [
         { "t": "Zwemles toegevoegd", "s": "Noah · dinsdag 16:30" },
-        { "t": "Marco heeft de melk", "s": "Boodschappen · 2 van 7" },
+        { "t": "Marco heeft de appels", "s": "Boodschappen · 2 van 7" },
         { "t": "Noah deed de was", "s": "Huishouden · nog 1 vandaag" },
         { "t": "Rekken gedaan", "s": "+1 ster" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} te kopen",
         "habits": "Gewoontes",
         "groceries": "Boodschappen",
-        "items": ["Melk", "Eieren", "Appels"]
+        "items": ["Brood", "Bananen", "Appels"]
       },
       "tablet": {
         "h3": "Aan de muur met elke tablet",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Vraag het je AI-app",
-        "p": "Koppel Daili aan ChatGPT, Claude of een andere AI-app en vraag wat er dit weekend is, of zet melk op de lijst, gewoon in de chat.",
+        "p": "Koppel Daili aan ChatGPT, Claude of een andere AI-app en vraag wat er dit weekend is, of zet appels op de lijst, gewoon in de chat.",
         "q": "Wat is er dit weekend?",
         "a1": "Za 10:00 · Zwemles van Noah",
         "a2": "Zo 15:00 · Verjaardag van Emma",

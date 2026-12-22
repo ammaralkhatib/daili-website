@@ -5,7 +5,7 @@ summary: Agrupa la lista de la compra por pasillos, en el orden de tu supermerca
 keywords: categoría, categorías, pasillo, supermercado, compra, agrupar, ordenar, orden, fruta y verdura, lácteos, emoji, por lista
 translatedFrom: 2026-11-30
 ---
-Los elementos nuevos reciben una categoría según su nombre, así que la leche va a **Lácteos**. Agrupa la lista por categoría y recorres la tienda una sola vez.
+Los elementos nuevos reciben una categoría según su nombre, así que las manzanas van a **Frutas y verduras**. Agrupa la lista por categoría y recorres la tienda una sola vez.
 
 ![El menú ⋯ de la lista Compras. El interruptor Agrupar por categoría y la fila Categorías están marcados con un círculo.](lists-categories)
 

@@ -11,7 +11,7 @@ Slut på idéer? Sök på receptsajter efter vilken rätt som helst utan att lä
 
 1. Tryck på **Recept** på startskärmen, sedan på **+** och på **Sök online**.
 2. Innan du skriver kan du bläddra bland idéraderna, till exempel **Snabba middagar**. **Visa fler** visar fler.
-3. Eller skriv vad du vill laga, till exempel lasagne, och tryck på **Sök**. Vill du begränsa sökningen trycker du på **Veganskt** eller **Vegetariskt**.
+3. Eller skriv vad du vill laga, till exempel linssoppa, och tryck på **Sök**. Vill du begränsa sökningen trycker du på **Veganskt** eller **Vegetariskt**.
 4. Tryck på ett resultat. daili importerar det åt dig. Eller tryck på **Spara och planera** på ett resultat för att spara och planera det på en gång.
 5. Kontrollera receptet och tryck på **Spara**.
 

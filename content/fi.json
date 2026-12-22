@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Maito · 2 l", "s": "Marco on kaupassa" },
+            { "t": "Omenamehu · 2 l", "s": "Marco on kaupassa" },
             { "t": "Leipä", "s": "Lena lisäsi" },
             { "t": "Omenat · 1 kg", "s": "Ruokaostokset · 3/7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Kaurapuuro", "s": "Aamiainen · maanantai" },
-            { "t": "Kanasalaatti", "s": "Lounas · maanantai" },
+            { "t": "Kikhernesalaatti", "s": "Lounas · maanantai" },
             { "t": "Kasviscurry", "s": "Tänään päivälliseksi" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n}/{total}",
       "cards": [
         { "slug": "calendar", "h3": "Kalenteri", "p": "Yksi yhteinen kalenteri koko perheelle, jokaisella oma värinsä.", "t": "Pianotunti", "s": "Tänään, 16.30 · Emma" },
-        { "slug": "lists", "h3": "Listat", "p": "Lisää maito keittiössä, kuittaa se kaupassa. Kaikki näkevät sen heti.", "t": "Leipä", "s": "Marco kuittasi · juuri nyt" },
+        { "slug": "lists", "h3": "Listat", "p": "Lisää omenat keittiössä, kuittaa ne kaupassa. Kaikki näkevät ne heti.", "t": "Leipä", "s": "Marco kuittasi · juuri nyt" },
         { "slug": "todos", "h3": "Tehtävät", "p": "Kotityöt ja juoksevat asiat tekijän nimellä, joten mikään ei jää roikkumaan.", "t": "Vie roskat", "s": "Noah · huomenna, 8.00" },
         { "slug": "budget", "h3": "Budjetti", "p": "Näe, paljonko tässä kuussa on jäljellä, mihin rahat menivät ja kuka on velkaa kenellekin.", "t": "{amount} jäljellä päivää kohden", "s": "Ruokaostokset · 9 päivää jäljellä" },
         { "slug": "cycle", "h3": "Kierto", "p": "Yksityinen kuukautiskalenteri, joka pysyy puhelimessasi.", "t": "Kuukautiset 8–14 päivän päästä", "s": "Vain sinä näet tämän" },
@@ -211,7 +211,7 @@
         "h3": "Ruokaideoita viikollesi",
         "p": "Ideat lopussa? Saat päivällisehdotukset koko viikolle ja lisäät mieleisesi ruokalistaan.",
         "hd": "Ehdotus torstaille",
-        "title": "Kasvislasagne",
+        "title": "Linssicurry",
         "t": "45 min · perheen suosikki",
         "s": "Napauta, niin se on torstaina",
         "add": "Lisää ruokalistaan"
@@ -223,13 +223,13 @@
       "sub": "Neljä arjen hetkeä alusta loppuun.",
       "items": [
         { "t": "Suunnittele viikko", "d": "Lisää Noahille uinti tiistaille. Se näkyy perheen jokaisessa puhelimessa, hänen värillään." },
-        { "t": "Jakakaa ostokset", "d": "Marco on kaupassa ja kuittaa maidon. Kotona näet sen heti, eikä mitään osteta kahdesti." },
+        { "t": "Jakakaa ostokset", "d": "Marco on kaupassa ja kuittaa omenat. Kotona näet sen heti, eikä mitään osteta kahdesti." },
         { "t": "Kuittaa tehtävät", "d": "Noah saa pyykit valmiiksi ja kuittaa ne. Koko perhe näkee, mitä on vielä tekemättä." },
         { "t": "Pidä kiinni tavasta", "d": "Venyttele viisi minuuttia, kuittaa, ja päivä on tehty: taas yksi tähti perheen palkintoon." }
       ],
       "toasts": [
         { "t": "Uimakoulu lisätty", "s": "Noah · tiistai 16.30" },
-        { "t": "Marco osti maidon", "s": "Ostokset · 2/7" },
+        { "t": "Marco osti omenat", "s": "Ostokset · 2/7" },
         { "t": "Noah hoiti pyykit", "s": "Kotityöt · 1 jäljellä" },
         { "t": "Venyttely tehty", "s": "+1 tähti" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} ostettavaa",
         "habits": "Tavat",
         "groceries": "Ostokset",
-        "items": ["Maito", "Munat", "Omenat"]
+        "items": ["Leipä", "Banaanit", "Omenat"]
       },
       "tablet": {
         "h3": "Seinälle millä tahansa tabletilla",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Kysy tekoälysovellukselta",
-        "p": "Yhdistä Daili ChatGPT:hen, Claudeen tai muuhun tekoälysovellukseen ja kysy, mitä viikonloppuna on, tai lisää maito listalle, suoraan keskustelussa.",
+        "p": "Yhdistä Daili ChatGPT:hen, Claudeen tai muuhun tekoälysovellukseen ja kysy, mitä viikonloppuna on, tai lisää omenat listalle, suoraan keskustelussa.",
         "q": "Mitä viikonloppuna on?",
         "a1": "La 10.00 · Noahin uimakoulu",
         "a2": "Su 15.00 · Emman syntymäpäivä",

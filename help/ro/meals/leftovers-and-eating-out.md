@@ -14,6 +14,6 @@ Nu în fiecare seară trebuie să gătești. Planifică și asta, ca să știe t
 
 S-au schimbat planurile pentru o masă deja planificată? Apasă pe ea. **Mai bine în oraș** mută felul la următoarea cină liberă. **Mai bine resturi** te întreabă mai întâi din ce masă sunt resturile, apoi face la fel. **Gătește dublu** dublează porțiile și pune resturile la următoarea cină liberă de după. Un singur **Anulează** pune totul la loc.
 
-Widgetul pentru mese arată apoi pentru diseară „Mâncăm în oraș” sau „Resturi: Lasagna”.
+Widgetul pentru mese arată apoi pentru diseară „Mâncăm în oraș” sau „Resturi: Supă de linte”.
 
 Pe app.daili.app, adăugarea rapidă și panoul mesei au aceleași butoane.

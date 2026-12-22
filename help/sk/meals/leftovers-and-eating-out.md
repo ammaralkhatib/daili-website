@@ -14,6 +14,6 @@ Nie každý večer treba variť. Naplánuj aj to, nech všetci vedia.
 
 Zmenili sa plány pri jedle, ktoré už je naplánované? Ťukni naň. **Radšej vonku** presunie jedlo na ďalšiu voľnú večeru. **Radšej zvyšky** sa najprv opýta, z ktorého jedla sú zvyšky, a potom urobí to isté. **Dvojitá dávka** zdvojnásobí porcie a zvyšky dá na ďalšiu voľnú večeru po ňom. Jedno **Späť** všetko vráti.
 
-Miniaplikácia jedál potom na dnešný večer ukáže „Jeme vonku“ alebo „Zvyšky: Lasagne“.
+Miniaplikácia jedál potom na dnešný večer ukáže „Jeme vonku“ alebo „Zvyšky: Šošovicová polievka“.
 
 Na app.daili.app majú rýchle pridanie a panel jedla rovnaké tlačidlá.

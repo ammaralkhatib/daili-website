@@ -5,7 +5,7 @@ summary: Alle können sich ein Essen wünschen. Wer die Woche plant, sieht die W
 keywords: wunsch, wünsche, essenswunsch, was essen wir, lieblingsessen, kinder, wunschessen, familie, planen, abendessen
 translatedFrom: 2026-12-20
 ---
-Schon wieder Pfannkuchen? Lass alle sagen, was sie gern essen möchten.
+Schon wieder Nudeln? Lass alle sagen, was sie gern essen möchten.
 
 ![Der Tab Plan mit dem geöffneten Fenster Wünsche und zwei Wünschen mit Planen-Buttons. Die Liste der Wünsche ist eingekreist.](meals-wishes)
 

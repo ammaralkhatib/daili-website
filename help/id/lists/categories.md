@@ -5,7 +5,7 @@ summary: Kelompokkan daftar belanja menurut lorong, sesuai urutan supermarket An
 keywords: kategori, lorong, supermarket, belanja dapur, kelompok, urutkan, urutan, sayur buah, produk susu, emoji, per daftar
 translatedFrom: 2026-11-30
 ---
-Barang baru mendapat kategori dari namanya, jadi susu masuk ke **Produk susu**. Kelompokkan daftar menurut kategori, dan Anda cukup sekali berkeliling toko.
+Barang baru mendapat kategori dari namanya, jadi apel masuk ke **Buah & sayur**. Kelompokkan daftar menurut kategori, dan Anda cukup sekali berkeliling toko.
 
 ![Menu ⋯ daftar Belanja. Tombol Kelompokkan menurut kategori dan baris Kategori dilingkari.](lists-categories)
 

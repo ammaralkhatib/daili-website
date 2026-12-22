@@ -14,6 +14,6 @@ Ikke hver aften kræver madlavning. Planlæg det også, så alle ved det.
 
 Har planerne ændret sig for et måltid, der allerede er planlagt? Tryk på det. **Spis ude i stedet** flytter retten til næste ledige aftensmad. **Rester i stedet** spørger først, hvilket måltid resterne kommer fra, og gør så det samme. **Lav dobbelt** fordobler portionerne og sætter resterne på næste ledige aftensmad derefter. Ét **Fortryd** sætter det hele tilbage.
 
-Måltidswidgetten viser så "Spiser ude" eller "Rester: Lasagne" for i aften.
+Måltidswidgetten viser så "Spiser ude" eller "Rester: Linsesuppe" for i aften.
 
 På app.daili.app har hurtig tilføjelse og måltidspanelet de samme knapper.

@@ -11,7 +11,7 @@ Keine Ideen mehr? Durchsuche Rezeptseiten nach jedem Gericht, ohne daili zu verl
 
 1. Tippe auf dem Startbildschirm auf **Rezepte**, dann auf **+** und auf **Online suchen**.
 2. Bevor du tippst, stöber in den Ideenzeilen, zum Beispiel **Schnelle Abendessen**. **Mehr ansehen** zeigt mehr.
-3. Oder gib ein, was du kochen möchtest, zum Beispiel Lasagne, und tippe auf **Suchen**. Zum Eingrenzen tippe auf **Vegan** oder **Vegetarisch**.
+3. Oder gib ein, was du kochen möchtest, zum Beispiel Linsensuppe, und tippe auf **Suchen**. Zum Eingrenzen tippe auf **Vegan** oder **Vegetarisch**.
 4. Tippe auf ein Ergebnis. daili importiert es für dich. Oder tippe bei einem Ergebnis auf **Speichern & einplanen**, um es gleich zu speichern und einzuplanen.
 5. Prüf das Rezept und tippe auf **Speichern**.
 

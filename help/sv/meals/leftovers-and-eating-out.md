@@ -14,6 +14,6 @@ Alla kvällar behöver inte matlagning. Planera det också, så vet alla.
 
 Har planerna ändrats för en måltid som redan är planerad? Tryck på den. **Ät ute i stället** flyttar rätten till nästa lediga middag. **Rester i stället** frågar först vilken måltid resterna kommer från och gör sedan samma sak. **Laga dubbelt** dubblar portionerna och lägger resterna på nästa lediga middag efter den. Ett enda **Ångra** återställer allt.
 
-Måltidswidgeten visar sedan ”Äter ute” eller ”Rester: Lasagne” för i kväll.
+Måltidswidgeten visar sedan ”Äter ute” eller ”Rester: Linssoppa” för i kväll.
 
 På app.daili.app har snabbtillägget och måltidspanelen samma knappar.

@@ -11,7 +11,7 @@ Kehabisan ide? Cari hidangan apa pun di situs resep tanpa keluar dari daili.
 
 1. Di Beranda, ketuk **Resep**, lalu **+**, lalu **Cari online**.
 2. Sebelum mengetik, lihat-lihat baris ide, seperti **Makan malam cepat**. **Lihat lainnya** menampilkan lebih banyak.
-3. Atau ketik apa yang ingin Anda masak, seperti lasagna, lalu ketuk **Cari**. Untuk mempersempit, ketuk **Vegan** atau **Vegetarian**.
+3. Atau ketik apa yang ingin Anda masak, seperti tempe goreng, lalu ketuk **Cari**. Untuk mempersempit, ketuk **Vegan** atau **Vegetarian**.
 4. Ketuk salah satu hasil. daili mengimpornya untuk Anda. Atau ketuk **Simpan dan rencanakan** di sebuah hasil untuk menyimpan dan merencanakannya sekaligus.
 5. Periksa resepnya dan ketuk **Simpan**.
 

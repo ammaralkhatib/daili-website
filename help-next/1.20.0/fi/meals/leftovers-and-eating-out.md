@@ -16,6 +16,6 @@ Muuttuivatko suunnitelmat jo suunnitellun aterian kohdalla? Napauta ateriaa. **S
 
 Tähteet eivät voi tulla ennen ateriaa, josta ne ovat, joten **Siirrä tai vaihda** näyttää ne päivät harmaina.
 
-Aterioiden widget näyttää sitten tälle illalle ”Syödään ulkona” tai ”Tähteet: Lasagne”.
+Aterioiden widget näyttää sitten tälle illalle ”Syödään ulkona” tai ”Tähteet: Linssikeitto”.
 
 Osoitteessa app.daili.app pikalisäyksessä ja ateriapaneelissa on samat painikkeet.

@@ -13,7 +13,7 @@ order: 10
 related: start-home, start-read-aloud, notes-pictures-voice, lists-shopping
 ---
 1. On Home, tap the microphone above **+**. Or hold **+** and tap **Say it**.
-2. Speak, like "Milk and eggs on the shopping list". To fix words, tap them or **Type it**.
+2. Speak, like "Apples and bread on the shopping list". To fix words, tap them or **Type it**.
 3. Stop talking or tap **Stop and send**.
 
 You can add events, to-dos, shopping items, notes and meals, or tick off an item. A bar shows it: tap it to open, or tap **Undo**.

@@ -16,6 +16,6 @@ Har planerna ändrats för en måltid som redan är planerad? Tryck på den. **�
 
 Rester kan inte läggas före måltiden de kommer från, så **Flytta/byt** tonar ned de dagarna.
 
-Måltidswidgeten visar sedan ”Äter ute” eller ”Rester: Lasagne” för i kväll.
+Måltidswidgeten visar sedan ”Äter ute” eller ”Rester: Linssoppa” för i kväll.
 
 På app.daili.app har snabbtillägget och måltidspanelen samma knappar.

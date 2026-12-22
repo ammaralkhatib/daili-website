@@ -5,7 +5,7 @@ summary: Grupuj listę zakupów według działów, w kolejności twojego sklepu,
 keywords: kategoria, kategorie, dział, alejka, supermarket, sklep spożywczy, grupuj, sortuj, kolejność, nabiał, emoji, dla każdej listy
 translatedFrom: 2026-11-30
 ---
-Nowe elementy dostają kategorię na podstawie nazwy, więc mleko trafia do kategorii **Nabiał**. Pogrupuj listę według kategorii, a przejdziesz przez sklep tylko raz.
+Nowe elementy dostają kategorię na podstawie nazwy, więc jabłka trafiają do kategorii **Owoce i warzywa**. Pogrupuj listę według kategorii, a przejdziesz przez sklep tylko raz.
 
 ![Menu ⋯ listy Zakupy spożywcze. Zakreślone są przełącznik Grupuj według kategorii i wiersz Kategorie.](lists-categories)
 

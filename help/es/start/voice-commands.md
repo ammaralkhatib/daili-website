@@ -6,7 +6,7 @@ keywords: voz, comando de voz, micrófono, hablar, decir, dictar, añadir por vo
 translatedFrom: 2026-12-10
 ---
 1. En la pantalla de inicio, toca el micrófono que está encima del **+**. O mantén pulsado el **+** y toca **Habla**.
-2. Habla, por ejemplo «Añade leche y pan a la lista de la compra». Para corregir palabras, tócalas o toca **Escribir**.
+2. Habla, por ejemplo «Añade manzanas y pan a la lista de la compra». Para corregir palabras, tócalas o toca **Escribir**.
 3. Deja de hablar o toca **Detener y enviar**.
 
 Puedes añadir eventos, tareas, artículos de la compra, notas y comidas, o marcar un elemento. Una barra te lo muestra: tócala para abrirlo, o toca **Deshacer**.

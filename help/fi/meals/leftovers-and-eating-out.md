@@ -14,6 +14,6 @@ Joka ilta ei tarvitse kokata. Suunnittele sekin, niin kaikki tietävät.
 
 Muuttuivatko suunnitelmat jo suunnitellun aterian kohdalla? Napauta ateriaa. **Syödään ulkona** siirtää ruoan seuraavalle vapaalle päivälliselle. **Syödään tähteet** kysyy ensin, minkä aterian tähteistä on kyse, ja tekee sitten saman. **Tee tuplasti** tuplaa annokset ja lisää tähteet sitä seuraavalle vapaalle päivälliselle. **Kumoa** palauttaa kaiken yhdellä napautuksella.
 
-Aterioiden widget näyttää sitten tälle illalle ”Syödään ulkona” tai ”Tähteet: Lasagne”.
+Aterioiden widget näyttää sitten tälle illalle ”Syödään ulkona” tai ”Tähteet: Linssikeitto”.
 
 Osoitteessa app.daili.app pikalisäyksessä ja ateriapaneelissa on samat painikkeet.

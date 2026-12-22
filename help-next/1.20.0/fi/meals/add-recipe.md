@@ -5,7 +5,7 @@ summary: Pidä perheen reseptit yhdessä paikassa ainesosineen, vaiheineen ja ku
 keywords: resepti, lisää resepti, keittokirja, reseptikokoelma, ainesosat, ruoanlaitto, ruoka, kuva, perheen reseptit
 translatedFrom: 2026-12-20
 ---
-Mummon lasagne kuuluu perheen reseptikokoelmaan, josta kaikki löytävät sen.
+Mummon linssikeitto kuuluu perheen reseptikokoelmaan, josta kaikki löytävät sen.
 
 ![Reseptit-näkymä, jossa +-valikko on auki. Uusi resepti on ympyröity.](meals-add-recipe)
 

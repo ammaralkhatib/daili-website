@@ -5,7 +5,7 @@ summary: Herkes bir yemek isteyebilir. Haftayı planlayan kişi istekleri görü
 keywords: istek, istekler, yemek isteği, ne yesek, en sevilen yemek, çocuklar, talep, aile, planla, akşam yemeği
 translatedFrom: 2026-12-20
 ---
-Yine mi pankek? Herkes ne yemek istediğini söylesin.
+Yine mi makarna? Herkes ne yemek istediğini söylesin.
 
 ![İstekler paneli açık Plan sekmesi, Planla düğmeli iki istekle. İstek listesi daire içine alınmış.](meals-wishes)
 

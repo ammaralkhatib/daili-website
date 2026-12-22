@@ -5,7 +5,7 @@ summary: Tutti possono esprimere un desiderio per un pasto. Chi pianifica la set
 keywords: desiderio, desideri, desiderio per i pasti, cosa mangiare, piatto preferito, bambini, richiesta, famiglia, pianificare, cena
 translatedFrom: 2026-12-20
 ---
-Di nuovo pancake? Lascia che tutti dicano cosa vorrebbero mangiare.
+Di nuovo pasta? Lascia che tutti dicano cosa vorrebbero mangiare.
 
 ![La scheda Programma con il pannello Desideri aperto, con due desideri e i loro pulsanti Pianifica. L'elenco dei desideri è cerchiato.](meals-wishes)
 

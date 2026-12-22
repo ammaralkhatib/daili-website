@@ -6,7 +6,7 @@ keywords: suara, perintah suara, mikrofon, bicara, ucapkan, tambah lewat suara, 
 translatedFrom: 2026-12-10
 ---
 1. Di Beranda, ketuk mikrofon di atas **+**. Atau tahan **+** lalu ketuk **Ucapkan**.
-2. Bicaralah, misalnya "Tambahkan telur dan tempe ke daftar belanja". Untuk memperbaiki kata, ketuk katanya atau ketuk **Ketik**.
+2. Bicaralah, misalnya "Tambahkan tahu dan tempe ke daftar belanja". Untuk memperbaiki kata, ketuk katanya atau ketuk **Ketik**.
 3. Berhenti bicara atau ketuk **Berhenti dan kirim**.
 
 Anda bisa menambahkan acara, tugas, barang belanja, catatan, dan menu makan, atau mencentang satu item. Sebuah bilah menampilkan hasilnya: ketuk untuk membukanya, atau ketuk **Urungkan**.

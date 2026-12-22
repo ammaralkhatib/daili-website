@@ -21,6 +21,6 @@ Not every evening needs cooking. Plan that too, so everyone knows.
 
 Plans changed for a meal that's already planned? Tap it. **Eat out instead** moves the dish to the next free dinner. **Leftovers instead** first asks which meal they're from, then does the same. **Cook double** doubles the servings and puts the leftovers on the next free dinner after it. One **Undo** puts everything back.
 
-The meals widget then shows "Eating out" or "Leftovers: Lasagne" for tonight.
+The meals widget then shows "Eating out" or "Leftovers: Lentil soup" for tonight.
 
 On app.daili.app, quick add and the meal panel have the same buttons.

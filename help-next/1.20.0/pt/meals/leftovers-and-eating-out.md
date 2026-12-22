@@ -16,6 +16,6 @@ Os planos mudaram para uma refeição já planejada? Toque nela. **Melhor comer 
 
 Sobras não podem vir antes da refeição de onde saíram, por isso **Mover ou trocar** deixa esses dias em cinza.
 
-Depois, o widget de refeições mostra “Comer fora” ou “Sobras: Lasanha” para hoje à noite.
+Depois, o widget de refeições mostra “Comer fora” ou “Sobras: Sopa de lentilha” para hoje à noite.
 
 No app.daili.app, a adição rápida e o painel da refeição têm os mesmos botões.

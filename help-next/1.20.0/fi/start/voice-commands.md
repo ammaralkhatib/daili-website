@@ -6,7 +6,7 @@ keywords: ääni, äänikomento, mikrofoni, puhu, sano, lisää äänellä, sane
 translatedFrom: 2026-12-20
 ---
 1. Napauta aloitusnäytöllä mikrofonia **+**-painikkeen vieressä. Tai paina **+**-painiketta pitkään ja napauta **Puhu**.
-2. Puhu, esimerkiksi ”Lisää maito ja ruisleipä ostoslistalle”. Korjaa sanoja napauttamalla niitä tai napauta **Kirjoita**.
+2. Puhu, esimerkiksi ”Lisää omenat ja ruisleipä ostoslistalle”. Korjaa sanoja napauttamalla niitä tai napauta **Kirjoita**.
 3. Lopeta puhuminen tai napauta **Lopeta ja lähetä**.
 
 Voit lisätä tapahtumia, tehtäviä, ostoksia, muistiinpanoja ja aterioita tai merkitä kohteen tehdyksi. Palkki näyttää sen: napauta sitä, niin se avautuu, tai napauta **Kumoa**.

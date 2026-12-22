@@ -16,6 +16,6 @@ Rencana berubah untuk menu yang sudah direncanakan? Ketuk menunya. **Makan di lu
 
 Sisa makanan tidak bisa ditaruh sebelum menu asalnya, jadi **Pindah atau tukar** membuat hari-hari itu abu-abu.
 
-Widget menu lalu menampilkan "Makan di luar" atau "Sisa makanan: Lasagna" untuk malam ini.
+Widget menu lalu menampilkan "Makan di luar" atau "Sisa makanan: Sup kacang" untuk malam ini.
 
 Di app.daili.app, tambah cepat dan panel menu punya tombol yang sama.

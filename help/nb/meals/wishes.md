@@ -5,7 +5,7 @@ summary: Alle kan ønske seg et måltid. Den som planlegger uken, ser ønskene o
 keywords: ønske, ønsker, matønske, hva skal vi spise, favorittmat, barn, forespørsel, familie, planlegg, middag
 translatedFrom: 2026-11-10
 ---
-Pannekaker igjen? La alle si hva de har lyst til å spise.
+Pasta igjen? La alle si hva de har lyst til å spise.
 
 ![Fanen Plan med arket Ønsker åpent, med to ønsker og knappene Planlegg. Listen med ønsker er ringet inn.](meals-wishes)
 

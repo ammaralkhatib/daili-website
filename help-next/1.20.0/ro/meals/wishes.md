@@ -5,7 +5,7 @@ summary: Oricine își poate dori o masă. Cine planifică săptămâna vede dor
 keywords: dorință, dorințe, dorință de mâncare, ce mâncăm, mâncare preferată, copii, cerere, familie, planifică, cină
 translatedFrom: 2026-12-20
 ---
-Iar clătite? Lasă pe toată lumea să spună ce ar vrea să mănânce.
+Iar paste? Lasă pe toată lumea să spună ce ar vrea să mănânce.
 
 ![Fila Plan cu fișa Dorințe deschisă, cu două dorințe și butoanele Planifică. Lista de dorințe este încercuită.](meals-wishes)
 

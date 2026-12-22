@@ -5,7 +5,7 @@ summary: Każdy może zgłosić życzenie. Kto planuje tydzień, widzi życzenia
 keywords: życzenie, życzenia, życzenie kulinarne, co zjeść, ulubione danie, dzieci, prośba, rodzina, plan, kolacja
 translatedFrom: 2026-12-20
 ---
-Znowu naleśniki? Niech każdy powie, co chciałby zjeść.
+Znowu makaron? Niech każdy powie, co chciałby zjeść.
 
 ![Zakładka Plan z otwartym oknem Życzenia: dwa życzenia z przyciskami Zaplanuj. Zakreślona jest lista życzeń.](meals-wishes)
 

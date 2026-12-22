@@ -5,7 +5,7 @@ summary: Iedereen kan een maaltijd wensen. Wie de week plant, ziet de wensen en 
 keywords: wens, wensen, maaltijdwens, wat eten we, lievelingseten, kinderen, verzoek, gezin, plannen, avondeten
 translatedFrom: 2026-12-20
 ---
-Alweer pannenkoeken? Laat iedereen zeggen wat ze graag willen eten.
+Alweer pasta? Laat iedereen zeggen wat ze graag willen eten.
 
 ![Het tabblad Planning met het venster Wensen open, met twee wensen met de knop Plannen. De lijst met wensen is omcirkeld.](meals-wishes)
 

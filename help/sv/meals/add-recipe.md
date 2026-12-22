@@ -5,7 +5,7 @@ summary: Samla familjens recept på ett ställe, med ingredienser, steg och ett 
 keywords: recept, lägg till recept, kokbok, receptsamling, ingredienser, matlagning, rätt, foto, familjerecept
 translatedFrom: 2026-11-13
 ---
-Mormors lasagne hör hemma i familjens receptsamling, där alla kan hitta den.
+Mormors linssoppa hör hemma i familjens receptsamling, där alla kan hitta den.
 
 ![Skärmen Recept med menyn + öppen. Nytt recept är inringat.](meals-add-recipe)
 

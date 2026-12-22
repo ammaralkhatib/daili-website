@@ -6,7 +6,7 @@ keywords: stemme, stemmekommando, mikrofon, tale, sige, indtale, tilføj med ste
 translatedFrom: 2026-12-20
 ---
 1. Tryk på mikrofonen ved siden af **+** på startskærmen. Eller hold **+** nede, og tryk på **Indtal**.
-2. Tal, fx »Sæt mælk og rugbrød på indkøbslisten«. Vil du rette ord, så tryk på dem eller på **Skriv**.
+2. Tal, fx »Sæt æbler og rugbrød på indkøbslisten«. Vil du rette ord, så tryk på dem eller på **Skriv**.
 3. Hold op med at tale, eller tryk på **Stop og send**.
 
 Du kan tilføje begivenheder, opgaver, indkøb, noter og måltider eller krydse et punkt af. En bjælke viser det: Tryk på den for at åbne, eller tryk på **Fortryd**.

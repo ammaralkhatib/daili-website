@@ -6,7 +6,7 @@ keywords: voix, commande vocale, micro, microphone, parler, dicter, ajouter à l
 translatedFrom: 2026-12-20
 ---
 1. Sur l'écran d'accueil, touche le micro à côté de **+**. Ou maintiens **+** appuyé et touche **Parler**.
-2. Parle, par exemple « Ajoute du lait et une baguette à la liste de courses ». Pour corriger des mots, touche-les ou touche **Écrire**.
+2. Parle, par exemple « Ajoute des pommes et une baguette à la liste de courses ». Pour corriger des mots, touche-les ou touche **Écrire**.
 3. Arrête de parler ou touche **Arrêter et envoyer**.
 
 Tu peux ajouter des événements, des tâches, des articles de courses, des notes et des repas, ou cocher un élément. Une barre te le montre : touche-la pour l'ouvrir, ou touche **Annuler**.

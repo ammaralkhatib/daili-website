@@ -14,6 +14,6 @@ Niet elke avond hoeft er gekookt te worden. Plan dat ook, zodat iedereen het wee
 
 Plannen gewijzigd voor een maaltijd die al gepland is? Tik erop. **Toch uit eten** schuift het gerecht naar het eerstvolgende vrije avondeten. **Toch restjes** vraagt eerst van welke maaltijd ze over zijn, en doet dan hetzelfde. **Dubbel koken** verdubbelt de porties en zet de restjes op het eerstvolgende vrije avondeten daarna. Eén tik op **Ongedaan maken** zet alles terug.
 
-De maaltijdwidget toont dan voor vanavond "Uit eten" of "Restjes: Lasagne".
+De maaltijdwidget toont dan voor vanavond "Uit eten" of "Restjes: Linzensoep".
 
 Op app.daili.app hebben snel toevoegen en het maaltijdpaneel dezelfde knoppen.

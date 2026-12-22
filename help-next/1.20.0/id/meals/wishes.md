@@ -5,7 +5,7 @@ summary: Semua orang bisa menginginkan sebuah menu. Siapa pun yang merencanakan 
 keywords: keinginan, keinginan makanan, mau makan apa, menu favorit, anak, permintaan, keluarga, rencana, makan malam, usul menu
 translatedFrom: 2026-12-20
 ---
-Panekuk lagi? Biarkan semua orang bilang apa yang ingin mereka makan.
+Mi goreng lagi? Biarkan semua orang bilang apa yang ingin mereka makan.
 
 ![Tab Rencana dengan lembar Keinginan terbuka, berisi dua keinginan dengan tombol Rencanakan. Daftar keinginan dilingkari.](meals-wishes)
 

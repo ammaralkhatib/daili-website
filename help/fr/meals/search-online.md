@@ -11,7 +11,7 @@ En panne d'idées ? Cherche n'importe quel plat sur des sites de recettes sans q
 
 1. Sur l'écran d'accueil, touche **Recettes**, puis **+**, puis **Chercher en ligne**.
 2. Avant de taper, parcours les rangées d'idées, comme **Dîners rapides**. **Voir plus** en montre plus.
-3. Ou saisis ce que tu aimerais cuisiner, comme des lasagnes, et touche **Rechercher**. Pour affiner, touche **Végan** ou **Végétarien**.
+3. Ou saisis ce que tu aimerais cuisiner, comme une soupe de lentilles, et touche **Rechercher**. Pour affiner, touche **Végan** ou **Végétarien**.
 4. Touche un résultat. daili l'importe pour toi. Ou touche **Enregistrer et planifier** sur un résultat pour l'enregistrer et le planifier d'un coup.
 5. Vérifie la recette et touche **Enregistrer**.
 

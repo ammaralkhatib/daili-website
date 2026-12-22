@@ -5,7 +5,7 @@ summary: Alla kan önska en måltid. Den som planerar veckan ser önskemålen oc
 keywords: önskemål, önska, måltidsönskemål, vad ska vi äta, favoriträtt, barn, förslag, familj, planera, middag
 translatedFrom: 2026-12-20
 ---
-Pannkakor igen? Låt alla säga vad de vill äta.
+Pasta igen? Låt alla säga vad de vill äta.
 
 ![Fliken Planering med rutan Önskemål öppen och två önskemål med Planera-knappar. Listan med önskemål är inringad.](meals-wishes)
 

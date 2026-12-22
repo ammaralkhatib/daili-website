@@ -6,7 +6,7 @@ keywords: hlas, hlasový příkaz, mikrofon, mluvit, říct, diktování, přida
 translatedFrom: 2026-12-10
 ---
 1. Na domovské obrazovce klepni na mikrofon nad **+**. Nebo podrž **+** a klepni na **Mluvit**.
-2. Mluv, třeba „Přidej mléko a rohlíky na nákupní seznam“. Slova opravíš klepnutím na ně nebo na **Napsat**.
+2. Mluv, třeba „Přidej jablka a rohlíky na nákupní seznam“. Slova opravíš klepnutím na ně nebo na **Napsat**.
 3. Přestaň mluvit nebo klepni na **Zastavit a odeslat**.
 
 Můžeš přidávat události, úkoly, nákupy, poznámky a jídla nebo odškrtnout položku. Ukáže to lišta: klepnutím ji otevřeš, nebo klepni na **Zpět**.

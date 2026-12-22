@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Mléko · 2 l", "s": "Marco je v obchodě" },
+            { "t": "Jablečný džus · 2 l", "s": "Marco je v obchodě" },
             { "t": "Chléb", "s": "Přidala Lena" },
             { "t": "Jablka · 1 kg", "s": "Nákup · 3 ze 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Ovesná kaše", "s": "Snídaně · pondělí" },
-            { "t": "Kuřecí salát", "s": "Oběd · pondělí" },
+            { "t": "Cizrnový salát", "s": "Oběd · pondělí" },
             { "t": "Zeleninové kari", "s": "Dnes k večeři" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} / {total}",
       "cards": [
         { "slug": "calendar", "h3": "Kalendář", "p": "Jeden společný kalendář pro celou rodinu, každý má svou barvu.", "t": "Hodina klavíru", "s": "Dnes, 16:30 · Emma" },
-        { "slug": "lists", "h3": "Seznamy", "p": "Mléko přidáte v kuchyni, odškrtnete v obchodě. Všichni to hned vidí.", "t": "Chléb", "s": "Odškrtl Marco · právě teď" },
+        { "slug": "lists", "h3": "Seznamy", "p": "Jablka přidáte v kuchyni, odškrtnete v obchodě. Všichni to hned vidí.", "t": "Chléb", "s": "Odškrtl Marco · právě teď" },
         { "slug": "todos", "h3": "Úkoly", "p": "Domácí práce a pochůzky s konkrétním jménem, aby nic nezapadlo.", "t": "Vynést koš", "s": "Noah · zítra, 8:00" },
         { "slug": "budget", "h3": "Rozpočet", "p": "Podívejte se, kolik zbývá do konce měsíce, kam peníze šly a kdo komu dluží.", "t": "Zbývá {amount} na den", "s": "Potraviny · ještě 9 dní" },
         { "slug": "cycle", "h3": "Cyklus", "p": "Soukromý menstruační kalendář, který zůstává ve vašem telefonu.", "t": "Další menstruace za 8–14 dní", "s": "Vidíte to jen vy" },
@@ -211,7 +211,7 @@
         "h3": "Nápady na večeře na celý týden",
         "p": "Došly vám nápady? Nechte si navrhnout večeře na celý týden a ty, které se vám líbí, přidejte do jídelníčku.",
         "hd": "Návrh na čtvrtek",
-        "title": "Zeleninové lasagne",
+        "title": "Čočkové kari",
         "t": "45 min · rodinná klasika",
         "s": "Klepněte a přidejte na čtvrtek",
         "add": "Přidat do jídelníčku"
@@ -223,13 +223,13 @@
       "sub": "Čtyři všední chvíle od začátku do konce.",
       "items": [
         { "t": "Naplánujte týden", "d": "V úterý má Noah plavání — přidejte ho. Objeví se na všech telefonech v rodině, v jeho barvě." },
-        { "t": "Nakupujte společně", "d": "Marco je v obchodě a odškrtne mléko. Doma to hned vidíte — nic nekoupíte dvakrát." },
+        { "t": "Nakupujte společně", "d": "Marco je v obchodě a odškrtne jablka. Doma to hned vidíte — nic nekoupíte dvakrát." },
         { "t": "Odškrtávejte úkoly", "d": "Noah dokončí prádlo a odškrtne ho. Celá rodina vidí, co ještě zbývá." },
         { "t": "Držte se návyku", "d": "Pět minut protahování, zaškrtnout — a den je splněný: další hvězda pro rodinnou odměnu." }
       ],
       "toasts": [
         { "t": "Plavání přidáno", "s": "Noah · úterý 16:30" },
-        { "t": "Marco koupil mléko", "s": "Nákupy · 2 ze 7" },
+        { "t": "Marco koupil jablka", "s": "Nákupy · 2 ze 7" },
         { "t": "Noah složil prádlo", "s": "Domácnost · dnes zbývá 1" },
         { "t": "Protažení hotovo", "s": "+1 hvězda" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} ke koupi",
         "habits": "Návyky",
         "groceries": "Nákupy",
-        "items": ["Mléko", "Vejce", "Jablka"]
+        "items": ["Chléb", "Banány", "Jablka"]
       },
       "tablet": {
         "h3": "Na zdi s jakýmkoli tabletem",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Zeptejte se své AI aplikace",
-        "p": "Propojte Daili s ChatGPT, Claude nebo jinou AI aplikací a zeptejte se, co je o víkendu, nebo přidejte mléko na seznam, přímo v chatu.",
+        "p": "Propojte Daili s ChatGPT, Claude nebo jinou AI aplikací a zeptejte se, co je o víkendu, nebo přidejte jablka na seznam, přímo v chatu.",
         "q": "Co je o víkendu?",
         "a1": "So 10:00 · Noahovo plavání",
         "a2": "Ne 15:00 · Emminy narozeniny",

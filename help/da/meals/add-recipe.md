@@ -5,7 +5,7 @@ summary: Saml familiens opskrifter ét sted, med ingredienser, trin og et billed
 keywords: opskrift, tilføj opskrift, kogebog, opskriftssamling, ingredienser, madlavning, ret, billede, familieopskrifter
 translatedFrom: 2026-11-13
 ---
-Mormors lasagne hører hjemme i familiens opskriftssamling, hvor alle kan finde den.
+Mormors linsesuppe hører hjemme i familiens opskriftssamling, hvor alle kan finde den.
 
 ![Skærmen Opskrifter med menuen + åben. Ny opskrift er markeret med en cirkel.](meals-add-recipe)
 

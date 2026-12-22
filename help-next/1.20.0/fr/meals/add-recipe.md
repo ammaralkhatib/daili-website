@@ -5,7 +5,7 @@ summary: Garde les recettes de la famille au même endroit, avec les ingrédient
 keywords: recette, ajouter recette, livre de cuisine, boîte à recettes, ingrédients, cuisine, plat, photo, recettes de famille
 translatedFrom: 2026-12-20
 ---
-Les lasagnes de mamie ont leur place dans la boîte à recettes de la famille, où tout le monde peut les trouver.
+La soupe de lentilles de mamie a sa place dans la boîte à recettes de la famille, où tout le monde peut la trouver.
 
 ![L'écran Recettes avec le menu + ouvert. Nouvelle recette est entouré.](meals-add-recipe)
 

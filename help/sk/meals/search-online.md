@@ -11,7 +11,7 @@ Došli ti nápady? Hľadaj na stránkach s receptami akékoľvek jedlo a zostaň
 
 1. Na domovskej obrazovke ťukni na **Recepty**, potom na **+** a potom na **Hľadať na internete**.
 2. Skôr než začneš písať, prezri si riadky nápadov, napríklad **Rýchle večere**. **Zobraziť viac** ukáže ďalšie.
-3. Alebo napíš, čo chceš uvariť, napríklad lasagne, a ťukni na **Hľadať**. Ak chceš hľadanie zúžiť, ťukni na **Vegánske** alebo **Vegetariánske**.
+3. Alebo napíš, čo chceš uvariť, napríklad šošovicovú polievku, a ťukni na **Hľadať**. Ak chceš hľadanie zúžiť, ťukni na **Vegánske** alebo **Vegetariánske**.
 4. Ťukni na výsledok. daili ho za teba importuje. Alebo ťukni pri výsledku na **Uložiť a naplánovať** a hneď ho uložíš aj naplánuješ.
 5. Skontroluj recept a ťukni na **Uložiť**.
 

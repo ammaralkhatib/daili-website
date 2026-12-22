@@ -85,7 +85,7 @@
         {
           "id": "shopping",
           "cards": [
-            { "t": "Leche · 2 l", "s": "Marco está en la tienda" },
+            { "t": "Zumo de manzana · 2 l", "s": "Marco está en la tienda" },
             { "t": "Pan", "s": "Añadido por Lena" },
             { "t": "Manzanas · 1 kg", "s": "Compra · 3 de 7" }
           ]
@@ -118,7 +118,7 @@
           "id": "meals",
           "cards": [
             { "t": "Avena", "s": "Desayuno · lunes" },
-            { "t": "Ensalada de pollo", "s": "Almuerzo · lunes" },
+            { "t": "Ensalada de garbanzos", "s": "Almuerzo · lunes" },
             { "t": "Curry de verduras", "s": "Cena de esta noche" }
           ]
         }
@@ -159,7 +159,7 @@
       "counter": "{n} de {total}",
       "cards": [
         { "slug": "calendar", "h3": "Calendario", "p": "Un calendario compartido para toda la familia, cada persona con su propio color.", "t": "Clase de piano", "s": "Hoy, 16:30 · Emma" },
-        { "slug": "lists", "h3": "Listas", "p": "Añade la leche en la cocina y márcala en la tienda. Todos lo ven al instante.", "t": "Pan", "s": "Marcado por Marco · ahora" },
+        { "slug": "lists", "h3": "Listas", "p": "Añade las manzanas en la cocina y márcalas en la tienda. Todos lo ven al instante.", "t": "Pan", "s": "Marcado por Marco · ahora" },
         { "slug": "todos", "h3": "Tareas", "p": "Tareas y recados con nombre, para que nadie piense que le tocaba al otro.", "t": "Sacar la basura", "s": "Noah · mañana, 08:00" },
         { "slug": "budget", "h3": "Presupuesto", "p": "Mira cuánto queda este mes, en qué se ha ido el dinero y quién debe a quién.", "t": "Quedan {amount} al día", "s": "Supermercado · quedan 9 días" },
         { "slug": "cycle", "h3": "Ciclo", "p": "Un registro del periodo privado que se queda en tu móvil.", "t": "Próximo periodo en 8–14 días", "s": "Solo tú puedes verlo" },
@@ -211,7 +211,7 @@
         "h3": "Ideas de cena para tu semana",
         "p": "¿Sin ideas? Recibe sugerencias de cena para toda la semana y añade las que te gusten a tu menú.",
         "hd": "Sugerida para el jueves",
-        "title": "Lasaña de verduras",
+        "title": "Curry de lentejas",
         "t": "45 min · favorita en casa",
         "s": "Toca para añadirla al jueves",
         "add": "Añadir al menú"
@@ -223,13 +223,13 @@
       "sub": "Cuatro momentos cotidianos, de principio a fin.",
       "items": [
         { "t": "Planifica la semana", "d": "Añade la natación de Noah el martes. Aparece en todos los móviles de la familia, con su color." },
-        { "t": "Comparte la compra", "d": "Marco está en la tienda y marca la leche. En casa lo ves al momento: nada de comprar dos veces." },
+        { "t": "Comparte la compra", "d": "Marco está en la tienda y marca las manzanas. En casa lo ves al momento: nada de comprar dos veces." },
         { "t": "Marca las tareas", "d": "Noah termina la colada y la marca. Toda la familia ve lo que queda pendiente." },
         { "t": "Mantén un hábito", "d": "Estira cinco minutos, márcalo y el día está hecho: una estrella más para el premio de la familia." }
       ],
       "toasts": [
         { "t": "Natación añadida", "s": "Noah · martes 16:30" },
-        { "t": "Marco compró la leche", "s": "Compras · 2 de 7" },
+        { "t": "Marco compró manzanas", "s": "Compras · 2 de 7" },
         { "t": "Noah puso la lavadora", "s": "Casa · queda 1 hoy" },
         { "t": "Estiramientos hechos", "s": "+1 estrella" }
       ],
@@ -273,7 +273,7 @@
         "toBuy": "{count} por comprar",
         "habits": "Hábitos",
         "groceries": "Compras",
-        "items": ["Leche", "Huevos", "Manzanas"]
+        "items": ["Pan", "Plátanos", "Manzanas"]
       },
       "tablet": {
         "h3": "En la pared, con cualquier tablet",
@@ -291,7 +291,7 @@
       },
       "ai": {
         "h3": "Pregunta a tu app de IA",
-        "p": "Conecta Daili con ChatGPT, Claude u otra app de IA y pregunta qué hay este fin de semana o añade leche a la lista, directamente en el chat.",
+        "p": "Conecta Daili con ChatGPT, Claude u otra app de IA y pregunta qué hay este fin de semana o añade manzanas a la lista, directamente en el chat.",
         "q": "¿Qué hay este fin de semana?",
         "a1": "Sáb 10:00 · Natación de Noah",
         "a2": "Dom 15:00 · Cumpleaños de Emma",

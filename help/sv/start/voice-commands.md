@@ -6,7 +6,7 @@ keywords: röst, röstkommando, mikrofon, tala, säga, tala in, lägga till med 
 translatedFrom: 2026-12-10
 ---
 1. Tryck på mikrofonen ovanför **+** på startskärmen. Eller håll in **+** och tryck på **Tala in**.
-2. Tala, till exempel ”Lägg till mjölk och knäckebröd på inköpslistan”. För att rätta ord trycker du på dem eller på **Skriv**.
+2. Tala, till exempel ”Lägg till äpplen och knäckebröd på inköpslistan”. För att rätta ord trycker du på dem eller på **Skriv**.
 3. Sluta prata eller tryck på **Stoppa och skicka**.
 
 Du kan lägga till händelser, uppgifter, inköp, anteckningar och måltider, eller bocka av en sak. En rad visar det: tryck på den för att öppna, eller tryck på **Ångra**.

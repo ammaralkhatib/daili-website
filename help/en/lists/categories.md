@@ -12,7 +12,7 @@ media: lists-categories
 order: 2
 related: lists-shopping, lists-edit-list
 ---
-New items get a category from their name, so milk lands in **Dairy**. Group the list by category and you walk through the shop once.
+New items get a category from their name, so apples land in **Produce**. Group the list by category and you walk through the shop once.
 
 ![The ⋯ menu of the Groceries list. The Group by category switch and the Categories row are circled.](lists-categories)
 

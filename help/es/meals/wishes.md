@@ -5,7 +5,7 @@ summary: Todos pueden pedir una comida. Quien planifica la semana ve los deseos 
 keywords: deseo, deseos, deseo de comida, qué comer, comida favorita, niños, petición, familia, planificar, cena
 translatedFrom: 2026-11-10
 ---
-¿Otra vez tortitas? Deja que cada uno diga lo que le apetece comer.
+¿Otra vez pasta? Deja que cada uno diga lo que le apetece comer.
 
 ![La pestaña Plan con la hoja Deseos abierta y dos deseos con botones Planificar. La lista de deseos está marcada con un círculo.](meals-wishes)
 

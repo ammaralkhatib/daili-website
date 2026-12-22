@@ -14,6 +14,6 @@ Ikke hver kveld trenger matlaging. Planlegg det også, så alle vet det.
 
 Har planene endret seg for et måltid som allerede er planlagt? Trykk på det. **Spis ute i stedet** flytter retten til neste ledige middag. **Rester i stedet** spør først hvilket måltid restene er fra, og gjør så det samme. **Lag dobbelt** dobler porsjonene og legger restene på neste ledige middag etter den. Ett trykk på **Angre** setter alt tilbake.
 
-Måltidsmodulen viser da «Spiser ute» eller «Rester: Lasagne» for i kveld.
+Måltidsmodulen viser da «Spiser ute» eller «Rester: Linsesuppe» for i kveld.
 
 På app.daili.app har hurtigtillegg og måltidspanelet de samme knappene.

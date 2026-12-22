@@ -5,7 +5,7 @@ summary: Raggruppa la lista della spesa per reparto, nell'ordine del tuo superme
 keywords: categoria, categorie, reparto, supermercato, spesa, raggruppare, ordinare, ordine, frutta e verdura, latticini, emoji, per lista
 translatedFrom: 2026-11-30
 ---
-I nuovi elementi ricevono una categoria dal loro nome, così il latte finisce in **Latticini**. Raggruppa la lista per categoria e attraversi il negozio una volta sola.
+I nuovi elementi ricevono una categoria dal loro nome, così le mele finiscono in **Frutta e verdura**. Raggruppa la lista per categoria e attraversi il negozio una volta sola.
 
 ![Il menu ⋯ della lista Spesa. L'interruttore Raggruppa per categoria e la riga Categorie sono cerchiati.](lists-categories)
 

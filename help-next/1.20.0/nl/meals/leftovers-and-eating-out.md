@@ -16,6 +16,6 @@ Plannen gewijzigd voor een maaltijd die al gepland is? Tik erop. **Toch uit eten
 
 Restjes kunnen niet vóór de maaltijd komen waar ze van zijn, dus maakt **Verplaatsen/ruilen** die dagen grijs.
 
-De maaltijdwidget toont dan voor vanavond "Uit eten" of "Restjes: Lasagne".
+De maaltijdwidget toont dan voor vanavond "Uit eten" of "Restjes: Linzensoep".
 
 Op app.daili.app hebben snel toevoegen en het maaltijdpaneel dezelfde knoppen.

@@ -5,7 +5,7 @@ summary: Ailenin tariflerini malzemeleri, adımları ve fotoğrafıyla tek yerde
 keywords: tarif, tarif ekle, yemek kitabı, tarif defteri, malzemeler, yemek pişirme, yemek, fotoğraf, aile tarifleri
 translatedFrom: 2026-11-13
 ---
-Büyükannenin lazanyası, herkesin bulabileceği aile tarif defterine aittir.
+Büyükannenin mercimek çorbası, herkesin bulabileceği aile tarif defterine aittir.
 
 ![+ menüsü açık Tarifler ekranı. Yeni tarif daire içine alınmış.](meals-add-recipe)
 

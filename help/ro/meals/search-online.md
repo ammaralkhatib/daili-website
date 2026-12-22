@@ -11,7 +11,7 @@ Ai rămas fără idei? Caută orice preparat pe site-uri cu rețete fără să i
 
 1. Pe ecranul principal, apasă pe **Rețete**, apoi pe **+**, apoi pe **Caută online**.
 2. Înainte să scrii, răsfoiește rândurile de idei, de exemplu **Cine rapide**. **Vezi mai mult** arată mai multe.
-3. Sau scrie ce ai vrea să gătești, de exemplu lasagna, și apasă pe **Caută**. Ca să restrângi căutarea, apasă pe **Vegan** sau **Vegetarian**.
+3. Sau scrie ce ai vrea să gătești, de exemplu supă de linte, și apasă pe **Caută**. Ca să restrângi căutarea, apasă pe **Vegan** sau **Vegetarian**.
 4. Apasă pe un rezultat. daili îl importă pentru tine. Sau apasă pe **Salvează și planifică** la un rezultat ca să-l salvezi și să-l planifici deodată.
 5. Verifică rețeta și apasă pe **Salvează**.
 

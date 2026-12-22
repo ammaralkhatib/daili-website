@@ -16,6 +16,6 @@ Zmenili sa plány pri jedle, ktoré už je naplánované? Ťukni naň. **Radšej
 
 Zvyšky nemôžu byť pred jedlom, z ktorého sú, preto **Presunúť či vymeniť** také dni zosivie.
 
-Miniaplikácia jedál potom na dnešný večer ukáže „Jeme vonku“ alebo „Zvyšky: Lasagne“.
+Miniaplikácia jedál potom na dnešný večer ukáže „Jeme vonku“ alebo „Zvyšky: Šošovicová polievka“.
 
 Na app.daili.app majú rýchle pridanie a panel jedla rovnaké tlačidlá.
