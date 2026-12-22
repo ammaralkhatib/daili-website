@@ -303,6 +303,22 @@ const SCENES = [{ step: 1, act: 'start', file: '00.webp' }, { step: 1, act: 'tap
   if (errors.length) failures.push(`a good film: ${errors.join('; ')}`);
 }
 expectFail('film without a scene for a step', /family-invite\.json:1 +tells step 1, but the article has 2 step/, (st) => film(st, SCENES.slice(0, 2), ['00.webp', '01.webp']));
+{
+  // A step that comes with a later app version: left out before, told after.
+  const LATER = [...SCENES, { step: 3, act: 'tap', file: '02.webp', since: '2.0.0' }];
+  const files = ['00.webp', '01.webp', '02.webp'];
+  const at = (version) => run((st) => {
+    st.liveVersion = version;
+    st.tr = {}; st.ui = { en: st.ui.en };
+    st.next['2.0.0/en/family/invite.md'] = article(st.fm.invite, st.body.invite.replace('**Invite member**.', '**Invite member**.\n3. Send it.'));
+    film(st, LATER, files);
+  });
+  for (const v of ['1.9.0', '2.0.0']) {
+    const errors = at(v);
+    if (errors.length) failures.push(`a film with a later step, app ${v}: ${errors.join('; ')}`);
+  }
+}
+expectFail('a later film scene in the middle', /scenes with "since" must come last/, (st) => film(st, [{ ...SCENES[0] }, { ...SCENES[1], since: '1.0.0' }, SCENES[2]], ['00.webp', '01.webp']));
 expectFail('film picture missing', /names 01\.webp, which is not in/, (st) => film(st, SCENES, ['00.webp']));
 expectFail('film picture left over', /does not use .*02\.webp/, (st) => film(st, SCENES, ['00.webp', '01.webp', '02.webp']));
 expectFail('film of no article', /"family-gone" is not an article/, (st) => film(st, SCENES, ['00.webp', '01.webp'], 'family-gone'));
