@@ -162,6 +162,7 @@
       var a = e.currentTarget;
       var d = document.createElement("dialog");
       d.className = "help-full";
+      d.setAttribute("aria-label", a.querySelector("img").alt);
       var x = document.createElement("button");
       x.type = "button";
       x.className = "help-x";

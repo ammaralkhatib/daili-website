@@ -627,7 +627,7 @@ footer a:hover{color:var(--forest);text-decoration:underline;text-underline-offs
  * The index of the whole help stands on the left and stays there while the
  * page scrolls; the phone picture stands beside the steps, nearly as tall as
  * the window, on the colour of its feature (--tone, from HELP_TOPICS). At
- * 1000px and below the picture moves above the text; at 700px and below the
+ * 1100px and below the picture moves above the text; at 700px and below the
  * index is a sheet that "All help topics" opens from the bottom. Without a
  * script it stays an ordinary list under the article. */
 html.help-center{--page-max:1240px;--help-top:92px;scroll-padding-top:var(--help-top)}
@@ -700,8 +700,8 @@ html.help-center{--page-max:1240px;--help-top:92px;scroll-padding-top:var(--help
 .help-topic-head h1{margin-bottom:4px}
 
 /* an article: the words, and the phone beside them */
-.help-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,390px);grid-template-rows:auto 1fr;gap:22px 36px;align-items:start}
-.help-two .help-stage{grid-column:2;grid-row:1/3}
+.help-two{--stage:clamp(310px,29vw,390px);display:grid;grid-template-columns:minmax(0,1fr) var(--stage);grid-template-rows:auto 1fr;gap:22px 36px;align-items:start}
+.help-two .help-stage{grid-column:2;grid-row:1/3;--h:min(clamp(380px,calc(100vh - var(--help-top) - 120px),742px),calc((var(--stage) - 32px)*2.116))}
 .help-plain{grid-template-columns:minmax(0,70ch)}
 .help-article p{color:var(--body);font-size:1.02rem;margin-bottom:16px}
 .help-article .help-lede{color:var(--muted);font-size:1.1rem;margin-bottom:0}
@@ -769,7 +769,7 @@ html.help-center{--page-max:1240px;--help-top:92px;scroll-padding-top:var(--help
 @media(min-width:701px) and (max-width:1000px){
   .help-page{grid-template-columns:236px minmax(0,1fr);gap:26px}
 }
-@media(max-width:1000px){
+@media(max-width:1100px){
   .help-two{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:20px}
   /* The title stands above the picture here: leave it room too. */
   .help-two .help-stage{grid-column:1;grid-row:auto;position:relative;top:0;--h:clamp(380px,calc(100vh - 340px),742px)}
@@ -783,14 +783,16 @@ html.help-center{--page-max:1240px;--help-top:92px;scroll-padding-top:var(--help
   .help-sec a{padding-block:11px;font-size:.95rem}
   /* The index as a sheet: help-search.js sets .is-sheet, so without a script
      it stays a list under the page. */
-  .help-nav.is-sheet{position:fixed;inset:auto 0 0 0;z-index:60;max-height:84vh;border-radius:26px 26px 0 0;border-width:1px 0 0;transform:translateY(105%);visibility:hidden;transition:transform .4s var(--ease),visibility 0s .4s;padding-bottom:env(safe-area-inset-bottom)}
+  .help-nav.is-sheet{position:fixed;inset:auto 0 0 0;z-index:60;height:84vh;max-height:none;border-radius:26px 26px 0 0;border-width:1px 0 0;transform:translateY(105%);visibility:hidden;transition:transform .4s var(--ease),visibility 0s .4s;padding-bottom:env(safe-area-inset-bottom)}
   .help-nav.is-sheet.is-up{transform:none;visibility:visible;transition:transform .4s var(--ease);box-shadow:0 0 0 100vmax rgba(8,18,13,.5)}
   .is-sheet .help-nav-head{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 0 20px;padding-inline:20px 8px;font-size:1.05rem;flex:none}
   .help-open:not([hidden]){display:flex;align-items:center;gap:9px;position:fixed;inset-inline:0;bottom:calc(18px + env(safe-area-inset-bottom));margin-inline:auto;width:fit-content;max-width:calc(100% - 32px);z-index:25;background:var(--forest);color:var(--on-forest);border:0;border-radius:999px;padding:13px 22px;font:inherit;font-weight:600;line-height:1.3;cursor:pointer;box-shadow:0 12px 26px -8px rgba(var(--shadow),.55)}
   .help-open svg{width:19px;height:19px;flex:none;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round}
   /* The last lines of the footer stay readable above the button. */
   html.help-center footer{padding-bottom:104px}
+  /* The pointer is for iOS: without it a tap beside the sheet is no click. */
   html.help-sheet-open{overflow:hidden}
+  html.help-sheet-open body{cursor:pointer}
 }
 @media(min-width:701px){.help-open:not([hidden]){display:none}}
 @media(max-width:340px){.help-grid{grid-template-columns:1fr}}
@@ -798,5 +800,6 @@ html.help-center{--page-max:1240px;--help-top:92px;scroll-padding-top:var(--help
   .help-sec summary{--ic:color-mix(in srgb,var(--c) 55%,#fff)}
   .help-sec i{background:color-mix(in srgb,var(--c) 38%,var(--card))}
 }
+@supports(height:100dvh){@media(max-width:700px){.help-nav.is-sheet{height:84dvh}}}
 @media(prefers-reduced-motion:reduce){.help-nav.is-sheet,.help-nav.is-sheet.is-up,.help-card{transition:none}}
 @media print{.help-nav,.help-open,.help-turn,.help-helpful{display:none}.help-page,.help-two{display:block}}
