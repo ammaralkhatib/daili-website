@@ -1,0 +1,15 @@
+{
+  "w": 640,
+  "h": 1391,
+  "scenes": [
+    {"step": 1, "act": "start", "file": "00.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 1, "act": "tap", "at": [0.9455, 0.0941], "hold": 0.8, "file": "01.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 2, "act": "scroll", "hold": 0.4, "file": "02.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 2, "act": "tap", "at": [0.5, 0.5617], "hold": 1.0, "file": "03.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 3, "act": "tap", "at": [0.0943, 0.5078], "hold": 0.8, "file": "04.webp", "box": [16, 648, 608, 653], "enter": "fade"},
+    {"step": 3, "act": "point", "at": [0.2567, 0.4315], "hold": 0.6},
+    {"step": 3, "act": "point", "at": [0.4984, 0.4315], "hold": 0.6},
+    {"step": 3, "act": "scroll", "hold": 1.2},
+    {"step": 4, "act": "tap", "at": [0.5, 0.9247], "hold": 1.6, "file": "08.webp", "box": [0, 0, 640, 1391], "enter": "fade"}
+  ]
+}
