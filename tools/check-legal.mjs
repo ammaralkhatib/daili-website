@@ -249,6 +249,16 @@ const CUSTOMER_CARDS_MUST_CONTAIN = { terms: [], privacy: ['id="customer-cards"'
 const CUSTOMER_CARDS_WHY = 'customer cards (shop name, card number and a photo of the card on our server) are in every locale — see claude-prompts/2026-12-08/001';
 
 /**
+ * Nutrition (#63, #400): a scan sends one food photo or typed words to Claude
+ * at Amazon Web Services in Ireland (health data, explicit consent). It must
+ * be in every locale before the app version that switches Nutrition on. The
+ * paragraph must name the AI's host and the product database. The anchor is
+ * on a <p>, invisible to the <h2> id comparison below.
+ */
+const NUTRITION_MUST_CONTAIN = { terms: [], privacy: ['Amazon Web Services', 'Claude', 'Open Food Facts', '180', '<br>'] };
+const NUTRITION_WHY = 'Nutrition (food diary on the phone, AI scan at Amazon Web Services in Ireland) is in every locale — see the lane notes nutrition-papers';
+
+/**
  * Stock lists 2 (#611): places, best-before dates and barcodes are stored on
  * our server, and a scan sends the code to our server, which asks Open Food
  * Facts for the product name. The stock paragraph (<p id="stock-lists">) must
@@ -479,6 +489,11 @@ for (const id of LEGAL_IDS) {
 
     for (const must of CUSTOMER_CARDS_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${CUSTOMER_CARDS_WHY}`);
+    }
+
+    for (const must of NUTRITION_MUST_CONTAIN[id]) {
+      const nutrition = src.match(/<p id="nutrition">[\s\S]*?<\/p>/);
+      if (!nutrition || !nutrition[0].includes(must)) fail(rel, `its <p id="nutrition"> does not contain ${must} — ${NUTRITION_WHY}`);
     }
 
     for (const must of STOCK_SCAN_MUST_CONTAIN[id]) {
