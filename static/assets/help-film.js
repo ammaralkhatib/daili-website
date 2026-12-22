@@ -57,19 +57,24 @@
   var phone = link.querySelector(".help-phone");
   var still = phone.querySelector("img");
   var stage = el("div", "help-film-stage");
-  var full = el("button", "help-film-phone", stage);
-  full.type = "button";
-  full.setAttribute("aria-label", still.alt + " – " + fig.getAttribute("data-full"));
-  full.appendChild(phone);
-  full.appendChild(link.querySelector(".help-zoom"));
+  var screen = el("div", "help-film-phone", stage);
+  screen.setAttribute("role", "img");
+  screen.setAttribute("aria-label", still.alt);
+  screen.appendChild(phone);
   var glass = el("span", "help-film-glass", phone);
   var bar = el("div", "help-film-bar", stage);
-  var play = el("button", "help-film-play", bar);
+  var play = el("button", "help-film-btn help-film-play", bar);
   play.type = "button";
   var dots = el("span", "help-film-dots", bar);
   dots.setAttribute("aria-hidden", "true");
+  var full = el("button", "help-film-btn help-film-big", bar);
+  full.type = "button";
+  full.setAttribute("aria-label", fig.getAttribute("data-full"));
+  full.appendChild(link.querySelector(".help-zoom svg"));
   var say = el("p", "help-film-say");
   say.setAttribute("aria-hidden", "true"); // the same words stand in the steps
+  say.setAttribute("data-n", 1);
+  el("span", "", say).textContent = list.children[0].textContent;
 
   var layers = [];
   function picture(s, cls) {
@@ -173,7 +178,8 @@
         if (i === now) steps[i].b.setAttribute("aria-current", "step");
         else steps[i].b.removeAttribute("aria-current");
       }
-      say.textContent = steps[now].b.textContent;
+      say.setAttribute("data-n", now + 1);
+      say.lastChild.textContent = steps[now].b.textContent;
     }
   }
 
@@ -223,7 +229,7 @@
   });
 
   // ---- as tall as the window ----------------------------------------------
-  full.addEventListener("click", function () {
+  function big() {
     if (stage.parentNode !== fig) { stage.parentNode.close(); return; }
     var d = document.createElement("dialog");
     d.className = "help-full help-film-full";
@@ -235,16 +241,22 @@
     // Its room on the page stays, so nothing jumps.
     fig.style.minHeight = fig.offsetHeight + "px";
     d.insertBefore(stage, x);
+    d.insertBefore(say, x);
+    say.removeAttribute("aria-hidden"); // the steps are behind it now
     fig.appendChild(d);
     d.addEventListener("click", function (e) { if (e.target === d || x.contains(e.target)) d.close(); });
     d.addEventListener("close", function () {
+      say.setAttribute("aria-hidden", "true");
+      fig.insertBefore(say, fig.firstChild);
       fig.insertBefore(stage, say.nextSibling);
       fig.style.minHeight = "";
       d.remove();
       full.focus({ preventScroll: true });
     });
     d.showModal();
-  });
+  }
+  full.addEventListener("click", big);
+  screen.addEventListener("click", big);
 
   // ---- start ---------------------------------------------------------------
   fig.insertBefore(say, link);

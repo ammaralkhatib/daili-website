@@ -1441,17 +1441,16 @@ let helpFilmHref = '';
 const helpFilmOf = (h, id) => h.films?.get(id);
 
 /**
- * The picture beside the text as a film: the still picture (the article's own,
- * else the film's first screen) with the film's data under it. help-film.js
- * turns it into the player; without a script the picture stays.
+ * The picture beside the text as a film: the film's first screen with the
+ * film's data under it. help-film.js turns it into the player; without a
+ * script that picture stays.
  */
-function helpFilmFigure(h, a, lead) {
+function helpFilmFigure(h, a) {
   const film = helpFilmOf(h, a.id);
   const url = (f) => helpMediaUrl(`films/${a.id}/${f}`, h.locale);
   const data = { ...film, scenes: film.scenes.map((s) => (s.file ? { ...s, file: url(s.file) } : s)) };
   const { ui } = h;
-  const figure = lead ? helpFigure(h, lead, 'help-stage help-film', false)
-    : helpPictureFigure({ src: url(film.scenes[0].file), alt: a.title, w: film.w, h: film.h, ui, cls: 'help-stage help-film', lazy: false });
+  const figure = helpPictureFigure({ src: url(film.scenes[0].file), alt: a.title, w: film.w, h: film.h, ui, cls: 'help-stage help-film', lazy: false });
   return figure
     .replace('<figure ', () => `<figure data-play="${escapeHtml(ui.filmPlay)}" data-pause="${escapeHtml(ui.filmPause)}" data-again="${escapeHtml(ui.filmAgain)}" data-full="${escapeHtml(ui.enlarge)}" data-close="${escapeHtml(ui.close)}" `)
     .replace('</figure>', () => `  <script type="application/json" class="help-film-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>\n  </figure>`);
@@ -1552,7 +1551,8 @@ ${newOnes.map(row).join('\n')}
 
   const a = helpArticleIn(spec.id, loc);
   // The first picture stands beside the text; any other stays where it is. A
-  // film takes that place, on the first picture if it is a whole phone screen.
+  // film takes that place; a first picture that shows only a part of the screen
+  // then stays in the text.
   const lead = a.blocks.find((b) => b.type === 'image');
   const film = helpFilmOf(h, a.id);
   const under = lead && isPhoneScreen(mediaFor(h, lead.media).m) ? lead : null;
@@ -1573,7 +1573,7 @@ ${newOnes.map(row).join('\n')}
     nav: renderHelpNav(loc, { topic: a.topic, current: a }),
     tone: HELP_TOPICS[a.topic].tone,
     twoClass: lead || film ? '' : ' help-plain',
-    stage: film ? helpFilmFigure(h, a, under) : lead ? helpFigure(h, lead, 'help-stage', false) : '',
+    stage: film ? helpFilmFigure(h, a) : lead ? helpFigure(h, lead, 'help-stage', false) : '',
     filmScript: film ? `<script src="${helpFilmHref}" defer></script>` : '',
     turn: helpTurn(a, loc),
     id: a.id,
