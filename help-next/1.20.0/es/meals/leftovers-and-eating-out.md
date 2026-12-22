@@ -16,6 +16,6 @@ No todas las noches hay que cocinar. Planifícalo también, para que todos lo se
 
 Las sobras no pueden ir antes de la comida de la que vienen, así que **Mover o cambiar** pone esos días en gris.
 
-Luego el widget de comidas muestra «Comer fuera» o «Sobras: La sopa de lentejas» para esta noche.
+Luego el widget de comidas muestra «Comer fuera» o «Sobras: Sopa de lentejas» para esta noche.
 
 En app.daili.app, el añadido rápido y el panel de la comida tienen los mismos botones.

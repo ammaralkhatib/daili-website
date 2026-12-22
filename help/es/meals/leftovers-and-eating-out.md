@@ -14,6 +14,6 @@ No todas las noches hay que cocinar. Planifícalo también, para que todos lo se
 
 ¿Cambian los planes para una comida ya planificada? Tócala. **Mejor comer fuera** pasa el plato a la siguiente cena libre. **Mejor sobras** primero pregunta de qué comida son las sobras y luego hace lo mismo. **Cocinar el doble** duplica las porciones y pone las sobras en la siguiente cena libre después de esa. Un solo **Deshacer** lo deja todo como estaba.
 
-Luego el widget de comidas muestra «Comer fuera» o «Sobras: La sopa de lentejas» para esta noche.
+Luego el widget de comidas muestra «Comer fuera» o «Sobras: Sopa de lentejas» para esta noche.
 
 En app.daili.app, el añadido rápido y el panel de la comida tienen los mismos botones.
