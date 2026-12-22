@@ -24,6 +24,8 @@
 
   var MOVE = 0.7;    // the finger's way to a button
   var PRESS = 0.14;  // from the touch to the new screen
+  var HOLD = 0.7;    // a long press
+  var DRAG = 0.8;    // the way of a thing that is dragged
   var CHANGE = 0.34; // the new screen comes in
   var LOOK = 1;      // time to see it
   var LETTERS = 0.3; // between two pictures of a word being typed
@@ -36,8 +38,18 @@
     var next = data.scenes[i + 1];
     if (s.at) {
       t0 += MOVE;
-      touches.push({ t: t0, x: s.at[0], y: s.at[1], tap: s.act === "tap" });
-      if (s.act === "tap") t0 += PRESS;
+      var down = s.act !== "point";
+      var touch = { t: t0, x: s.at[0], y: s.at[1], tap: down, up: t0 };
+      touches.push(touch);
+      if (s.act === "press") t0 += HOLD;
+      if (s.to) { // it drags: the finger stays down on its way
+        t0 += HOLD / 2;
+        touch.up = t0;
+        t0 += DRAG;
+        touches.push({ t: t0, x: s.to[0], y: s.to[1], tap: true, up: t0, way: DRAG });
+      }
+      touches[touches.length - 1].up = t0;
+      if (down) t0 += PRESS;
     }
     s.from = t0;
     t0 += s.act === "type" ? LETTERS : s.file ? CHANGE + LOOK : LOOK;
@@ -146,15 +158,16 @@
       if (touches[i].t <= t) a = touches[i];
       else { b = touches[i]; break; }
     }
-    var way = b ? 1 - Math.min(1, (b.t - t) / MOVE) : 0;
+    var way = b ? 1 - Math.min(1, (b.t - t) / (b.way || MOVE)) : 0;
     way = way * way * (3 - 2 * way);
     var from = a || { x: 0.6, y: 1.06 };
     var x = b && way > 0 ? from.x + (b.x - from.x) * way : from.x;
     var y = b && way > 0 ? from.y + (b.y - from.y) * way : from.y;
-    var near = Math.min(a && a.tap ? t - a.t : 9, b && b.tap ? b.t - t : 9);
+    var near = Math.min(a && a.tap ? Math.max(0, t - a.up) : 9, b && b.tap ? b.t - t : 9);
+    if (b && b.way && way > 0) near = 0;
     var push = Math.max(0, 1 - near / 0.16);
     // It leaves when it has nothing to do for a while, and comes back in time.
-    var rest = Math.min(a ? t - a.t : 9, b ? Math.max(0, b.t - t - MOVE) : 9);
+    var rest = Math.min(a ? t - a.up : 9, b ? Math.max(0, b.t - t - MOVE) : 9);
     if (b && way > 0) rest = 0;
     finger.style.left = x * 100 + "%";
     finger.style.top = y * 100 + "%";
