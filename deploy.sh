@@ -21,6 +21,64 @@ OWNER=daili.app_ntw9dsdjnu:psacln
 
 cd "$(dirname "$0")"
 
+# --- Never two uploads at once, never an old copy -------------------------
+# On 2026-12-22 two lane folders uploaded at the same time. The later one did
+# not have the 29 new help films yet, and its `rsync --delete` removed them
+# from the live site, although the first upload had said "ok".
+# Proof that both stops work: tools/test-deploy.mjs.
+
+# The lock file is in the .git folder that the main copy and all lanes share.
+# The lock is on the open file (fd 9), not on the file being there: macOS drops
+# it when this script and its children end, also after a crash or kill -9. So
+# an old lock file never blocks anything, and nobody ever has to delete it.
+LOCK="$(git rev-parse --path-format=absolute --git-common-dir)/website-upload.lock"
+exec 9>>"$LOCK"
+rc=0; /usr/bin/lockf -s -t 0 9 || rc=$?
+if [ "$rc" = 75 ]; then # EX_TEMPFAIL: somebody else holds it
+  echo "STOP: another website upload is running: $(cat "$LOCK")"
+  echo "      Nothing was uploaded. Wait until it is done, then start again."
+  exit 1
+elif [ "$rc" != 0 ]; then
+  echo "STOP: the upload lock $LOCK does not work (lockf: $rc). Nothing was uploaded."
+  exit 1
+fi
+echo "process $$, since $(date '+%H:%M:%S'), folder $PWD" > "$LOCK"
+
+BUILT=$(git rev-parse HEAD)
+# The folder must be exactly origin/main. Commits that are not in main stop it
+# too: they would be live only until the next upload from main removes them.
+must_be_main() {
+  local how="git pull --ff-only" task
+  case "$PWD" in
+    */lanes/*/website) task=${PWD%/website}; how="lane sync ${task##*/}" ;;
+  esac
+  git fetch -q origin main || {
+    echo "STOP: git fetch failed, so nobody knows if this copy is new. Nothing was uploaded. Try again."; exit 1; }
+  if [ -n "$(git status --porcelain)" ]; then
+    echo "STOP: open changes in this folder. Nothing was uploaded. Commit them and ship them to main first:"
+    git status --short | head -10
+    exit 1
+  fi
+  local missing extra
+  missing=$(git rev-list --count HEAD..origin/main)
+  extra=$(git rev-list --count origin/main..HEAD)
+  if [ "$missing" != 0 ]; then
+    echo "STOP: old copy, $missing commit(s) of main are missing here. Nothing was uploaded. Run: $how"
+    exit 1
+  fi
+  if [ "$extra" != 0 ]; then
+    echo "STOP: $extra commit(s) here are not in main yet. Nothing was uploaded. Ship them to main first (lane ship)."
+    exit 1
+  fi
+  if [ "$(git rev-parse HEAD)" != "$BUILT" ]; then
+    echo "STOP: this folder got new commits during the build, so dist/ is old. Nothing was uploaded. Start again."
+    exit 1
+  fi
+}
+
+echo "==> is this the newest main?"
+must_be_main
+
 echo "==> build (content check -> build -> output check)"
 npm run build
 
@@ -29,6 +87,11 @@ npm run build
 for required in dist/.htaccess dist/sitemap.xml dist/robots.txt dist/index.html dist/404.html; do
   test -f "$required" || { echo "$required missing — the build is wrong"; exit 1; }
 done
+
+echo "==> still the newest main?"
+# Again, because the build takes a while. Before the first server command, so a
+# stop here leaves the live site and its rollback copy as they are.
+must_be_main
 
 echo "==> keep the current build as the rollback copy"
 # The docroot must already exist: Plesk created it with the ownership Plesk

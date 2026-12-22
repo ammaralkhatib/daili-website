@@ -16,6 +16,18 @@ npm run serve     # http://localhost:8080
 `dist/` is gitignored. It is generated, and committing it would bury every
 one-line copy change under a 20-file diff.
 
+`deploy.sh` stops, before it touches the server, when:
+
+- **another website upload runs on this Mac.** The main copy and all lanes share
+  one lock (`website-upload.lock` in the common `.git`). macOS drops it when the
+  upload ends or dies, so there is never an old lock to delete.
+- **the folder is not exactly `origin/main`**: commits missing (`lane sync`),
+  commits not in main yet (`lane ship`), or open changes. It looks before the
+  build and again after it.
+
+Both because of 2026-12-22, when two uploads at once took 29 help films off the
+live site. `tools/test-deploy.mjs` proves both stops without uploading anything.
+
 ## Layout
 
 | Path | What it is |
@@ -54,7 +66,8 @@ rule fails on a made-up post (`tools/fixtures/blog-i18n/`).
 ## The guards
 
 The build is `check-content → check-reviews → check-legal → check-help → test-check-help →
-test-blog-i18n → build → check-build → test-detector`, chained with
+test-blog-i18n → build → check-build → test-detector → test-help-search →
+test-deploy`, chained with
 `&&`, so nothing broken can reach `deploy.sh`.
 
 - **`check-content.mjs`** — every locale must have exactly English's keys, the
