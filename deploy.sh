@@ -48,13 +48,14 @@ BUILT=$(git rev-parse HEAD)
 # The folder must be exactly origin/main. Commits that are not in main stop it
 # too: they would be live only until the next upload from main removes them.
 must_be_main() {
-  local how="git pull --ff-only" task
+  local how="git pull --ff-only" task changes
   case "$PWD" in
     */lanes/*/website) task=${PWD%/website}; how="lane sync ${task##*/}" ;;
   esac
   git fetch -q origin main || {
     echo "STOP: git fetch failed, so nobody knows if this copy is new. Nothing was uploaded. Try again."; exit 1; }
-  if [ -n "$(git status --porcelain)" ]; then
+  changes=$(git status --porcelain) # on its own line: a failing git stops the script here
+  if [ -n "$changes" ]; then
     echo "STOP: open changes in this folder. Nothing was uploaded. Commit them and ship them to main first:"
     git status --short | head -10
     exit 1

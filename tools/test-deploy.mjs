@@ -182,7 +182,7 @@ uploaded('after it the next one uploads', await deploy(lane('two')));
 
 /** A killed upload. As long as its rsync still sends files the lock stays; then it is free by itself. */
 async function killedUpload() {
-  const { write, lane, reset, calls, start, deploy, uploaded, HOLD } = world('killed');
+  const { write, lane, reset, calls, start, deploy, uploaded, MAIN, HOLD } = world('killed');
   reset(); write(HOLD, '');
   const killed = start(lane('one'));
   await until('the upload to kill', () => /^rsync /m.test(calls()));
@@ -191,7 +191,8 @@ async function killedUpload() {
   const still = await deploy(lane('two'));
   expect('killed, but its rsync still runs: stops', still.code === 1 && /another website upload is running/.test(still.out), still.out);
   fs.rmSync(HOLD);
-  await new Promise((r) => setTimeout(r, 500));
+  // Waits (at most 10 seconds) until macOS has dropped the lock; fails if it never does.
+  execFileSync('/usr/bin/lockf', ['-k', '-s', '-t', '10', path.join(MAIN, '.git/website-upload.lock'), 'true']);
   reset();
   uploaded('a dead upload blocks nobody', await deploy(lane('two')));
 }
