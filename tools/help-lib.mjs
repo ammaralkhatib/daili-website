@@ -710,6 +710,48 @@ export function mediaFor(help, id) {
 }
 
 /**
+ * The films of a locale: help/films/<locale>/<article id>.json with pictures in
+ * static/help/media/<locale>/films/<article id>/ (both written by the app
+ * repo's tool/help-shots.sh --films). A film walks through ALL steps of the
+ * article's first numbered list, in order: the player makes every step a
+ * button, and a step without a scene would be a button that does nothing.
+ * Returns a Map: article id -> { w, h, scenes }.
+ */
+export function loadFilms({ root, locale, articles, errors }) {
+  const films = new Map();
+  const dir = path.join(root, 'help', 'films', locale);
+  const mediaDir = path.join(root, 'static', 'help', 'media', locale, 'films');
+  const names = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => !f.startsWith('.')).sort() : [];
+  for (const name of names) {
+    const rel = `help/films/${locale}/${name}`;
+    const at = (msg) => errors.push(`${rel}:1  ${msg}`);
+    const id = name.replace(/\.json$/, '');
+    const article = articles.find((a) => a.id === id);
+    if (!article) { at(`"${id}" is not an article of ${locale}`); continue; }
+    const film = readJson(path.join(dir, name), rel, errors, null);
+    if (!film) continue;
+    const steps = article.blocks.find((b) => b.type === 'steps')?.items.length || 0;
+    const scenes = Array.isArray(film.scenes) ? film.scenes : [];
+    const told = [...new Set(scenes.map((s) => s.step))];
+    if (told.join() !== Array.from({ length: steps }, (_, i) => i + 1).join()) {
+      at(`tells step ${told.join(', ')}, but the article has ${steps} step(s) — a film shows every step, in order`);
+    }
+    if (!Number.isInteger(film.w) || !Number.isInteger(film.h)) at('needs integer "w" and "h"');
+    if (!scenes[0]?.file) at('its first scene has no picture');
+    const used = new Set(scenes.map((s) => s.file).filter(Boolean));
+    const own = path.join(mediaDir, id);
+    const there = fs.existsSync(own) ? fs.readdirSync(own).filter((f) => !f.startsWith('.')) : [];
+    for (const f of used) if (!there.includes(f)) at(`names ${f}, which is not in static/help/media/${locale}/films/${id}/`);
+    for (const f of there) if (!used.has(f)) at(`does not use static/help/media/${locale}/films/${id}/${f}`);
+    films.set(id, film);
+  }
+  for (const id of fs.existsSync(mediaDir) ? fs.readdirSync(mediaDir) : []) {
+    if (!id.startsWith('.') && !films.has(id)) errors.push(`static/help/media/${locale}/films/${id}/:1  has no help/films/${locale}/${id}.json`);
+  }
+  return films;
+}
+
+/**
  * `liveVersion` picks the waiting texts that are due (see nextVersions); without
  * it only help/ is read.
  *
@@ -727,7 +769,7 @@ export function loadAllHelp({ root, topics, icons, helpLocales = ['en'], locales
   }
   const helpDir = path.join(root, 'help');
   const folders = fs.existsSync(helpDir)
-    ? fs.readdirSync(helpDir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)
+    ? fs.readdirSync(helpDir, { withFileTypes: true }).filter((d) => d.isDirectory() && d.name !== 'films').map((d) => d.name)
     : [];
   // help/media-gaps.json: { locale: { mediaId: reason } }, the pictures a built
   // locale may still show in English. Optional; no file = no gaps.
@@ -756,6 +798,7 @@ export function loadAllHelp({ root, topics, icons, helpLocales = ['en'], locales
     notes.push(...t.notes);
     byLocale.set(code, t);
   }
+  for (const [code, h] of byLocale) h.films = loadFilms({ root, locale: code, articles: h.articles, errors });
   const built = helpLocales.filter((c) => byLocale.has(c)).map((c) => byLocale.get(c));
   return { en, byLocale, built, errors, warnings, notes };
 }

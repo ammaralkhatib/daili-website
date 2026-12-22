@@ -3,7 +3,7 @@ id: vault-documents
 title: Documentos: carpetas y cómo añadir archivos
 summary: Ordena tus papeles en carpetas. Añade archivos, imágenes o fotos de la cámara, y luego ábrelos, envíalos, muévelos o cámbiales el nombre.
 keywords: documentos, archivos, carpeta, pdf, papeles, escanear, seguro, recibos, añadir archivo, mover, cambiar nombre, mostrar en
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-22
 ---
 ![Documentos con las carpetas de cristal y la línea de privacidad debajo. El botón ⋮ de la primera carpeta está marcado con un círculo.](vault-documents)
 
@@ -12,8 +12,6 @@ translatedFrom: 2026-12-10
 3. En una carpeta, toca **+** y elige **Archivo**, **De la galería**, **Tomar una foto** o **Escanear documento**.
 4. Toca un archivo para abrirlo, o su **⋮** para **Cambiar el nombre**, **Mover**, **Enviar a otra app** o **Eliminar**.
 5. El **⋮** de una carpeta tiene **Editar** y **Eliminar**.
-
-Escanea con un toque: el botón pequeño sobre **+**, o sobre el botón de carpeta, y luego elige una carpeta. Detecta los bordes, endereza cada página y guarda un solo PDF.
 
 Si estás en dos o más familias o grupos, en **Mostrar en** eliges **Todas mis familias** o una sola. Una pequeña etiqueta marca las carpetas que solo se muestran en esta.
 

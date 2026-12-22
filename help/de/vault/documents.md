@@ -3,7 +3,7 @@ id: vault-documents
 title: Dokumente: Ordner und Dateien hinzufügen
 summary: Sortiere Papiere in Ordner. Füg Dateien, Bilder oder Kamerafotos hinzu, und öffne, sende, verschieb oder benenne sie um.
 keywords: dokumente, dateien, ordner, pdf, papiere, scan, versicherung, belege, datei hinzufügen, verschieben, umbenennen, zeigen in
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-22
 ---
 ![Dokumente mit Glasordnern und dem Datenschutzhinweis darunter. Der Button ⋮ am ersten Ordner ist eingekreist.](vault-documents)
 
@@ -12,8 +12,6 @@ translatedFrom: 2026-12-10
 3. Tippe in einem Ordner auf **+** und wähle **Datei**, **Aus dem Fotoalbum**, **Foto aufnehmen** oder **Dokument scannen**.
 4. Tippe auf eine Datei, um sie zu öffnen, oder auf ihr **⋮** für **Umbenennen**, **Verschieben**, **An andere App senden** oder **Löschen**.
 5. Das **⋮** eines Ordners hat **Bearbeiten** und **Löschen**.
-
-Scannen mit einem Tipp: der kleine Button über **+** oder über dem Ordner-Button, dann wählst du einen Ordner. daili findet die Ränder, richtet jede Seite gerade aus und speichert ein PDF.
 
 Bist du in zwei oder mehr Familien oder Gruppen, wählst du bei **Zeigen in** entweder **In allen Familien** oder eine. Ein kleines Etikett markiert Ordner, die nur in dieser Familie erscheinen.
 

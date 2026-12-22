@@ -102,7 +102,8 @@ for (const loc of BLOG_INDEX_LOCS) expected.add(`${blogDir(loc)}index.html`);
 for (const post of BLOG_POSTS) for (const loc of postLocs(post)) expected.add(postOut(post.slug, loc));
 // The help pages, from the same parser and the same since-filter build.mjs
 // uses, once per HELP_LOCALES locale under dirFor(loc) + 'help/'.
-const helpShown = visibleHelp(loadAllHelp({ root: ROOT, topics: HELP_TOPICS, icons: HELP_ICONS, helpLocales: HELP_LOCALES, locales: LOCALES, liveVersion: LIVE_APP_VERSION }).en, LIVE_APP_VERSION);
+const helpAll = loadAllHelp({ root: ROOT, topics: HELP_TOPICS, icons: HELP_ICONS, helpLocales: HELP_LOCALES, locales: LOCALES, liveVersion: LIVE_APP_VERSION });
+const helpShown = visibleHelp(helpAll.en, LIVE_APP_VERSION);
 const helpOutsFor = (loc) => {
   const d = `${dirFor(loc).slice(1)}help/`;
   return [`${d}index.html`,
@@ -1161,6 +1162,27 @@ for (const loc of LOCALES) {
     for (const [tag] of html.matchAll(/<script\b[^>]*>/g)) {
       if (!/\ssrc="/.test(tag) && !/type="application\/(ld\+)?json"/.test(tag)) {
         fail(out, `has an inline executable ${tag} — the CSP would block it`);
+      }
+    }
+  }
+
+  // The films (2026-12-22): an article with one has its data and the player, and
+  // every picture it names is there; no other help page loads the player.
+  for (const loc of HELP_LOCALES) {
+    const films = helpAll.byLocale.get(loc).films;
+    for (const out of helpOutsFor(loc)) {
+      const html = read(path.join(DIST, out));
+      const player = (html.match(/<script src="(\/assets\/help-film\.[0-9a-f]{8}\.js)" defer><\/script>/) || [])[1];
+      const data = (html.match(/<script type="application\/json" class="help-film-data">([^]*?)<\/script>/) || [])[1];
+      const a = helpShown.articles.find((x) => out.endsWith(`help/${x.topic}/${x.slug}/index.html`));
+      if (!a || !films.has(a.id)) {
+        if (player || data) fail(out, 'carries a film although help/films has none for it');
+        continue;
+      }
+      if (!player || !data) { fail(out, 'has a film in help/films, but not its data and its player'); continue; }
+      if (!fs.existsSync(path.join(DIST, player))) fail(out, `names ${player}, which is not there`);
+      for (const { file } of JSON.parse(data).scenes) {
+        if (file && !fs.existsSync(path.join(DIST, file.split('?')[0]))) fail(out, `its film names ${file}, which is not there`);
       }
     }
   }

@@ -31,6 +31,9 @@
   "next": "Article suivant",
   "enlarge": "Agrandir l’image",
   "close": "Fermer",
+  "filmPlay": "Lire le film",
+  "filmPause": "Mettre le film en pause",
+  "filmAgain": "Revoir",
   "topics": {
     "start": { "title": "Premiers pas", "summary": "Tes premières minutes dans daili : l’écran d’accueil et l’essentiel." },
     "family": { "title": "Famille et groupes", "summary": "Invite des proches, ajoute des enfants sans téléphone et passe d’un groupe à l’autre." },

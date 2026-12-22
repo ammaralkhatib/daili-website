@@ -154,5 +154,6 @@
   "habits-chores": { "file": "habits-chores.webp", "w": 720, "h": 1564, "kind": "image" },
   "habits-chores-empty": { "file": "habits-chores-empty.webp", "w": 720, "h": 1564, "kind": "image" },
   "habits-chore-form": { "file": "habits-chore-form.webp", "w": 720, "h": 1564, "kind": "image" },
-  "habits-chore-form-once": { "file": "habits-chore-form-once.webp", "w": 720, "h": 1564, "kind": "image" }
+  "habits-chore-form-once": { "file": "habits-chore-form-once.webp", "w": 720, "h": 1564, "kind": "image" },
+  "vault-scan": { "file": "vault-scan.webp", "w": 720, "h": 1564, "kind": "image" }
 }

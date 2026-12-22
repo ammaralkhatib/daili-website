@@ -31,6 +31,9 @@
   "next": "Artículo siguiente",
   "enlarge": "Ampliar imagen",
   "close": "Cerrar",
+  "filmPlay": "Reproducir el vídeo",
+  "filmPause": "Pausar el vídeo",
+  "filmAgain": "Reproducir otra vez",
   "topics": {
     "start": { "title": "Primeros pasos", "summary": "Tus primeros minutos en daili: la pantalla de inicio y lo básico." },
     "family": { "title": "Familia y grupos", "summary": "Invita a gente, añade niños sin teléfono y cambia entre grupos." },

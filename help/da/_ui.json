@@ -30,6 +30,9 @@
   "next": "Næste artikel",
   "enlarge": "Forstør billedet",
   "close": "Luk",
+  "filmPlay": "Afspil filmen",
+  "filmPause": "Sæt filmen på pause",
+  "filmAgain": "Afspil igen",
   "topics": {
     "start": { "title": "Kom i gang", "summary": "Dine første minutter i daili: startskærmen og det grundlæggende." },
     "family": { "title": "Familie & grupper", "summary": "Inviter folk, tilføj børn uden telefon, og skift mellem grupper." },

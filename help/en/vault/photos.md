@@ -8,7 +8,7 @@ routes: /photos, /photos/all, /photos/:albumId
 tryIt: /photos
 since: 1.0.0
 updated: 2026-12-10
-order: 3
+order: 4
 media: vault-photos
 related: vault-where, vault-documents
 ---

@@ -3,7 +3,7 @@ id: vault-documents
 title: Dokumenty: foldery i dodawanie plików
 summary: Układaj papiery w folderach. Dodawaj pliki, obrazki albo zdjęcia z aparatu, a potem je otwieraj, wysyłaj, przenoś albo zmieniaj im nazwy.
 keywords: dokumenty, pliki, folder, pdf, papiery, skan, ubezpieczenie, paragony, dodaj plik, przenieś, zmień nazwę, pokaż w
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-22
 ---
 ![Dokumenty ze szklanymi folderami i informacją o prywatności pod nimi. Zakreślony jest przycisk ⋮ przy pierwszym folderze.](vault-documents)
 
@@ -12,8 +12,6 @@ translatedFrom: 2026-12-10
 3. W folderze dotknij **+** i wybierz **Plik**, **Z galerii**, **Zrób zdjęcie** albo **Zeskanuj dokument**.
 4. Dotknij pliku, żeby go otworzyć, albo jego **⋮**, żeby wybrać **Zmień nazwę**, **Przenieś**, **Wyślij do innej aplikacji** albo **Usuń**.
 5. **⋮** folderu ma **Edytuj** i **Usuń**.
-
-Skanuj jednym dotknięciem: mały przycisk nad **+** albo nad przyciskiem folderu, a potem wybierz folder. Skaner znajduje krawędzie, prostuje każdą stronę i zapisuje jeden PDF.
 
 Gdy masz więcej niż jedną rodzinę albo grupę, w polu **Pokaż w** wybierasz **Wszystkie moje rodziny** albo jedną. Mała etykieta oznacza foldery widoczne tylko w tej rodzinie.
 

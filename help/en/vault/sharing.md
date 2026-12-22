@@ -9,7 +9,7 @@ tryIt: /documents
 since: 1.18.0
 updated: 2026-12-10
 mediaPending: a shared folder with the green Shared with card; the Share with family sheet
-order: 4
+order: 5
 related: vault-documents, vault-photos, vault-where
 ---
 1. Tap **⋮** on a folder or album (or inside it), then **Share with …**. Or turn on **Share with family** under **Edit**.

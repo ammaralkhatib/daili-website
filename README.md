@@ -88,6 +88,13 @@ writes `help/en.json`, which the app downloads for its Help screen and tips.
 - `help/media.json` maps a media id to a file in `static/help/media/en/` with
   its `w`/`h`. Page and JSON URLs carry `?v=<sha8>`, so a re-shot picture
   shows up despite the 30-day image cache.
+- **Films** (2026-12-22): `help/films/<locale>/<article id>.json` with its
+  pictures in `static/help/media/<locale>/films/<article id>/`, both written by
+  the app's `tool/help-shots.sh --films` (never by hand). An article that has
+  one shows the film in place of its first picture and turns its first numbered
+  list into buttons; `static/assets/help-film.js` plays it. A film must show
+  every step of that list, so a changed step count needs a new film
+  (`check-help` says so). A locale without a film keeps the plain picture.
 - Every article needs a `media` picture. The one exception is
   `mediaPending: <reason>` (≤ 80 chars, never together with `media`), for a
   picture the help-shots tool can't take (the phone's home screen, a

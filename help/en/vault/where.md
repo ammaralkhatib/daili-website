@@ -8,7 +8,7 @@ routes: /documents
 tryIt: /documents
 since: 1.0.0
 updated: 2026-12-07
-order: 2
+order: 3
 media: vault-where
 related: vault-sharing, vault-documents, vault-photos, account-delete, account-download-data
 ---

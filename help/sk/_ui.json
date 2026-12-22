@@ -32,6 +32,9 @@
   "next": "Ďalší článok",
   "enlarge": "Zväčšiť obrázok",
   "close": "Zavrieť",
+  "filmPlay": "Prehrať film",
+  "filmPause": "Pozastaviť film",
+  "filmAgain": "Prehrať znova",
   "topics": {
     "start": { "title": "Prvé kroky", "summary": "Tvoje prvé minúty v daili: domovská obrazovka a základy." },
     "family": { "title": "Rodina a skupiny", "summary": "Pozvi ostatných, pridaj deti bez telefónu a prepínaj medzi skupinami." },

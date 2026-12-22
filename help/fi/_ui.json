@@ -30,6 +30,9 @@
   "next": "Seuraava artikkeli",
   "enlarge": "Suurenna kuva",
   "close": "Sulje",
+  "filmPlay": "Toista filmi",
+  "filmPause": "Keskeytä filmi",
+  "filmAgain": "Toista uudelleen",
   "topics": {
     "start": { "title": "Aloittaminen", "summary": "Ensimmäiset minuuttisi dailissa: aloitusnäyttö ja perusasiat." },
     "family": { "title": "Perhe ja ryhmät", "summary": "Kutsu ihmisiä, lisää lapset ilman puhelinta ja vaihda ryhmästä toiseen." },

@@ -292,6 +292,22 @@ expectFail('upper-case translated keyword', /keyword "Übersicht" must be lower 
   deEdit('start/home.md', (s) => s.replace('übersicht', 'Übersicht')));
 expectFail('German body over 210 words', /body is 211 words, the limit is 210/,
   deEdit('start/home.md', (s) => s.replace('Mit der Startseite öffnet sich daili.', Array(211).fill('Wort').join(' '))));
+// films (2026-12-22): every step of the article, pictures that exist, none left over
+const film = (st, scenes, files, id = 'family-invite') => {
+  st.extra.push([`help/films/en/${id}.json`, JSON.stringify({ w: 640, h: 1391, scenes })]);
+  for (const f of files) st.mediaFiles.push(`films/${id}/${f}`);
+};
+const SCENES = [{ step: 1, act: 'start', file: '00.webp' }, { step: 1, act: 'tap', file: '01.webp' }, { step: 2, act: 'point' }];
+{
+  const errors = run((st) => film(st, SCENES, ['00.webp', '01.webp']));
+  if (errors.length) failures.push(`a good film: ${errors.join('; ')}`);
+}
+expectFail('film without a scene for a step', /family-invite\.json:1 +tells step 1, but the article has 2 step/, (st) => film(st, SCENES.slice(0, 2), ['00.webp', '01.webp']));
+expectFail('film picture missing', /names 01\.webp, which is not in/, (st) => film(st, SCENES, ['00.webp']));
+expectFail('film picture left over', /does not use .*02\.webp/, (st) => film(st, SCENES, ['00.webp', '01.webp', '02.webp']));
+expectFail('film of no article', /"family-gone" is not an article/, (st) => film(st, SCENES, ['00.webp', '01.webp'], 'family-gone'));
+expectFail('film pictures without a film', /films\/start-home\/:1 +has no help\/films\/en\/start-home\.json/, (st) => st.mediaFiles.push('films/start-home/00.webp'));
+
 expectFail('missing _ui.json key (listed)', /help\/de\/_ui\.json:1 +missing "results"/, (st) => { listDe(st); delete st.ui.de.results; });
 expectFail('missing _ui.json topic (listed)', /help\/de\/_ui\.json:1 +missing "topics\.family\.summary"/, (st) => { listDe(st); delete st.ui.de.topics.family.summary; });
 expectFail('_ui.json placeholder dropped', /"noResult" has placeholders \{\}, English has \{email\}/, (st) => { st.ui.de.noResult = 'Nichts gefunden.'; });

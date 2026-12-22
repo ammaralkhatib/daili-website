@@ -29,6 +29,9 @@
   "next": "次の記事",
   "enlarge": "画像を拡大",
   "close": "閉じる",
+  "filmPlay": "動画を再生",
+  "filmPause": "動画を一時停止",
+  "filmAgain": "もう一度再生",
   "topics": {
     "start": { "title": "はじめに", "summary": "dailiを使いはじめる最初の数分：ホーム画面と基本の使いかた。" },
     "family": { "title": "家族とグループ", "summary": "家族を招待したり、スマホのない子どもを追加したり、グループを切り替えたりできます。" },

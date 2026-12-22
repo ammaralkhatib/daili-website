@@ -1433,17 +1433,43 @@ const EXPAND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20
  *  anything shorter is a cut-out and stays a plain picture. */
 const isPhoneScreen = (m) => m.h / m.w > 1.8;
 
+/** The film player, hashed; set by the build before the first page. */
+let helpFilmHref = '';
+
+/** The film of an article in this locale (help/films/<locale>/<id>.json, made
+ *  by the app repo's tool/help-shots.sh --films), or undefined. */
+const helpFilmOf = (h, id) => h.films?.get(id);
+
+/**
+ * The picture beside the text as a film: the still picture (the article's own,
+ * else the film's first screen) with the film's data under it. help-film.js
+ * turns it into the player; without a script the picture stays.
+ */
+function helpFilmFigure(h, a, lead) {
+  const film = helpFilmOf(h, a.id);
+  const url = (f) => helpMediaUrl(`films/${a.id}/${f}`, h.locale);
+  const data = { ...film, scenes: film.scenes.map((s) => (s.file ? { ...s, file: url(s.file) } : s)) };
+  const { ui } = h;
+  const figure = lead ? helpFigure(h, lead, 'help-stage help-film', false)
+    : helpPictureFigure({ src: url(film.scenes[0].file), alt: a.title, w: film.w, h: film.h, ui, cls: 'help-stage help-film', lazy: false });
+  return figure
+    .replace('<figure ', () => `<figure data-play="${escapeHtml(ui.filmPlay)}" data-pause="${escapeHtml(ui.filmPause)}" data-again="${escapeHtml(ui.filmAgain)}" data-full="${escapeHtml(ui.enlarge)}" data-close="${escapeHtml(ui.close)}" `)
+    .replace('</figure>', () => `  <script type="application/json" class="help-film-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>\n  </figure>`);
+}
+
 /**
  * A picture on its coloured field. The picture is a link to its file, so it
  * opens without a script; help-search.js shows it in full height instead.
  */
 function helpFigure(h, b, cls, lazy) {
   const { m, locale } = mediaFor(h, b.media);
-  const src = helpMediaUrl(m.file, locale);
-  const img = `<img src="${src}" alt="${escapeHtml(b.alt)}" width="${m.w}" height="${m.h}" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
+  return helpPictureFigure({ src: helpMediaUrl(m.file, locale), alt: b.alt, w: m.w, h: m.h, ui: h.ui, cls, lazy });
+}
+function helpPictureFigure({ src, alt, w, h, ui, cls, lazy }) {
+  const img = `<img src="${src}" alt="${escapeHtml(alt)}" width="${w}" height="${h}" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
   return `  <figure class="${cls}">
-    <a class="help-shot" href="${src}" data-close="${escapeHtml(h.ui.close)}"><span class="${isPhoneScreen(m) ? 'help-phone' : 'help-crop'}">${img}</span><span class="sr-only">${escapeHtml(h.ui.enlarge)}</span><span class="help-zoom" aria-hidden="true">${EXPAND}</span></a>
-    <figcaption>${escapeHtml(b.alt)}</figcaption>
+    <a class="help-shot" href="${src}" data-close="${escapeHtml(ui.close)}"><span class="${isPhoneScreen({ w, h }) ? 'help-phone' : 'help-crop'}">${img}</span><span class="sr-only">${escapeHtml(ui.enlarge)}</span><span class="help-zoom" aria-hidden="true">${EXPAND}</span></a>
+    <figcaption>${escapeHtml(alt)}</figcaption>
   </figure>`;
 }
 
@@ -1525,8 +1551,11 @@ ${newOnes.map(row).join('\n')}
   }
 
   const a = helpArticleIn(spec.id, loc);
-  // The first picture stands beside the text; any other stays where it is.
+  // The first picture stands beside the text; any other stays where it is. A
+  // film takes that place, on the first picture if it is a whole phone screen.
   const lead = a.blocks.find((b) => b.type === 'image');
+  const film = helpFilmOf(h, a.id);
+  const under = lead && isPhoneScreen(mediaFor(h, lead.media).m) ? lead : null;
   const body = a.blocks.filter((b) => b !== lead).map((b) => {
     if (b.type === 'p') return `  <p>${helpInline(b.text)}</p>`;
     if (b.type === 'note') return `  <p class="help-note"><b>${escapeHtml(ui.note)}</b> ${helpInline(b.text)}</p>`;
@@ -1543,8 +1572,9 @@ ${newOnes.map(row).join('\n')}
     ...common,
     nav: renderHelpNav(loc, { topic: a.topic, current: a }),
     tone: HELP_TOPICS[a.topic].tone,
-    twoClass: lead ? '' : ' help-plain',
-    stage: lead ? helpFigure(h, lead, 'help-stage', false) : '',
+    twoClass: lead || film ? '' : ' help-plain',
+    stage: film ? helpFilmFigure(h, a, under) : lead ? helpFigure(h, lead, 'help-stage', false) : '',
+    filmScript: film ? `<script src="${helpFilmHref}" defer></script>` : '',
     turn: helpTurn(a, loc),
     id: a.id,
     topicHref: `${helpHome(loc)}${a.topic}/`,
@@ -1985,6 +2015,11 @@ function build() {
   fs.rmSync(path.join(DIST, 'assets/help-search.js'));
   fs.writeFileSync(path.join(DIST, 'assets', helpJsName), helpJs);
   const helpSearchHref = `/assets/${helpJsName}`;
+  // The film player, for the articles that have a film.
+  const filmJs = fs.readFileSync(p('static/assets/help-film.js'));
+  const filmJsName = `help-film.${sha8(filmJs)}.js`;
+  fs.renameSync(path.join(DIST, 'assets/help-film.js'), path.join(DIST, 'assets', filmJsName));
+  helpFilmHref = `/assets/${filmJsName}`;
   // The search data of each help locale, for the pages without it (renderHelpNav).
   const helpIndexHref = Object.fromEntries(helpLocales.map((loc) => {
     const js = `window.dailiHelpIndex=${helpIndexJson(loc)};`;
