@@ -141,7 +141,11 @@
       for (var i = 0; i < behind.length; i++) behind[i].inert = up;
       if (up) { showCurrent(); close.focus(); } else open.focus();
     }
+    // It starts below the screen: without this it slid out of view at every load.
+    nav.style.transition = "none";
     nav.classList.add("is-sheet");
+    nav.getBoundingClientRect();
+    nav.style.transition = "";
     open.hidden = false;
     showCurrent();
     open.addEventListener("click", function (e) { e.stopPropagation(); set(true); });

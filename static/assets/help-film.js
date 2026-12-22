@@ -59,7 +59,7 @@
   var stage = el("div", "help-film-stage");
   var full = el("button", "help-film-phone", stage);
   full.type = "button";
-  full.setAttribute("aria-label", fig.getAttribute("data-full"));
+  full.setAttribute("aria-label", still.alt + " – " + fig.getAttribute("data-full"));
   full.appendChild(phone);
   full.appendChild(link.querySelector(".help-zoom"));
   var glass = el("span", "help-film-glass", phone);
@@ -204,10 +204,11 @@
   function stop() { playing = false; face(); }
 
   var wanted = null; // a step tapped before the pictures were there
-  function go(i) {
+  function go(i, own) {
     if (!ready) { wanted = i; load(); return; }
     if (calm.matches) { playing = false; t = ends[i] - 0.001; draw(); face(); }
     else { t = i ? ends[i - 1] : 0; draw(); run(); }
+    if (own) return; // nobody tapped: the page stays where it is
     // On a phone the film stands above the steps: bring it back into view.
     var box = stage.getBoundingClientRect();
     if (box.top < 0 || box.bottom > window.innerHeight + 40) {
@@ -256,7 +257,7 @@
   function begin() {
     if (!ready || started || !seen && wanted === null) return;
     started = true;
-    if (calm.matches) go(wanted || 0);
+    if (calm.matches) go(wanted || 0, wanted === null);
     else if (wanted) go(wanted);
     else run();
   }

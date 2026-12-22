@@ -1556,7 +1556,7 @@ ${newOnes.map(row).join('\n')}
   const lead = a.blocks.find((b) => b.type === 'image');
   const film = helpFilmOf(h, a.id);
   const under = lead && isPhoneScreen(mediaFor(h, lead.media).m) ? lead : null;
-  const body = a.blocks.filter((b) => b !== lead).map((b) => {
+  const body = a.blocks.filter((b) => b !== (film ? under : lead)).map((b) => {
     if (b.type === 'p') return `  <p>${helpInline(b.text)}</p>`;
     if (b.type === 'note') return `  <p class="help-note"><b>${escapeHtml(ui.note)}</b> ${helpInline(b.text)}</p>`;
     if (b.type === 'steps') {

@@ -1179,6 +1179,9 @@ for (const loc of LOCALES) {
         if (player || data) fail(out, 'carries a film although help/films has none for it');
         continue;
       }
+      for (const b of helpAll.byLocale.get(loc).articles.find((x) => x.id === a.id).blocks) {
+        if (b.type === 'image' && !html.includes(`/${helpAll.byLocale.get(loc).media[b.media].file}`)) fail(out, `lost its picture ${b.media} to the film`);
+      }
       if (!player || !data) { fail(out, 'has a film in help/films, but not its data and its player'); continue; }
       if (!fs.existsSync(path.join(DIST, player))) fail(out, `names ${player}, which is not there`);
       for (const { file } of JSON.parse(data).scenes) {
