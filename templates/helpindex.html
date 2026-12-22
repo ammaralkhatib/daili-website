@@ -1,4 +1,6 @@
-<main class="wrap help help-home" id="main">
+<div class="help-page">
+{{{ help.nav }}}
+<main class="help help-home" id="main">
 
   <div class="help-hero">
     <div>
@@ -20,8 +22,6 @@
     <p class="help-none" id="help-none" hidden>{{{ help.noResult }}}</p>
   </section>
 
-{{{ help.newSection }}}
-
   <section class="help-topics" aria-labelledby="help-topics-h">
     <h2 id="help-topics-h">{{ help.ui.browseByTopic }}</h2>
     <ul class="help-grid">
@@ -30,6 +30,9 @@
     </ul>
   </section>
 
+{{{ help.newSection }}}
+
+</main>
+</div>
   <script type="application/json" id="help-index">{{{ help.indexJson }}}</script>
   <script src="{{ page.helpSearchHref }}" defer></script>
-</main>

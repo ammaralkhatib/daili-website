@@ -25,6 +25,11 @@
   "helpfulNo": "Ei, ei ollut apua",
   "thanks": "Kiitos!",
   "updated": "Päivitetty",
+  "allTopics": "Kaikki ohjeaiheet",
+  "previous": "Edellinen artikkeli",
+  "next": "Seuraava artikkeli",
+  "enlarge": "Suurenna kuva",
+  "close": "Sulje",
   "topics": {
     "start": { "title": "Aloittaminen", "summary": "Ensimmäiset minuuttisi dailissa: aloitusnäyttö ja perusasiat." },
     "family": { "title": "Perhe ja ryhmät", "summary": "Kutsu ihmisiä, lisää lapset ilman puhelinta ja vaihda ryhmästä toiseen." },

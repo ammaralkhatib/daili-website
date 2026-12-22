@@ -27,6 +27,11 @@
   "helpfulNo": "Nie, nepomohlo",
   "thanks": "Ďakujeme!",
   "updated": "Aktualizované",
+  "allTopics": "Všetky témy pomocníka",
+  "previous": "Predchádzajúci článok",
+  "next": "Ďalší článok",
+  "enlarge": "Zväčšiť obrázok",
+  "close": "Zavrieť",
   "topics": {
     "start": { "title": "Prvé kroky", "summary": "Tvoje prvé minúty v daili: domovská obrazovka a základy." },
     "family": { "title": "Rodina a skupiny", "summary": "Pozvi ostatných, pridaj deti bez telefónu a prepínaj medzi skupinami." },

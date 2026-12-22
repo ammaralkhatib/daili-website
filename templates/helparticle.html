@@ -1,9 +1,17 @@
-<article class="wrap help help-article" id="main">
+<div class="help-page" style="--tone:{{ help.tone }}">
+{{{ help.nav }}}
+<main class="help help-article" id="main">
 
-  <a class="help-crumb" href="{{ help.topicHref }}">{{ help.topicTitle }}</a>
-  <h1>{{ help.title }}</h1>
-  <p class="help-lede">{{ help.summary }}</p>
+  <div class="help-two{{ help.twoClass }}">
+  <div class="help-head">
+    <p class="help-crumbs"><a href="{{ help.home }}">{{ help.ui.crumbHelp }}</a> <span aria-hidden="true">/</span> <a href="{{ help.topicHref }}">{{ help.topicTitle }}</a></p>
+    <h1>{{ help.title }}</h1>
+    <p class="help-lede">{{ help.summary }}</p>
+  </div>
 
+{{{ help.stage }}}
+
+  <div class="help-txt">
 {{{ help.body }}}
 
   <!-- Hidden until help-search.js un-hides it: without the script a tap
@@ -17,6 +25,8 @@
     <p class="help-helpful-thanks" id="help-helpful-thanks" role="status" hidden>{{ help.ui.thanks }}</p>
   </div>
 
+{{{ help.turn }}}
+
 {{{ help.related }}}
 
   <aside class="help-stuck">
@@ -29,7 +39,9 @@
   <div class="help-badges">
 {{> storebadges }}
   </div>
+  </div>
+  </div>
 
-  <script src="{{ page.helpSearchHref }}" defer></script>
-
-</article>
+</main>
+</div>
+<script src="{{ page.helpSearchHref }}" defer></script>

@@ -24,6 +24,11 @@
   "helpfulNo": "Tidak membantu",
   "thanks": "Terima kasih!",
   "updated": "Diperbarui",
+  "allTopics": "Semua topik bantuan",
+  "previous": "Artikel sebelumnya",
+  "next": "Artikel berikutnya",
+  "enlarge": "Perbesar gambar",
+  "close": "Tutup",
   "topics": {
     "start": { "title": "Memulai", "summary": "Menit pertama Anda di daili: Beranda dan dasar-dasarnya." },
     "family": { "title": "Keluarga & grup", "summary": "Undang orang, tambahkan anak tanpa ponsel, dan pindah antar grup." },

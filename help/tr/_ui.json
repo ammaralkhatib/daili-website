@@ -25,6 +25,11 @@
   "helpfulNo": "Hayır, yardımcı olmadı",
   "thanks": "Teşekkürler!",
   "updated": "Güncellendi",
+  "allTopics": "Tüm yardım konuları",
+  "previous": "Önceki makale",
+  "next": "Sonraki makale",
+  "enlarge": "Resmi büyüt",
+  "close": "Kapat",
   "topics": {
     "start": { "title": "Başlarken", "summary": "daili'deki ilk dakikaların: ana ekran ve temel bilgiler." },
     "family": { "title": "Aile ve gruplar", "summary": "İnsanları davet et, telefonu olmayan çocukları ekle ve gruplar arasında geçiş yap." },

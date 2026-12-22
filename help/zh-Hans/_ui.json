@@ -24,6 +24,11 @@
   "helpfulNo": "没帮助",
   "thanks": "谢谢！",
   "updated": "更新于",
+  "allTopics": "所有帮助主题",
+  "previous": "上一篇",
+  "next": "下一篇",
+  "enlarge": "放大图片",
+  "close": "关闭",
   "topics": {
     "start": { "title": "入门", "summary": "刚开始用 daili 的几分钟：主页和基本操作。" },
     "family": { "title": "家庭和群组", "summary": "邀请家人，添加没有手机的孩子，在群组之间切换。" },

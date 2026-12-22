@@ -1,6 +1,8 @@
-<main class="wrap help help-topic" id="main">
+<div class="help-page" style="--tone:{{ help.tone }}">
+{{{ help.nav }}}
+<main class="help help-topic" id="main">
 
-  <a class="help-crumb" href="{{ help.home }}">{{ help.ui.crumbHelp }}</a>
+  <p class="help-crumbs"><a href="{{ help.home }}">{{ help.ui.crumbHelp }}</a></p>
   <div class="help-topic-head">
     {{{ help.icon }}}
     <div>
@@ -14,3 +16,5 @@
   </ul>
 
 </main>
+</div>
+<script src="{{ page.helpSearchHref }}" defer></script>

@@ -27,6 +27,11 @@
   "helpfulNo": "Nie, nie pomogło",
   "thanks": "Dzięki!",
   "updated": "Zaktualizowano",
+  "allTopics": "Wszystkie tematy pomocy",
+  "previous": "Poprzedni artykuł",
+  "next": "Następny artykuł",
+  "enlarge": "Powiększ obraz",
+  "close": "Zamknij",
   "topics": {
     "start": { "title": "Pierwsze kroki", "summary": "Twoje pierwsze minuty w daili: ekran główny i podstawy." },
     "family": { "title": "Rodzina i grupy", "summary": "Zapraszaj bliskich, dodawaj dzieci bez telefonu i przełączaj się między grupami." },

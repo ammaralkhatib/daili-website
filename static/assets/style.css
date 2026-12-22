@@ -623,42 +623,70 @@ footer a:hover{color:var(--forest);text-decoration:underline;text-underline-offs
 }
 
 /* ---------- help center ----------
- * /help/, /help/<topic>/ and /help/<topic>/<slug>/. The blog post is the
- * model: same measure, same type scale, same tokens — so dark mode and RTL
- * come for free from the blocks above. The shapes (topic cards with an icon
- * badge, rows with a chevron, round step numbers, a soft note box) follow the
- * app's own Help screen, because the same articles are shown there. */
-.help{max-width:760px;padding-block:40px 64px}
-.help h1{font-size:clamp(1.8rem,5vw,2.4rem);line-height:1.12;letter-spacing:-.02em;margin-bottom:8px}
-.help h2{font-size:1.2rem;line-height:1.3;margin:34px 0 12px}
-.help-lede{color:var(--muted);font-size:1.04rem;max-width:60ch}
-.help-crumb{display:inline-block;font-size:.9rem;font-weight:600;text-decoration:none;margin-bottom:12px}
-.help-crumb::before{content:"← "}
-[dir="rtl"] .help-crumb::before{content:"→ "}
-.help-crumb:hover{text-decoration:underline;text-underline-offset:3px}
+ * /help/, /help/<topic>/ and /help/<topic>/<slug>/ (design 1, 2026-12-22).
+ * The index of the whole help stands on the left and stays there while the
+ * page scrolls; the phone picture stands beside the steps, nearly as tall as
+ * the window, on the colour of its feature (--tone, from HELP_TOPICS). At
+ * 1000px and below the picture moves above the text; at 700px and below the
+ * index is a sheet that "All help topics" opens from the bottom. Without a
+ * script it stays an ordinary list under the article. */
+html.help-center{--page-max:1240px;--help-top:92px;scroll-padding-top:var(--help-top)}
+.help-page{width:min(var(--page-max),calc(100% - 2*var(--page-gutter)));margin:36px auto 0;display:grid;grid-template-columns:286px minmax(0,1fr);gap:44px;align-items:start}
+.help h1{font-size:clamp(2rem,4.2vw,2.9rem);line-height:1.08;letter-spacing:-.01em;margin-bottom:10px}
+.help h2{font-size:1.3rem;line-height:1.3;margin:34px 0 12px}
+.help-lede{color:var(--muted);font-size:1.1rem;max-width:60ch}
+.help-crumbs{font-size:.9rem;font-weight:600;color:var(--muted);margin-bottom:8px}
+.help-crumbs a{text-decoration:none;display:inline-block;padding-block:4px}
+.help-crumbs a:hover{text-decoration:underline;text-underline-offset:3px}
 
-.help-hero{display:flex;align-items:center;justify-content:space-between;gap:20px}
+/* the index */
+.help-nav{position:sticky;top:var(--help-top);max-height:calc(100vh - var(--help-top) - 20px);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.help-nav-head{display:none}
+.help-nav .help-search{padding:12px 12px 4px;flex:none}
+.help-nav .help-search input{background:var(--paper);border-radius:12px;padding:10px 12px;font-size:1rem}
+.help-tree,.help-nav .help-results{overflow-y:auto;overscroll-behavior:contain;padding:8px}
+.help-sec summary{--ic:var(--c);display:flex;align-items:center;gap:10px;padding:7px 8px;min-height:44px;border-radius:11px;font-weight:600;font-size:.95rem;line-height:1.3;cursor:pointer;list-style:none}
+.help-sec summary::-webkit-details-marker{display:none}
+.help-sec summary:hover,.help-sec a:hover{background:var(--mint-soft)}
+.help-sec summary span{flex:1;min-width:0}
+.help-sec summary small{color:var(--muted);font-weight:500;font-size:.82rem}
+.help-sec i{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--c) 18%,var(--card))}
+.help-sec svg{width:16px;height:16px;fill:none;stroke:var(--ic);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.help-sec ul{list-style:none;margin-block:2px 8px;margin-inline-start:21px;border-inline-start:2px solid var(--line)}
+.help-sec a{display:block;padding-block:7px;padding-inline:16px 10px;font-size:.9rem;line-height:1.35;color:var(--body);text-decoration:none;border-start-end-radius:10px;border-end-end-radius:10px}
+.help-sec a[aria-current]{background:var(--mint);color:var(--forest-deep);font-weight:600;margin-inline-start:-2px;padding-inline-start:16px;border-inline-start:2px solid var(--forest)}
+/* The outline of a focused row would be cut off by the scrolling box. */
+.help-nav :is(summary,a):focus-visible{outline-offset:-3px}
+.help-nav .help-results ul{list-style:none}
+.help-nav .help-row{padding:9px 10px;border-radius:10px;gap:6px}
+.help-nav .help-row b{font-size:.92rem;font-weight:600}
+.help-nav .help-row small{font-size:.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.help-nav .help-chev{display:none}
+.help-nav .help-none{padding:10px}
+.help-open[hidden]{display:none}
+.help-x{width:44px;height:44px;border-radius:50%;border:0;display:grid;place-items:center;background:transparent;color:var(--ink);cursor:pointer}
+.help-x svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
 
-.help-search{margin-top:24px}
-.help-search label{display:block;font-weight:600;font-size:.92rem;margin-bottom:6px;color:var(--ink)}
+/* the start page */
+.help-home .help-search{margin-top:24px}
+.help-home .help-search label{display:block;font-weight:600;font-size:.92rem;margin-bottom:6px;color:var(--ink)}
 .help-search input{width:100%;font:inherit;font-size:1.02rem;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 16px;-webkit-appearance:none;appearance:none}
-.help-search input::placeholder{color:var(--muted)}
+.help-search input::placeholder{color:var(--muted);opacity:1}
 .help-search input:focus{outline:2px solid var(--forest);outline-offset:1px;border-color:transparent}
 .help-none{color:var(--muted);font-size:.95rem}
+.help-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.help-card{display:flex;flex-direction:column;align-items:flex-start;gap:2px;height:100%;min-height:136px;padding:18px;background:var(--c);border-radius:22px;text-decoration:none;color:#fff;transition:transform .3s var(--ease)}
+.help-card svg{width:28px;height:28px;margin-bottom:auto;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.help-card b{font-size:1.1rem;line-height:1.25;margin-top:16px}
+.help-card small{font-size:.9rem}
+.help-card:hover{transform:translateY(-3px)}
+.help-card-stuck{background:transparent;border:1.5px dashed var(--mint-strong);color:var(--ink)}
+.help-card-stuck svg{stroke:var(--forest)}
+.help-card-stuck small{color:var(--muted)}
 
-/* The icon badge: a mint chip, like the app's topic tiles. */
-.help-ico{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--mint);flex:none}
-.help-ico svg{width:22px;height:22px;fill:none;stroke:var(--forest);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-
-.help-grid{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.help-card{display:flex;flex-direction:column;align-items:flex-start;gap:4px;height:100%;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .3s var(--ease)}
-.help-card .help-ico{margin-bottom:8px}
-.help-card b{font-size:1.02rem;line-height:1.3}
-.help-card small{color:var(--muted);font-size:.88rem}
-.help-card:hover{border-color:var(--mint-strong);transform:translateY(-1px)}
-.help-card-stuck{background:transparent;border-style:dashed;border-width:1.5px}
-
-/* A list of articles: one card, rows divided by a hairline, a chevron each. */
+/* a topic: a list of rows, also used for results, new and related articles */
+.help-ico{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:17px;background:var(--tone);flex:none}
+.help-ico svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .help-list{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .help-list li+li{border-top:1px solid var(--line)}
 .help-row{display:flex;align-items:center;gap:14px;padding:15px 18px;text-decoration:none;color:var(--ink)}
@@ -668,28 +696,61 @@ footer a:hover{color:var(--forest);text-decoration:underline;text-underline-offs
 .help-row:hover{background:var(--mint-soft)}
 .help-chev{width:18px;height:18px;flex:none;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 [dir="rtl"] .help-chev{transform:scaleX(-1)}
-.help-topic-head{display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.help-topic-head{display:flex;align-items:center;gap:18px;margin-bottom:26px}
 .help-topic-head h1{margin-bottom:4px}
 
-/* The article. */
-.help-article{max-width:68ch}
-.help-article .help-lede{margin-bottom:24px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+/* an article: the words, and the phone beside them */
+.help-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,390px);grid-template-rows:auto 1fr;gap:22px 36px;align-items:start}
+.help-two .help-stage{grid-column:2;grid-row:1/3}
+.help-plain{grid-template-columns:minmax(0,70ch)}
 .help-article p{color:var(--body);font-size:1.02rem;margin-bottom:16px}
+.help-article .help-lede{color:var(--muted);font-size:1.1rem;margin-bottom:0}
+.help-article .help-crumbs{font-size:.9rem;color:var(--muted);margin-bottom:8px}
 .help-article strong{color:var(--ink);font-weight:700}
 .help-steps{list-style:none;counter-reset:step;margin:0 0 22px}
 .help-steps li{counter-increment:step;position:relative;padding-inline-start:44px;margin-bottom:14px;color:var(--body);font-size:1.02rem;min-height:30px;padding-top:2px}
 .help-steps li::before{content:counter(step);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:var(--on-forest);font-weight:700;font-size:.9rem}
-.help-fig{margin:6px 0 24px;background:var(--cream);border-radius:var(--radius);padding:14px}
-.help-fig img{margin-inline:auto;max-height:560px;width:auto;border-radius:14px}
-.help-fig figcaption{text-align:center;color:var(--muted);font-size:.88rem;margin-top:10px}
+
+/* the field in the feature's colour. --h is the height of the phone: what the
+   window leaves under the header, never more than the picture is worth. The
+   phone's sides follow from it, so the whole screen always shows. */
+.help-stage,.help-fig{--h:clamp(380px,calc(100vh - var(--help-top) - 120px),742px);position:relative;background:linear-gradient(color-mix(in srgb,var(--tone) 90%,#000),var(--tone));border-radius:28px;padding:18px 16px 10px;color:#fff}
+.help-stage{position:sticky;top:var(--help-top)}
+.help-fig{margin:10px 0 24px}
+.help-shot{display:block;cursor:zoom-in;text-align:center;color:#fff}
+.help-shot:focus-visible{outline-color:#fff}
+.help-phone{display:inline-block;vertical-align:top;height:var(--h);aspect-ratio:326/690;max-width:100%;background:#10201A;border-radius:calc(var(--h)*.072);padding:calc(var(--h)*.0115);box-shadow:0 22px 40px -14px rgba(0,0,0,.5)}
+.help-phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:calc(var(--h)*.061)}
+.help-crop img{margin-inline:auto;width:auto;max-height:var(--h);border-radius:18px;box-shadow:0 16px 30px -14px rgba(0,0,0,.45)}
+.help-zoom{position:absolute;top:8px;inset-inline-end:8px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.38);transition:background .15s}
+.help-shot:hover .help-zoom{background:rgba(0,0,0,.6)}
+.help-zoom svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.help-stage figcaption,.help-fig figcaption{text-align:center;font-size:.88rem;line-height:1.4;padding:10px 4px 6px;text-wrap:balance}
+
+/* one picture, as tall as the window */
+.help-full{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;padding:12px;background:var(--tone);color:#fff}
+.help-full[open]{display:grid;place-items:center}
+.help-full .help-phone{--h:min(calc(100vh - 24px),calc((100vw - 24px)*2.116));cursor:zoom-out}
+.help-full .help-crop{--h:calc(100vh - 24px);cursor:zoom-out}
+@supports(height:100dvh){
+  .help-full .help-phone{--h:min(calc(100dvh - 24px),calc((100vw - 24px)*2.116))}
+  .help-full .help-crop{--h:calc(100dvh - 24px)}
+}
+.help-full .help-x{position:fixed;top:14px;inset-inline-end:14px;background:rgba(0,0,0,.45);color:#fff}
+.help-full .help-x:focus-visible{outline-color:#fff}
+
 .help-note{background:var(--mint-soft);border:1px solid var(--mint-strong);border-radius:14px;padding:14px 16px}
 .help-note b{color:var(--forest-deep)}
+.help-turn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.help-turn a{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:14px 18px;font-weight:600;line-height:1.35;text-decoration:none;color:var(--ink)}
+.help-turn a:hover{border-color:var(--forest)}
+.help-turn small{display:block;color:var(--muted);font-weight:500;font-size:.88rem;margin-bottom:2px}
+.help-turn .help-next{grid-column:2;text-align:end}
 .help-stuck{margin-top:36px;background:var(--mint);border:1px solid var(--mint-strong);border-radius:calc(var(--radius) - 4px);padding:22px 24px}
 .help-stuck h2{margin:0 0 6px;font-size:1.15rem;color:var(--forest-deep)}
 .help-stuck p{margin-bottom:0}
 .help-stuck a{font-weight:600}
-.help-updated{color:var(--muted);font-size:.9rem;margin-top:22px}
-.help-article .help-updated{color:var(--muted);font-size:.9rem}
+.help-article .help-updated{color:var(--muted);font-size:.9rem;margin-top:22px}
 /* The store buttons at the end of a help article, and at the end of a blog
    post's CTA box when the post has storeBadges: true (2026-12-03/003). */
 .help-badges,.post-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
@@ -705,9 +766,37 @@ footer a:hover{color:var(--forest);text-decoration:underline;text-underline-offs
 .help-helpful-btn:disabled{opacity:.5;cursor:default}
 .help-article .help-helpful-thanks{margin:0;color:var(--forest);font-weight:600}
 
-@media(max-width:380px){.help-hero{flex-direction:column;align-items:flex-start}}
-@media(max-width:560px){
-  .help-card{padding:14px}
-  .help-fig img{max-height:460px}
+@media(min-width:701px) and (max-width:1000px){
+  .help-page{grid-template-columns:236px minmax(0,1fr);gap:26px}
 }
+@media(max-width:1000px){
+  .help-two{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:20px}
+  /* The title stands above the picture here: leave it room too. */
+  .help-two .help-stage{grid-column:1;grid-row:auto;position:relative;top:0;--h:clamp(380px,calc(100vh - 340px),742px)}
+}
+@media(max-width:700px){
+  .help-page{grid-template-columns:minmax(0,1fr);gap:36px;margin-top:24px}
+  .help-nav{order:2;position:static;max-height:none}
+  .help-two :is(.help-stage,.help-fig){margin-inline:calc(-1*var(--page-gutter));border-radius:0;--h:min(calc(100vh - 170px),calc((100vw - 40px)*2.116))}
+  .help-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .help-card{padding:15px;min-height:124px}
+  .help-sec a{padding-block:11px;font-size:.95rem}
+  /* The index as a sheet: help-search.js sets .is-sheet, so without a script
+     it stays a list under the page. */
+  .help-nav.is-sheet{position:fixed;inset:auto 0 0 0;z-index:60;max-height:84vh;border-radius:26px 26px 0 0;border-width:1px 0 0;transform:translateY(105%);visibility:hidden;transition:transform .4s var(--ease),visibility 0s .4s;padding-bottom:env(safe-area-inset-bottom)}
+  .help-nav.is-sheet.is-up{transform:none;visibility:visible;transition:transform .4s var(--ease);box-shadow:0 0 0 100vmax rgba(8,18,13,.5)}
+  .is-sheet .help-nav-head{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 0 20px;padding-inline:20px 8px;font-size:1.05rem;flex:none}
+  .help-open:not([hidden]){display:flex;align-items:center;gap:9px;position:fixed;inset-inline:0;bottom:calc(18px + env(safe-area-inset-bottom));margin-inline:auto;width:fit-content;max-width:calc(100% - 32px);z-index:25;background:var(--forest);color:var(--on-forest);border:0;border-radius:999px;padding:13px 22px;font:inherit;font-weight:600;line-height:1.3;cursor:pointer;box-shadow:0 12px 26px -8px rgba(var(--shadow),.55)}
+  .help-open svg{width:19px;height:19px;flex:none;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round}
+  /* The last lines of the footer stay readable above the button. */
+  html.help-center footer{padding-bottom:104px}
+  html.help-sheet-open{overflow:hidden}
+}
+@media(min-width:701px){.help-open:not([hidden]){display:none}}
 @media(max-width:340px){.help-grid{grid-template-columns:1fr}}
+@media(prefers-color-scheme:dark){
+  .help-sec summary{--ic:color-mix(in srgb,var(--c) 55%,#fff)}
+  .help-sec i{background:color-mix(in srgb,var(--c) 38%,var(--card))}
+}
+@media(prefers-reduced-motion:reduce){.help-nav.is-sheet,.help-nav.is-sheet.is-up,.help-card{transition:none}}
+@media print{.help-nav,.help-open,.help-turn,.help-helpful{display:none}.help-page,.help-two{display:block}}

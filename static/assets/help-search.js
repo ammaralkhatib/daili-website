@@ -1,8 +1,11 @@
-/* daili help — search as you type on /help/, and the anonymous Help counts.
+/* daili help — search as you type, the index on a phone, the big picture, and
+ * the anonymous Help counts.
  *
- * No inline script: the index is already in the page as
+ * No inline script: on /help/ the search data is already in the page as
  * <script type="application/json" id="help-index">, which the browser never
- * executes, so the CSP stays exactly as it is. This file only reads it.
+ * executes. The other pages name a file with the same data (data-index on the
+ * field) that is loaded when somebody first goes to the search. Both leave the
+ * CSP exactly as it is.
  *
  * Every word typed has to appear somewhere in an article's title, summary,
  * keywords, topic or text. In the languages written without spaces between
@@ -112,27 +115,106 @@
     }
   })();
 
-  // ---- search, on /help/ --------------------------------------------------
+  // ---- the index: open article in view; a sheet on a phone ----------------
+  (function () {
+    var nav = document.getElementById("help-nav");
+    var open = document.getElementById("help-open");
+    var close = document.getElementById("help-nav-close");
+    var tree = document.getElementById("help-tree");
+    if (!nav || !open || !close || !tree) return;
+
+    function showCurrent() {
+      var on = tree.querySelector("[aria-current]") || tree.querySelector("details[open]");
+      if (!on) return;
+      var box = tree.getBoundingClientRect();
+      var at = on.getBoundingClientRect();
+      if (at.top < box.top || at.bottom > box.bottom) tree.scrollTop += at.top - box.top - box.height / 3;
+    }
+
+    // While the sheet is up nothing behind it can be reached.
+    var behind = document.querySelectorAll("header, main, footer, #help-open");
+    function set(up) {
+      if (up === nav.classList.contains("is-up")) return;
+      nav.classList.toggle("is-up", up);
+      document.documentElement.classList.toggle("help-sheet-open", up);
+      open.setAttribute("aria-expanded", up ? "true" : "false");
+      for (var i = 0; i < behind.length; i++) behind[i].inert = up;
+      if (up) { showCurrent(); close.focus(); } else open.focus();
+    }
+    nav.classList.add("is-sheet");
+    open.hidden = false;
+    showCurrent();
+    open.addEventListener("click", function (e) { e.stopPropagation(); set(true); });
+    close.addEventListener("click", function () { set(false); });
+    document.addEventListener("click", function (e) { if (!nav.contains(e.target)) set(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+    // Wider than a phone the index stands on the page again.
+    window.matchMedia("(max-width:700px)").addEventListener("change", function () { set(false); });
+  })();
+
+  // ---- a picture in full height -------------------------------------------
+  (function () {
+    if (!document.querySelectorAll || typeof HTMLDialogElement === "undefined") return;
+    var shots = document.querySelectorAll("a.help-shot");
+    function show(e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return; // a new tab, as asked
+      e.preventDefault();
+      var a = e.currentTarget;
+      var d = document.createElement("dialog");
+      d.className = "help-full";
+      var x = document.createElement("button");
+      x.type = "button";
+      x.className = "help-x";
+      x.setAttribute("aria-label", a.getAttribute("data-close"));
+      x.appendChild(document.querySelector("#help-nav-close svg").cloneNode(true));
+      d.appendChild(a.querySelector(".help-phone, .help-crop").cloneNode(true));
+      d.appendChild(x);
+      a.parentNode.appendChild(d); // inside the figure, so it has the topic's colour
+      d.addEventListener("click", function () { d.close(); });
+      d.addEventListener("close", function () { d.remove(); a.focus({ preventScroll: true }); });
+      d.showModal();
+    }
+    for (var i = 0; i < shots.length; i++) shots[i].addEventListener("click", show);
+  })();
+
+  // ---- search -------------------------------------------------------------
   var input = document.getElementById("help-q");
   var data = document.getElementById("help-index");
   var box = document.getElementById("help-results");
   var list = document.getElementById("help-results-list");
   var none = document.getElementById("help-none");
-  if (!input || !data || !box || !list || !none) return;
+  // On /help/ the topics stay under the results; in the index they make room.
+  var tree = document.getElementById("help-tree");
+  if (!input || !box || !list || !none) return;
 
-  var items;
-  try { items = JSON.parse(data.textContent); } catch (e) { return; }
+  var items = null;
 
   var norm = function (s) {
     s = String(s).toLowerCase();
     return s.normalize ? s.normalize("NFD").replace(/[̀-ͯ]/g, "") : s;
   };
   var squash = function (s) { return s.replace(/\s+/g, ""); };
-  items.forEach(function (it) {
-    it.title_ = norm(it.title);
-    it.hay = norm([it.title, it.summary, it.keywords, it.topic, it.text].join(" "));
-    if (NO_SPACES) it.hay_ = squash(it.hay);
-  });
+  function take(all) {
+    all.forEach(function (it) {
+      it.title_ = norm(it.title);
+      it.hay = norm([it.title, it.summary, it.keywords, it.topic, it.text].join(" "));
+      if (NO_SPACES) it.hay_ = squash(it.hay);
+    });
+    items = all;
+  }
+  if (data) {
+    try { take(JSON.parse(data.textContent)); } catch (e) { return; }
+  }
+  var loading = false;
+  function load() {
+    if (items || loading) return;
+    loading = true;
+    var s = document.createElement("script");
+    s.src = input.getAttribute("data-index");
+    s.onload = function () { take(window.dailiHelpIndex); search(); };
+    s.onerror = function () { loading = false; s.remove(); }; // the next letter tries again
+    document.head.appendChild(s);
+  }
 
   var chevron = '<svg class="help-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
 
@@ -201,12 +283,14 @@
     list.textContent = "";
     clearTimeout(missTimer);
     missText = null;
-    if (!words.length) { box.hidden = true; return; }
+    if (!items) { load(); return; }
+    box.hidden = !words.length;
+    if (tree && !data) tree.hidden = words.length > 0;
+    if (!words.length) return;
     var hits = find(words);
     if (!hits.length && !NO_SPACES) hits = find(words.map(cut));
     hits.forEach(function (it) { list.appendChild(row(it)); });
     none.hidden = hits.length > 0;
-    box.hidden = false;
 
     var typed = input.value.trim();
     if (!hits.length && typed.length >= 3 && !missSent[typed]) {
@@ -215,6 +299,7 @@
     }
   }
 
+  input.addEventListener("focus", load);
   input.addEventListener("input", search);
   input.addEventListener("blur", sendMiss);
   // A query left in the field by the back button runs again.

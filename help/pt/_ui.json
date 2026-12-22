@@ -26,6 +26,11 @@
   "helpfulNo": "Não, não foi útil",
   "thanks": "Obrigado!",
   "updated": "Atualizado",
+  "allTopics": "Todos os tópicos de ajuda",
+  "previous": "Artigo anterior",
+  "next": "Artigo seguinte",
+  "enlarge": "Ampliar imagem",
+  "close": "Fechar",
   "topics": {
     "start": { "title": "Primeiros passos", "summary": "Seus primeiros minutos no daili: a tela inicial e o básico." },
     "family": { "title": "Família e grupos", "summary": "Convide pessoas, adicione crianças sem celular e troque de grupo." },

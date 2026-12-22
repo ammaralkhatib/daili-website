@@ -1527,25 +1527,28 @@ export const HELP_ICONS = ['start', 'people', 'calendar', 'list', 'meal', 'cake'
 /** The help topics, in the order the help home and the app list them. The key
  *  is the folder name under help/<locale>/ and the `topic` every article
  *  declares. Their titles and summaries are words, so they live with the other
- *  page words in help/<locale>/_ui.json under `topics`. */
+ *  page words in help/<locale>/_ui.json under `topics`.
+ *  `tone` is the feature's own colour in the app, for the website's cards and the
+ *  field behind the phone (white text on it: at least 4.5:1). `glyph` is a
+ *  website-only drawing; the app only ever sees `icon`. */
 export const HELP_TOPICS = {
-  start:         { icon: 'start' },
-  family:        { icon: 'people' },
-  chat:          { icon: 'people' },
-  calendar:     { icon: 'calendar' },
-  lists:         { icon: 'list' },
-  meals:         { icon: 'meal' },
-  notes:         { icon: 'note' },
-  budget:        { icon: 'wallet' },
-  birthdays:     { icon: 'cake' },
-  contacts:      { icon: 'people' },
-  habits:       { icon: 'paw' },
-  cycle:         { icon: 'cycle' },
-  nutrition:     { icon: 'meal' },
-  vault:         { icon: 'folder' },
-  anywhere:      { icon: 'widget' },
-  notifications: { icon: 'bell' },
-  account:       { icon: 'user' },
+  start:         { icon: 'start', tone: '#04613C' },
+  family:        { icon: 'people', tone: '#6F63B8' },
+  chat:          { icon: 'people', tone: '#3E6B58', glyph: 'chat' },
+  calendar:     { icon: 'calendar', tone: '#A25E89' },
+  lists:         { icon: 'list', tone: '#4E7A97' },
+  meals:         { icon: 'meal', tone: '#AD613E' },
+  notes:         { icon: 'note', tone: '#94691A' },
+  budget:        { icon: 'wallet', tone: '#4E7A97' },
+  birthdays:     { icon: 'cake', tone: '#148558' },
+  contacts:      { icon: 'people', tone: '#2F7F7C' },
+  habits:       { icon: 'paw', tone: '#A25E89' },
+  cycle:         { icon: 'cycle', tone: '#B4566A' },
+  nutrition:     { icon: 'meal', tone: '#3E6B58' },
+  vault:         { icon: 'folder', tone: '#94691A' },
+  anywhere:      { icon: 'widget', tone: '#04613C' },
+  notifications: { icon: 'bell', tone: '#6F63B8' },
+  account:       { icon: 'user', tone: '#AD613E' },
 };
 
 /**

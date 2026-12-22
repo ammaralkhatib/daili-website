@@ -1335,11 +1335,14 @@ const HELP_GLYPHS = {
   note: '<path d="M5 3h10l4 4v14H5z"/><path d="M15 3v4h4M8.5 12h7M8.5 16h5"/>',
   wallet: '<path d="M17 7V5.5A1.5 1.5 0 0 0 15.5 4H5a2 2 0 0 0-2 2"/><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M21 11h-4a2 2 0 0 0 0 4h4"/>',
   cycle: '<path d="M12 3c3.5 4.2 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 2.5-6.8 6-11z"/>',
+  // Website only (HELP_TOPICS `glyph`): the app draws chat with its own icon.
+  chat: '<path d="M4 5h16v11H10l-5 4v-4H4z"/>',
 };
 for (const name of HELP_ICONS) {
   if (!(name in HELP_GLYPHS)) throw new Error(`HELP_ICONS has '${name}' but build.mjs HELP_GLYPHS has no drawing for it`);
 }
-const helpIcon = (name) => `<span class="help-ico" aria-hidden="true"><svg viewBox="0 0 24 24">${HELP_GLYPHS[name]}</svg></span>`;
+/** A topic's drawing: its website-only glyph, else its icon. */
+const topicSvg = (t) => `<svg viewBox="0 0 24 24" aria-hidden="true">${HELP_GLYPHS[HELP_TOPICS[t].glyph || HELP_TOPICS[t].icon]}</svg>`;
 const CHEVRON = '<svg class="help-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
 
 /** A file's cache-buster. Help pictures are re-shot under the same name and
@@ -1379,8 +1382,89 @@ const helpPlain = (a) => a.blocks.map((b) => (b.type === 'steps' ? b.items.join(
 
 const helpRow = (a, loc) => `      <li><a class="help-row" href="${helpArticleUrl(a, loc)}"><span><b>${escapeHtml(a.title)}</b><small>${escapeHtml(a.summary)}</small></span>${CHEVRON}</a></li>`;
 
+/** Every shown article of a locale in reading order: topic by topic. */
+const helpInOrder = (loc) => {
+  const { topics, articles } = helpShownByLocale[loc];
+  return topics.flatMap((t) => articles.filter((a) => a.topic === t));
+};
+
+/**
+ * The index of the whole help, on the left of every help page: one <details>
+ * per topic with links to all its articles. Plain HTML, so it opens and leads
+ * everywhere without a script; help-search.js adds the search, the phone's
+ * sheet and brings the open article into view. `topic` starts open, `current`
+ * is the article the page shows. Every page but the start page, which has the
+ * large search field, carries the search in here.
+ */
+const helpNavSections = new Map();
+function renderHelpNav(loc, { topic = null, current = null, search = true }) {
+  const { ui } = helpByLocale[loc];
+  if (!helpNavSections.has(loc)) {
+    const arts = helpInOrder(loc);
+    helpNavSections.set(loc, helpShownByLocale[loc].topics.map((t) => {
+      const mine = arts.filter((a) => a.topic === t);
+      return { t, html: `<details class="help-sec" style="--c:${HELP_TOPICS[t].tone}"><summary><i>${topicSvg(t)}</i><span>${escapeHtml(ui.topics[t].title)}</span><small>${mine.length}</small></summary><ul>
+${mine.map((a) => `<li><a href="${helpArticleUrl(a, loc)}">${escapeHtml(a.title)}</a></li>`).join('\n')}
+</ul></details>` };
+    }));
+  }
+  const here = current ? `<a href="${helpArticleUrl(current, loc)}">` : null;
+  const tree = helpNavSections.get(loc).map(({ t, html }) => {
+    let out = html;
+    if (t === topic) out = out.replace('<details ', '<details open ');
+    if (t === topic && here) out = out.replace(here, here.replace('<a ', '<a aria-current="page" '));
+    return out;
+  }).join('\n');
+  const find = search ? `<div class="help-search" role="search"><label class="sr-only" for="help-q">${escapeHtml(ui.searchLabel)}</label><input id="help-q" type="search" placeholder="${escapeHtml(ui.searchLabel)}" autocomplete="off" spellcheck="false" data-index="__HELP_INDEX_${loc}__"></div>
+<div class="help-results" id="help-results" hidden><ul id="help-results-list"></ul><p class="help-none" id="help-none" role="status" hidden>${uiHtml(ui.noResult, { email: SUPPORT_MAIL })}</p></div>` : '';
+  return `<nav class="help-nav" id="help-nav" aria-label="${escapeHtml(ui.allTopics)}">
+<div class="help-nav-head"><b>${escapeHtml(ui.allTopics)}</b><button type="button" class="help-x" id="help-nav-close" aria-label="${escapeHtml(ui.close)}">${CROSS}</button></div>
+${find}
+<div class="help-tree" id="help-tree">
+${tree}
+</div>
+</nav>
+<button type="button" class="help-open" id="help-open" aria-controls="help-nav" aria-expanded="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>${escapeHtml(ui.allTopics)}</button>`;
+}
+const CROSS = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const EXPAND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+
+/** A screenshot this tall is a whole phone screen and gets the phone's frame;
+ *  anything shorter is a cut-out and stays a plain picture. */
+const isPhoneScreen = (m) => m.h / m.w > 1.8;
+
+/**
+ * A picture on its coloured field. The picture is a link to its file, so it
+ * opens without a script; help-search.js shows it in full height instead.
+ */
+function helpFigure(h, b, cls, lazy) {
+  const { m, locale } = mediaFor(h, b.media);
+  const src = helpMediaUrl(m.file, locale);
+  const img = `<img src="${src}" alt="${escapeHtml(b.alt)}" width="${m.w}" height="${m.h}" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
+  return `  <figure class="${cls}">
+    <a class="help-shot" href="${src}" data-close="${escapeHtml(h.ui.close)}"><span class="${isPhoneScreen(m) ? 'help-phone' : 'help-crop'}">${img}</span><span class="sr-only">${escapeHtml(h.ui.enlarge)}</span><span class="help-zoom" aria-hidden="true">${EXPAND}</span></a>
+    <figcaption>${escapeHtml(b.alt)}</figcaption>
+  </figure>`;
+}
+
 /** support@daili.app as a link, for the _ui.json strings that name it. */
 const SUPPORT_MAIL = '<a href="mailto:support@daili.app">support@daili.app</a>';
+
+/**
+ * The search index of a locale. On the start page it is data in the page
+ * (type="application/json" is never executed); the other help pages load it as
+ * assets/help-index.<locale>.<hash>.js when somebody starts to search. A
+ * script file from our own site, so the CSP (script-src 'self') stays as it
+ * is. `<` is escaped so no string in it can close the tag.
+ */
+const helpIndexJson = (loc) => JSON.stringify(helpShownByLocale[loc].articles.map((a) => ({
+  url: helpArticleUrl(a, loc),
+  title: a.title,
+  summary: a.summary,
+  topic: helpByLocale[loc].ui.topics[a.topic].title,
+  keywords: a.keywords.join(' '),
+  text: helpPlain(a),
+}))).replace(/</g, '\\u003c');
 
 /**
  * Everything a help page's template needs, pre-rendered, in the page's locale.
@@ -1414,26 +1498,16 @@ ${newOnes.map(row).join('\n')}
     const cards = shownLoc.topics.map((t) => {
       const count = shown.filter((a) => a.topic === t).length;
       const countLabel = uiHtml(ui.articleCount[plural.select(count)], { n: String(count) });
-      return `      <li><a class="help-card" href="${helpHome(loc)}${t}/">${helpIcon(HELP_TOPICS[t].icon)}<b>${escapeHtml(ui.topics[t].title)}</b><small>${countLabel}</small></a></li>`;
+      return `      <li><a class="help-card" style="--c:${HELP_TOPICS[t].tone}" href="${helpHome(loc)}${t}/">${topicSvg(t)}<b>${escapeHtml(ui.topics[t].title)}</b><small>${countLabel}</small></a></li>`;
     }).join('\n');
 
-    // The search index, as data. type="application/json" is never executed,
-    // so the CSP (script-src 'self' + one hash) does not have to change and
-    // nothing is fetched. `<` is escaped so no string in it can close the tag.
-    const index = shown.map((a) => ({
-      url: helpArticleUrl(a, loc),
-      title: a.title,
-      summary: a.summary,
-      topic: ui.topics[a.topic].title,
-      keywords: a.keywords.join(' '),
-      text: helpPlain(a),
-    }));
     return {
       ...common,
+      nav: renderHelpNav(loc, { search: false }),
       newSection,
       cards,
       noResult: uiHtml(ui.noResult, { email: SUPPORT_MAIL }),
-      indexJson: JSON.stringify(index).replace(/</g, '\\u003c'),
+      indexJson: helpIndexJson(loc),
     };
   }
 
@@ -1441,25 +1515,25 @@ ${newOnes.map(row).join('\n')}
     const t = ui.topics[spec.topic];
     return {
       ...common,
+      nav: renderHelpNav(loc, { topic: spec.topic }),
+      tone: HELP_TOPICS[spec.topic].tone,
       title: t.title,
       summary: t.summary,
-      icon: helpIcon(HELP_TOPICS[spec.topic].icon),
+      icon: `<span class="help-ico">${topicSvg(spec.topic)}</span>`,
       rows: shown.filter((a) => a.topic === spec.topic).map(row).join('\n'),
     };
   }
 
   const a = helpArticleIn(spec.id, loc);
-  const body = a.blocks.map((b) => {
+  // The first picture stands beside the text; any other stays where it is.
+  const lead = a.blocks.find((b) => b.type === 'image');
+  const body = a.blocks.filter((b) => b !== lead).map((b) => {
     if (b.type === 'p') return `  <p>${helpInline(b.text)}</p>`;
     if (b.type === 'note') return `  <p class="help-note"><b>${escapeHtml(ui.note)}</b> ${helpInline(b.text)}</p>`;
     if (b.type === 'steps') {
       return `  <ol class="help-steps">\n${b.items.map((it) => `    <li>${helpInline(it)}</li>`).join('\n')}\n  </ol>`;
     }
-    const { m, locale } = mediaFor(h, b.media);
-    return `  <figure class="help-fig">
-    <img src="${helpMediaUrl(m.file, locale)}" alt="${escapeHtml(b.alt)}" width="${m.w}" height="${m.h}" decoding="async">
-    <figcaption>${escapeHtml(b.alt)}</figcaption>
-  </figure>`;
+    return helpFigure(h, b, 'help-fig', true);
   }).join('\n');
 
   // Related articles the reader can open today — one the live app does not
@@ -1467,6 +1541,11 @@ ${newOnes.map(row).join('\n')}
   const related = a.related.map((id) => shown.find((x) => x.id === id)).filter(Boolean);
   return {
     ...common,
+    nav: renderHelpNav(loc, { topic: a.topic, current: a }),
+    tone: HELP_TOPICS[a.topic].tone,
+    twoClass: lead ? '' : ' help-plain',
+    stage: lead ? helpFigure(h, lead, 'help-stage', false) : '',
+    turn: helpTurn(a, loc),
     id: a.id,
     topicHref: `${helpHome(loc)}${a.topic}/`,
     topicTitle: ui.topics[a.topic].title,
@@ -1482,6 +1561,15 @@ ${related.map(row).join('\n')}
     updated: a.updated,
     updatedLabel: formatDate(a.updated, loc),
   };
+}
+
+/** Links to the article before and after this one, in the index's order. */
+function helpTurn(a, loc) {
+  const { ui } = helpByLocale[loc];
+  const all = helpInOrder(loc);
+  const i = all.findIndex((x) => x.id === a.id);
+  const link = (x, cls, label) => (x ? `    <a class="${cls}" href="${helpArticleUrl(x, loc)}"><small>${escapeHtml(label)}</small>${escapeHtml(x.title)}</a>\n` : '');
+  return `  <div class="help-turn">\n${link(all[i - 1], 'help-prev', ui.previous)}${link(all[i + 1], 'help-next', ui.next)}  </div>`;
 }
 
 /**
@@ -1886,7 +1974,7 @@ function build() {
   const homeScripts = ['/assets/vendor/gsap.min.js', '/assets/vendor/ScrollTrigger.min.js', '/assets/vendor/lenis.min.js', homeJsHref]
     .map((src) => `<script src="${src}" defer></script>`).join('\n');
   // The help search and the "Was this helpful?" counts, hashed the same way.
-  // Loaded by /help/ and the articles. The endpoint goes in before hashing;
+  // Loaded by every help page. The endpoint goes in before hashing;
   // HELP_EVENTS_URL points it at a local mock for a test build only, and
   // check-build fails any build that doesn't carry the real one.
   const helpEventsUrl = process.env.HELP_EVENTS_URL || HELP_EVENTS_URL;
@@ -1897,6 +1985,13 @@ function build() {
   fs.rmSync(path.join(DIST, 'assets/help-search.js'));
   fs.writeFileSync(path.join(DIST, 'assets', helpJsName), helpJs);
   const helpSearchHref = `/assets/${helpJsName}`;
+  // The search data of each help locale, for the pages without it (renderHelpNav).
+  const helpIndexHref = Object.fromEntries(helpLocales.map((loc) => {
+    const js = `window.dailiHelpIndex=${helpIndexJson(loc)};`;
+    const name = `help-index.${loc}.${sha8(js)}.js`;
+    fs.writeFileSync(path.join(DIST, 'assets', name), js);
+    return [loc, `/assets/${name}`];
+  }));
 
   const detector = buildDetector();
   const cspHash = `'sha256-${crypto.createHash('sha256')
@@ -1995,7 +2090,7 @@ function build() {
           // would do it without a class and is not an option: Firefox ESR 115
           // ships no :has().
           // A feature page is the home page's sheet as a page: light only too.
-          htmlClass: pg.id === 'landing' || pg.feature ? 'landing' : '',
+          htmlClass: pg.id === 'landing' || pg.feature ? 'landing' : pg.help ? 'help-center' : '',
           cssHref, jsHref, helpSearchHref,
           homeHref: dirFor(loc),
           // The header's section links (#features, #plus, …) point into the
@@ -2028,7 +2123,8 @@ function build() {
 
       const body = render(templates[pg.template], data, includes, where);
       data.page.body = body;
-      const html = versionAssets(render(templates['layout.html'], data, includes, where));
+      let html = versionAssets(render(templates['layout.html'], data, includes, where));
+      if (pg.help) html = html.replace(`__HELP_INDEX_${loc}__`, helpIndexHref[loc]);
 
       const outPath = path.join(DIST, pg.out(loc));
       fs.mkdirSync(path.dirname(outPath), { recursive: true });

@@ -24,6 +24,11 @@
   "helpfulNo": "沒幫助",
   "thanks": "謝謝！",
   "updated": "更新於",
+  "allTopics": "所有說明主題",
+  "previous": "上一篇",
+  "next": "下一篇",
+  "enlarge": "放大圖片",
+  "close": "關閉",
   "topics": {
     "start": { "title": "開始使用", "summary": "剛開始用 daili 的幾分鐘：首頁和基本操作。" },
     "family": { "title": "家庭和群組", "summary": "邀請家人、新增沒有手機的孩子，並在群組之間切換。" },

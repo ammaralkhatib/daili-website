@@ -25,6 +25,11 @@
   "helpfulNo": "Nej, det hjälpte inte",
   "thanks": "Tack!",
   "updated": "Uppdaterad",
+  "allTopics": "Alla hjälpämnen",
+  "previous": "Föregående artikel",
+  "next": "Nästa artikel",
+  "enlarge": "Förstora bilden",
+  "close": "Stäng",
   "topics": {
     "start": { "title": "Kom igång", "summary": "Dina första minuter i daili: startskärmen och grunderna." },
     "family": { "title": "Familj & grupper", "summary": "Bjud in folk, lägg till barn utan telefon och byt mellan grupper." },

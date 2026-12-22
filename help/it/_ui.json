@@ -26,6 +26,11 @@
   "helpfulNo": "No, non utile",
   "thanks": "Grazie!",
   "updated": "Aggiornato",
+  "allTopics": "Tutti gli argomenti",
+  "previous": "Articolo precedente",
+  "next": "Articolo successivo",
+  "enlarge": "Ingrandisci l’immagine",
+  "close": "Chiudi",
   "topics": {
     "start": { "title": "Primi passi", "summary": "I tuoi primi minuti in daili: la schermata iniziale e le basi." },
     "family": { "title": "Famiglia e gruppi", "summary": "Invita persone, aggiungi bambini senza telefono e passa da un gruppo all’altro." },

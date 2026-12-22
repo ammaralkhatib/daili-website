@@ -25,6 +25,11 @@
   "helpfulNo": "Nee, niet nuttig",
   "thanks": "Bedankt!",
   "updated": "Bijgewerkt",
+  "allTopics": "Alle hulponderwerpen",
+  "previous": "Vorig artikel",
+  "next": "Volgend artikel",
+  "enlarge": "Afbeelding vergroten",
+  "close": "Sluiten",
   "topics": {
     "start": { "title": "Aan de slag", "summary": "Je eerste minuten in daili: het startscherm en de basis." },
     "family": { "title": "Gezin & groepen", "summary": "Mensen uitnodigen, kinderen zonder telefoon toevoegen en wisselen tussen groepen." },

@@ -1164,6 +1164,30 @@ for (const loc of LOCALES) {
       }
     }
   }
+
+  // The index (2026-12-22): every help page links to every shown article of its
+  // own language, marks the open one, and no page is left without the search:
+  // the start page has the data in it, every other page names a file of it.
+  for (const loc of HELP_LOCALES) {
+    const home = `${dirFor(loc)}help/`;
+    const links = helpShown.articles.map((a) => `<a href="${home}${a.topic}/${a.slug}/">`);
+    for (const out of helpOutsFor(loc)) {
+      const file = path.join(DIST, out);
+      if (!fs.existsSync(file)) continue;
+      const html = read(file);
+      const nav = (html.match(/<nav class="help-nav"[^]*?<\/nav>/) || [''])[0];
+      const own = `/${out.replace(/index\.html$/, '')}`;
+      const isArticle = own.slice(home.length).split('/').length === 3;
+      const missing = links.filter((l) => !nav.includes(l) && l !== `<a href="${own}">`);
+      if (missing.length) fail(out, `the index misses ${missing.length} article(s), first ${missing[0]}`);
+      const here = [...nav.matchAll(/aria-current="page" href="([^"]+)"/g)].map((m) => m[1]).join();
+      if (here !== (isArticle ? own : '')) fail(out, `the index marks "${here}" as the open article`);
+      if (own === home) continue;
+      const data = (nav.match(/ data-index="([^"]*)"/) || [, ''])[1];
+      if (!new RegExp(`^/assets/help-index\\.${loc}\\.[0-9a-f]{8}\\.js$`).test(data) || !fs.existsSync(path.join(DIST, data))) fail(out, `its search names no data file ("${data}")`);
+    }
+  }
+
   if (!HELP_PUBLIC) {
     for (const f of htmlFiles) {
       if (/<footer>[\s\S]*href="(\/[a-z-]+)?\/help\/"/.test(read(f))) fail(rel(f), 'footer links to the help while HELP_PUBLIC is false');

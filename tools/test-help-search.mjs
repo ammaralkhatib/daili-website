@@ -93,6 +93,36 @@ for (const [typed, cut] of CUTS) {
   check(`cut ${typed} → ${cut}`, p.type(typed), ['Exact']);
 }
 
+// ---- the search in the index: its data is a file, loaded on the first focus --
+{
+  const added = [];
+  const ids = {
+    'help-q': el({ value: '', getAttribute: (k) => (k === 'data-index' ? '/assets/help-index.en.0.js' : null) }),
+    'help-results': el({ hidden: true }), 'help-results-list': el(), 'help-none': el(), 'help-tree': el(),
+  };
+  const document = {
+    documentElement: { getAttribute: () => 'en' },
+    head: { appendChild: (n) => added.push(n) },
+    getElementById: (id) => ids[id] || null,
+    createElement: () => el(),
+  };
+  const window = {};
+  // eslint-disable-next-line no-new-func
+  new Function('document', 'window', 'fetch', 'setTimeout', 'clearTimeout', 'localStorage', SRC)
+    (document, window, () => Promise.resolve(), () => 0, () => {}, null);
+  const q = ids['help-q'];
+  const input = (v) => { q.value = v; q.listeners.input.forEach((fn) => fn()); };
+  check('index: nothing loaded before a focus', added.length, 0);
+  q.listeners.focus.forEach((fn) => fn());
+  input('list');
+  check('index: the file is asked for once', added.map((x) => x.src), ['/assets/help-index.en.0.js']);
+  window.dailiHelpIndex = [{ url: '/help/x/', title: 'Lists', summary: '', keywords: '', topic: '', text: '' }];
+  added[0].onload();
+  check('index: what was typed is searched', [ids['help-results-list'].children.length, ids['help-results'].hidden, ids['help-tree'].hidden], [1, false, true]);
+  input('');
+  check('index: an empty field brings the topics back', [ids['help-results'].hidden, ids['help-tree'].hidden], [true, false]);
+}
+
 // ---- "pricing" finds an article that only says "price" ----------------------
 {
   const p = page([{ title: 'Daili Plus', text: 'One yearly price for the family.' }, { title: 'Lists', text: 'Shopping' }]);
