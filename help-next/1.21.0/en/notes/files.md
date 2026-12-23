@@ -21,7 +21,7 @@ related: notes-pictures-voice, account-plus, vault-where
 
 **Daili cloud** is part of Daili Plus: 5 GB per family, for notes and events. Everyone who sees the note sees the files.
 
-Sharing a note with phone-only files asks: **Share text only** or **Move pictures to the cloud**. A file waiting to upload shows a cloud badge. Tap it to try again.
+Sharing a note with phone-only files asks: **Share text only** or **Move pictures to the cloud**. A waiting file shows a cloud badge. Tap it to try again.
 
 When Plus ends, nothing is deleted: cloud files stay, new ones stay on the phone.
 
