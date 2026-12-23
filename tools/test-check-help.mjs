@@ -318,6 +318,15 @@ expectFail('film without a scene for a step', /family-invite\.json:1 +tells step
     if (errors.length) failures.push(`a film with a later step, app ${v}: ${errors.join('; ')}`);
   }
 }
+{
+  // A film that only a later app version can show: no film until then, but its
+  // pictures still count as its own.
+  const LATER = SCENES.map((x) => ({ ...x, since: '2.0.0' }));
+  for (const v of ['1.9.0', '2.0.0']) {
+    const errors = run((st) => { st.liveVersion = v; film(st, LATER, ['00.webp', '01.webp']); });
+    if (errors.length) failures.push(`a film for a later app, app ${v}: ${errors.join('; ')}`);
+  }
+}
 expectFail('a later film scene in the middle', /scenes with "since" must come last/, (st) => film(st, [{ ...SCENES[0] }, { ...SCENES[1], since: '1.0.0' }, SCENES[2]], ['00.webp', '01.webp']));
 expectFail('film picture missing', /names 01\.webp, which is not in/, (st) => film(st, SCENES, ['00.webp']));
 expectFail('film picture left over', /does not use .*02\.webp/, (st) => film(st, SCENES, ['00.webp', '01.webp', '02.webp']));
