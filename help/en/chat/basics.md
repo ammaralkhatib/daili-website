@@ -7,10 +7,10 @@ keywords: chat, message, group chat, family chat, write, talk, mute, leave group
 routes: /chat, /chat/:id
 tryIt: /chat
 since: 1.19.0
-updated: 2026-12-20
+updated: 2026-12-23
 mediaPending: pictures come with the release help sync
 order: 1
-related: chat-voice-files, chat-photos-cards, chat-edit-delete-report, chat-children, vault-sharing
+related: chat-groups, chat-voice-files, chat-edit-delete-report
 ---
 Your family already has a chat called **Family**. Everyone with their own login is in it.
 
@@ -23,9 +23,9 @@ Only the people in a chat can read it. daili can't.
 
 Not sent? Tap **Try again**, or long-press the message and tap **Delete**.
 
-For a few people, tap the round **+**, pick people from your family and tap **Create group**.
+For a few people, tap **New group** (later the **+**), type a name, pick people and tap **Create group**.
 
-To go or to pause, tap the chat's name, then **Leave group** or **Mute**. The group's maker and admins can tap the group picture there, then **Photo** and **Save**. The family chat shows your family's photo.
+To pause a chat, tap its name, then **Mute**. Pick **For 1 hour**, **For 8 hours** or **Until I switch it on**, then tap **Mute**. You still see new messages.
 
 New phone? Open daili on your other phone and tap **Yes, mine**. Until then the chats stay locked.
 

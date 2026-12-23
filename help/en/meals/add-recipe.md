@@ -3,11 +3,11 @@ id: meals-add-recipe
 topic: meals
 title: Add a recipe
 summary: Keep the family's recipes in one place, with ingredients, steps and a photo.
-keywords: recipe, add recipe, cookbook, recipe box, ingredients, cooking, dish, photo, family recipes
+keywords: recipe, add recipe, delete recipe, cookbook, recipe box, ingredients, cooking, dish, photo, family recipes
 routes: /recipes, /recipes/new, /recipes/:id, /recipes/:id/edit
 tryIt: /recipes
 since: 1.0.0
-updated: 2026-12-20
+updated: 2026-12-23
 media: meals-add-recipe
 order: 1
 related: meals-recipe-screen, meals-find, meals-import-link, meals-youtube, meals-instagram, meals-paste, meals-plan-week, meals-cook-mode
@@ -28,4 +28,4 @@ To change a recipe later, open it, tap **⋯** at the top, then **Edit**. There 
 
 > Note: Recipes belong to the whole family. Everyone can open them, and anyone can change them.
 
-> Note: Deleting a recipe doesn't touch the meal plan. Its planned meals stay, with the recipe's name.
+> Note: **⋯** → **Delete** removes a recipe for good. Its planned meals stay, with the recipe's name.

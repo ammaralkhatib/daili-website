@@ -7,7 +7,7 @@ keywords: daili cloud, storage, backup, pictures, recordings, files, phone, uplo
 routes: /settings
 tryIt: /settings
 since: 1.9.0
-updated: 2026-12-20
+updated: 2026-12-23
 media: notes-files
 order: 4
 related: notes-pictures-voice, account-plus, vault-where
@@ -17,14 +17,16 @@ related: notes-pictures-voice, account-plus, vault-where
 
 ![Pictures and recordings, with On this phone picked and Daili cloud below it.](notes-files)
 
-**On this phone** is free. Files are only on this phone, and in its backup on iPhone. Others see a small chip instead.
+**On this phone** is free: only this phone (and its iPhone backup) has the files. Others see a small chip.
 
-**Daili cloud** is part of Daili Plus: 5 GB per family, for notes and events. Everyone who sees the note sees the files, on every device.
+**Daili cloud** is part of Daili Plus: 5 GB per family, for notes and events. Everyone who sees the note sees the files.
 
 Sharing a note with phone-only files asks: **Share text only** or **Move pictures to the cloud**. A file waiting to upload shows a cloud badge. Tap it to try again.
 
-When Plus ends, nothing is deleted: cloud files stay, new ones stay on the phone (**Daili cloud (paused)**).
+When Plus ends, nothing is deleted: cloud files stay, new ones stay on the phone.
 
-A drawing can be edited only on the phone it was made on. A cloud drawing needs a connection.
+For older files, tap **Upload everything on this phone**, shown there with **Daili cloud**.
+
+A drawing can be changed only on its own phone. A cloud one needs internet.
 
 > Note: On Android, note pictures and recordings move only by phone-to-phone transfer, not Google backup. Daili cloud keeps them safe.

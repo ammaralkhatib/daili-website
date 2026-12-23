@@ -7,10 +7,10 @@ keywords: documents, files, folder, pdf, papers, scan, insurance, receipts, add 
 routes: /documents, /documents/:folderId
 tryIt: /documents
 since: 1.0.0
-updated: 2026-12-20
+updated: 2026-12-23
 order: 1
 media: vault-documents
-related: vault-where, vault-photos
+related: vault-where, vault-photos, vault-scan
 ---
 ![Documents with glass folders and the privacy line under them. The ⋯ button on the first folder is circled.](vault-documents)
 
@@ -20,7 +20,9 @@ related: vault-where, vault-photos
 4. Tap a file to open it, or its **⋯** to **Rename**, **Move**, **Send to another app** or **Delete** it.
 5. A folder's **⋯** has **Edit** and **Delete**.
 
-Scan in one tap: the round button left of **+** or of the folder button. With several folders, pick one. It finds the edges, straightens each page and saves one PDF.
+Scan in one tap: the round button left of **+** or of the folder button. With several folders, pick one.
+
+**File** and **From camera roll** let you pick several at once.
 
 In two or more families or groups, **Show in** picks **All my families** or one. A small tag marks folders shown only in this one.
 

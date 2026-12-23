@@ -7,10 +7,10 @@ keywords: customer card, loyalty card, store card, membership card, barcode, qr 
 routes: /customer-cards, /customer-cards/:id
 tryIt: /customer-cards
 since: 1.19.0
-updated: 2026-12-20
+updated: 2026-12-23
 mediaPending: pictures come with the release help sync
 order: 13
-related: lists-shopping, lists-stock
+related: lists-shopping, lists-stock, lists-customer-card-look
 ---
 Keep your family's customer cards in Daili.
 

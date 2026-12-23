@@ -7,10 +7,10 @@ keywords: share, family folder, shared folder, shared album, encrypted, end-to-e
 routes: /documents/deleted, /photos/deleted
 tryIt: /documents
 since: 1.18.0
-updated: 2026-12-20
+updated: 2026-12-23
 mediaPending: a shared folder with the green Shared with card; the Share with family sheet
 order: 4
-related: vault-documents, vault-photos, vault-where
+related: vault-shared-folders, vault-documents, vault-photos
 ---
 1. Tap **⋯** on a folder or album (or inside it), then **Share with …**. Or turn on **Share with family** under **Edit**.
 2. Check who gets it, tap **Share with family**.

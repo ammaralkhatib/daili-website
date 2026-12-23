@@ -6,7 +6,7 @@ summary: See your next event, today, to-dos, shopping, dinner and the next birth
 keywords: lock screen, lock screen widget, iphone, widget, today, dinner, birthday, to-dos, shopping, habits, new note, next up
 routes: /
 since: 1.19.0
-updated: 2026-12-10
+updated: 2026-12-23
 order: 2
 mediaPending: hand-made screenshot of an iPhone lock screen with daili widgets
 related: anywhere-widgets, anywhere-widgets-settings
@@ -14,7 +14,7 @@ related: anywhere-widgets, anywhere-widgets-settings
 On iPhone, daili widgets can sit on your lock screen.
 
 1. Press and hold the lock screen, then customize it.
-2. Tap the widget area under the time and find daili.
+2. Tap **Add widgets** and find daili.
 3. Pick the widgets you want.
 
 Circles: **To-dos** and **Shopping** with how many are open, **Habits** as a ring (like 4/9), and a **New note** button.

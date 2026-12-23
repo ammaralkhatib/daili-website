@@ -3,11 +3,11 @@ id: meals-plan-week
 topic: meals
 title: Plan the week's meals
 summary: Put the family's meals on the week in one or two taps, from recent meals, your recipes or a new name.
-keywords: meal plan, meal planner, weekly menu, dinner, what's for dinner, busy evening, who cooks, servings, swap, move, save as recipe
+keywords: meal plan, meal planner, weekly menu, dinner, what's for dinner, busy evening, who cooks, servings, swap, move, save as recipe, next week
 routes: /meal-plan
 tryIt: /meal-plan
 since: 1.0.0
-updated: 2026-12-20
+updated: 2026-12-23
 media: meals-plan-week
 order: 8
 related: meals-leftovers-and-eating-out, meals-meal-settings, meals-meal-times, meals-suggest, meals-wishes, meals-to-shopping, meals-copy-week
@@ -24,10 +24,10 @@ related: meals-leftovers-and-eating-out, meals-meal-settings, meals-meal-times, 
 
 ![The meal sheet for Grandma's lasagne with a small Recipe pill, servings, Who cooks, Who's eating, a note line and the Plans changed buttons. Cook double is circled.](meals-meal-sheet)
 
-**Change meal** changes the dish, and the day if you like. A meal you typed has **Save as recipe**: fill in the form and tap **Create**.
+**Change meal** changes the dish, or the day. A typed meal has **Save as recipe**: fill it in and tap **Create**.
 
-Swipe a meal left to remove it, or press and hold to drag it to another day.
+Swipe a meal left to remove it, or hold and drag it to another day.
 
-The bar at the bottom has icons for **Today**, **AI plan**, **Wishes**, **Shop** and **Copy week**. Tap a grey one to see why. On a tablet they are at the top.
+The bottom bar has **Today**, **AI plan**, **Wishes**, **Shop** and **Copy week**. Tap a grey one to see why. On a tablet they are at the top.
 
-The gear at the top opens **Meal settings**.
+The arrows at the top change the week; tap the dates to come back. The gear opens **Meal settings**.

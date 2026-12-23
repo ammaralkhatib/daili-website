@@ -3,11 +3,11 @@ id: lists-wish-lists
 topic: lists
 title: Wish lists and gift ideas
 summary: Write down your wishes. Your family marks what they buy, and you never see what they buy.
-keywords: wish list, wishes, gift, present, birthday, christmas, gift ideas, i buy this, wishlist, child, photo, paste
+keywords: wish list, wishes, gift, present, birthday, christmas, gift ideas, i buy this, child, photo, paste, delete wish
 routes: /lists/new, /lists/:id
 tryIt: /lists/shopping
 since: 1.19.0
-updated: 2026-12-20
+updated: 2026-12-23
 mediaPending: pictures come with the release help sync
 order: 14
 related: lists-shopping, birthdays-add
@@ -17,11 +17,11 @@ related: lists-shopping, birthdays-add
 3. Type a wish in **Add a wish**. Or tap **+** in that field for a **Link**, a **Price**, a **Note** and **Add a photo**. Paste several lines, and each becomes a wish.
 4. Got the gift? Tick it.
 
-Tap a wish to change it, or to **Change** or **Remove** its photo.
+Tap a wish to change it or its photo. The bin deletes it, with **Undo**.
 
-Only you add wishes to your own list. Your family taps **I buy this**; **Take back** undoes it. You never see what anyone buys.
+Only you add to your own list. Your family taps **I buy this**; **Take back** undoes it. You never see what anyone buys.
 
-Gift ideas for someone? Pick them under **For whom?** They can't see that list. For a child without a login, everyone adds wishes and marks them.
+Gift ideas for someone? Pick them under **For whom?** They can't see that list. For a child without a login, everyone adds and marks wishes.
 
 On a birthday, pick the person under **Whose birthday?** The birthday then shows their wishes.
 
