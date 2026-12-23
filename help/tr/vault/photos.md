@@ -3,7 +3,7 @@ id: vault-photos
 title: Fotoğraflar ve albümler
 summary: Albüm oluştur, galeriden ya da kameradan resim ekle ve tüm fotoğrafları tek yerde gör.
 keywords: fotoğraflar, resimler, albüm, albümler, galeri, fotoğraf çek, tüm fotoğraflar, fotoğraf paylaş, nerede görünsün
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Aile fotoğraflarını albümlerde düzenli tut.
 
@@ -15,10 +15,10 @@ Aile fotoğraflarını albümlerde düzenli tut.
 4. Büyük görmek için bir fotoğrafa dokun, sonraki için kaydır. Üstte: **Başka uygulamaya gönder** ya da **Sil**.
 5. İlk klasör olan **Tüm fotoğraflar** tüm albümlerdeki fotoğrafları bir arada gösterir.
 
-Bir albümü değiştirmek ya da silmek için üzerindeki **⋯** simgesine, sonra **Düzenle** ya da **Sil** seçeneğine dokun.
+Bir albümü değiştirmek ya da silmek için onun **⋯** simgesine, sonra **Düzenle** ya da **Sil** seçeneğine dokun.
 
 İki ya da daha fazla ailen veya grubun varsa **Nerede görünsün** ayarında **Tüm ailelerim** ya da tek bir aile seçersin. Küçük bir etiket, yalnızca bu ailede görünen albümleri işaretler.
 
-Albümlerin altındaki satırın dediği gibi, özel albümler yalnızca bu telefondadır ve onları yalnızca sen görürsün.
+**Galeriden** ile birkaç fotoğrafı birden seçebilirsin. Özel albümler yalnızca bu telefonda kalır, sadece senin için.
 
 > Note: daili her fotoğrafın kendi kopyasını tutar, bu yüzden birini silmek diğerini asla silmez.

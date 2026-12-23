@@ -3,7 +3,7 @@ id: vault-photos
 title: Kuvat ja albumit
 summary: Tee albumeja, lisää kuvia kuvagalleriasta tai kameralla ja näe kaikki kuvat yhdessä paikassa.
 keywords: kuvat, valokuvat, albumi, albumit, kuvagalleria, galleria, ota kuva, kaikki kuvat, jaa kuva, näkyy
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Pidä perheen kuvat albumeissa järjestyksessä.
 
@@ -17,8 +17,8 @@ Pidä perheen kuvat albumeissa järjestyksessä.
 
 Jos haluat muuttaa tai poistaa albumin, napauta sen **⋯** ja sitten **Muokkaa** tai **Poista**.
 
-Jos kuulut kahteen tai useampaan perheeseen tai ryhmään, kohdassa **Näkyy** valitset **Kaikissa perheissäni** tai yhden perheen. Pieni tunniste merkitsee albumit, jotka näkyvät vain tässä perheessä.
+Jos kuulut kahteen tai useampaan perheeseen tai ryhmään, kohdassa **Näkyy** valitset **Kaikissa perheissäni** tai yhden perheen. Pieni tunniste merkitsee vain tässä näkyvät albumit.
 
-Kuten albumien alla oleva rivi kertoo, yksityiset albumit ovat vain tässä puhelimessa, ja vain sinä näet ne.
+Kohdassa **Kuvista** voit valita useita kerralla. Yksityiset albumit pysyvät tässä puhelimessa, vain sinulla.
 
 > Note: daili pitää jokaisesta kuvasta oman kopionsa, joten toisen poistaminen ei koskaan poista toista.

@@ -1,11 +1,11 @@
 ---
 id: start-weather
-title: Počasie v Dnes, na domovskej obrazovke a na obrazovke Počasie
+title: Počasie v Dnes, na domovskej obrazovke a v Počasí
 summary: Pozri si počasie tam, kde si, alebo pre mesto, ktoré si vyberieš, a pridaj ho do denného prehľadu.
 keywords: počasie, predpoveď, dážď, teplota, poloha, mesto, vietor, uv, východ slnka, západ slnka, denný prehľad, po hodinách
 tipTitle: Počasie nájdeš v Dnes
 tipBody: Pozri si dnešné počasie a kedy príde dážď, tam, kde si, alebo pre mesto, ktoré si vyberieš.
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Na domovskej obrazovke ťukni na počasie navrchu alebo na **Počasie**. Prvýkrát ťukni na **Použiť moju polohu** alebo **Vybrať mesto**.
 
@@ -15,14 +15,16 @@ Na domovskej obrazovke ťukni na počasie navrchu alebo na **Počasie**. Prvýkr
 
 ![Obrazovka Počasie s oblohou, najbližšími hodinami a 10 dňami. Zakrúžkovaný je dnešný riadok.](start-weather)
 
-Na obrazovke **Dnes** ju otvoríš aj ťuknutím na hodiny počasia. Ak chceš počasie v Dnes skryť: tu **⋯** → **Skryť počasie v Dnes**, alebo **Počasie v Dnes** v **Nastavenia**.
+Iné mesto? Ťukni na názov miesta. Späť domov? **⋯** → **Použiť moju polohu**.
 
-V **Kalendár** ukazuje panel dňa (aj na tablete) počasie po hodinách pod dátumom, dnes od **Teraz**. Na domovskej obrazovke naň ťukni cez udalosti na karte týždňa. Máš na domovskej obrazovke dnešok? Je pod týždňom.
+Otvoríš ju aj ťuknutím na hodiny na obrazovke **Dnes**. Ak chceš počasie v Dnes skryť: tu **⋯** → **Skryť počasie v Dnes**, alebo **Počasie v Dnes** v **Nastavenia**.
+
+V **Kalendár** ukazuje panel dňa (na tablete: panel dňa) počasie po hodinách pod dátumom, dnes od **teraz**. Na domovskej obrazovke naň ťukni cez udalosti na karte týždňa.
 
 ![Panel dneška s počasím po hodinách pod dátumom, od Teraz. Zakrúžkovaný je riadok s hodinami.](calendar-day-weather)
 
 ![Okno týždňa na domovskej obrazovke s dnešným počasím po hodinách, nad dnešnými udalosťami. Zakrúžkované je počasie po hodinách.](start-week-weather)
 
-**Počasie v dennom súhrne** (**Nastavenia kalendára** → **Denný prehľad**) pridá počasie do ranného a večerného prehľadu. daili si uchová približné miesto (asi 10 km), kým to nevypneš.
+**Počasie v dennom súhrne** (**Nastavenia kalendára**) pridá počasie do oboch prehľadov a uchová približné miesto (asi 10 km), kým to nevypneš.
 
 > Note: Tvoja poloha je približná a použije sa len na počasie.

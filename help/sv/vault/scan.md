@@ -2,15 +2,19 @@
 id: vault-scan
 title: Skanna ett dokument
 summary: Gör ett papper till en PDF med kameran. daili hittar kanterna och sparar den i en mapp.
-keywords: skanna, skanner, skanna dokument, papper, brev, pdf, kamera, kvitto, intyg, försäkring
-translatedFrom: 2026-12-22
+keywords: skanna, skanner, skanna dokument, flera sidor, hörn, byta namn, kvitto, brev, pdf, papper, intyg, försäkring
+translatedFrom: 2026-12-23
 ---
-![Skärmen Dokument. Skanningsknappen finns längst ner till höger, bredvid knappen för en ny mapp.](vault-scan)
+![Skärmen Dokument. Skanningsknappen finns längst ned till höger, bredvid knappen för en ny mapp.](vault-scan)
 
 1. Tryck på **Dokument** på startskärmen.
-2. Tryck på skanningsknappen längst ner till höger och håll telefonen över papperet.
+2. Tryck på skanningsknappen längst ned till höger och håll telefonen över papperet.
 3. Spara sidorna och välj sedan en mapp.
 
-Kameran hittar kanterna och rätar upp sidan. Fler sidor? Skanna nästa innan du sparar: alla hamnar i en och samma PDF.
+Kameran hittar kanterna och rätar upp sidan. Fel hörn? Flytta dem i telefonens skanner innan du sparar. Fler sidor? Skanna alla innan du sparar: de hamnar i en och samma PDF, upp till 30 sidor.
 
-I en mapp finns skanningsknappen bredvid **+**. Skanningen sparas direkt där. Vill du ge den ett namn trycker du på **⋮** och sedan på **Byt namn**.
+Har du bara en mapp sparas den där utan att fråga. Har du ingen skapar du en först. Stänger du listan med mappar slängs skanningen.
+
+Det nya namnet är **Skanning** med datum och tid. Vill du ändra det öppnar du mappen, trycker på filens **⋯** och sedan på **Byt namn**.
+
+I en mapp finns skanningsknappen bredvid **+**. Skanningen sparas direkt där.

@@ -2,8 +2,8 @@
 id: lists-customer-cards
 title: Kundenkarten: an der Kasse zeigen
 summary: Speichere die Kundenkarten deiner Geschäfte in Daili und zeig den Strichcode an der Kasse, auch ohne Internet.
-keywords: kundenkarte, treuekarte, bonuskarte, mitgliedskarte, strichcode, barcode, qr-code, scannen, kasse, payback, wallet, geldbörse
-translatedFrom: 2026-12-20
+keywords: kundenkarte, treuekarte, bonuskarte, mitgliedskarte, strichcode, barcode, qr-code, scannen, kasse, payback, wallet
+translatedFrom: 2026-12-23
 ---
 Speichere die Kundenkarten deiner Familie in Daili.
 

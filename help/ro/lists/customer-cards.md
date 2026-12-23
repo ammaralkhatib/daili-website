@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Carduri de client: arată-le la casă
 summary: Păstrează cardurile de client ale magazinelor tale în Daili și arată codul de bare la casă, chiar și fără internet.
 keywords: card de client, card de fidelitate, card de magazin, card de membru, cod de bare, cod qr, scanare, casă de marcat, payback, portofel
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Păstrează cardurile de client ale familiei tale în Daili.
 

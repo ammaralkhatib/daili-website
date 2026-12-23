@@ -3,7 +3,7 @@ id: vault-photos
 title: Fotos e álbuns
 summary: Crie álbuns, adicione imagens da galeria ou da câmera, e veja todas as fotos em um só lugar.
 keywords: fotos, imagens, álbum, álbuns, galeria, rolo da câmera, tirar foto, todas as fotos, compartilhar foto, mostrar em
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Guarde as fotos da família organizadas em álbuns.
 
@@ -17,8 +17,8 @@ Guarde as fotos da família organizadas em álbuns.
 
 Para mudar ou excluir um álbum, toque no **⋯** dele e depois em **Editar** ou **Excluir**.
 
-Se você está em duas ou mais famílias ou grupos, em **Mostrar em** você escolhe **Todas as minhas famílias** ou uma família só. Uma pequena etiqueta marca os álbuns que aparecem só nesta.
+Com duas ou mais famílias ou grupos, em **Mostrar em** você escolhe **Todas as minhas famílias** ou uma família só. Uma pequena etiqueta marca os álbuns que aparecem só nesta.
 
-Como diz a linha embaixo dos álbuns, os álbuns privados ficam só neste celular, e só você os vê.
+**Da galeria** permite escolher várias de uma vez. Álbuns privados ficam neste celular, só para você.
 
 > Note: O daili guarda a própria cópia de cada foto, então excluir uma nunca exclui a outra.

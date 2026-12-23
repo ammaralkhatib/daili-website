@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Kanta-asiakaskortit: näytä ne kassalla
 summary: Pidä kauppojesi kanta-asiakaskortit Dailissa ja näytä viivakoodi kassalla, myös ilman verkkoyhteyttä.
 keywords: kanta-asiakaskortti, asiakaskortti, bonuskortti, jäsenkortti, viivakoodi, qr-koodi, skannaa, kassa, payback, lompakko
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Pidä perheesi kanta-asiakaskortit Dailissa.
 

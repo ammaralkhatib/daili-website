@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Pridaj recept
 summary: Maj rodinné recepty na jednom mieste, so surovinami, postupom a fotkou.
-keywords: recept, pridať recept, kuchárka, receptár, suroviny, varenie, jedlo, fotka, rodinné recepty
-translatedFrom: 2026-12-20
+keywords: recept, pridať recept, vymazať recept, kuchárka, receptár, suroviny, varenie, jedlo, fotka, rodinné recepty
+translatedFrom: 2026-12-23
 ---
 Babkina šošovicová polievka patrí do rodinného receptára, kde ju každý nájde.
 
@@ -21,4 +21,4 @@ Ak chceš recept neskôr zmeniť, otvor ho, ťukni hore na **⋯** a potom na **
 
 > Note: Recepty patria celej rodine. Každý ich môže otvoriť a ktokoľvek ich môže zmeniť.
 
-> Note: Vymazanie receptu jedálniček neovplyvní. Naplánované jedlá zostanú, s názvom receptu.
+> Note: **⋯** → **Vymazať** odstráni recept natrvalo. Jeho naplánované jedlá zostanú, s názvom receptu.

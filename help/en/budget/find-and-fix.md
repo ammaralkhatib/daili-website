@@ -12,7 +12,7 @@ media: budget-find-and-fix
 order: 8
 related: budget-add, budget-settings, budget-trends
 ---
-![A budget with the arrows next to the dates and the magnifier at the top. Both are circled.](budget-find-and-fix)
+![A budget. The arrows next to the month are circled, with the magnifier at the top.](budget-find-and-fix)
 
 1. On Home, tap **Budget** and open your budget.
 2. Tap the arrows next to the dates to see earlier months or weeks. **Today** brings you back.

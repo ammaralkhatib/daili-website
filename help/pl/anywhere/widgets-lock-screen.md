@@ -3,12 +3,12 @@ id: anywhere-widgets-lock-screen
 title: Widżety na ekranie blokady iPhone'a
 summary: Zobacz najbliższe wydarzenie, dzisiejszy dzień, zadania, zakupy, kolację i najbliższe urodziny bez odblokowywania.
 keywords: ekran blokady, widżet ekranu blokady, iphone, widżet, dziś, kolacja, urodziny, zadania, zakupy, nawyki, nowa notatka, najbliższe
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-23
 ---
 Na iPhonie widżety daili mogą być na ekranie blokady.
 
-1. Przytrzymaj ekran blokady i dostosuj go.
-2. Dotknij miejsca na widżety pod godziną i znajdź daili.
+1. Przytrzymaj ekran blokady, a potem go dostosuj.
+2. Dotknij **Dodaj widżety** i znajdź daili.
 3. Wybierz widżety, które chcesz.
 
 Kółka: **Zadania** i **Zakupy** z liczbą otwartych pozycji, **Nawyki** jako pierścień (np. 4/9) i przycisk **Nowa notatka**.

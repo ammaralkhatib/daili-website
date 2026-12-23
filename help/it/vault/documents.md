@@ -1,9 +1,9 @@
 ---
 id: vault-documents
 title: Documenti: cartelle e aggiunta di file
-summary: Ordina i documenti in cartelle. Aggiungi file, immagini o foto scattate, poi aprili, inviali, spostali o rinominali.
+summary: Ordina i documenti in cartelle. Aggiungi file, immagini o foto, poi aprili, inviali, spostali o rinominali.
 keywords: documenti, file, cartella, pdf, carte, scansione, assicurazione, ricevute, aggiungere file, spostare, rinominare, mostra in
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 ![Documenti con le cartelle di vetro e la riga sulla privacy sotto. Il pulsante ⋯ della prima cartella è cerchiato.](vault-documents)
 
@@ -13,7 +13,9 @@ translatedFrom: 2026-12-20
 4. Tocca un file per aprirlo, oppure il suo **⋯** per **Rinomina**, **Sposta**, **Invia a un'altra app** o **Elimina**.
 5. Il **⋯** di una cartella ha **Modifica** ed **Elimina**.
 
-Scansiona con un tocco: il pulsante rotondo a sinistra di **+** o del pulsante cartella. Se hai più cartelle, scegline una. Trova i bordi, raddrizza ogni pagina e salva un solo PDF.
+Scansiona con un tocco: il pulsante rotondo a sinistra di **+** o del pulsante cartella. Se hai più cartelle, scegline una.
+
+Con **File** e **Dal rullino** puoi sceglierne diversi insieme.
 
 Se sei in due o più famiglie o gruppi, con **Mostra in** scegli **Tutte le mie famiglie** o una sola. Una piccola etichetta segna le cartelle mostrate solo in questa.
 

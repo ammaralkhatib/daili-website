@@ -1,9 +1,9 @@
 ---
 id: vault-sharing
 title: Partajează dosare și albume cu familia
-summary: Partajează un dosar din Documente sau un album din Poze cu o familie. Fișierele rămân protejate și ajung pe fiecare telefon din familie.
-keywords: partajare, partajează, dosar de familie, dosar partajat, album partajat, criptat, end-to-end, protejat, ipad, șterse recent, pune la loc, oprește partajarea
-translatedFrom: 2026-12-20
+summary: Partajează un dosar din Documente sau un album din Poze cu o familie. Fișierele sunt protejate și ajung pe fiecare telefon.
+keywords: partajare, partajează, dosar de familie, album partajat, criptat, end-to-end, protejat, ipad, șterse recent, oprește partajarea
+translatedFrom: 2026-12-23
 ---
 1. Apasă pe **⋯** de pe un dosar sau un album (sau din interiorul lui), apoi pe **Partajează cu …**. Sau pornește **Partajează cu familia** la **Editează**.
 2. Verifică cine îl primește și apasă pe **Partajează cu familia**.

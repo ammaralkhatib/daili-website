@@ -1,9 +1,9 @@
 ---
 id: vault-documents
 title: Dokumenty: složky a přidávání souborů
-summary: Roztřiď papíry do složek. Přidávej soubory, obrázky nebo fotky z fotoaparátu a pak je otevírej, posílej, přesouvej nebo přejmenovávej.
+summary: Roztřiď papíry do složek. Přidávej soubory, obrázky nebo fotky a pak je otevírej, posílej, přesouvej nebo přejmenovávej.
 keywords: dokumenty, soubory, složka, pdf, papíry, sken, pojištění, účtenky, přidat soubor, přesunout, přejmenovat, zobrazit v
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 ![Dokumenty se skleněnými složkami a řádkem o soukromí pod nimi. Zakroužkované je tlačítko ⋯ u první složky.](vault-documents)
 
@@ -13,9 +13,11 @@ translatedFrom: 2026-12-20
 4. Klepnutím na soubor ho otevřeš, přes jeho **⋯** ho můžeš **Přejmenovat**, **Přesunout**, **Poslat do jiné aplikace** nebo **Smazat**.
 5. **⋯** složky nabízí **Upravit** a **Smazat**.
 
-Skenuj jedním klepnutím: kulaté tlačítko vlevo od **+** nebo od tlačítka se složkou. Když máš víc složek, jednu vyber. Skener najde okraje, narovná každou stránku a uloží jedno PDF.
+Skenuj jedním klepnutím: kulaté tlačítko vlevo od **+** nebo od tlačítka se složkou. Když máš víc složek, jednu vyber.
 
-Když máš víc než jednu rodinu nebo skupinu, u volby **Zobrazit v** vybereš **Všechny mé rodiny**, nebo jednu. Malý štítek označuje složky, které se ukazují jen v této rodině.
+**Soubor** a **Z galerie** umožní vybrat jich víc najednou.
+
+Když jsi ve dvou nebo více rodinách či skupinách, u volby **Zobrazit v** vybereš **Všechny mé rodiny**, nebo jednu. Malý štítek označuje složky, které se ukazují jen v této.
 
 **Poslat do jiné aplikace** pošle kopii; smazání jedné nikdy nesmaže tu druhou.
 

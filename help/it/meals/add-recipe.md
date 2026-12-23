@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Aggiungere una ricetta
 summary: Tieni le ricette di famiglia in un solo posto, con ingredienti, passaggi e una foto.
-keywords: ricetta, aggiungere ricetta, ricettario, raccolta di ricette, ingredienti, cucinare, piatto, foto, ricette di famiglia
-translatedFrom: 2026-12-20
+keywords: ricetta, aggiungere ricetta, eliminare ricetta, ricettario, ingredienti, cucinare, piatto, foto, ricette di famiglia
+translatedFrom: 2026-12-23
 ---
 La zuppa di lenticchie della nonna va nel ricettario di famiglia, dove tutti possono trovarla.
 
@@ -21,4 +21,4 @@ Per modificare una ricetta in seguito, aprila, tocca **⋯** in alto, poi **Modi
 
 > Note: Le ricette appartengono a tutta la famiglia. Tutti possono aprirle, e chiunque può modificarle.
 
-> Note: Eliminare una ricetta non tocca il menu. I suoi pasti pianificati restano, con il nome della ricetta.
+> Note: **⋯** → **Elimina** cancella una ricetta per sempre. I suoi pasti pianificati restano, con il nome della ricetta.

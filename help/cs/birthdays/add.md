@@ -2,8 +2,8 @@
 id: birthdays-add
 title: Přidat narozeniny nebo výročí
 summary: Měj rodinné narozeniny, výročí a každoroční oslavy v jednom seznamu, s odpočtem ke každé z nich.
-keywords: narozeniny, výročí, oslava, přidat narozeniny, datum, věk, svatba, babička, pamatovat, každý rok, sdílet, soubor kalendáře
-translatedFrom: 2026-12-10
+keywords: narozeniny, hledat, výročí, oslava, přidat narozeniny, datum, věk, svatba, babička, pamatovat, každý rok, sdílet
+translatedFrom: 2026-12-23
 ---
 Každý v rodině vidí stejný seznam, s nejbližšími nahoře.
 
@@ -15,9 +15,9 @@ Každý v rodině vidí stejný seznam, s nejbližšími nahoře.
 4. Znáš rok? Zapni **Zobrazit rok** a pak znovu klepni na **Datum** kvůli roku. daili pak ukáže, kolik let ten člověk slaví.
 5. Klepni na **Vytvořit**.
 
-U narozenin vyber v poli **Čí narozeniny?** člověka a uvidíš jeho přání. Viz **Seznamy přání a nápady na dárky**.
+V poli **Čí narozeniny?** vyber člověka a ukážou se jeho přání.
 
-Pokud chceš záznam změnit nebo smazat, otevři ho a nahoře klepni na tlačítko nabídky.
+Když chceš některé najít, klepni na lupu a napiš jméno. Když ho chceš změnit nebo smazat, otevři ho a klepni na tlačítko nabídky.
 
 Chceš narozeniny v jiné kalendářové aplikaci? V nabídce narozenin klepni na **Sdílet jako soubor kalendáře**. Pro všechny: ozubené kolečko na obrazovce **Narozeniny** → **Sdílet vše jako soubor kalendáře**.
 

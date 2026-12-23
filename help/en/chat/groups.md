@@ -12,7 +12,7 @@ order: 6
 media: chat-groups
 related: chat-basics, chat-voice-files, chat-children
 ---
-![The New group sheet with a name, a colour and two people ticked. Create group is circled.](chat-groups)
+![The New group sheet with a name, colours and the people to pick. The name is circled.](chat-groups)
 
 1. On Home, tap **Chat**, then **New group**. Later, tap **+**.
 2. Type a **Group name**, pick a **Colour** and the people, then tap **Create group**.

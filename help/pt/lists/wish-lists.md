@@ -2,15 +2,15 @@
 id: lists-wish-lists
 title: Listas de desejos e ideias de presente
 summary: Anote os seus desejos. Sua família marca o que vai comprar, e você nunca vê o que compram.
-keywords: lista de desejos, desejos, presente, aniversário, natal, ideias de presente, vou comprar, criança, foto, colar
-translatedFrom: 2026-12-20
+keywords: lista de desejos, desejos, presente, aniversário, natal, ideias de presente, vou comprar, criança, foto, colar, excluir desejo
+translatedFrom: 2026-12-23
 ---
 1. Na tela inicial, toque em **Compras**, depois em **+** e em **Lista de desejos**.
-2. Deixe **Eu** em **Para quem?** Confira o **Nome** e toque em **Criar**.
-3. Digite um desejo em **Adicionar um desejo**. Ou toque em **+** nesse campo para **Link**, **Preço**, **Anotação** e **Adicionar uma foto**. Cole várias linhas, e cada uma vira um desejo.
+2. Deixe **Eu** em **Para quem?**, confira o **Nome** e toque em **Criar**.
+3. Digite um desejo em **Adicionar um desejo**. Ou toque em **+** nesse campo para **Link**, **Preço**, **Nota** e **Adicionar uma foto**. Cole várias linhas, e cada uma vira um desejo.
 4. Ganhou o presente? Marque o desejo.
 
-Toque em um desejo para mudá-lo, ou para **Trocar** ou **Remover** a foto.
+Toque em um desejo para mudá-lo ou trocar a foto. A lixeira o exclui, com **Desfazer**.
 
 Só você adiciona desejos à sua própria lista. Sua família toca em **Vou comprar**; **Desfazer** volta atrás. Você nunca vê o que alguém compra.
 

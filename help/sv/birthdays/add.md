@@ -2,8 +2,8 @@
 id: birthdays-add
 title: Lägg till en födelsedag eller årsdag
 summary: Samla familjens födelsedagar, årsdagar och årliga firanden i en lista, med nedräkning till varje.
-keywords: födelsedag, årsdag, bröllopsdag, firande, lägg till födelsedag, datum, ålder, mormor, komma ihåg, årligen, dela, kalenderfil
-translatedFrom: 2026-12-10
+keywords: födelsedag, sök, årsdag, bröllopsdag, firande, lägg till födelsedag, datum, ålder, mormor, komma ihåg, årligen, dela
+translatedFrom: 2026-12-23
 ---
 Alla i din familj ser samma lista, med nästa högst upp.
 
@@ -15,9 +15,9 @@ Alla i din familj ser samma lista, med nästa högst upp.
 4. Vet du året? Slå på **Visa år** och tryck sedan på **Datum** igen för året. daili visar då hur gammal personen fyller.
 5. Tryck på **Skapa**.
 
-På en födelsedag väljer du någon under **Vems födelsedag?**, så visas personens önskningar. Se **Önskelistor och presentidéer**.
+Välj någon under **Vems födelsedag?**, så visas personens önskningar.
 
-För att ändra eller ta bort en öppnar du den och trycker på menyknappen högst upp.
+För att hitta en trycker du på förstoringsglaset och skriver ett namn. För att ändra eller ta bort en öppnar du den och trycker på menyknappen.
 
 Vill du ha födelsedagarna i en annan kalenderapp? Tryck på **Dela som kalenderfil** i en födelsedags meny. För alla: kugghjulet på **Födelsedagar** → **Dela alla som kalenderfil**.
 

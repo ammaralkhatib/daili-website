@@ -20,7 +20,7 @@ Share parts of your cycle with one partner in your family.
 4. Switch on what they may see. Everything starts switched off.
 5. Send the invite. Your partner taps **Accept** on Home.
 
-Can't pick them? You both need chat, set up on your phones. It says **18+ not confirmed yet**? They update daili, then tap **I'm 18 or older** in **Settings** → **AI**.
+Can't pick them? You both need chat, set up on your phones. Do you see **18+ not confirmed yet**? They update daili, then tap **I'm 18 or older** in **Settings** → **AI**.
 
 They see the last 90 days, never your notes or how heavy your period is. daili can't read it.
 

@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Dodaj przepis
 summary: Trzymaj rodzinne przepisy w jednym miejscu, ze składnikami, krokami i zdjęciem.
-keywords: przepis, dodaj przepis, książka kucharska, zeszyt z przepisami, składniki, gotowanie, danie, zdjęcie, rodzinne przepisy
-translatedFrom: 2026-12-20
+keywords: przepis, dodaj przepis, usuń przepis, książka kucharska, zeszyt z przepisami, składniki, gotowanie, danie, zdjęcie, rodzinne przepisy
+translatedFrom: 2026-12-23
 ---
 Zupa z soczewicy babci powinna trafić do rodzinnego zeszytu z przepisami, gdzie każdy ją znajdzie.
 
@@ -17,8 +17,8 @@ Zupa z soczewicy babci powinna trafić do rodzinnego zeszytu z przepisami, gdzie
 
 Żeby później zmienić przepis, otwórz go, dotknij **⋯** na górze, a potem **Edytuj**. Tam znajdziesz też **Nasze notatki**.
 
-**Zaplanuj** na dole wpisuje przepis do jadłospisu: wybierz dzień, posiłek i liczbę porcji. Posiłek wpisany ręcznie do jadłospisu może stać się przepisem: otwórz go tam i dotknij **Zapisz jako przepis**.
+**Zaplanuj** na dole wpisuje przepis do jadłospisu: wybierz dzień, posiłek i porcje. Posiłek wpisany ręcznie do jadłospisu może stać się przepisem: otwórz go tam i dotknij **Zapisz jako przepis**.
 
 > Note: Przepisy należą do całej rodziny. Każdy może je otworzyć i każdy może je zmienić.
 
-> Note: Usunięcie przepisu nie zmienia jadłospisu. Zaplanowane posiłki zostają, z nazwą przepisu.
+> Note: **⋯** → **Usuń** usuwa przepis na zawsze. Zaplanowane posiłki zostają, z nazwą przepisu.

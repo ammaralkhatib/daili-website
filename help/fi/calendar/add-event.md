@@ -2,8 +2,8 @@
 id: calendar-add-event
 title: Lisää tapahtuma
 summary: Lisää meno, matka tai ottelu perheen kalenteriin, niin kaikki näkevät sen.
-keywords: lisää tapahtuma, uusi tapahtuma, luo tapahtuma, meno, aika, varaus, suunnittele, päivämäärä, kalenterimerkintä, koko päivä, lisää päiviä, useita päiviä
-translatedFrom: 2026-12-20
+keywords: lisää tapahtuma, uusi tapahtuma, luo tapahtuma, meno, aika, varaus, suunnittele, päivämäärä, kalenterimerkintä, koko päivä, useita päiviä
+translatedFrom: 2026-12-23
 ---
 Kaikki perheessäsi näkevät uuden tapahtuman heti.
 
@@ -20,5 +20,7 @@ Sama tapahtuma muinakin päivinä, kuten työvuorot? Napauta **Lisää päiviä*
 Valitse kohdassa **Kenelle**, kenelle tapahtuma on, myös lapset. Jos et valitse ketään, se tarkoittaa **Kaikki**. Vain valitut kirjautuneet henkilöt saavat sen muistutukset ja ilmoitukset.
 
 **Liitä** lisää tehtävän, ostoksen, asiakirjan tai kuvan. Tallentamisen jälkeen tapahtuma avautuu.
+
+Avaa Kartat napauttamalla tapahtuman paikkaa.
 
 > Note: Voit napauttaa **+** myös aloitusnäytöllä tai näkymässä **Tänään**. Ei internetiä? Tallenna silti: daili lähettää sen myöhemmin.

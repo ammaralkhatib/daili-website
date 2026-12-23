@@ -12,7 +12,7 @@ media: lists-customer-card-look
 order: 16
 related: lists-customer-cards
 ---
-![The Edit card screen. The colour circles and Photo of the card are circled.](lists-customer-card-look)
+![The Edit card screen. The colours are circled, with Photo of the card below.](lists-customer-card-look)
 
 1. On Home, tap **Shopping**, then **All** next to **Customer cards**, and tap a card.
 2. Tap **⋯**, then **Change**.

@@ -3,9 +3,8 @@ id: meals-plan-week
 title: Planera veckans måltider
 summary: Lägg in familjens måltider i veckan med ett eller två tryck, från senaste måltider, dina recept eller ett nytt namn.
 keywords: matsedel, veckomeny, måltidsplanering, middag, vad blir det till middag, fullbokad kväll, vem lagar maten, portioner, byta, flytta, spara som recept
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
-
 ![Fliken Planering med ett kort per dag med planerade måltider, en rad Fotbollsträning på fredag och fältet längst ned med I dag, AI-plan, Önskemål, Handla och Kopiera vecka. Plustecknet på måndag är inringat.](meals-plan-week)
 
 1. Tryck på **Matsedel** på startskärmen.
@@ -17,10 +16,10 @@ translatedFrom: 2026-12-20
 
 ![Måltidsrutan för Mormors lasagne med en liten receptetikett, portioner, Vem lagar maten, Vem äter med, en anteckningsrad och knapparna under Ändrade planer?. Laga dubbelt är inringat.](meals-meal-sheet)
 
-**Byt rätt** ändrar rätten, och dagen om du vill. En måltid som du skrev in har **Spara som recept**: fyll i formuläret och tryck på **Skapa**.
+**Byt rätt** ändrar rätten, eller dagen. En måltid som du skrev in har **Spara som recept**: fyll i formuläret och tryck på **Skapa**.
 
 Svep en måltid åt vänster för att ta bort den, eller håll fingret på den och dra den till en annan dag.
 
-Fältet längst ned har ikoner för **I dag**, **AI-plan**, **Önskemål**, **Handla** och **Kopiera vecka**. Tryck på en grå för att se varför. På en surfplatta finns de högst upp.
+Fältet längst ned har **I dag**, **AI-plan**, **Önskemål**, **Handla** och **Kopiera vecka**. Tryck på en grå för att se varför. På en surfplatta finns de högst upp.
 
-Kugghjulet högst upp öppnar **Måltidsinställningar**.
+Pilarna högst upp byter vecka; tryck på datumen för att komma tillbaka. Kugghjulet öppnar **Måltidsinställningar**.

@@ -1,9 +1,9 @@
 ---
 id: meals-plan-week
 title: Planifică mesele săptămânii
-summary: Pune mesele familiei în săptămână din una sau două atingeri, din mesele recente, din rețetele tale sau cu un nume nou.
-keywords: meniu, plan de mese, planificator de mese, meniul săptămânii, cină, ce mâncăm, seară aglomerată, cine gătește, porții, schimbă, mută, salvează ca rețetă
-translatedFrom: 2026-12-20
+summary: Pune mesele familiei în săptămână din una sau două atingeri, din mese recente, din rețete sau cu un nume nou.
+keywords: meniu, plan de mese, meniul săptămânii, cină, ce mâncăm, cine gătește, porții, schimbă, mută, salvează ca rețetă
+translatedFrom: 2026-12-23
 ---
 ![Fila Plan cu câte un card pe zi cu mesele planificate, un rând Antrenament de fotbal vineri și bara de jos cu Azi, Plan AI, Dorințe, Cumpărături și Copiază săptămâna. Butonul + de la luni este încercuit.](meals-plan-week)
 
@@ -16,10 +16,10 @@ translatedFrom: 2026-12-20
 
 ![Panoul mesei Lasagna bunicii, cu o etichetă mică Rețetă, porții, Cine gătește, Cine mănâncă, un rând pentru notă și butoanele S-au schimbat planurile. Gătește dublu este încercuit.](meals-meal-sheet)
 
-**Schimbă masa** schimbă felul de mâncare și, dacă vrei, ziua. O masă scrisă de tine are **Salvează ca rețetă**: completează formularul și apasă pe **Creează**.
+**Schimbă masa** schimbă felul de mâncare sau ziua. O masă scrisă de tine are **Salvează ca rețetă**: completează formularul și apasă pe **Creează**.
 
-Glisează o masă spre stânga ca s-o elimini sau ține-o apăsată ca s-o tragi în altă zi.
+Glisează o masă spre stânga ca s-o elimini sau ține-o apăsată și trage-o în altă zi.
 
-Bara de jos are pictograme pentru **Azi**, **Plan AI**, **Dorințe**, **Cumpărături** și **Copiază săptămâna**. Apasă pe una gri ca să vezi de ce. Pe tabletă sunt sus.
+Bara de jos are **Azi**, **Plan AI**, **Dorințe**, **Cumpărături** și **Copiază săptămâna**. Apasă pe una gri ca să vezi de ce. Pe tabletă sunt sus.
 
-Rotița de sus deschide **Setări pentru mese**.
+Săgețile de sus schimbă săptămâna; apasă pe date ca să revii. Rotița deschide **Setări pentru mese**.

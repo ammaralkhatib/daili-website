@@ -1,9 +1,9 @@
 ---
 id: vault-documents
 title: Documente: dosare și adăugarea fișierelor
-summary: Sortează actele în dosare. Adaugă fișiere, imagini sau poze făcute cu camera, apoi deschide-le, trimite-le, mută-le sau redenumește-le.
+summary: Sortează actele în dosare. Adaugă fișiere, imagini sau poze cu camera, apoi deschide-le, trimite-le sau mută-le.
 keywords: documente, fișiere, dosar, pdf, acte, scanare, asigurare, bonuri, adaugă fișier, mută, redenumește, arată în
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 ![Documente cu dosare din sticlă și rândul despre confidențialitate sub ele. Butonul ⋯ de pe primul dosar este încercuit.](vault-documents)
 
@@ -13,9 +13,11 @@ translatedFrom: 2026-12-20
 4. Apasă pe un fișier ca să-l deschizi, sau pe **⋯** al lui pentru **Redenumește**, **Mută**, **Trimite în altă aplicație** sau **Șterge**.
 5. **⋯** de pe un dosar are **Editează** și **Șterge**.
 
-Scanare dintr-o atingere: butonul rotund din stânga lui **+** sau a butonului cu dosar. Dacă ai mai multe dosare, alege unul. Găsește marginile, îndreaptă fiecare pagină și salvează un singur PDF.
+Scanare dintr-o atingere: butonul rotund din stânga lui **+** sau a butonului cu dosar. Dacă ai mai multe dosare, alege unul.
 
-Dacă ești în două sau mai multe familii sau grupuri, la **Arată în** alegi **Toate familiile mele** sau una. O etichetă mică marchează dosarele afișate doar în familia de acum.
+Cu **Fișier** și **Din galerie** poți alege mai multe deodată.
+
+Dacă ești în două sau mai multe familii sau grupuri, la **Arată în** alegi **Toate familiile mele** sau una. O etichetă mică marchează dosarele afișate doar în aceasta.
 
 **Trimite în altă aplicație** trimite o copie; dacă ștergi una, cealaltă rămâne.
 

@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Tarif ekle
 summary: Ailenin tariflerini malzemeleri, adımları ve fotoğrafıyla tek yerde tut.
-keywords: tarif, tarif ekle, yemek kitabı, tarif defteri, malzemeler, yemek pişirme, yemek, fotoğraf, aile tarifleri
-translatedFrom: 2026-12-20
+keywords: tarif, tarif ekle, tarif sil, yemek kitabı, tarif defteri, malzemeler, yemek pişirme, fotoğraf, aile tarifleri
+translatedFrom: 2026-12-23
 ---
 Büyükannenin mercimek çorbası, herkesin bulabileceği aile tarif defterine aittir.
 
@@ -21,4 +21,4 @@ Alttaki **Planla** bir tarifi yemek planına ekler: bir gün, bir öğün ve por
 
 > Note: Tarifler tüm aileye aittir. Herkes açabilir ve herkes değiştirebilir.
 
-> Note: Bir tarifi silmek yemek planına dokunmaz. Planlanmış yemekleri tarifin adıyla kalır.
+> Note: **⋯** → **Sil** bir tarifi kalıcı olarak kaldırır. Planlanmış yemekleri tarifin adıyla kalır.

@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Ein Rezept hinzufügen
 summary: Sammle die Rezepte der Familie an einem Ort, mit Zutaten, Schritten und einem Foto.
-keywords: rezept, rezept hinzufügen, kochbuch, rezeptsammlung, zutaten, kochen, gericht, foto, familienrezepte
-translatedFrom: 2026-12-20
+keywords: rezept, rezept hinzufügen, rezept löschen, kochbuch, rezeptsammlung, zutaten, kochen, gericht, foto, familienrezepte
+translatedFrom: 2026-12-23
 ---
 Omas Linsensuppe gehört in die Rezeptsammlung der Familie, wo alle sie finden.
 
@@ -21,4 +21,4 @@ Um ein Rezept später zu ändern, öffne es, tippe oben auf **⋯** und dann auf
 
 > Note: Rezepte gehören der ganzen Familie. Alle können sie öffnen, und alle können sie ändern.
 
-> Note: Löschst du ein Rezept, bleibt der Essensplan unberührt. Die geplanten Gerichte bleiben, mit dem Namen des Rezepts.
+> Note: **⋯** → **Löschen** entfernt ein Rezept endgültig. Die geplanten Gerichte bleiben, mit dem Namen des Rezepts.

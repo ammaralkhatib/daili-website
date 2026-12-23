@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Dodaj wydarzenie
 summary: Wpisz wizytę, wyjazd albo mecz do rodzinnego kalendarza, żeby wszyscy go widzieli.
 keywords: dodaj wydarzenie, nowe wydarzenie, utwórz wydarzenie, wizyta, termin, zaplanuj, data, wpis w kalendarzu, cały dzień, więcej dni, kilka dni
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Każdy w rodzinie od razu widzi nowe wydarzenie.
 
@@ -17,8 +17,10 @@ Każdy w rodzinie od razu widzi nowe wydarzenie.
 
 To samo wydarzenie w inne dni, np. zmiany w pracy? Dotknij **Więcej dni** (też na app.daili.app) i zaznacz te dni. Każdy dzień to osobne wydarzenie. Pozostali dostaną jedno powiadomienie, kilka minut później.
 
-W sekcji **Dla** wybierz, dla kogo jest wydarzenie, także dzieci. Gdy nikogo nie wybierzesz, znaczy to **Wszyscy**. Przypomnienia i powiadomienia dostają tylko wybrane osoby z własnym logowaniem.
+W sekcji **Dla** wybierz, dla kogo jest wydarzenie, także dzieci. Gdy nikogo nie wybierzesz, znaczy to **Wszyscy**. Przypomnienia i powiadomienia o nim dostają tylko wybrane osoby z własnym logowaniem.
 
 **Załącz** dodaje zadanie, rzecz do kupienia, dokument albo zdjęcie. Po zapisaniu wydarzenie się otworzy.
+
+Dotknij miejsca w wydarzeniu, żeby otworzyć Mapy.
 
 > Note: Możesz też dotknąć **+** na ekranie głównym albo na ekranie **Dziś**. Brak internetu? I tak zapisz: daili wyśle to później.

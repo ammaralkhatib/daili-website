@@ -5,7 +5,7 @@ summary: Přidej děti, které nemají telefon. Pak jim můžeš zadávat úkoly
 keywords: dítě, děti, syn, dcera, miminko, bez telefonu, bez účtu, spravované, přidat dítě
 tipTitle: Přidej děti, i bez telefonu
 tipBody: Přidej dítě do rodiny a pak mu zadávej úkoly. Přihlášení není potřeba.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Malé děti nepotřebují vlastní účet. Přidáš je ty a objeví se v sekci **Děti**.
 
@@ -17,6 +17,6 @@ Malé děti nepotřebují vlastní účet. Přidáš je ty a objeví se v sekci 
 
 Teď ho můžeš vybrat, když někomu zadáváš úkol.
 
-Až dítě dostane vlastní telefon, správce klepne vedle jeho jména na **⋮**, pak na **Převést na účet…**, a zadá e-mail dítěte. Dítě dostane pozvánku a zůstane na svém místě v rodině.
+Až dítě dostane vlastní telefon, správce klepne vedle jeho jména na **⋯**, pak na **Převést na účet…**, a zadá e-mail dítěte. Dítě dostane pozvánku a zůstane na svém místě v rodině.
 
-> Note: Dítě můžou měnit nebo smazat jen správci. Klepni vedle jména dítěte na **⋮** a najdeš **Upravit** a **Smazat**.
+> Note: Dítě můžou měnit nebo smazat jen správci. Klepni vedle jména dítěte na **⋯** a najdeš **Upravit** a **Smazat**.

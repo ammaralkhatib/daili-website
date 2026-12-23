@@ -1,9 +1,9 @@
 ---
 id: birthdays-add
 title: Adicionar um aniversário ou uma data especial
-summary: Guarde os aniversários, as datas especiais e as comemorações anuais da família em uma lista, com a contagem regressiva de cada um.
-keywords: aniversário, data especial, comemoração, adicionar aniversário, data, idade, casamento, avó, lembrar, anual, compartilhar, arquivo de calendário
-translatedFrom: 2026-12-10
+summary: Guarde aniversários, datas especiais e comemorações anuais da família em uma lista, com contagem regressiva.
+keywords: aniversário, buscar, data especial, comemoração, adicionar aniversário, data, idade, casamento, avó, lembrar, anual, compartilhar
+translatedFrom: 2026-12-23
 ---
 Todo mundo da família vê a mesma lista, com o próximo no topo.
 
@@ -15,9 +15,9 @@ Todo mundo da família vê a mesma lista, com o próximo no topo.
 4. Sabe o ano? Ligue **Mostrar o ano** e toque de novo em **Data** para o ano. Assim o daili mostra quantos anos a pessoa vai fazer.
 5. Toque em **Criar**.
 
-Em um aniversário, escolha alguém em **De quem é o aniversário?** e aparecem os desejos dessa pessoa. Veja **Listas de desejos e ideias de presente**.
+Escolha alguém em **De quem é o aniversário?** para ver os desejos dessa pessoa.
 
-Para mudar ou excluir um, abra e toque no botão de menu, lá em cima.
+Para achar um, toque na lupa e digite um nome. Para mudar ou excluir, abra e toque no botão de menu.
 
 Quer os aniversários em outro app de calendário? No menu de um aniversário, toque em **Partilhar como ficheiro de calendário**. Para todos: a engrenagem em **Aniversários** → **Partilhar todos como ficheiro de calendário**.
 

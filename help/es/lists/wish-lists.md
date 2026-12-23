@@ -1,16 +1,16 @@
 ---
 id: lists-wish-lists
 title: Listas de deseos e ideas de regalo
-summary: Apunta tus deseos. Tu familia marca lo que compra, y tú nunca lo ves.
-keywords: lista de deseos, deseos, regalo, regalos, cumpleaños, navidad, reyes, ideas de regalo, lo compro yo, niño, foto, pegar
-translatedFrom: 2026-12-20
+summary: Apunta tus deseos. Tu familia marca lo que compra, y tú nunca ves lo que compran.
+keywords: lista de deseos, deseos, regalo, cumpleaños, navidad, ideas de regalo, lo compro yo, niño, foto, pegar, eliminar deseo
+translatedFrom: 2026-12-23
 ---
 1. En la pantalla de inicio, toca **Compras**, luego **+** y **Lista de deseos**.
-2. Deja **Yo** en **¿Para quién?** Revisa el **Nombre** y toca **Crear**.
+2. Deja **Yo** en **¿Para quién?**, revisa el **Nombre** y toca **Crear**.
 3. Escribe un deseo en **Añadir un deseo**. O toca **+** en ese campo para un **Enlace**, un **Precio**, una **Nota** y **Añadir una foto**. Pega varias líneas, y cada una se convierte en un deseo.
 4. ¿Ya tienes el regalo? Márcalo.
 
-Toca un deseo para cambiarlo, o para **Cambiar** o **Quitar** su foto.
+Toca un deseo para cambiarlo o cambiar su foto. La papelera lo elimina, con **Deshacer**.
 
 Solo tú añades deseos a tu propia lista. Tu familia toca **Lo compro yo**; **Deshacer** lo anula. Nunca ves lo que compra nadie.
 

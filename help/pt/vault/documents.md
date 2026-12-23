@@ -1,9 +1,9 @@
 ---
 id: vault-documents
 title: Documentos: pastas e como adicionar arquivos
-summary: Organize papéis em pastas. Adicione arquivos, imagens ou fotos da câmera, e depois abra, envie, mova ou renomeie.
+summary: Organize papéis em pastas. Adicione arquivos, imagens ou fotos e abra, envie, mova ou renomeie.
 keywords: documentos, arquivos, pasta, pdf, papéis, digitalizar, seguro, recibos, adicionar arquivo, mover, renomear, mostrar em
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 ![Documentos com as pastas de vidro e a linha de privacidade embaixo. O botão ⋯ da primeira pasta está circulado.](vault-documents)
 
@@ -13,7 +13,9 @@ translatedFrom: 2026-12-20
 4. Toque em um arquivo para abrir, ou no **⋯** dele para **Renomear**, **Mover**, **Enviar para outro app** ou **Excluir**.
 5. O **⋯** de uma pasta tem **Editar** e **Excluir**.
 
-Digitalize com um toque: o botão redondo à esquerda do **+** ou do botão de pasta. Com várias pastas, escolha uma. Ele encontra as bordas, endireita cada página e salva um único PDF.
+Digitalize com um toque: o botão redondo à esquerda do **+** ou do botão de pasta. Com várias pastas, escolha uma.
+
+**Arquivo** e **Da galeria** permitem escolher vários de uma vez.
 
 Com duas ou mais famílias ou grupos, em **Mostrar em** você escolhe **Todas as minhas famílias** ou uma só. Uma pequena etiqueta marca as pastas que aparecem só nesta.
 

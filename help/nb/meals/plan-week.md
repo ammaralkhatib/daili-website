@@ -2,8 +2,8 @@
 id: meals-plan-week
 title: Planlegg ukens måltider
 summary: Legg familiens måltider inn i uken med ett eller to trykk, fra nylige måltider, oppskriftene dine eller et nytt navn.
-keywords: matplan, måltidsplan, ukemeny, middag, hva blir det til middag, travel kveld, hvem lager mat, porsjoner, bytt, flytt, lagre som oppskrift
-translatedFrom: 2026-12-20
+keywords: matplan, måltidsplan, ukemeny, middag, hva blir det til middag, travel kveld, hvem lager mat, porsjoner, bytt, flytt
+translatedFrom: 2026-12-23
 ---
 ![Fanen Plan med ett kort per dag med planlagte måltider, en rad for Fotballtrening på fredag og linjen nederst med I dag, KI-plan, Ønsker, Handle og Kopier uke. Knappen + på mandag er ringet inn.](meals-plan-week)
 
@@ -16,10 +16,10 @@ translatedFrom: 2026-12-20
 
 ![Måltidsarket for Mormors lasagne med en liten brikke for oppskriften, porsjoner, Hvem lager mat, Hvem spiser med, en notatlinje og knappene for endrede planer. Lag dobbelt er ringet inn.](meals-meal-sheet)
 
-**Bytt rett** endrer retten, og dagen hvis du vil. Et måltid du har skrevet selv, har **Lagre som oppskrift**: fyll ut skjemaet, og trykk på **Opprett**.
+**Bytt rett** endrer retten, eller dagen. Et måltid du har skrevet selv, har **Lagre som oppskrift**: fyll ut skjemaet, og trykk på **Opprett**.
 
-Sveip et måltid til venstre for å fjerne det, eller hold fingeren på det for å dra det til en annen dag.
+Sveip et måltid til venstre for å fjerne det, eller hold og dra det til en annen dag.
 
-Linjen nederst har ikoner for **I dag**, **KI-plan**, **Ønsker**, **Handle** og **Kopier uke**. Trykk på et grått ikon for å se hvorfor. På nettbrett er de øverst.
+Linjen nederst har **I dag**, **KI-plan**, **Ønsker**, **Handle** og **Kopier uke**. Trykk på en grå for å se hvorfor. På nettbrett er de øverst.
 
-Tannhjulet øverst åpner **Innstillinger for måltider**.
+Pilene øverst bytter uke; trykk på datoene for å komme tilbake. Tannhjulet åpner **Innstillinger for måltider**.

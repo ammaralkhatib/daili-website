@@ -1,25 +1,25 @@
 ---
 id: calendar-views
-title: Viste del calendario: mese, settimana, giorno, elenco, persone e anno
+title: Viste: mese, settimana, giorno, elenco, persone e anno
 summary: Passa tra mese, settimana, 3 giorni, giorno, elenco, persone e anno, e filtra per persona, categoria o calendario.
-keywords: vista, mese, settimana, elenco, filtro, persone, anno, nascondere calendario, tutti gli eventi, strisce colorate, numero della settimana, etichetta compleanno
-translatedFrom: 2026-12-20
+keywords: vista, mese, settimana, elenco, filtro, persone, anno, nascondere calendario, tutti gli eventi, strisce colorate, numero della settimana
+translatedFrom: 2026-12-23
 ---
 ![Il calendario in vista Mese. Il pulsante Vista nella barra in basso è cerchiato.](calendar-views)
 
 1. Nella schermata iniziale, tocca i giorni sulla scheda della settimana (se la settimana è fissata: la sua icona del calendario). In basso (tablet: in alto), tocca l'icona **Vista**.
 2. Scegli **Mese**, **Settimana**, **3 giorni**, **Giorno**, **Elenco**, **Persone** o **Anno**. **Piano turni** pianifica i tuoi turni.
-3. Solo alcune persone o categorie? Tocca l'icona **Filtro**.
+3. Solo alcune persone o categorie? Tocca **Filtro**.
 
-Le strisce colorate mostrano per chi è un evento (fino a tre persone), altrimenti chi l'ha creato. Il pannello di un giorno mostra invece le foto delle persone.
+Le strisce colorate mostrano per chi è un evento (fino a tre persone), altrimenti chi l'ha creato. Il pannello di un giorno mostra i volti.
 
 ![Il pannello di oggi. Cena in famiglia ha tre strisce colorate e tre volti. La scheda è cerchiata.](calendar-stripes)
 
-La vista **Persone** dà a ogni persona una colonna.
+**Persone** dà a ogni persona una colonna. Il pulsante in alto a sinistra le ordina o le nasconde.
 
 ![La vista Persone con una colonna per Lena, Marco ed Emma. Le intestazioni delle colonne sono cerchiate.](calendar-people-view)
 
-La vista **Anno** mostra gli eventi di tutto il giorno e di più giorni; **Tutti gli eventi** aggiunge il resto come barre di un giorno.
+**Anno** mostra gli eventi di tutto il giorno e quelli più lunghi; **Tutti gli eventi** aggiunge il resto.
 
 ![La vista Anno con vacanze e viaggi. L'etichetta Tutti gli eventi è cerchiata.](calendar-year-view)
 

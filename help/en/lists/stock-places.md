@@ -12,13 +12,13 @@ media: lists-stock-places
 order: 19
 related: lists-stock, lists-stock-scan, lists-stock-quick
 ---
-![The Places sheet with Fridge and Pantry. The pencil, the bin and the drag handle are circled.](lists-stock-places)
+![The Places sheet. The list of places is circled, each with a pencil, a bin and a drag handle.](lists-stock-places)
 
 1. On Home, tap **Shopping**, then your stock list.
 2. Tap **⋯**, then **Places**.
 3. Tap **New place**, type a name like Cellar, and send it.
 4. To rename it, tap the pencil, type, and tap the green tick.
-5. To sort, drag a place by its handle. Then tap **Done**.
+5. To sort, drag a place by its handle. Then close the sheet.
 
 To delete a place, tap its bin, then **Delete**. Its items stay in the list, with no place.
 

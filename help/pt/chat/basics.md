@@ -3,7 +3,7 @@ id: chat-basics
 title: Converse com sua família no chat
 summary: Escreva para sua família ou só para algumas pessoas em um grupo. Só quem está no chat consegue ler.
 keywords: chat, mensagem, chat em grupo, chat da família, escrever, conversar, silenciar, sair do grupo, privado, protegido, celular novo, sejam gentis
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Sua família já tem um chat chamado **Família**. Todo mundo com login próprio está nele.
 
@@ -16,9 +16,9 @@ Só quem está em um chat consegue ler. O daili não consegue.
 
 Não foi enviada? Toque em **Tentar de novo**, ou toque e segure a mensagem e toque em **Excluir**.
 
-Para conversar com algumas pessoas, toque no **+** redondo, escolha pessoas da sua família e toque em **Criar grupo**.
+Para conversar com algumas pessoas, toque em **Novo grupo** (depois, no **+**), digite um nome, escolha pessoas e toque em **Criar grupo**.
 
-Para sair ou fazer uma pausa, toque no nome do chat e depois em **Sair do grupo** ou **Silenciar**. Quem criou o grupo e os admins podem tocar ali na imagem do grupo, depois em **Foto** e em **Salvar**. O chat da família mostra a foto da sua família.
+Para pausar um chat, toque no nome dele e depois em **Silenciar**. Escolha **Por 1 hora**, **Por 8 horas** ou **Até eu ativar as notificações** e toque em **Silenciar**. Você continua vendo as mensagens novas.
 
 Celular novo? Abra o daili no seu outro celular e toque em **Sim, é meu**. Até lá, os chats ficam trancados.
 

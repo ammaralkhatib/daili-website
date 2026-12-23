@@ -1,13 +1,13 @@
 ---
 id: meals-side-recipes
 title: Dílčí recepty: rýže, omáčka nebo salát k tvému jídlu
-summary: Propoj jiné recepty s hlavním jídlem. Ukážou se na jeho stránce, přepočítají se podle jeho porcí a půjdou s ním do nákupního seznamu.
+summary: Propoj jiné recepty s hlavním jídlem. Ukážou se na jeho stránce, přepočítají se podle porcí a půjdou s ním na nákup.
 keywords: dílčí recept, příloha, omáčka, rýže, salát, hlavní jídlo, propojit recepty, části, součást receptů, porce, nákupní seznam
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Dílčí recept je recept, který vaříš spolu s jiným, třeba rýže nebo omáčka.
 
-1. Otevři hlavní recept, klepni na **⋮** a pak na **Upravit**.
+1. Otevři hlavní recept, klepni na **⋯** a pak na **Upravit**.
 2. Na konci v části **Dílčí recepty** klepni na **Přidat dílčí recept**.
 3. Zaškrtni recepty a klepni na tlačítko, třeba **Přidat 2**.
 4. Klepni na **Uložit**.
@@ -22,4 +22,4 @@ Dílčí recept ukazuje **Součást receptů** se svým hlavním jídlem; klepnu
 
 Dílčí recept odebereš klepnutím na jeho x v **Upravit** a pak na **Uložit**.
 
-> Note: Recept může mít až 6 dílčích receptů a dílčí recept nemůže mít vlastní dílčí recepty. Smazání dílčího receptu ho odebere i ze všech jeho hlavních jídel.
+> Note: Recept může mít až 6 dílčích receptů a dílčí recept nemůže mít vlastní dílčí recepty. Smazání dílčího receptu ho odebere i z jeho hlavních jídel.

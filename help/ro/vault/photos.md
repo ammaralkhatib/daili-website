@@ -3,7 +3,7 @@ id: vault-photos
 title: Poze și albume
 summary: Fă albume, adaugă imagini din galerie sau de la cameră și vezi toate pozele într-un singur loc.
 keywords: poze, fotografii, imagini, album, albume, galerie, fă o poză, toate pozele, distribuie poza, arată în
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Ține pozele familiei sortate în albume.
 
@@ -17,8 +17,8 @@ translatedFrom: 2026-12-20
 
 Ca să modifici sau să ștergi un album, apasă pe **⋯** de pe el, apoi pe **Editează** sau **Șterge**.
 
-Dacă ești în două sau mai multe familii sau grupuri, la **Arată în** alegi **Toate familiile mele** sau o singură familie. O etichetă mică marchează albumele afișate doar în familia de acum.
+Dacă ești în două sau mai multe familii sau grupuri, la **Arată în** alegi **Toate familiile mele** sau o singură familie. O etichetă mică marchează albumele afișate doar în aceasta.
 
-Cum spune rândul de sub albume, albumele private sunt doar pe acest telefon și doar tu le vezi.
+Cu **Din galerie** poți alege mai multe deodată. Albumele private rămân pe acest telefon, doar pentru tine.
 
 > Note: daili își păstrează propria copie a fiecărei poze, așa că dacă ștergi una, cealaltă rămâne.

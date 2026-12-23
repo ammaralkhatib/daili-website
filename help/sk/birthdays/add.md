@@ -2,8 +2,8 @@
 id: birthdays-add
 title: Pridaj narodeniny alebo výročie
 summary: Maj narodeniny, výročia a každoročné oslavy rodiny v jednom zozname, s odpočítavaním ku každej.
-keywords: narodeniny, výročie, oslava, pridať narodeniny, dátum, vek, svadba, babka, pamätať si, každoročne, zdieľať, súbor kalendára
-translatedFrom: 2026-12-10
+keywords: narodeniny, hľadať, výročie, oslava, pridať narodeniny, dátum, vek, svadba, babka, pamätať si, každoročne, zdieľať
+translatedFrom: 2026-12-23
 ---
 Každý v rodine vidí rovnaký zoznam, s najbližšími navrchu.
 
@@ -15,9 +15,9 @@ Každý v rodine vidí rovnaký zoznam, s najbližšími navrchu.
 4. Poznáš rok? Zapni **Zobraziť rok** a potom znova ťukni na **Dátum** pre rok. daili potom ukáže, koľko rokov oslávenec dovŕši.
 5. Ťukni na **Vytvoriť**.
 
-Pri narodeninách vyber v poli **Čie narodeniny?** osobu a ukážu sa jej želania. Pozri **Zoznamy želaní a nápady na darčeky**.
+V poli **Čie narodeniny?** vyber osobu a ukážu sa jej želania.
 
-Ak chceš niektoré zmeniť alebo vymazať, otvor ich a ťukni hore na tlačidlo ponuky.
+Ak chceš niektoré nájsť, ťukni na lupu a napíš meno. Ak ich chceš zmeniť alebo vymazať, otvor ich a ťukni na tlačidlo ponuky.
 
 Chceš mať narodeniny v inej kalendárovej aplikácii? V ponuke narodenín ťukni na **Zdieľať ako súbor kalendára**. Pre všetky: ozubené koliesko v **Narodeniny** → **Zdieľať všetko ako súbor kalendára**.
 

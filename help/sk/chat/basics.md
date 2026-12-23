@@ -3,7 +3,7 @@ id: chat-basics
 title: Chat s rodinou
 summary: Píš svojej rodine, alebo len niekoľkým ľuďom v skupine. Chat môžu čítať iba ľudia, ktorí v ňom sú.
 keywords: chat, správa, skupinový chat, rodinný chat, písať, rozprávať, stlmiť, opustiť skupinu, súkromný, zamknutý, nový telefón, buďte milí
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Tvoja rodina už má chat s názvom **Rodina**. Sú v ňom všetci, čo majú vlastné prihlásenie.
 
@@ -16,9 +16,9 @@ Chat môžu čítať len ľudia, ktorí v ňom sú. daili nie.
 
 Neodoslané? Ťukni na **Skúsiť znova**, alebo správu podrž a ťukni na **Vymazať**.
 
-Pre pár ľudí ťukni na okrúhle **+**, vyber ľudí z rodiny a ťukni na **Vytvoriť skupinu**.
+Pre pár ľudí ťukni na **Nová skupina** (neskôr na **+**), napíš názov, vyber ľudí a ťukni na **Vytvoriť skupinu**.
 
-Chceš odísť alebo mať pokoj? Ťukni na názov chatu a potom na **Opustiť skupinu** alebo **Stlmiť**. Ten, kto skupinu vytvoril, a správcovia tam môžu ťuknúť na obrázok skupiny, potom na **Fotka** a **Uložiť**. Rodinný chat ukazuje fotku tvojej rodiny.
+Chceš chat na chvíľu stíšiť? Ťukni na jeho názov a potom na **Stlmiť**. Vyber **Na 1 hodinu**, **Na 8 hodín** alebo **Kým nezapnem upozornenia** a ťukni na **Stlmiť**. Nové správy uvidíš aj tak.
 
 Nový telefón? Otvor daili na druhom telefóne a ťukni na **Áno, môj**. Dovtedy ostanú chaty zamknuté.
 

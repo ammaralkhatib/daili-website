@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Přidat recept
 summary: Měj rodinné recepty na jednom místě, se surovinami, postupem a fotkou.
-keywords: recept, přidat recept, kuchařka, receptář, suroviny, vaření, jídlo, fotka, rodinné recepty
-translatedFrom: 2026-12-20
+keywords: recept, přidat recept, smazat recept, kuchařka, receptář, suroviny, vaření, jídlo, fotka, rodinné recepty
+translatedFrom: 2026-12-23
 ---
 Babiččina čočková polévka patří do rodinného receptáře, kde ji najde každý.
 
@@ -21,4 +21,4 @@ Pokud chceš recept později změnit, otevři ho, nahoře klepni na **⋯** a pa
 
 > Note: Recepty patří celé rodině. Otevřít je může každý a změnit je může kdokoli.
 
-> Note: Smazání receptu jídelníček neovlivní. Jeho naplánovaná jídla zůstanou, s názvem receptu.
+> Note: **⋯** → **Smazat** odstraní recept natrvalo. Jeho naplánovaná jídla zůstanou, s názvem receptu.

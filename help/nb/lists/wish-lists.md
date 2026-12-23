@@ -2,17 +2,17 @@
 id: lists-wish-lists
 title: Ønskelister og gaveideer
 summary: Skriv ned ønskene dine. Familien merker hva de kjøper, og du ser aldri hva de kjøper.
-keywords: ønskeliste, ønsker, gave, gaveideer, bursdag, jul, julegave, bursdagsgave, jeg kjøper det, barn, bilde, lim inn
-translatedFrom: 2026-12-20
+keywords: ønskeliste, ønsker, gave, gaveideer, bursdag, jul, julegave, jeg kjøper det, barn, bilde, lim inn, slett ønske
+translatedFrom: 2026-12-23
 ---
 1. Trykk på **Innkjøp** på startskjermen, så på **+** og **Ønskeliste**.
-2. Behold **Meg** under **For hvem?** Sjekk **Navn** og trykk på **Opprett**.
+2. Behold **Meg** under **For hvem?**, sjekk **Navn**, og trykk på **Opprett**.
 3. Skriv et ønske i **Legg til et ønske**. Eller trykk på **+** i feltet for **Lenke**, **Pris**, **Notat** og **Legg til et bilde**. Lim inn flere linjer, så blir hver linje et ønske.
 4. Fått gaven? Hak den av.
 
-Trykk på et ønske for å endre det, eller trykk på **Endre** eller **Fjern** ved bildet.
+Trykk på et ønske for å endre det eller bildet. Søppelbøtten sletter det, med **Angre**.
 
-Bare du legger til ønsker på din egen liste. Familien trykker på **Jeg kjøper det**; **Angre** tar det tilbake. Du ser aldri hva noen kjøper.
+Bare du legger til på din egen liste. Familien trykker på **Jeg kjøper det**; **Angre** tar det tilbake. Du ser aldri hva noen kjøper.
 
 Gaveideer til noen? Velg personen under **For hvem?** Personen ser ikke den listen. For et barn uten innlogging legger alle til ønsker og merker dem.
 

@@ -3,7 +3,7 @@ id: vault-documents
 title: Dokumenter: mapper og tilføj filer
 summary: Sortér papirer i mapper. Tilføj filer, billeder eller kamerabilleder, og åbn, send, flyt eller omdøb dem.
 keywords: dokumenter, filer, mappe, pdf, papirer, scan, forsikring, kvitteringer, tilføj fil, flyt, omdøb, vis i
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 ![Dokumenter med glasmapper og privatlivslinjen under dem. Knappen ⋯ på den første mappe er markeret med en cirkel.](vault-documents)
 
@@ -13,10 +13,12 @@ translatedFrom: 2026-12-20
 4. Tryk på en fil for at åbne den, eller på dens **⋯** for **Omdøb**, **Flyt**, **Send til en anden app** eller **Slet**.
 5. En mappes **⋯** har **Rediger** og **Slet**.
 
-Scan med ét tryk: den runde knap til venstre for **+** eller for mappeknappen. Har du flere mapper, så vælg en. Den finder kanterne, retter hver side op og gemmer én PDF.
+Scan med ét tryk: den runde knap til venstre for **+** eller for mappeknappen. Har du flere mapper, så vælg en.
 
-Er du med i to eller flere familier eller grupper, vælger du **Alle mine familier** eller én ved **Vis i**. Et lille mærke viser mapper, der kun vises i denne familie.
+Med **Fil** og **Fra kamerarullen** kan du vælge flere på én gang.
 
-**Send til en anden app** sender en kopi; sletter du den ene, bliver den anden.
+Er du med i to eller flere familier eller grupper, vælger du **Alle mine familier** eller én ved **Vis i**. Et lille mærke viser mapper, der kun vises i denne.
+
+**Send til en anden app** sender en kopi; sletter du den ene, slettes den anden aldrig.
 
 > Note: Sletter du en mappe, bliver dens filer slettet for altid.

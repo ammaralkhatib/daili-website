@@ -12,7 +12,7 @@ order: 4
 media: contacts-edit
 related: contacts-basics, contacts-from-phone, contacts-only-me-and-events
 ---
-![A contact's page with its numbers. The pencil at the top is circled.](contacts-edit)
+![The Edit contact page. The phone number and Add a number are circled.](contacts-edit)
 
 1. On Home, tap **Contacts**, type in **Search contacts** and tap a contact.
 2. Tap the pencil at the top.

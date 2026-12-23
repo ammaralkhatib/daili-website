@@ -1,9 +1,9 @@
 ---
 id: birthdays-add
 title: Adaugă o zi de naștere sau o aniversare
-summary: Ține zilele de naștere, aniversările și sărbătorile anuale ale familiei într-o singură listă, cu numărătoare inversă la fiecare.
-keywords: zi de naștere, aniversare, sărbătoare, adaugă zi de naștere, dată, vârstă, nuntă, bunica, ține minte, anual, distribuie, fișier de calendar
-translatedFrom: 2026-12-10
+summary: Ține zilele de naștere, aniversările și sărbătorile anuale ale familiei într-o listă, cu numărătoare inversă la fiecare.
+keywords: zi de naștere, căutare, aniversare, sărbătoare, adaugă zi de naștere, dată, vârstă, nuntă, bunica, anual, distribuie
+translatedFrom: 2026-12-23
 ---
 Toată lumea din familia ta vede aceeași listă, cu următoarea sus.
 
@@ -15,9 +15,9 @@ Toată lumea din familia ta vede aceeași listă, cu următoarea sus.
 4. Știi anul? Pornește **Arată anul**, apoi apasă din nou pe **Data** pentru an. daili arată apoi câți ani împlinește persoana.
 5. Apasă pe **Creează**.
 
-La o zi de naștere, alege pe cineva la **Ziua cui este?** și apar dorințele persoanei. Vezi **Liste de dorințe și idei de cadouri**.
+Alege pe cineva la **Ziua cui este?** ca să apară dorințele persoanei.
 
-Ca să modifici sau să ștergi una, deschide-o și apasă pe butonul de meniu de sus.
+Ca să găsești o zi, apasă pe lupă și scrie un nume. Ca să o modifici sau să o ștergi, deschide-o și apasă pe butonul de meniu.
 
 Vrei zilele de naștere în altă aplicație de calendar? În meniul unei zile de naștere, apasă pe **Distribuie ca fișier de calendar**. Pentru toate: rotița de pe **Zile de naștere** → **Distribuie tot ca fișier de calendar**.
 

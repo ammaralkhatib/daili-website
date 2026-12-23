@@ -2,24 +2,24 @@
 id: calendar-views
 title: Kalenderansichten: Monat, Woche, Tag, Liste, Personen und Jahr
 summary: Wechsle zwischen Monat, Woche, 3 Tagen, Tag, Liste, Personen und Jahr, und filtere nach Person, Kategorie oder Kalender.
-keywords: ansicht, monat, woche, liste, filter, personen, jahresansicht, kalender ausblenden, alle termine, streifen, kalenderwoche, geburtstags-chip
-translatedFrom: 2026-12-20
+keywords: ansicht, monat, woche, liste, filter, personen, jahr, kalender ausblenden, alle termine, streifen, kalenderwoche, geburtstags-chip
+translatedFrom: 2026-12-23
 ---
 ![Der Kalender in der Monatsansicht. Der Button Ansicht in der unteren Leiste ist eingekreist.](calendar-views)
 
 1. Tippe auf dem Startbildschirm auf die Tage der Wochenkarte (bei angehefteter Woche: auf ihr Kalender-Symbol). Tippe unten (Tablet: oben) auf das Symbol **Ansicht**.
 2. Wähle **Monat**, **Woche**, **3 Tage**, **Tag**, **Liste**, **Personen** oder **Jahr**. Mit **Dienstplan** planst du deine Schichten.
-3. Nur bestimmte Personen oder Kategorien? Tippe auf das Symbol **Filter**.
+3. Nur bestimmte Personen oder Kategorien? Tippe auf **Filter**.
 
-Farbige Streifen zeigen, für wen ein Termin ist (bis zu drei), sonst, wer ihn erstellt hat. Das Fenster eines Tages zeigt stattdessen Gesichter.
+Farbige Streifen zeigen, für wen ein Termin ist (bis zu drei), sonst, wer ihn erstellt hat. Das Fenster eines Tages zeigt Gesichter.
 
 ![Das Tagesblatt von heute. Familienessen hat drei farbige Streifen und drei Gesichter. Die Karte ist eingekreist.](calendar-stripes)
 
-In der Ansicht **Personen** hat jede Person eine eigene Spalte.
+**Personen** gibt jeder Person eine eigene Spalte. Der Button oben links sortiert sie oder blendet sie aus.
 
 ![Die Ansicht Personen mit je einer Spalte für Lena, Marco und Emma. Die Spaltenköpfe sind eingekreist.](calendar-people-view)
 
-Die Ansicht **Jahr** zeigt ganztägige und mehrtägige Termine; **Alle Termine** fügt den Rest als eintägige Balken hinzu.
+**Jahr** zeigt ganztägige und längere Termine; **Alle Termine** fügt den Rest hinzu.
 
 ![Die Ansicht Jahr mit Ferien und Reisen. Der Chip Alle Termine ist eingekreist.](calendar-year-view)
 

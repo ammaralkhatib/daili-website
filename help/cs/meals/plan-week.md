@@ -3,9 +3,8 @@ id: meals-plan-week
 title: Naplánovat jídla na týden
 summary: Dej rodinná jídla do týdne jedním nebo dvěma klepnutími, z nedávných jídel, z tvých receptů nebo pod novým názvem.
 keywords: jídelníček, plánovač jídel, týdenní menu, večeře, co bude k večeři, rušný večer, kdo vaří, porce, prohodit, přesunout, uložit jako recept
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
-
 ![Záložka Plán s kartou naplánovaných jídel pro každý den, řádkem s fotbalovým tréninkem v pátek a lištou dole s Dnes, Plán AI, Přání, Nákup a Kopírovat týden. Zakroužkované je + u pondělí.](meals-plan-week)
 
 1. Na domovské obrazovce klepni na **Jídelníček**.
@@ -17,10 +16,10 @@ translatedFrom: 2026-12-20
 
 ![Panel jídla Babiččiny lasagne s malým štítkem Recept, porcemi, Kdo vaří, Kdo jí, řádkem poznámky a tlačítky Změna plánu. Zakroužkované je Uvařit dvojnásob.](meals-meal-sheet)
 
-**Změnit jídlo** změní jídlo, a když chceš, i den. Jídlo, které napíšeš ručně, má **Uložit jako recept**: vyplň formulář a klepni na **Vytvořit**.
+**Změnit jídlo** změní jídlo, nebo den. Jídlo, které napíšeš ručně, má **Uložit jako recept**: vyplň formulář a klepni na **Vytvořit**.
 
 Přejetím jídla doleva ho odebereš, podržením prstu ho přetáhneš na jiný den.
 
 Lišta dole má ikony **Dnes**, **Plán AI**, **Přání**, **Nákup** a **Kopírovat týden**. Klepni na šedou a uvidíš proč. Na tabletu jsou nahoře.
 
-Ozubené kolečko nahoře otevře **Nastavení jídel**.
+Šipky nahoře mění týden; klepnutím na data se vrátíš. Ozubené kolečko otevře **Nastavení jídel**.

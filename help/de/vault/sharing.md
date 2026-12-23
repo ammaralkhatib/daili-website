@@ -1,9 +1,9 @@
 ---
 id: vault-sharing
 title: Ordner und Alben mit deiner Familie teilen
-summary: Teile einen Ordner in Dokumente oder ein Album in Fotos mit einer Familie. Die Dateien bleiben geschützt und kommen auf jedes Handy der Familie.
+summary: Teile einen Ordner in Dokumente oder ein Album in Fotos mit einer Familie. Die Dateien bleiben geschützt und kommen auf jedes Handy.
 keywords: teilen, familienordner, geteilter ordner, geteiltes album, verschlüsselt, ende-zu-ende, geschützt, ipad, zuletzt gelöscht, zurücklegen, nicht mehr teilen, wartet
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 1. Tippe bei einem Ordner oder Album (oder darin) auf **⋯** und dann auf **Mit … teilen**. Oder schalte unter **Bearbeiten** **Mit der Familie teilen** ein.
 2. Prüfe, wer es bekommt, und tippe auf **Mit der Familie teilen**.

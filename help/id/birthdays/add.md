@@ -1,9 +1,9 @@
 ---
 id: birthdays-add
-title: Tambah ulang tahun atau hari jadi
-summary: Simpan ulang tahun, hari jadi, dan perayaan tahunan keluarga dalam satu daftar, dengan hitung mundur untuk masing-masing.
-keywords: ulang tahun, hari jadi, perayaan, tambah ulang tahun, tanggal, usia, pernikahan, nenek, ingat, tahunan, bagikan, file kalender
-translatedFrom: 2026-12-10
+title: Tambahkan ulang tahun atau hari jadi
+summary: Simpan ulang tahun, hari jadi, dan perayaan tahunan keluarga dalam satu daftar, dengan hitung mundur untuk tiap acara.
+keywords: ulang tahun, cari, hari jadi, perayaan, tambah ulang tahun, tanggal, usia, pernikahan, nenek, ingat, tahunan, bagikan
+translatedFrom: 2026-12-23
 ---
 Semua orang di keluarga Anda melihat daftar yang sama, dengan yang terdekat di atas.
 
@@ -15,9 +15,9 @@ Semua orang di keluarga Anda melihat daftar yang sama, dengan yang terdekat di a
 4. Tahu tahunnya? Nyalakan **Tampilkan tahun**, lalu ketuk **Tanggal** lagi untuk tahunnya. daili lalu menunjukkan usia yang akan dicapai.
 5. Ketuk **Buat**.
 
-Pada ulang tahun, pilih seseorang di bawah **Ulang tahun siapa?**, dan keinginannya akan tampil. Lihat **Daftar keinginan dan ide hadiah**.
+Pilih seseorang di bawah **Ulang tahun siapa?** untuk menampilkan keinginannya.
 
-Untuk mengubah atau menghapusnya, buka lalu ketuk tombol menu di atas.
+Untuk mencari, ketuk kaca pembesar dan ketik nama. Untuk mengubah atau menghapus, buka lalu ketuk tombol menu.
 
 Mau ulang tahun di aplikasi kalender lain? Di menu sebuah ulang tahun, ketuk **Bagikan sebagai file kalender**. Untuk semuanya: roda gigi di **Ulang tahun** → **Bagikan semua sebagai file kalender**.
 

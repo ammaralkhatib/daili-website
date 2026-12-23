@@ -3,11 +3,11 @@ id: family-roles
 title: Role: vlastník, správce a člen
 summary: Kdo může co dělat ve tvé rodině a jak někomu změnit roli.
 keywords: role, vlastník, správce, admin, člen, rodič, oprávnění, změnit roli, převést vlastnictví, odebrat člena, opustit rodinu, smazat rodinu
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Kdokoli v rodině může upravovat nebo mazat společné události a položky seznamů.
 
-![Seznam Členové na obrazovce Rodina se štítky Vlastník a Správce. Zakroužkovaný je štítek Správce a tlačítko ⋮ vedle Marca.](family-roles)
+![Seznam Členové na obrazovce Rodina se štítky Vlastník a Správce. Zakroužkovaný je štítek Správce a tlačítko ⋯ vedle Marca.](family-roles)
 
 **Vlastník** rodinu vytvořil. Jen vlastník může měnit role, rodinu předat nebo ji smazat.
 
@@ -20,7 +20,7 @@ Když se někdo přidá, domovská obrazovka se vlastníka zeptá, jestli je to 
 ![Domovská obrazovka s panelem Nový člověk v rodině: Marco, Je Marco rodič? a tlačítky Ne, nechat jako člena a Ano, udělat správcem.](family-ask-parent)
 
 1. Na domovské obrazovce klepni na **Rodina**. Pod jménem každého člena je krátká nápověda k e-mailu.
-2. Klepni vedle člověka na **⋮** a vyber **Změnit roli…** nebo **Odebrat z rodiny**.
+2. Klepni vedle člověka na **⋯** a vyber **Změnit roli…** nebo **Odebrat z rodiny**.
 3. Pokud chceš rodinu předat, klepni v sekci **Vlastnictví** na **Převést vlastnictví**.
 4. Pokud ji chceš smazat pro všechny, klepni tam na **Smazat tuto rodinu nebo skupinu** a napiš její název (a heslo, pokud ho máš).
 

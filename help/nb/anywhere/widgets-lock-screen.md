@@ -3,12 +3,12 @@ id: anywhere-widgets-lock-screen
 title: Widgeter på låseskjermen på iPhone
 summary: Se neste hendelse, i dag, oppgaver, innkjøp, middag og neste bursdag uten å låse opp.
 keywords: låseskjerm, låseskjermwidget, iphone, widget, i dag, middag, bursdag, oppgaver, innkjøp, vaner, nytt notat, neste
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-23
 ---
 På iPhone kan daili-widgeter ligge på låseskjermen.
 
 1. Hold fingeren på låseskjermen, og tilpass den.
-2. Trykk på widgetfeltet under klokkeslettet, og finn daili.
+2. Trykk på **Legg til widgeter**, og finn daili.
 3. Velg widgetene du vil ha.
 
 Sirkler: **Oppgaver** og **Innkjøp** med hvor mange som er åpne, **Vaner** som en ring (for eksempel 4/9) og en knapp **Nytt notat**.

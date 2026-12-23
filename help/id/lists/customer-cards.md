@@ -1,9 +1,9 @@
 ---
 id: lists-customer-cards
 title: Kartu pelanggan: tunjukkan di kasir
-summary: Simpan kartu pelanggan toko-toko Anda di Daili dan tunjukkan barcode-nya di kasir, bahkan tanpa internet.
-keywords: kartu pelanggan, kartu member, kartu loyalitas, kartu anggota, barcode, kode qr, pindai, kasir, payback, dompet
-translatedFrom: 2026-12-20
+summary: Simpan kartu pelanggan toko Anda di Daili dan tunjukkan barcodenya di kasir, bahkan tanpa internet.
+keywords: kartu pelanggan, kartu member, kartu toko, keanggotaan, barcode, kode qr, pindai, kasir, poin, dompet
+translatedFrom: 2026-12-23
 ---
 Simpan kartu pelanggan keluarga Anda di Daili.
 

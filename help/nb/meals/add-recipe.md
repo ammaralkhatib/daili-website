@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Legg til en oppskrift
 summary: Samle familiens oppskrifter på ett sted, med ingredienser, steg og et bilde.
-keywords: oppskrift, legg til oppskrift, kokebok, oppskriftssamling, ingredienser, matlaging, rett, bilde, familieoppskrifter
-translatedFrom: 2026-12-20
+keywords: oppskrift, legg til oppskrift, slett oppskrift, kokebok, oppskriftssamling, ingredienser, matlaging, rett, bilde
+translatedFrom: 2026-12-23
 ---
 Bestemors linsesuppe hører hjemme i familiens oppskriftssamling, der alle kan finne den.
 
@@ -21,4 +21,4 @@ Vil du endre en oppskrift senere, åpner du den, trykker på **⋯** øverst og 
 
 > Note: Oppskriftene hører til hele familien. Alle kan åpne dem, og alle kan endre dem.
 
-> Note: Sletter du en oppskrift, påvirker det ikke matplanen. De planlagte måltidene blir stående, med oppskriftens navn.
+> Note: **⋯** → **Slett** fjerner en oppskrift for godt. De planlagte måltidene blir stående, med navnet på oppskriften.

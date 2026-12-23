@@ -1,25 +1,25 @@
 ---
 id: calendar-views
 title: Tampilan kalender: bulan, minggu, hari, agenda, orang, dan tahun
-summary: Beralih antara bulan, minggu, 3 hari, hari, agenda, orang, dan tahun, dan saring menurut orang, kategori, atau kalender.
+summary: Beralih antara bulan, minggu, 3 hari, hari, agenda, orang, dan tahun, lalu saring menurut orang, kategori, atau kalender.
 keywords: tampilan, bulan, minggu, agenda, filter, orang, tahun, sembunyikan kalender, semua acara, garis warna, nomor minggu, chip ulang tahun
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 ![Kalender dalam tampilan Bulan. Tombol Tampilan di bilah bawah dilingkari.](calendar-views)
 
 1. Di Beranda, ketuk hari di kartu minggu (jika minggu disematkan: ikon kalendernya). Di bawah (tablet: di atas), ketuk ikon **Tampilan**.
 2. Pilih **Bulan**, **Minggu**, **3 hari**, **Hari**, **Agenda**, **Orang**, atau **Tahun**. **Jadwal shift** merencanakan shift Anda.
-3. Hanya orang atau kategori tertentu? Ketuk ikon **Filter**.
+3. Hanya orang atau kategori tertentu? Ketuk **Filter**.
 
-Garis warna menunjukkan untuk siapa sebuah acara (sampai tiga), atau siapa yang membuatnya. Lembar harian menampilkan wajah sebagai gantinya.
+Garis warna menunjukkan untuk siapa sebuah acara (sampai tiga), atau kalau tidak, siapa pembuatnya. Lembar harian menampilkan wajah.
 
 ![Lembar hari ini. Makan malam keluarga punya tiga garis warna dan tiga wajah. Kartunya dilingkari.](calendar-stripes)
 
-Tampilan **Orang** memberi setiap orang satu kolom.
+**Orang** memberi setiap orang satu kolom. Tombol kiri atas mengurutkan atau menyembunyikan mereka.
 
 ![Tampilan Orang dengan satu kolom untuk Sari, Andi, dan Putri. Judul kolom dilingkari.](calendar-people-view)
 
-Tampilan **Tahun** menampilkan acara sehari penuh dan beberapa hari; **Semua acara** menambahkan sisanya sebagai batang satu hari.
+**Tahun** menampilkan acara sepanjang hari dan yang lebih panjang; **Semua acara** menambahkan sisanya.
 
 ![Tampilan Tahun dengan libur dan perjalanan. Chip Semua acara dilingkari.](calendar-year-view)
 

@@ -2,8 +2,8 @@
 id: lists-customer-cards
 title: Müşteri kartları: kasada göster
 summary: Mağazalarının müşteri kartlarını Daili'de tut ve barkodu kasada göster, internet olmadan da.
-keywords: müşteri kartı, sadakat kartı, mağaza kartı, bonus kart, üyelik kartı, barkod, qr kod, tara, kasa, payback, cüzdan
-translatedFrom: 2026-12-20
+keywords: müşteri kartı, sadakat kartı, mağaza kartı, üyelik kartı, barkod, qr kod, tara, kasa, payback, cüzdan
+translatedFrom: 2026-12-23
 ---
 Ailenin müşteri kartlarını Daili'de tut.
 

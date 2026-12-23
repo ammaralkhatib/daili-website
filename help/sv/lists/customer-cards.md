@@ -2,8 +2,8 @@
 id: lists-customer-cards
 title: Kundkort: visa dem i kassan
 summary: Spara kundkorten från dina butiker i Daili och visa streckkoden i kassan, även utan internet.
-keywords: kundkort, medlemskort, bonuskort, stamkundskort, lojalitetskort, streckkod, qr-kod, skanna, kassa, payback, plånbok, wallet
-translatedFrom: 2026-12-20
+keywords: kundkort, medlemskort, bonuskort, stamkundskort, streckkod, qr-kod, skanna, kassa, payback, plånbok, wallet
+translatedFrom: 2026-12-23
 ---
 Spara familjens kundkort i Daili.
 

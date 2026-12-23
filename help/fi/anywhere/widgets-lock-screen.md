@@ -3,12 +3,12 @@ id: anywhere-widgets-lock-screen
 title: Widgetit iPhonen lukitusnäytöllä
 summary: Näe seuraava tapahtumasi, tämä päivä, tehtävät, ostokset, päivällinen ja seuraava syntymäpäivä avaamatta lukitusta.
 keywords: lukitusnäyttö, lukitusnäytön widget, iphone, widget, tänään, päivällinen, syntymäpäivä, tehtävät, ostokset, tavat, uusi muistiinpano, seuraavaksi
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-23
 ---
 iPhonessa daili-widgetit voivat olla lukitusnäytöllä.
 
 1. Paina lukitusnäyttöä pitkään ja muokkaa sitä.
-2. Napauta kellonajan alla olevaa widget-aluetta ja etsi daili.
+2. Napauta **Lisää widgetejä** ja etsi daili.
 3. Valitse haluamasi widgetit.
 
 Ympyrät: **Tehtävät** ja **Ostokset**, joissa näkyy avointen määrä, **Tavat** renkaana (esimerkiksi 4/9) ja **Uusi muistiinpano** -painike.

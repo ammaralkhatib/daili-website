@@ -3,12 +3,12 @@ id: anywhere-widgets-lock-screen
 title: Widget di layar kunci iPhone Anda
 summary: Lihat acara berikutnya, hari ini, tugas, belanja, makan malam, dan ulang tahun berikutnya tanpa membuka kunci.
 keywords: layar kunci, widget layar kunci, iphone, widget, hari ini, makan malam, ulang tahun, tugas, belanja, kebiasaan, catatan baru, berikutnya
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-23
 ---
 Di iPhone, widget daili bisa ada di layar kunci Anda.
 
 1. Tekan lama layar kunci, lalu sesuaikan.
-2. Ketuk area widget di bawah jam dan cari daili.
+2. Ketuk **Tambah Widget** dan cari daili.
 3. Pilih widget yang Anda mau.
 
 Lingkaran: **Tugas** dan **Belanja** dengan jumlah yang masih terbuka, **Kebiasaan** sebagai cincin (misalnya 4/9), dan tombol **Catatan baru**.

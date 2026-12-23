@@ -27,7 +27,7 @@ Another city? Tap the place name. Back home? **⋯** → **Use my location**.
 
 The hours on **Today** open it too. To hide the weather on Today: **⋯** → **Hide weather on Today** here, or **Weather on Today** in **Settings**.
 
-In **Calendar**, a day's sheet (tablet: the day panel) shows hourly weather under the date, today from **Now**. On Home, tap the week card's events for it.
+In **Calendar**, a day's sheet (tablet: the day panel) shows hourly weather under the date, today from **Now**. On Home, tap the events in the week card to see it.
 
 ![Today's day sheet with the weather hour by hour under the date, starting with Now. The hours row is circled.](calendar-day-weather)
 

@@ -12,7 +12,7 @@ media: family-location-more
 order: 9
 related: family-places, family-location
 ---
-![The Places screen with saved places. One place is circled.](family-location-more)
+![The Places screen. The saved places are circled.](family-location-more)
 
 1. On Home, tap **Family map**, then the pin at the top right.
 2. Tap a place, change it and tap **Save**, or tap **Delete place**.

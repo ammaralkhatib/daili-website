@@ -1,9 +1,9 @@
 ---
 id: meals-add-recipe
-title: Tambah resep
-summary: Simpan resep keluarga di satu tempat, dengan bahan, langkah, dan foto.
-keywords: resep, tambah resep, buku resep, kotak resep, bahan, memasak, masakan, foto, resep keluarga
-translatedFrom: 2026-12-20
+title: Tambahkan resep
+summary: Simpan resep keluarga di satu tempat, lengkap dengan bahan, langkah, dan foto.
+keywords: resep, tambah resep, hapus resep, buku masak, kotak resep, bahan, memasak, hidangan, foto, resep keluarga
+translatedFrom: 2026-12-23
 ---
 Sup kacang buatan Nenek pantas masuk kotak resep keluarga, supaya semua orang bisa menemukannya.
 
@@ -21,4 +21,4 @@ Untuk mengubah resep nanti, buka resepnya, ketuk **⋯** di atas, lalu **Ubah**.
 
 > Note: Resep milik seluruh keluarga. Semua orang bisa membukanya, dan siapa pun bisa mengubahnya.
 
-> Note: Menghapus resep tidak mengubah rencana makan. Menu yang sudah direncanakan tetap ada, dengan nama resepnya.
+> Note: **⋯** → **Hapus** menghapus resep untuk selamanya. Menu yang sudah direncanakan tetap ada, dengan nama resepnya.

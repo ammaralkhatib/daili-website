@@ -2,8 +2,8 @@
 id: lists-customer-cards
 title: Carte fedeltà: mostrale alla cassa
 summary: Tieni in Daili le carte fedeltà dei tuoi negozi e mostra il codice a barre alla cassa, anche senza internet.
-keywords: carta fedeltà, tessera fedeltà, carta cliente, tessera socio, codice a barre, codice qr, scansionare, cassa, payback, portafoglio, wallet
-translatedFrom: 2026-12-20
+keywords: carta fedeltà, tessera fedeltà, carta cliente, tessera socio, codice a barre, codice qr, scansionare, cassa, payback, wallet
+translatedFrom: 2026-12-23
 ---
 Tieni in Daili le carte fedeltà della tua famiglia.
 

@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Ajouter une recette
 summary: Garde les recettes de la famille au même endroit, avec les ingrédients, les étapes et une photo.
-keywords: recette, ajouter recette, livre de cuisine, boîte à recettes, ingrédients, cuisine, plat, photo, recettes de famille
-translatedFrom: 2026-12-20
+keywords: recette, ajouter recette, supprimer recette, livre de cuisine, boîte à recettes, ingrédients, cuisine, plat, photo, famille
+translatedFrom: 2026-12-23
 ---
 La soupe de lentilles de mamie a sa place dans la boîte à recettes de la famille, où tout le monde peut la trouver.
 
@@ -21,4 +21,4 @@ Pour modifier une recette plus tard, ouvre-la, touche **⋯** en haut, puis **Mo
 
 > Note: Les recettes appartiennent à toute la famille. Tout le monde peut les ouvrir, et n'importe qui peut les modifier.
 
-> Note: Supprimer une recette ne touche pas aux menus. Ses repas prévus restent, avec le nom de la recette.
+> Note: **⋯** → **Supprimer** efface une recette pour de bon. Ses repas prévus restent, avec le nom de la recette.

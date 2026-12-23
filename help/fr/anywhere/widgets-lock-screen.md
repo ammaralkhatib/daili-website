@@ -3,12 +3,12 @@ id: anywhere-widgets-lock-screen
 title: Widgets sur l'écran verrouillé de ton iPhone
 summary: Vois ton prochain événement, ta journée, tes tâches, tes courses, le dîner et le prochain anniversaire sans déverrouiller.
 keywords: écran verrouillé, widget écran verrouillé, iphone, widget, aujourd'hui, dîner, anniversaire, tâches, courses, habitudes, nouvelle note, à venir
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-23
 ---
 Sur iPhone, les widgets daili peuvent se placer sur ton écran verrouillé.
 
 1. Garde le doigt appuyé sur l'écran verrouillé, puis personnalise-le.
-2. Touche la zone des widgets sous l'heure et cherche daili.
+2. Touche **Ajouter des widgets** et cherche daili.
 3. Choisis les widgets que tu veux.
 
 Cercles : **Tâches** et **Courses** avec le nombre d'éléments ouverts, **Habitudes** sous forme d'anneau (comme 4/9) et un bouton **Nouvelle note**.

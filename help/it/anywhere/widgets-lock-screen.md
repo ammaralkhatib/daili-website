@@ -3,12 +3,12 @@ id: anywhere-widgets-lock-screen
 title: Widget sulla schermata di blocco dell'iPhone
 summary: Guarda il prossimo evento, la giornata, le attività, la spesa, la cena e il prossimo compleanno senza sbloccare.
 keywords: schermata di blocco, widget schermata di blocco, iphone, widget, oggi, cena, compleanno, attività, spesa, abitudini, nuova nota, prossimo
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-23
 ---
 Su iPhone i widget di daili possono stare sulla schermata di blocco.
 
 1. Tieni premuta la schermata di blocco, poi personalizzala.
-2. Tocca l'area dei widget sotto l'ora e cerca daili.
+2. Tocca **Aggiungi widget** e cerca daili.
 3. Scegli i widget che vuoi.
 
 Cerchi: **Attività** e **Spesa** con quante cose sono aperte, **Abitudini** come anello (per esempio 4/9) e un pulsante **Nuova nota**.

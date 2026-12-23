@@ -3,7 +3,7 @@ id: calendar-views
 title: Takvim görünümleri: ay, hafta, gün, ajanda, kişiler ve yıl
 summary: Ay, hafta, 3 gün, gün, ajanda, kişiler ve yıl arasında geçiş yap; kişiye, kategoriye ya da takvime göre filtrele.
 keywords: görünüm, ay, hafta, ajanda, filtre, kişiler, yıl, takvimi gizle, tüm etkinlikler, şeritler, hafta numarası, doğum günü çipi
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 ![Ay görünümünde takvim. Alt çubuktaki Görünüm düğmesi daire içine alınmış.](calendar-views)
 
@@ -11,15 +11,15 @@ translatedFrom: 2026-12-20
 2. **Ay**, **Hafta**, **3 gün**, **Gün**, **Ajanda**, **Kişiler** ya da **Yıl** seçeneğini seç. **Vardiya planı** vardiyalarını planlar.
 3. Yalnızca bazı kişiler ya da kategoriler mi? **Filtre** simgesine dokun.
 
-Renkli şeritler bir etkinliğin kimin için olduğunu gösterir (en fazla üç kişi), yoksa kimin oluşturduğunu. Gün panelinde bunun yerine yüzler görünür.
+Renkli şeritler bir etkinliğin kimin için olduğunu gösterir (en fazla üç kişi), yoksa kimin oluşturduğunu. Gün panelinde yüzler görünür.
 
 ![Bugünün gün paneli. Aile yemeğinde üç renkli şerit ve üç yüz var. Kart daire içine alınmış.](calendar-stripes)
 
-**Kişiler** görünümü her kişiye bir sütun verir.
+**Kişiler** her kişiye bir sütun verir. Sol üstteki düğme onları sıralar ya da gizler.
 
 ![Lena, Marco ve Emma için birer sütunlu Kişiler görünümü. Sütun başlıkları daire içine alınmış.](calendar-people-view)
 
-**Yıl** görünümü tüm gün ve birkaç gün süren etkinlikleri gösterir; **Tüm etkinlikler** geri kalanları tek günlük çubuklar olarak ekler.
+**Yıl** tüm gün ve daha uzun süren etkinlikleri gösterir; **Tüm etkinlikler** geri kalanları ekler.
 
 ![Tatiller ve gezilerle Yıl görünümü. Tüm etkinlikler çipi daire içine alınmış.](calendar-year-view)
 

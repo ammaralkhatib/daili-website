@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Tilføj en opskrift
 summary: Saml familiens opskrifter ét sted, med ingredienser, trin og et billede.
-keywords: opskrift, tilføj opskrift, kogebog, opskriftssamling, ingredienser, madlavning, ret, billede, familieopskrifter
-translatedFrom: 2026-12-20
+keywords: opskrift, tilføj opskrift, slet opskrift, kogebog, opskriftssamling, ingredienser, madlavning, ret, billede, familieopskrifter
+translatedFrom: 2026-12-23
 ---
 Mormors linsesuppe hører hjemme i familiens opskriftssamling, hvor alle kan finde den.
 
@@ -21,4 +21,4 @@ Vil du ændre en opskrift senere, så åbn den, tryk på **⋯** øverst og så 
 
 > Note: Opskrifterne tilhører hele familien. Alle kan åbne dem, og alle kan ændre dem.
 
-> Note: Sletter du en opskrift, påvirker det ikke madplanen. De planlagte måltider bliver, med opskriftens navn.
+> Note: **⋯** → **Slet** fjerner en opskrift for altid. Dens planlagte måltider bliver, med opskriftens navn.

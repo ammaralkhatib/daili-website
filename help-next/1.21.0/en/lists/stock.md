@@ -14,7 +14,7 @@ related: lists-stock-scan, lists-shopping, lists-categories, meals-to-shopping
 ---
 A stock list holds what you always keep at home.
 
-![A Stock list that sends missing items to Groceries, with Coffee and Milk running low or out. The Coffee row is circled.](lists-stock)
+![A Stock list that sends missing items to Groceries, with Coffee and Apple juice running low or out. The Coffee row is circled.](lists-stock)
 
 1. On Home, tap **Shopping**, then **+**, then **Stock list**. In **New stock list**, under **Missing items go to**, pick a shopping list, then tap **Create**.
 2. Add what you keep at home. Paste several lines, and each becomes an item.

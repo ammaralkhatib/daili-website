@@ -2,8 +2,8 @@
 id: birthdays-add
 title: Dodaj urodziny albo rocznicę
 summary: Trzymaj rodzinne urodziny, rocznice i coroczne okazje na jednej liście, z odliczaniem do każdej z nich.
-keywords: urodziny, rocznica, okazja, dodaj urodziny, data, wiek, ślub, babcia, pamiętać, co roku, udostępnij, plik kalendarza
-translatedFrom: 2026-12-10
+keywords: urodziny, szukaj, rocznica, okazja, dodaj urodziny, data, wiek, ślub, babcia, pamiętać, co roku, udostępnij
+translatedFrom: 2026-12-23
 ---
 Każdy w rodzinie widzi tę samą listę, z najbliższymi na górze.
 
@@ -15,9 +15,9 @@ Każdy w rodzinie widzi tę samą listę, z najbliższymi na górze.
 4. Znasz rok? Włącz **Pokaż rok**, a potem dotknij znowu **Data**, żeby ustawić rok. Wtedy daili pokaże, ile lat ktoś kończy.
 5. Dotknij **Utwórz**.
 
-W urodzinach wybierz kogoś w polu **Czyje urodziny?**, a zobaczysz życzenia tej osoby. Zobacz **Listy życzeń i pomysły na prezenty**.
+Wybierz kogoś w polu **Czyje urodziny?**, żeby widzieć życzenia tej osoby.
 
-Żeby coś zmienić albo usunąć, otwórz wpis i dotknij przycisku menu na górze.
+Żeby znaleźć wpis, dotknij lupy i wpisz imię. Żeby go zmienić albo usunąć, otwórz go i dotknij przycisku menu.
 
 Chcesz mieć urodziny w innej aplikacji kalendarza? W menu urodzin dotknij **Udostępnij jako plik kalendarza**. Wszystkie naraz: zębatka na ekranie **Urodziny** → **Udostępnij wszystkie jako plik kalendarza**.
 

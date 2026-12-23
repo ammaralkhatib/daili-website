@@ -2,8 +2,8 @@
 id: birthdays-add
 title: Legg til en bursdag eller merkedag
 summary: Samle familiens bursdager, merkedager og årlige feiringer i én liste, med nedtelling til hver av dem.
-keywords: bursdag, fødselsdag, merkedag, jubileum, bryllupsdag, feiring, legg til bursdag, dato, alder, bestemor, del, kalenderfil
-translatedFrom: 2026-12-10
+keywords: bursdag, søk, merkedag, feiring, legg til bursdag, dato, alder, bryllupsdag, bestemor, husk, hvert år, del
+translatedFrom: 2026-12-23
 ---
 Alle i familien ser den samme listen, med den neste øverst.
 
@@ -15,9 +15,9 @@ Alle i familien ser den samme listen, med den neste øverst.
 4. Vet du året? Slå på **Vis år**, og trykk så på **Dato** igjen for året. Da viser daili hvor gammel personen blir.
 5. Trykk på **Opprett**.
 
-På en bursdag kan du velge en person under **Hvem har bursdag?**, så viser den ønskene til personen. Se **Ønskelister og gaveideer**.
+Velg en person under **Hvem har bursdag?** for å vise ønskene til personen.
 
-Vil du endre eller slette en, åpner du den og trykker på menyknappen øverst.
+For å finne en trykker du på forstørrelsesglasset og skriver et navn. Vil du endre eller slette en, åpner du den og trykker på menyknappen.
 
 Vil du ha bursdager i en annen kalenderapp? Trykk på **Del som kalenderfil** i menyen til en bursdag. For alle: tannhjulet på **Bursdager** → **Del alle som kalenderfil**.
 

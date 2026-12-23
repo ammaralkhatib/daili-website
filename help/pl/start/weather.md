@@ -1,11 +1,11 @@
 ---
 id: start-weather
-title: Pogoda na ekranie Dziś, na ekranie głównym i na ekranie Pogoda
+title: Pogoda na ekranie Dziś, na ekranie głównym i w Pogodzie
 summary: Sprawdź pogodę tam, gdzie jesteś, albo w wybranym mieście i dodaj ją do codziennego podsumowania.
 keywords: pogoda, prognoza, deszcz, temperatura, lokalizacja, miasto, wiatr, uv, wschód słońca, zachód słońca, codzienne podsumowanie, godzinowa
 tipTitle: Pogoda jest na ekranie Dziś
 tipBody: Sprawdź dzisiejszą pogodę i kiedy będzie padać, tam gdzie jesteś albo w wybranym mieście.
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Na ekranie głównym dotknij pogody na górze albo **Pogoda**. Za pierwszym razem dotknij **Użyj mojej lokalizacji** albo **Wybierz miasto**.
 
@@ -15,14 +15,16 @@ Na ekranie głównym dotknij pogody na górze albo **Pogoda**. Za pierwszym raze
 
 ![Ekran Pogoda z niebem, najbliższymi godzinami i 10 dniami. Zakreślony jest wiersz z dzisiejszym dniem.](start-weather)
 
-Na ekranie **Dziś** też go otworzysz: dotknij godzin. Żeby ukryć pogodę w Dziś: tutaj **⋯** → **Ukryj pogodę w Dziś** albo **Pogoda w Dziś** na ekranie **Ustawienia**.
+Inne miasto? Dotknij nazwy miejsca. Chcesz wrócić? **⋯** → **Użyj mojej lokalizacji**.
 
-W **Kalendarz** panel dnia (na tablecie: boczny panel dnia) pokazuje pod datą pogodę godzinową, dziś od **Teraz**. Na ekranie głównym dotknij wydarzeń na karcie tygodnia, żeby ją zobaczyć. Masz Dziś na ekranie głównym? Pogoda jest pod tygodniem.
+Godziny na ekranie **Dziś** też go otwierają. Żeby ukryć pogodę w Dziś: tutaj **⋯** → **Ukryj pogodę w Dziś** albo **Pogoda w Dziś** w **Ustawienia**.
 
-![Panel dzisiejszego dnia z pogodą godzina po godzinie pod datą, zaczynając od Teraz. Zakreślony jest wiersz godzin.](calendar-day-weather)
+W **Kalendarz** panel dnia (tablet: boczny panel dnia) pokazuje pod datą pogodę godzinową, dziś od **Teraz**. Na ekranie głównym dotknij wydarzeń na karcie tygodnia.
 
-![Okienko tygodnia na ekranie głównym z dzisiejszą pogodą godzina po godzinie, nad dzisiejszymi wydarzeniami. Zakreślona jest pogoda godzinowa.](start-week-weather)
+![Panel dzisiejszego dnia z pogodą godzina po godzinie pod datą, od Teraz. Zakreślony jest wiersz godzin.](calendar-day-weather)
 
-Opcja **Pogoda w dziennym podsumowaniu** (**Ustawienia kalendarza** → **Codzienne podsumowanie**) dodaje pogodę do porannego i wieczornego podsumowania. daili zapamiętuje przybliżone miejsce (około 10 km), dopóki tego nie wyłączysz.
+![Okienko tygodnia na ekranie głównym z dzisiejszą pogodą godzinową nad dzisiejszymi wydarzeniami. Zakreślona jest pogoda godzinowa.](start-week-weather)
+
+**Pogoda w dziennym podsumowaniu** (**Ustawienia kalendarza**) dodaje ją do obu podsumowań i zapamiętuje przybliżone miejsce (około 10 km), dopóki tego nie wyłączysz.
 
 > Note: Twoja lokalizacja jest przybliżona i służy tylko do pogody.

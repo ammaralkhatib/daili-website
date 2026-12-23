@@ -3,12 +3,12 @@ id: anywhere-widgets-lock-screen
 title: Widgety na zamčené obrazovce iPhonu
 summary: Uvidíš další událost, dnešek, úkoly, nákupy, večeři a nejbližší narozeniny bez odemykání.
 keywords: zamčená obrazovka, widget na zamčené obrazovce, iphone, widget, dnes, večeře, narozeniny, úkoly, nákupy, návyky, nová poznámka, nejbližší
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-23
 ---
 Na iPhonu můžou být widgety daili na zamčené obrazovce.
 
 1. Podrž prst na zamčené obrazovce a pak ji uprav.
-2. Klepni na místo pro widgety pod časem a najdi daili.
+2. Klepni na přidání widgetů a najdi daili.
 3. Vyber widgety, které chceš.
 
 Kruhy: **Úkoly** a **Nákupy** s počtem otevřených, **Návyky** jako kroužek (třeba 4/9) a tlačítko **Nová poznámka**.

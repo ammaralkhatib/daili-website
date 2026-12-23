@@ -1,9 +1,9 @@
 ---
 id: vault-sharing
 title: Condividi cartelle e album con la famiglia
-summary: Condividi una cartella di Documenti o un album di Foto con una famiglia. I file restano protetti e arrivano su ogni telefono della famiglia.
-keywords: condividere, condivisione, cartella condivisa, album condiviso, cartella di famiglia, crittografia, end-to-end, protetto, ipad, eliminati di recente, rimetti, smetti di condividere
-translatedFrom: 2026-12-20
+summary: Condividi una cartella di Documenti o un album di Foto con una famiglia. I file restano protetti su ogni telefono.
+keywords: condividere, cartella condivisa, album condiviso, crittografia, end-to-end, protetto, ipad, eliminati di recente, rimetti, in attesa
+translatedFrom: 2026-12-23
 ---
 1. Tocca **⋯** su una cartella o un album (o al suo interno), poi **Condividi con …**. Oppure attiva **Condividi con la famiglia** sotto **Modifica**.
 2. Controlla chi lo riceve, poi tocca **Condividi con la famiglia**.

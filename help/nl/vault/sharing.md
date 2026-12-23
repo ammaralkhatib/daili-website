@@ -1,9 +1,9 @@
 ---
 id: vault-sharing
 title: Mappen en albums delen met je gezin
-summary: Deel één map in Documenten of één album in Foto's met één gezin. De bestanden blijven beveiligd en komen op elke telefoon van het gezin.
+summary: Deel één map in Documenten of één album in Foto's met één gezin. De bestanden blijven beveiligd en komen op elke telefoon.
 keywords: delen, gezinsmap, gedeelde map, gedeeld album, versleuteld, end-to-end, beveiligd, ipad, onlangs verwijderd, terugzetten, niet meer delen, wachten
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 1. Tik bij een map of album (of erin) op **⋯** en dan op **Delen met …**. Of zet **Met het gezin delen** aan onder **Bewerken**.
 2. Controleer wie het krijgt en tik op **Met het gezin delen**.

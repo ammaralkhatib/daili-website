@@ -3,19 +3,19 @@ id: chat-voice-files
 title: Sohbette sesli mesajlar ve dosyalar
 summary: Yazmak yerine konuş, dosya gönder ve bir sohbetin tüm fotoğraflarını ve dosyalarını tek yerde bul.
 keywords: sesli mesaj, kaydet, mikrofon, ses, dinle, dosya gönder, pdf, belge, ekle, fotoğraflar ve dosyalar, depolama, dosya sil
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
-Yazacak vaktin yok mu? Mikrofonu basılı tut ve konuş.
-
-1. Ana ekranda **Sohbet**'e dokun ve bir sohbet aç.
+1. Ana ekranda **Sohbet** kutucuğuna dokun ve bir sohbet aç.
 2. Boş **Mesaj** alanının yanındaki mikrofonu basılı tut ve konuş, en fazla 5 dakika.
 3. Göndermek için bırak. Vazgeçmek için sola kaydır.
 4. Basılı tutmadan: yukarı kaydır, sonra bırak. Artık kaydı durdurabilir, dinleyebilir, gönderebilir ya da silebilirsin.
 
-İlk seferde daili mikrofona neden ihtiyaç duyduğunu söyler. **Devam**'a dokun, izin ver, sonra yeniden basılı tut.
+İlk seferde: **Devam** seçeneğine dokun, mikrofona izin ver, yeniden basılı tut.
 
-**Dosyalar:** **+**'ya dokun, sonra **Dosya seç**'e. Her biri en fazla 20 MB olabilir. Dosya olduğu gibi gider: bu yolla gönderilen bir fotoğrafta çekildiği yer kalır.
+**Dosyalar:** **+** simgesine, sonra **Dosya seç** seçeneğine dokun. Her biri en fazla 20 MB olabilir. Bu yolla gönderilen bir resim, çekildiği yeri korur.
 
-**Nerede bulursun:** sohbetin adına, sonra **Fotoğraflar ve dosyalar**'a dokun. Sesli mesajlar orada yer almaz.
+**Bulmak için:** sohbetin adına, sonra **Fotoğraflar ve dosyalar** seçeneğine dokun. Sesli mesajlar orada yer almaz.
 
-> Note: Sesli mesajlar ve dosyalar da mesajlar gibi kilitlidir. Silinene kadar kalırlar. Günde 100 MB dosya gönderebilirsin; bir aile 2 GB saklayabilir.
+**Yer aç:** **Dosyalar** altında **En yeni** seçeneğine dokun, **En büyük** seç. Bir dosyanın **⋯** simgesinde **Herkesten sil** var (kendi dosyaların; ebeveynler: hepsi).
+
+> Note: İkisi de mesajlar gibi kilitlidir ve silinene kadar kalır. Dosyalar: günde 100 MB gönderilebilir, aile başına 2 GB saklanır.

@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Klantenkaarten: laat ze zien aan de kassa
 summary: Bewaar de klantenkaarten van je winkels in Daili en laat de streepjescode zien aan de kassa, ook zonder internet.
 keywords: klantenkaart, klantenpas, spaarkaart, bonuskaart, lidmaatschapskaart, streepjescode, barcode, qr-code, scannen, kassa, payback, wallet
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Bewaar de klantenkaarten van je gezin in Daili.
 

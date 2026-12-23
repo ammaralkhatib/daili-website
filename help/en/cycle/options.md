@@ -26,4 +26,4 @@ The lengths are only used until you have logged enough periods.
 
 **Show details on the Home tile** is off at first. Others who see your phone could see them.
 
-**Turn off Cycle** keeps your logged days on this phone, not these settings. You can turn it on again. **Delete all cycle data** removes every logged day for good.
+**Turn off Cycle** keeps your logged days on this phone, but resets these settings. You can turn it on again. **Delete all cycle data** removes every logged day for good.

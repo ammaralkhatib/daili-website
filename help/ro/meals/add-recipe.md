@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Adaugă o rețetă
 summary: Ține rețetele familiei într-un singur loc, cu ingrediente, pași și o poză.
-keywords: rețetă, adaugă rețetă, carte de bucate, caiet de rețete, ingrediente, gătit, fel de mâncare, poză, rețetele familiei
-translatedFrom: 2026-12-20
+keywords: rețetă, adaugă rețetă, șterge rețetă, carte de bucate, ingrediente, gătit, fel de mâncare, poză, rețetele familiei
+translatedFrom: 2026-12-23
 ---
 Supa de linte a bunicii își are locul în caietul de rețete al familiei, unde o găsește oricine.
 
@@ -21,4 +21,4 @@ Ca să schimbi mai târziu o rețetă, deschide-o, apasă pe **⋯** sus, apoi p
 
 > Note: Rețetele sunt ale întregii familii. Toată lumea le poate deschide și oricine le poate schimba.
 
-> Note: Dacă ștergi o rețetă, meniul nu se schimbă. Mesele planificate rămân, cu numele rețetei.
+> Note: **⋯** → **Șterge** elimină o rețetă definitiv. Mesele planificate rămân, cu numele rețetei.

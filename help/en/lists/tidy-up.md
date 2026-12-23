@@ -12,14 +12,14 @@ media: lists-tidy-up
 order: 17
 related: lists-todos, lists-shopping
 ---
-![The ⋯ menu of a to-do list. Hide completed, Uncheck all and Delete completed are circled.](lists-tidy-up)
+![The ⋯ menu of a to-do list. Hide completed is circled, with Uncheck all and Delete completed further down.](lists-tidy-up)
 
 1. On Home, tap **To-dos** and open a list.
 2. Tap **⋯** and switch on **Hide completed** to put ticked tasks out of sight.
 3. To do the list again, tap **⋯**, then **Uncheck all**.
 4. To throw ticked tasks away, tap **⋯**, then **Delete completed**, then **Delete**.
 
-On a shopping list, the same are called **Add all back** and **Clear recently bought**.
+On a shopping list, these are called **Add all back** and **Clear recently bought**.
 
 A new, empty to-do or shopping list shows **Add quickly**. Tap a word to add it. Tap the x to hide these words for that list.
 

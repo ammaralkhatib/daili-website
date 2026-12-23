@@ -1,9 +1,9 @@
 ---
 id: chat-basics
 title: Chat s rodinou
-summary: Piš své rodině, nebo jen několika lidem ve skupině. Chat mohou číst jen lidé, kteří v něm jsou.
+summary: Piš své rodině, nebo jen několika lidem ve skupině. Chat můžou číst jen lidé, kteří v něm jsou.
 keywords: chat, zpráva, skupinový chat, rodinný chat, psát, povídat, ztlumit, opustit skupinu, soukromý, zamčený, nový telefon, buďte milí
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Tvoje rodina už má chat s názvem **Rodina**. Jsou v něm všichni, kdo mají vlastní přihlášení.
 
@@ -12,13 +12,13 @@ Tvoje rodina už má chat s názvem **Rodina**. Jsou v něm všichni, kdo mají 
 
 Před první zprávou uvidíš **Buďte na sebe milí**. Klepni na **OK, slibuju**.
 
-Chat mohou číst jen lidé, kteří v něm jsou. daili ne.
+Chat můžou číst jen lidé, kteří v něm jsou. daili ne.
 
 Neodesláno? Klepni na **Zkusit znovu**, nebo zprávu podrž a klepni na **Smazat**.
 
-Pro pár lidí klepni na kulaté **+**, vyber lidi z rodiny a klepni na **Vytvořit skupinu**.
+Pro pár lidí klepni na **Nová skupina** (později na **+**), napiš název, vyber lidi a klepni na **Vytvořit skupinu**.
 
-Když chceš odejít nebo mít klid, klepni na název chatu a pak na **Opustit skupinu** nebo **Ztlumit**. Kdo skupinu vytvořil a správci tam můžou klepnout na obrázek skupiny, pak na **Fotka** a **Uložit**. Rodinný chat ukazuje fotku tvé rodiny.
+Chceš chat na chvíli ztišit? Klepni na jeho název a pak na **Ztlumit**. Vyber **Na 1 hodinu**, **Na 8 hodin** nebo **Dokud nezapnu oznámení** a klepni na **Ztlumit**. Nové zprávy uvidíš i tak.
 
 Nový telefon? Otevři daili na druhém telefonu a klepni na **Ano, můj**. Do té doby zůstanou chaty zamčené.
 

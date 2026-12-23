@@ -2,8 +2,8 @@
 id: calendar-add-event
 title: Legg til en hendelse
 summary: Legg en avtale, en tur eller en kamp i familiekalenderen, så alle ser den.
-keywords: legg til hendelse, ny hendelse, opprett hendelse, avtale, planlegg, dato, kalenderoppføring, hele dagen, time, flere dager, vakter
-translatedFrom: 2026-12-20
+keywords: legg til hendelse, ny hendelse, opprett hendelse, avtale, planlegg, dato, kalenderoppføring, hele dagen, flere dager, vakter
+translatedFrom: 2026-12-23
 ---
 Alle i familien ser en ny hendelse med en gang.
 
@@ -20,5 +20,7 @@ Samme hendelse på andre dager, for eksempel vakter? Trykk på **Flere dager** (
 Under **For** velger du hvem hendelsen er for, også barn. Velger du ingen, betyr det **Alle**. Bare de valgte personene med innlogging får påminnelser og varsler om den.
 
 **Legg ved** knytter en oppgave, en vare, et dokument eller et bilde til hendelsen. Når du har lagret, åpnes hendelsen.
+
+Trykk på stedet til en hendelse for å åpne Kart.
 
 > Note: Du kan også trykke på **+** på startskjermen eller i **I dag**. Ikke internett? Lagre likevel: daili sender det senere.

@@ -1,9 +1,9 @@
 ---
 id: lists-customer-cards
 title: Cartões de cliente: mostre no caixa
-summary: Guarde os cartões de cliente das suas lojas no Daili e mostre o código de barras no caixa, mesmo sem internet.
+summary: Guarde os cartões de cliente das suas lojas no Daili e mostre o código no caixa, mesmo sem internet.
 keywords: cartão de cliente, cartão fidelidade, cartão de loja, cartão de sócio, código de barras, qr code, escanear, caixa, payback, carteira, wallet
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-23
 ---
 Guarde os cartões de cliente da sua família no Daili.
 
@@ -11,7 +11,7 @@ Guarde os cartões de cliente da sua família no Daili.
 2. Toque em **Escanear**, **Foto** ou **Digitar número**. O Daili lê o código de uma foto e guarda a foto com o cartão.
 3. Digite o **Nome da loja** e toque em **Salvar**.
 
-O botão de cartão no topo de cada lista de compras e de despensa também abre os cartões.
+O botão de cartão no alto de cada lista de compras e de despensa também abre os cartões.
 
 No caixa, toque em um cartão. Ele abre grande, com o código de barras e o número, e a tela fica mais clara. Funciona sem internet. Adicionar, alterar e excluir precisa de conexão.
 

@@ -2,8 +2,8 @@
 id: meals-add-recipe
 title: Een recept toevoegen
 summary: Bewaar de recepten van het gezin op één plek, met ingrediënten, stappen en een foto.
-keywords: recept, recept toevoegen, kookboek, receptenbox, ingrediënten, koken, gerecht, foto, familierecepten
-translatedFrom: 2026-12-20
+keywords: recept, recept toevoegen, recept verwijderen, kookboek, receptenbox, ingrediënten, koken, gerecht, foto, familierecepten
+translatedFrom: 2026-12-23
 ---
 Oma’s linzensoep hoort in de receptenbox van het gezin, waar iedereen hem kan vinden.
 
@@ -21,4 +21,4 @@ Om een recept later te wijzigen, open je het, tik je bovenaan op **⋯** en dan 
 
 > Note: Recepten zijn van het hele gezin. Iedereen kan ze openen, en iedereen kan ze wijzigen.
 
-> Note: Een recept verwijderen verandert niets aan de menuplanner. De geplande maaltijden blijven staan, met de naam van het recept.
+> Note: **⋯** → **Verwijderen** haalt een recept voorgoed weg. De geplande maaltijden blijven staan, met de naam van het recept.
