@@ -5,7 +5,7 @@ summary: Lisää lapset, joilla ei ole puhelinta, niin voit antaa heille tehtäv
 keywords: lapsi, lapset, poika, tytär, vauva, ei puhelinta, ei tiliä, hallittu, lisää lapsi
 tipTitle: Lisää lapsesi, myös ilman puhelinta
 tipBody: Lisää lapsi perheeseesi ja anna hänelle tehtäviä. Kirjautumista ei tarvita.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Pienet lapset eivät tarvitse omaa tiliä. Sinä lisäät heidät, ja he näkyvät kohdassa **Lapset**.
 
@@ -17,6 +17,6 @@ Pienet lapset eivät tarvitse omaa tiliä. Sinä lisäät heidät, ja he näkyv�
 
 Nyt voit valita lapsen, kun annat jollekulle tehtävän.
 
-Kun lapsi saa oman puhelimen, ylläpitäjä napauttaa nimen vieressä **⋮**, sitten **Muunna tiliksi…** ja kirjoittaa lapsen sähköpostiosoitteen. Lapsi saa kutsun ja säilyttää paikkansa perheessä.
+Kun lapsi saa oman puhelimen, ylläpitäjä napauttaa nimen vieressä **⋯**, sitten **Muunna tiliksi…** ja kirjoittaa lapsen sähköpostiosoitteen. Lapsi saa kutsun ja säilyttää paikkansa perheessä.
 
-> Note: Vain ylläpitäjät voivat muuttaa tai poistaa lapsen. Napauta lapsen nimen vieressä **⋮**, niin näet vaihtoehdot **Muokkaa** ja **Poista**.
+> Note: Vain ylläpitäjät voivat muuttaa tai poistaa lapsen. Napauta lapsen nimen vieressä **⋯**, niin näet vaihtoehdot **Muokkaa** ja **Poista**.

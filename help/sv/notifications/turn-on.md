@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Slå på aviseringar
 summary: Låt daili skicka påminnelser och uppdateringar från familjen till den här telefonen.
 keywords: aviseringar, notiser, slå på, tillåta, aktivera, push, meddelanden, påminnelser, behörighet, ljud
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 daili kan påminna dig om händelser, uppgifter, födelsedagar och vanor, och berätta när någon i familjen ändrar något. För det måste telefonen tillåta det.
 
@@ -16,4 +16,4 @@ daili kan påminna dig om händelser, uppgifter, födelsedagar och vanor, och be
 
 Notisen försvinner så fort aviseringar är på.
 
-> Note: daili frågar också själv under din första dag, direkt efter välkomststegen, och när du sparar något med en påminnelse.
+> Note: daili frågar också själv: under din första dag, när du sparar något med en påminnelse eller när du startar en **Fokus**-timer. En kort ruta säger först varför. Tryck på **Inte nu** så frågar inte telefonen.

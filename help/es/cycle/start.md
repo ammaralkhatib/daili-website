@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Sigue tu periodo con Ciclo
-summary: Registra tu periodo y mira cuándo podría llegar el próximo. Privado: nadie de tu familia lo ve.
+summary: Registra tu periodo y mira cuándo podría llegar el próximo. Privado: nadie de tu familia lo ve, salvo que lo compartas.
 keywords: ciclo, periodo, regla, menstruación, registrar, próximo periodo, empezó la regla, flujo, privado, ocultar, mosaico, no es para mí
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Ciclo está desactivado hasta que lo activas, y es gratis. Nadie de tu familia ve tu Ciclo, ni sabe que lo usas.
+Ciclo está desactivado hasta que lo activas, y es gratis. Nadie de tu familia ve tu Ciclo, salvo que lo compartas con tu pareja.
 
 1. Toca **Ciclo** en la pantalla de inicio o en **Ajustes** y luego **Empezar**.
 2. Elige el día en que empezó tu último periodo y tus duraciones habituales.
@@ -19,4 +19,4 @@ Hasta que toques **Ya terminó**, Ciclo cuenta tu duración habitual del periodo
 
 ¿No es para ti? Toca **No es para mí — ocultar Ciclo** debajo de **Empezar**. En **Ajustes** → **Pantalla de inicio** puedes recuperar el mosaico.
 
-> Note: Solo son estimaciones. Ciclo no es un producto sanitario ni un método anticonceptivo. Más información en las condiciones de uso en daili.app.
+> Note: Solo son estimaciones. Ciclo no es un producto sanitario ni un método anticonceptivo. Más información en las condiciones en daili.app.

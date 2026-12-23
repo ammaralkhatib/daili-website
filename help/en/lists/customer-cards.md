@@ -7,7 +7,7 @@ keywords: customer card, loyalty card, store card, membership card, barcode, qr 
 routes: /customer-cards, /customer-cards/:id
 tryIt: /customer-cards
 since: 1.19.0
-updated: 2026-12-09
+updated: 2026-12-20
 mediaPending: pictures come with the release help sync
 order: 13
 related: lists-shopping, lists-stock
@@ -18,7 +18,7 @@ Keep your family's customer cards in Daili.
 2. Tap **Scan**, **Photo** or **Type number**. Daili reads the code from a photo and keeps the photo with the card.
 3. Type the **Shop name** and tap **Save**.
 
-The wallet button at the top of every shopping and stock list opens your cards too.
+The card button at the top of every shopping and stock list opens them too.
 
 At the till, tap a card. It opens big with the barcode and the number, and the screen turns bright. It works without internet. Adding, changing and deleting need a connection.
 

@@ -3,11 +3,11 @@ id: account-avatar-ai
 title: Crie seu avatar com IA
 summary: Transforme uma selfie em um avatar no estilo daili, ou escolha o seu visual. Cada tentativa desenha 3 versões para você escolher.
 keywords: avatar, avatar ia, selfie, desenho, caricatura, foto de perfil, criar avatar, escolher visual, inteligência artificial
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-20
 ---
 ![A janela Mudar imagem. Criar avatar com IA está circulado. Em Escolha um avatar, Seus avatares de IA mostra três versões.](account-avatar-ai)
 
-1. No seu perfil, toque em **Mudar imagem** e depois em **Criar avatar com IA**. Para uma criança, os administradores usam ⋮ em **Família** → **Mudar imagem**.
+1. No seu perfil, toque em **Mudar imagem** e depois em **Criar avatar com IA**. Para uma criança, os administradores usam ⋯ em **Família** → **Mudar imagem**.
 2. **A partir de uma selfie**: toque em **Tirar uma selfie** ou **Escolher uma foto**. Só você, de frente para a câmera, com boa luz.
 3. **Escolher o visual**: escolha idade, tom de pele, cabelo e mais, e toque em **Criar avatar**. Crianças só têm esta opção: nunca usamos a foto delas.
 4. Você recebe 3 versões. Toque na sua favorita e depois em **Usar este avatar**.

@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Přidat událost
 summary: Zapiš do rodinného kalendáře návštěvu lékaře, výlet nebo zápas, ať to vidí všichni.
 keywords: přidat událost, nová událost, vytvořit událost, schůzka, termín, naplánovat, datum, záznam v kalendáři, celý den, další dny, více dní
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Novou událost hned vidí každý v rodině.
 
@@ -19,6 +19,6 @@ Stejná událost i v jiné dny, třeba směny? Klepni na **Další dny** (i na a
 
 V části **Pro** vyber, pro koho událost je, i děti. Když nikoho nevybereš, platí **Všichni**. Připomenutí a oznámení k ní dostanou jen vybraní lidé s vlastním přihlášením.
 
-**Přiložit** přidá úkol, položku nákupu, dokument nebo fotku. Po uložení se událost otevře. Když ji zavřeš, rozsvítí se tam, kam se zařadila.
+**Přiložit** přidá úkol, položku nákupu, dokument nebo fotku. Po uložení se událost otevře.
 
-> Note: Událost můžeš přidat i z domovské obrazovky: kulaté **+**, nebo **+** na kartě týdne.
+> Note: Můžeš klepnout i na **+** na domovské obrazovce nebo na obrazovce **Dnes**. Nejde internet? Klidně ulož: daili to odešle později.

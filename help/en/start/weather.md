@@ -7,7 +7,7 @@ keywords: weather, forecast, rain, temperature, location, city, wind, uv, sunris
 routes: /weather
 tryIt: /weather
 since: 1.10.0
-updated: 2026-11-29
+updated: 2026-12-20
 media: start-weather
 order: 8
 related: start-today, start-home, notifications-choose
@@ -15,7 +15,7 @@ tipTitle: The weather is on Today
 tipBody: See today's weather and when rain is coming, where you are or for a city you choose.
 tipPriority: 30
 ---
-On Home, tap the weather at the top or the **Weather** tile. The first time, tap **Use my location** or **Choose a city**.
+On Home, tap the weather at the top or **Weather**. The first time, tap **Use my location** or **Choose a city**.
 
 1. The **Weather** screen shows the next 24 hours and **10 days**.
 2. Tap a day for its hours.
@@ -23,9 +23,9 @@ On Home, tap the weather at the top or the **Weather** tile. The first time, tap
 
 ![The Weather screen with the sky, the next hours and 10 days. Today's row is circled.](start-weather)
 
-On **Today**, the weather line opens it too. To hide the weather on Today: **⋯** → **Hide weather on Today** here, or **Weather on Today** in **Settings**.
+On **Today**, tap the hours to open it too. To hide the weather on Today: **⋯** → **Hide weather on Today** here, or **Weather on Today** in **Settings**.
 
-In **Calendar**, today's or a coming day's sheet (or the tablet's day panel) shows hourly weather under the date, today from **Now**. On Home, tap the week card's events for hourly weather.
+In **Calendar**, a day's sheet (tablet: the day panel) shows hourly weather under the date, today from **Now**. On Home, tap the week card's events for it. Today on Home? It's under the week.
 
 ![Today's day sheet with the weather hour by hour under the date, starting with Now. The hours row is circled.](calendar-day-weather)
 

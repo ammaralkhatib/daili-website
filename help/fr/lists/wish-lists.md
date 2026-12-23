@@ -2,12 +2,12 @@
 id: lists-wish-lists
 title: Listes de souhaits et idées cadeaux
 summary: Note tes souhaits. Ta famille marque ce qu'elle achète, et tu ne vois jamais ce qu'elle achète.
-keywords: liste de souhaits, liste d'envies, souhaits, cadeau, anniversaire, noël, idées cadeaux, je l'achète, surprise, enfant, photo
-translatedFrom: 2026-12-10
+keywords: liste de souhaits, liste d'envies, souhaits, cadeau, anniversaire, noël, idées cadeaux, je l'achète, surprise, enfant, photo, coller
+translatedFrom: 2026-12-20
 ---
 1. Sur l'écran d'accueil, touche **Courses**, puis **+** et **Liste de souhaits**.
 2. Laisse **Moi** sous **Pour qui ?** Vérifie le **Nom** et touche **Créer**.
-3. Écris un souhait dans **Ajouter un souhait**. Ou touche **+** dans ce champ pour un **Lien**, un **Prix**, une **Note** et **Ajouter une photo**.
+3. Écris un souhait dans **Ajouter un souhait**. Ou touche **+** dans ce champ pour un **Lien**, un **Prix**, une **Note** et **Ajouter une photo**. Colle plusieurs lignes, et chacune devient un souhait.
 4. Tu as reçu le cadeau ? Coche-le.
 
 Touche un souhait pour le modifier, ou pour **Modifier** ou **Retirer** sa photo.
@@ -18,4 +18,4 @@ Des idées cadeaux pour quelqu'un ? Choisis cette personne sous **Pour qui ?** 
 
 Pour un anniversaire, choisis la personne sous **À qui est l’anniversaire ?** L'anniversaire affiche alors ses souhaits.
 
-> Note: Les modifications ont besoin d'internet. Les listes de souhaits sont aussi sur app.daili.app. Elles n'apparaissent pas dans les widgets, sur la montre ni sur les écrans muraux.
+> Note: Les modifications ont besoin d'Internet. app.daili.app a les listes de souhaits ; les widgets, la montre et les écrans muraux non.

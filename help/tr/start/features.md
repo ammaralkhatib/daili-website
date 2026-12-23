@@ -3,7 +3,7 @@ id: start-features
 title: Ana ekranda ne göreceğini seç
 summary: Ailenin kullandığı özellikleri seç. Seçimini istediğin zaman değiştirebilirsin.
 keywords: özellikler, seç, seçim, ana ekran, kutucuklar, kurulum, ilk adımlar, kapat, döngü, ne kullanılır
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 İlk aileni oluşturduktan ya da ilk ailene katıldıktan hemen sonra daili sorar: **Daili'yi ne için kullanmak istiyorsun?** Her kart işaretli başlar.
 
@@ -13,4 +13,4 @@ translatedFrom: 2026-11-26
 
 Takvim ve Aile listede yok; ana ekranda kalırlar. Seçimini istediğin zaman **Ayarlar** içindeki **Ana ekran** bölümünden değiştirebilirsin.
 
-> Note: Döngü kartı yalnızca ana ekrana bir kutucuk ekler. Döngü'nün kendisi, kutucuğa dokunup kısa kurulumu bitirdiğinde başlar. Özeldir: yalnızca bu telefonda kalır ve ailende kimse onu göremez. Sana göre değil mi? Kartın işaretini kaldır ya da kutucuğu sonra gizle.
+> Note: Döngü kartı yalnızca ana ekrana bir kutucuk ekler. Döngü'nün kendisi, kutucuğa dokunup kısa kurulumu bitirdiğinde başlar. Özeldir: sen paylaşmadıkça ailenden kimse onu görmez. Sana göre değil mi? Kartın işaretini kaldır ya da kutucuğu sonra gizle.

@@ -3,11 +3,11 @@ id: account-avatar-ai
 title: Skapa din avatar med AI
 summary: Gör en selfie till en avatar i daili-stil, eller välj ditt utseende. Varje försök ritar 3 versioner att välja mellan.
 keywords: avatar, ai-avatar, selfie, tecknad, profilbild, rita mig, skapa avatar, välj utseende
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-20
 ---
 ![Rutan Byt bild. Skapa avatar med AI är inringat. Under Välj en avatar visar Dina AI-avatarer tre versioner.](account-avatar-ai)
 
-1. Tryck på **Byt bild** i din profil och sedan på **Skapa avatar med AI**. För ett barn använder en admin ⋮ i **Familj** → **Byt bild**.
+1. Tryck på **Byt bild** i din profil och sedan på **Skapa avatar med AI**. För ett barn använder en admin ⋯ i **Familj** → **Byt bild**.
 2. **Från en selfie**: tryck på **Ta en selfie** eller **Välj ett foto**. Bara du, vänd mot kameran, i bra ljus.
 3. **Välj utseende**: välj ålder, hudton, hår och mer, och tryck sedan på **Skapa avatar**. Barn får bara det här: deras foto använder vi aldrig.
 4. Du får 3 versioner. Tryck på din favorit och sedan på **Använd den här avataren**.

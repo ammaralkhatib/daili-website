@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Følg mensen med Syklus
-summary: Registrer mensen og se når den neste kan komme. Privat: ingen i familien ser det.
+summary: Registrer mensen og se når den neste kan komme. Privat: ingen i familien ser det med mindre du deler det.
 keywords: syklus, mens, menstruasjon, registrere, anslag, neste mens, mensen startet, blødning, privat, skjul, rute, ikke noe for meg
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Syklus er av til du slår den på, og den er gratis. Ingen i familien ser Syklus-dataene dine, eller at du bruker den.
+Syklus er av til du slår den på, og den er gratis. Ingen i familien ser Syklus-dataene dine med mindre du deler dem med partneren din.
 
 1. Trykk på **Syklus** på startskjermen eller i **Innstillinger**, og så på **Kom i gang**.
 2. Velg dagen den siste mensen startet, og de vanlige lengdene dine.
@@ -19,4 +19,4 @@ Til du trykker på **Den er over**, regner Syklus med den vanlige mens-lengden d
 
 Ikke noe for deg? Trykk på **Ikke noe for meg – skjul Syklus** under **Kom i gang**. Under **Innstillinger** → **Startskjerm** henter du ruten tilbake.
 
-> Note: Bare anslag. Syklus er ikke medisinsk utstyr og ikke ment som prevensjon. Mer i vilkårene for bruk på daili.app.
+> Note: Bare anslag. Syklus er ikke medisinsk utstyr og ikke ment som prevensjon. Mer i vilkårene på daili.app.

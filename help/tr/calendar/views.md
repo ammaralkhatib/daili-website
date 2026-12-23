@@ -3,15 +3,15 @@ id: calendar-views
 title: Takvim görünümleri: ay, hafta, gün, ajanda, kişiler ve yıl
 summary: Ay, hafta, 3 gün, gün, ajanda, kişiler ve yıl arasında geçiş yap; kişiye, kategoriye ya da takvime göre filtrele.
 keywords: görünüm, ay, hafta, ajanda, filtre, kişiler, yıl, takvimi gizle, tüm etkinlikler, şeritler, hafta numarası, doğum günü çipi
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 ![Ay görünümünde takvim. Alt çubuktaki Görünüm düğmesi daire içine alınmış.](calendar-views)
 
-1. Ana ekranda hafta kartına, sonra alttaki **Görünüm** düğmesine dokun.
+1. Ana ekranda hafta kartındaki günlere dokun (hafta sabitlenmişse: takvim simgesine). Altta (tablette üstte), **Görünüm** simgesine dokun.
 2. **Ay**, **Hafta**, **3 gün**, **Gün**, **Ajanda**, **Kişiler** ya da **Yıl** seçeneğini seç. **Vardiya planı** vardiyalarını planlar.
-3. Yalnızca bazı kişiler ya da kategoriler için **Filtre** düğmesine dokun.
+3. Yalnızca bazı kişiler ya da kategoriler mi? **Filtre** simgesine dokun.
 
-Renkli şeritler bir etkinliğin kimin için olduğunu gösterir (en fazla üç kişi), yoksa kimin oluşturduğunu.
+Renkli şeritler bir etkinliğin kimin için olduğunu gösterir (en fazla üç kişi), yoksa kimin oluşturduğunu. Gün panelinde bunun yerine yüzler görünür.
 
 ![Bugünün gün paneli. Aile yemeğinde üç renkli şerit ve üç yüz var. Kart daire içine alınmış.](calendar-stripes)
 
@@ -27,6 +27,6 @@ Renkli şeritler bir etkinliğin kimin için olduğunu gösterir (en fazla üç 
 
 ![Takvimi filtrele. Aile takvimi, Okul ve İş içeren Takvimler bölümü daire içine alınmış.](calendar-filter-calendars)
 
-Dişli → **Takvimde göster** doğum günlerini, yemekleri, görevleri ve daha fazlasını, ayrıca **Hafta numaraları** seçeneğini ekler. **Öğünler kendi saatinde** her öğünü kendi saatine yerleştirir. **Ay** görünümünde doğum günü gibi özel günler, emoji ve adla renkli çiplerdir. Uzun bir etkinlik resmî tatilde de kendi satırını korur.
+Dişli → **Takvimde göster** doğum günlerini, yemekleri, görevleri, **Hafta numaraları** seçeneğini ve daha fazlasını ekler. **Öğünler kendi saatinde** her öğünü kendi saatinde gösterir.
 
 app.daili.app'te gizlenen takvimler, kategoriler ve **Tüm etkinlikler** her tarayıcıda ayrı saklanır.

@@ -7,7 +7,7 @@ keywords: home, tiles, reorder, rearrange, move, hide, show, customise, customiz
 routes: /settings/home-tiles
 tryIt: /
 since: 1.6.0
-updated: 2026-11-29
+updated: 2026-12-20
 media: start-edit-home
 order: 5
 related: start-home, start-features, cycle-start
@@ -23,9 +23,11 @@ Every tile on Home can move or hide, **Notes** too.
 
 ![The end of Home: the Family tile, then the dashed Edit Home tile, which is circled.](start-edit-home-tile)
 
-**Cycle** works like any tile. Before setup it shows only its name; a tap opens Cycle.
+**Cycle** works like any tile. Before setup, it shows only its name.
 
-You can do the same in **Settings** under **Home screen**: pick the **Tile size**, switch tiles on or off, and drag them by the handle.
+Today on your Home? Tap the round button at the bottom left, then **Edit** in **All features**.
+
+You can do the same in **Settings** → **Home screen**.
 
 Your first family's feature picks set these tiles. **Family** is the last tile until you move it.
 

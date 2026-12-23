@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Attribuer une tâche à une ou plusieurs personnes
-summary: Mets un nom sur une tâche, ou partage-la entre deux personnes, comme un couple ou un parent et un enfant.
-keywords: attribuer, responsable, donner une tâche, corvées, enfant, conjoint, qui, personne, partager, qui s'en occupe
-translatedFrom: 2026-09-30
+title: Attribuer une tâche à quelqu'un, ou la prendre toi-même
+summary: Mets un nom sur une tâche, partage-la entre plusieurs personnes, ou prends d'un geste une tâche que personne n'a encore.
+keywords: attribuer, responsable, donner une tâche, corvées, enfant, conjoint, personne, partager, je m'en occupe, prendre une tâche, rendre une tâche
+translatedFrom: 2026-12-20
 ---
-Une tâche avec un nom dessus est faite. Tu peux l'attribuer à une personne ou à plusieurs.
+Une tâche avec un nom dessus est faite. Attribue-la à une personne ou à plusieurs, ou prends-la toi-même.
 
 ![La fiche de modification d'une tâche. Le champ Qui s'en occupe, réglé sur Lena, est entouré.](lists-assign)
 
@@ -16,6 +16,8 @@ Une tâche avec un nom dessus est faite. Tu peux l'attribuer à une personne ou 
 
 La tâche affiche maintenant leurs photos, et elle compte pour chacun d'eux.
 
-Sur la même fiche, **Tâche privée** veut dire que toi seul vois la tâche. Elle ne peut alors être attribuée qu'à toi, ou à des enfants sans compte : l'activer retire donc les autres personnes.
+Personne ne l'a encore ? Touche le petit cercle pointillé avec un plus sur sa ligne, et elle est à toi. La personne qui l'a ajoutée reçoit une notification. Pour la rendre, touche ta photo, puis **Plus moi**. Les deux demandent Internet.
+
+Sur la fiche de la tâche, **Tâche privée** veut dire que toi seul peux la voir. Elle ne peut être qu'à toi ou à des enfants sans compte.
 
 > Note: Un rappel ne va qu'aux personnes qui ont un compte. Une tâche attribuée seulement à un enfant rappelle tout le monde.

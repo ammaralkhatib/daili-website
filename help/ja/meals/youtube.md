@@ -5,14 +5,14 @@ summary: 料理動画のリンクを貼り付けると、dailiが材料と手順
 keywords: youtube, 動画, レシピ動画, 料理動画, 動画を取り込む, リンク, ai, レシピを保存, ショート
 tipTitle: YouTube動画をレシピにしよう
 tipBody: 料理動画のリンクを貼り付けると、dailiが材料と手順を書いてくれます。
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 YouTubeでおいしそうな料理を見つけましたか？dailiがレシピを書きます。
 
 ![+メニューが開いた「レシピ」画面。「YouTube、Instagram、TikTokから」が丸で囲まれています。](meals-youtube)
 
 1. YouTubeアプリで、共有 → リンクをコピーをタップします。
-2. ホーム画面で**レシピ**、**+**、**YouTube、Instagram、TikTokから**の順にタップします。
+2. ホーム画面で**レシピ**、**+**、**YouTube動画から**の順にタップします。
 3. **YouTube、Instagram、TikTokのリンク**にリンクを貼り付けるか、**貼り付け**をタップします。そして**読み取る**をタップします。
 4. dailiが読み取った内容を確認して、**保存**をタップします。
 

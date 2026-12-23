@@ -3,7 +3,7 @@ id: start-edit-home
 title: Editar tu pantalla de inicio: ocultar y reordenar mosaicos
 summary: Pon arriba los mosaicos que más usas, oculta los que no necesitas y elige el tamaño de los mosaicos.
 keywords: inicio, mosaicos, reordenar, reorganizar, mover, ocultar, mostrar, personalizar, diseño, tamaño de tarjetas, ciclo
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Cada mosaico de la pantalla de inicio se puede mover u ocultar, **Notas** también.
 
@@ -16,9 +16,11 @@ Cada mosaico de la pantalla de inicio se puede mover u ocultar, **Notas** tambi�
 
 ![El final de la pantalla de inicio: el mosaico Familia y luego el mosaico punteado Editar inicio, marcado con un círculo.](start-edit-home-tile)
 
-**Ciclo** funciona como cualquier otro mosaico. Antes de configurarlo solo muestra su nombre; al tocarlo se abre Ciclo.
+**Ciclo** funciona como cualquier otro mosaico. Antes de configurarlo solo muestra su nombre.
 
-Puedes hacer lo mismo en **Ajustes**, en **Pantalla de inicio**: elige el **Tamaño de tarjetas**, activa o desactiva mosaicos, y arrástralos por el asa.
+¿Tienes Hoy en tu pantalla de inicio? Toca el botón redondo de abajo a la izquierda y luego **Editar** en **Todas las funciones**.
+
+Puedes hacer lo mismo en **Ajustes** → **Pantalla de inicio**.
 
 Las funciones que elegiste para tu primera familia definen estos mosaicos. **Familia** es el último mosaico hasta que lo muevas.
 

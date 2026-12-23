@@ -3,7 +3,7 @@ id: start-edit-home
 title: Uprav si domovskú obrazovku: skry a presuň dlaždice
 summary: Daj dlaždice, ktoré používaš najčastejšie, navrch, skry tie, ktoré nepotrebuješ, a vyber veľkosť dlaždíc.
 keywords: domovská obrazovka, dlaždice, poradie, preusporiadať, presunúť, skryť, zobraziť, prispôsobiť, rozloženie, veľkosť dlaždíc, cyklus
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Každú dlaždicu na domovskej obrazovke môžeš presunúť alebo skryť, aj **Poznámky**.
 
@@ -16,9 +16,11 @@ Každú dlaždicu na domovskej obrazovke môžeš presunúť alebo skryť, aj **
 
 ![Koniec domovskej obrazovky: dlaždica Rodina a za ňou zakrúžkovaná prerušovaná dlaždica Upraviť domovskú obrazovku.](start-edit-home-tile)
 
-**Cyklus** funguje ako každá iná dlaždica. Pred nastavením ukazuje len svoj názov; ťuknutím sa Cyklus otvorí.
+**Cyklus** funguje ako každá iná dlaždica. Pred nastavením ukazuje len svoj názov.
 
-To isté urobíš aj v **Nastavenia** v časti **Domovská obrazovka**: vyber **Veľkosť dlaždíc**, zapni alebo vypni dlaždice a presuň ich za úchyt.
+Máš na domovskej obrazovke dnešok? Ťukni na okrúhle tlačidlo vľavo dole a potom vo **Všetky funkcie** na **Upraviť**.
+
+To isté urobíš aj v **Nastavenia** → **Domovská obrazovka**.
 
 Funkcie vybrané pre prvú rodinu nastavujú tieto dlaždice. Dlaždica **Rodina** je posledná, kým ju nepresunieš.
 

@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Kundkort: visa dem i kassan
 summary: Spara kundkorten från dina butiker i Daili och visa streckkoden i kassan, även utan internet.
 keywords: kundkort, medlemskort, bonuskort, stamkundskort, lojalitetskort, streckkod, qr-kod, skanna, kassa, payback, plånbok, wallet
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Spara familjens kundkort i Daili.
 
@@ -11,7 +11,7 @@ Spara familjens kundkort i Daili.
 2. Tryck på **Skanna**, **Foto** eller **Skriv in nummer**. Daili läser koden från ett foto och sparar fotot med kortet.
 3. Fyll i **Butikens namn** och tryck på **Spara**.
 
-Plånboksikonen högst upp i varje inköps- och förrådslista öppnar också dina kort.
+Kortknappen högst upp i varje inköps- och förrådslista öppnar dem också.
 
 Tryck på ett kort i kassan. Det öppnas stort med streckkoden och numret, och skärmen blir ljus. Det fungerar även utan internet. Att lägga till, ändra och ta bort kräver en anslutning.
 

@@ -5,9 +5,9 @@ summary: Podívej se na počasí tam, kde jsi, nebo ve městě, které si vybere
 keywords: počasí, předpověď, déšť, teplota, poloha, město, vítr, uv, východ slunce, západ slunce, denní přehled, po hodinách
 tipTitle: Počasí najdeš na obrazovce Dnes
 tipBody: Podívej se na dnešní počasí a kdy přijde déšť, tam kde jsi, nebo ve městě, které si vybereš.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Na domovské obrazovce klepni na počasí nahoře nebo na dlaždici **Počasí**. Poprvé klepni na **Použít moji polohu** nebo **Vybrat město**.
+Na domovské obrazovce klepni na počasí nahoře nebo na **Počasí**. Poprvé klepni na **Použít moji polohu** nebo **Vybrat město**.
 
 1. Obrazovka **Počasí** ukazuje příštích 24 hodin a **10 dní**.
 2. Klepnutím na den uvidíš jeho hodiny.
@@ -15,9 +15,9 @@ Na domovské obrazovce klepni na počasí nahoře nebo na dlaždici **Počasí**
 
 ![Obrazovka Počasí s oblohou, příštími hodinami a 10 dny. Zakroužkovaný je řádek s dneškem.](start-weather)
 
-Na obrazovce **Dnes** ji otevře i řádek s počasím. Skrytí počasí v Dnes: tady **⋯** → **Skrýt počasí v Dnes**, nebo **Počasí v Dnes** v **Nastavení**.
+Na obrazovce **Dnes** ji otevřeš i klepnutím na počasí po hodinách. Skrytí počasí v Dnes: tady **⋯** → **Skrýt počasí v Dnes**, nebo **Počasí v Dnes** v **Nastavení**.
 
-V **Kalendář** ukazuje panel dneška nebo některého z dalších dnů (nebo panel dne na tabletu) počasí po hodinách pod datem, dnes od **Teď**. Na domovské obrazovce klepni na události na kartě týdne a uvidíš počasí po hodinách.
+V **Kalendář** ukazuje panel dne (na tabletu: boční panel dne) počasí po hodinách pod datem, dnes od **Teď**. Na domovské obrazovce ho uvidíš klepnutím na události na kartě týdne. Máš na domovské obrazovce Dnes? Je pod týdnem.
 
 ![Panel dneška s počasím po hodinách pod datem, začíná na Teď. Zakroužkovaný je řádek hodin.](calendar-day-weather)
 

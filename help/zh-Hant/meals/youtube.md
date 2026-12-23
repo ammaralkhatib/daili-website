@@ -5,14 +5,14 @@ summary: 貼上烹飪影片的連結，daili 會用你的語言幫你寫出食�
 keywords: youtube, 影片, 食譜影片, 烹飪影片, 料理影片, 匯入影片, 連結, ai, 儲存食譜, shorts
 tipTitle: 把 YouTube 影片變成食譜
 tipBody: 貼上烹飪影片的連結，daili 會幫你寫出食材和步驟。
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 在 YouTube 上看到一道好菜？daili 幫你寫出食譜。
 
 ![打開 + 選單的「食譜」畫面。「從YouTube、Instagram或TikTok」被圈起來。](meals-youtube)
 
 1. 在 YouTube App 裡，點分享 → 複製連結。
-2. 在首頁上，點**食譜**，再點 **+**，然後點**從YouTube、Instagram或TikTok**。
+2. 在首頁上，點**食譜**，再點 **+**，然後點**從YouTube影片**。
 3. 把連結貼到**YouTube、Instagram或TikTok連結**，或點**貼上**。再點**讀取**。
 4. 檢查 daili 找到的內容，再點**儲存**。
 

@@ -5,9 +5,9 @@ summary: Veja o tempo onde você está ou em uma cidade que você escolher, e ad
 keywords: tempo, previsão do tempo, chuva, temperatura, localização, cidade, vento, uv, nascer do sol, pôr do sol, resumo do dia, por hora
 tipTitle: O tempo está em Hoje
 tipBody: Veja o tempo de hoje e quando vai chover, onde você está ou em uma cidade que você escolher.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Na tela inicial, toque no tempo no alto ou no bloco **Tempo**. Na primeira vez, toque em **Usar minha localização** ou **Escolher uma cidade**.
+Na tela inicial, toque no tempo no alto ou em **Tempo**. Na primeira vez, toque em **Usar minha localização** ou **Escolher uma cidade**.
 
 1. A tela **Tempo** mostra as próximas 24 horas e **10 dias**.
 2. Toque em um dia para ver as horas dele.
@@ -15,9 +15,9 @@ Na tela inicial, toque no tempo no alto ou no bloco **Tempo**. Na primeira vez, 
 
 ![A tela Tempo com o céu, as próximas horas e 10 dias. A linha de hoje está circulada.](start-weather)
 
-Em **Hoje**, a linha do tempo também abre essa tela. Para ocultar o tempo em Hoje: **⋯** → **Ocultar o tempo em Hoje** aqui, ou **Tempo em Hoje** em **Configurações**.
+Em **Hoje**, toque nas horas para abrir essa tela também. Para ocultar o tempo em Hoje: **⋯** → **Ocultar o tempo em Hoje** aqui, ou **Tempo em Hoje** em **Configurações**.
 
-No **Calendário**, a janela de hoje ou de um dos próximos dias (ou o painel do dia no tablet) mostra o tempo hora a hora abaixo da data, hoje a partir de **Agora**. Na tela inicial, toque nos eventos do cartão da semana para ver o tempo hora a hora.
+No **Calendário**, a janela de um dia (no tablet: o painel do dia) mostra o tempo hora a hora abaixo da data, hoje a partir de **Agora**. Na tela inicial, toque nos eventos do cartão da semana para ver. Hoje está na tela inicial? Fica abaixo da semana.
 
 ![A janela de hoje com o tempo hora a hora abaixo da data, começando por Agora. A linha das horas está circulada.](calendar-day-weather)
 

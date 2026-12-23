@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Giv en opgave til en eller flere personer
-summary: Sæt et navn på en opgave, eller del den mellem to, fx et par eller en forælder og et barn.
-keywords: tildel, ansvarlig, giv opgave, pligter, barn, partner, hvem, person, del, ansvar
-translatedFrom: 2026-09-30
+title: Giv en opgave til en anden, eller tag den selv
+summary: Sæt et navn på en opgave, del den mellem flere, eller tag med ét tryk en, som ingen har endnu.
+keywords: tildel, ansvarlig, giv opgave, pligter, barn, partner, person, del, jeg gør det, tag en opgave, giv tilbage
+translatedFrom: 2026-12-20
 ---
-En opgave med et navn på bliver gjort. Du kan give den til én person eller til flere.
+En opgave med et navn på bliver gjort. Giv den til én person eller til flere, eller tag den selv.
 
 ![Arket til at redigere en opgave. Feltet Hvem gør det, sat til Lena, er markeret med en cirkel.](lists-assign)
 
@@ -16,6 +16,8 @@ En opgave med et navn på bliver gjort. Du kan give den til én person eller til
 
 Opgaven viser nu deres billeder, og den tæller med for hver af dem.
 
-På samme ark betyder **Privat opgave**, at kun du kan se opgaven. Så kan den kun gives til dig eller til børn uden login, så når du slår den til, bliver de andre personer taget af den.
+Har ingen den endnu? Tryk på den lille stiplede cirkel med et plus i rækken, så er den din. Den, der tilføjede den, får en notifikation. Vil du give den tilbage, så tryk på dit ansigt og så på **Ikke mig længere**. Begge dele kræver internet.
+
+På opgavens ark betyder **Privat opgave**, at kun du kan se den. Så kan kun du eller børn uden login have den.
 
 > Note: En påmindelse går kun til personer med login. En opgave, der kun er givet til et barn, minder alle om den.

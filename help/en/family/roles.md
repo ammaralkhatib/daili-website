@@ -7,13 +7,13 @@ keywords: role, owner, admin, member, parent, permissions, change role, transfer
 routes: /family
 tryIt: /family
 since: 1.4.0
-updated: 2026-11-29
+updated: 2026-12-20
 media: family-roles
 related: family-children, family-invite, habits-chores
 ---
 Anyone in the family can edit or delete shared events and list items.
 
-![The Members list on the Family screen with Owner and Admin labels. The Admin label and the ⋮ button next to Marco are circled.](family-roles)
+![The Members list on the Family screen with Owner and Admin labels. The Admin label and the ⋯ button next to Marco are circled.](family-roles)
 
 The **Owner** created the family. Only the owner can change roles, hand the family over or delete it.
 
@@ -26,7 +26,7 @@ When someone joins, Home asks the owner if they are a parent: **Yes, make admin*
 ![Home with the sheet Marco joined your family, Is Marco a parent?, and the buttons No, keep as member and Yes, make admin.](family-ask-parent)
 
 1. On Home, tap **Family**. Under each member's name is a short email hint.
-2. Tap **⋮** next to a person and pick **Change role…** or **Remove from family**.
+2. Tap **⋯** next to a person and pick **Change role…** or **Remove from family**.
 3. To hand the family over, tap **Transfer ownership** under **Ownership**.
 4. To delete it for everyone, tap **Delete this family or group** there and type its name (and your password, if set).
 

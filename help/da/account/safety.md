@@ -3,20 +3,22 @@ id: account-safety
 title: Sådan holder daili din families data sikre
 summary: Hvad vi gør for at beskytte dine data, hvad der bliver på din telefon, og hvordan du bevarer kontrollen.
 keywords: sikker, sikkerhed, privatliv, databeskyttelse, gdpr, kryptering, adgangskode, tillid, hacket, hvem kan se, er daili sikker, persondata
-translatedFrom: 2026-11-08
+translatedFrom: 2026-12-20
 ---
-**Kun familien.** Kun din familie ser dine data, plus links, skærme eller apps, du tilføjer. Private punkter (**Kun mig**, **Privat begivenhed**) forbliver skjulte for familien.
+**Kun familien.** Kun din familie ser dine data, plus links, skærme eller apps, du tilføjer. Private punkter (**Kun mig**, **Privat begivenhed**) forbliver skjulte.
 
-**Beskyttet.** Appen, webappen og websitet bruger kun HTTPS. Adgangskoder gemmes som en envejs-hash, som ingen kan læse.
+**Beskyttet.** Kun HTTPS. Adgangskoder gemmes som en hash. Vores server står i EU (GDPR) hos Host Europe.
 
-**I EU.** Vores server står hos Host Europe og er omfattet af GDPR.
+**På din telefon.** **Cyklus**, **Dokumenter**, **Billeder** og telefonens kalendere når kun frem til os, hvis du kopierer eller deler noget.
 
-**På din telefon.** **Cyklus**, **Dokumenter**, **Billeder** og telefonens kalendere når kun frem til os, hvis du kopierer noget over i daili.
+**Låst.** Chatten, delte mapper, delte dele af din cyklus og din position på kortet er end-to-end-krypteret.
 
-**Ingen reklamer, ingen sporing, intet salg af data.** Den indbyggede AI (kun for voksne) sender kun data til Google (Gemini), når du starter den, og aldrig til træning af AI.
+**Først en forklaring.** daili siger hvorfor, før din telefon spørger om notifikationer, placering, mikrofon, kalender eller kontakter.
 
-**Du har kontrollen.** **Download mine data** og **Slet konto** finder du i din profil. Vi gennemgår sikkerheden regelmæssigt og retter problemer med det samme.
+**Ingen reklamer, ingen sporing, intet salg af data.** Den indbyggede AI (kun for voksne) sender kun data til Google (Gemini), når du starter den, ikke til træning.
 
-> Note: daili er ikke end-to-end-krypteret. Vores server læser dine punkter til påmindelser og synkronisering. Kun dailis udvikler har administratoradgang.
+**Du har kontrollen.** **Download mine data** og **Slet konto** finder du i din profil.
 
-Har du fundet et sikkerhedsproblem? Send en mail til support@daili.app med "Sikkerhed" i emnelinjen.
+> Note: Resten er ikke end-to-end-krypteret: vores server læser det til påmindelser og synkronisering. Kun dailis udvikler har administratoradgang.
+
+Sikkerhedsproblem? Skriv til support@daili.app.

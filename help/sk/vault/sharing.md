@@ -3,9 +3,9 @@ id: vault-sharing
 title: Zdieľanie priečinkov a albumov s rodinou
 summary: Zdieľaj jeden priečinok v Dokumentoch alebo album vo Fotkách s jednou rodinou. Súbory zostanú zamknuté a dostanú sa do každého telefónu v rodine.
 keywords: zdieľať, zdieľanie, rodinný priečinok, zdieľaný priečinok, zdieľaný album, šifrované, end-to-end, zamknuté, ipad, nedávno vymazané, vrátiť späť, prestať zdieľať
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Na priečinku alebo albume (alebo v ňom) ťukni na **⋮** a potom na **Zdieľať s: …**. Alebo v časti **Upraviť** zapni **Zdieľať s rodinou**.
+1. Na priečinku alebo albume (alebo v ňom) ťukni na **⋯** a potom na **Zdieľať s: …**. Alebo v časti **Upraviť** zapni **Zdieľať s rodinou**.
 2. Skontroluj, kto ho dostane, a ťukni na **Zdieľať s rodinou**.
 
 Každý, kto má prihlásenie, ho dostane do všetkých svojich telefónov; deti bez prihlásenia nie.

@@ -3,9 +3,9 @@ id: notifications-choose
 title: Kiezen welke meldingen je krijgt, en stille uren
 summary: Zet elke soort melding aan of uit, en houd je avonden en nachten rustig.
 keywords: stille uren, te veel meldingen, uitzetten, dempen, nacht, slapen, boodschappen doen, wijzigingen in het gezin, herinneringen, maaltijdwensen, dagelijkse samenvatting, rekeningen
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Jij kiest wat daili je laat weten.
+Kies wat daili je laat weten.
 
 ![Meldingsinstellingen. De schakelaar Iemand gaat boodschappen doen, onder Wijzigingen in het gezin (wat leden doen), is omcirkeld.](notifications-choose)
 
@@ -18,8 +18,8 @@ Jij kiest wat daili je laat weten.
 
 Op de iPhone toont **Volgende afspraak op toegangsscherm & Dynamic Island** herinneringen tot 1 uur voor een afspraak daar, niet als banners.
 
-Tijdens stille uren wachten wijzigingen in het gezin, behalve **Iemand gaat boodschappen doen**. Meldingen over gewoontes worden ook tegengehouden. Herinneringen voor afspraken, taken en verjaardagen komen gewoon door.
+Tijdens stille uren wachten wijzigingen in het gezin, behalve **Iemand gaat boodschappen doen**. Meldingen over gewoontes worden ook tegengehouden. Locatiemeldingen en herinneringen voor afspraken, taken en verjaardagen komen gewoon door.
 
-Je dagelijkse samenvatting staat in **Agenda-instellingen** → **Dagelijkse samenvatting**.
+**Dagelijkse samenvatting** staat in **Agenda-instellingen**.
 
-> Note: Deze schakelaars horen bij jouw account. Iedereen in het gezin kiest zijn eigen.
+> Note: Deze schakelaars horen bij jouw account. Iedereen kiest zijn eigen.

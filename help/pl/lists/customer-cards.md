@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Karty klienta: pokaż je przy kasie
 summary: Trzymaj karty klienta ze swoich sklepów w Daili i pokaż kod kreskowy przy kasie, nawet bez internetu.
 keywords: karta klienta, karta lojalnościowa, karta stałego klienta, karta członkowska, karta sklepowa, kod kreskowy, kod qr, skanuj, kasa, payback, portfel
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Trzymaj karty klienta swojej rodziny w Daili.
 
@@ -11,7 +11,7 @@ Trzymaj karty klienta swojej rodziny w Daili.
 2. Dotknij **Skanuj**, **Zdjęcie** albo **Wpisz numer**. Daili odczyta kod ze zdjęcia i zachowa zdjęcie przy karcie.
 3. Wypełnij pole **Nazwa sklepu** i dotknij **Zapisz**.
 
-Ikona portfela na górze każdej listy zakupów i listy zapasów też otwiera twoje karty.
+Przycisk karty na górze każdej listy zakupów i listy zapasów też je otwiera.
 
 Przy kasie dotknij karty. Otworzy się w dużym rozmiarze z kodem kreskowym i numerem, a ekran się rozjaśni. Działa to bez internetu. Dodawanie, zmienianie i usuwanie wymaga połączenia.
 

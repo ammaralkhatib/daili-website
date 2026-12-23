@@ -7,18 +7,18 @@ keywords: view, month, week, agenda, filter, people, year, hide calendar, all ev
 routes: /calendar, /calendar/settings
 tryIt: /calendar
 since: 1.0.0
-updated: 2026-12-10
+updated: 2026-12-20
 media: calendar-views
 order: 1
 related: calendar-add-event, calendar-search, calendar-categories, calendar-phone-calendars, budget-bills, calendar-shift-plan, meals-meal-times
 ---
 ![The calendar in Month view. The View button in the bottom bar is circled.](calendar-views)
 
-1. On Home, tap the week card, then **View** at the bottom.
+1. On Home, tap the days on the week card (with a pinned week: its calendar icon). At the bottom (tablet: top), tap the **View** icon.
 2. Pick **Month**, **Week**, **3 days**, **Day**, **Agenda**, **People** or **Year**. **Shift plan** plans your shifts.
-3. For only some people or categories, tap **Filter**.
+3. Only some people or categories? Tap the **Filter** icon.
 
-Coloured stripes show who an event is for (up to three), else who made it.
+Coloured stripes show who an event is for (up to three), else who made it. A day's sheet shows faces instead.
 
 ![Today's day sheet. Family dinner has three coloured stripes and three faces. The card is circled.](calendar-stripes)
 
@@ -34,6 +34,6 @@ Under **Calendars** in **Filter**, hide **Family calendar** or a linked or phone
 
 ![Filter the calendar. The Calendars section with Family calendar, School and Work is circled.](calendar-filter-calendars)
 
-The gear → **Show on calendar** adds birthdays, meals, to-dos and more, and **Week numbers**. **Meals at their time** shows meals at their hour. In **Month**, celebrations like birthdays are coloured chips with emoji and name. A long event keeps its line on a holiday.
+The gear → **Show on calendar** adds birthdays, meals, to-dos, **Week numbers** and more. **Meals at their time** shows meals at their hour.
 
 On app.daili.app, hidden calendars, categories and **All events** stay per browser.

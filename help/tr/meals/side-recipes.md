@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Alt tarifler: yemeğinin yanına pilav, sos ya da salata
 summary: Başka tarifleri bir ana yemeğe bağla. Onun sayfasında görünür, porsiyonlarıyla birlikte değişir ve onunla alışveriş listesine gider.
 keywords: alt tarif, yan yemek, garnitür, sos, pilav, salata, ana yemek, tarifleri bağla, kullanıldığı tarifler, porsiyon, alışveriş listesi
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Alt tarif, başka bir tarifle birlikte pişirdiğin bir tariftir; örneğin pilav ya da bir sos.
 
-1. Ana tarifi aç, **⋮** simgesine, sonra **Düzenle** seçeneğine dokun.
+1. Ana tarifi aç, **⋯** simgesine, sonra **Düzenle** seçeneğine dokun.
 2. En altta, **Alt tarifler** altında **Alt tarif ekle** seçeneğine dokun.
 3. Tarifleri işaretle ve **2 tane ekle** gibi görünen düğmeye dokun.
 4. **Kaydet** düğmesine dokun.

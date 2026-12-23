@@ -1,21 +1,24 @@
 ---
 id: lists-steps
 title: Trin i en opgave
-summary: Del en stor opgave op i små trin, og sæt flueben ved dem et ad gangen.
-keywords: trin, delopgaver, underopgaver, tjekliste, i en opgave, del op, små trin, fremskridt, flueben, pakkeliste
-translatedFrom: 2026-11-30
+summary: Del en stor opgave op i små trin, giv et trin sin egen dag, og sæt flueben ved dem et ad gangen.
+keywords: trin, delopgaver, underopgaver, tjekliste, i en opgave, del op, små trin, fremskridt, dag for et trin, næste trin, indsæt
+translatedFrom: 2026-12-20
 ---
-Del en stor opgave, som »Pak til rejsen«, op i små trin. Sæt flueben ved dem et ad gangen.
+Del en stor opgave, som »Pak til rejsen«, op i små trin.
 
 1. Åbn en opgaveliste, og tryk på en opgave.
 2. Tryk på **Tilføj et trin** under **Navn**.
-3. Skriv et trin, som »Pas«, og tryk på Enter. En ny linje åbner til det næste.
-4. Trin gemmes med det samme. I en ny opgave (den lille pil, **Tilføj med detaljer**) gemmes de, når du trykker på **Gem**.
+3. Skriv et trin, og tryk på Enter. Eller indsæt flere linjer: hver linje bliver til et trin.
+4. Vil du give et trin en dag, så tryk på den lille kalender ved siden af det.
+5. Trin gemmes med det samme; i en ny opgave med **Gem**.
 
-I listen viser rækken, hvor langt du er, som 2/5. Tryk på den runde pil for at se trinnene og sætte flueben ved dem lige der.
+Dagen vises under trinnet, med rødt når trinnet er forsinket. Fra den dag viser I dag opgaven med »Næste trin: …«. Det sender ingen påmindelse.
 
-> Note: Sætter du flueben ved det sidste trin, får opgaven flueben. Sætter du flueben ved opgaven, får alle dens trin flueben. En gentagen opgave starter hver ny runde med alle trin åbne.
+Listen viser, hvor langt du er, som 2/5. Tryk på den runde pil dér for at sætte flueben ved trin.
 
-> Note: Kun opgavelister har trin, op til 50 pr. opgave. I appen virker flueben uden internet, undtagen ved gentagne opgaver. Andre ændringer af trin kræver internet.
+> Note: Det sidste flueben sætter også flueben ved opgaven; et flueben ved opgaven sætter flueben ved alle trin. I gentagne opgaver åbner trinnene igen, og deres dage flytter med.
 
-På app.daili.app kan du tilføje trin til opgaver, du allerede har.
+> Note: Op til 50 trin pr. opgave. Offline kan du kun sætte flueben, og ikke ved gentagne opgaver.
+
+app.daili.app har trin, men ikke dage for trin.

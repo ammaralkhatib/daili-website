@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Přiřadit úkol jednomu nebo více lidem
-summary: Dej úkolu jméno, nebo ho rozděl mezi dva lidi, třeba pár nebo rodiče s dítětem.
-keywords: přiřadit, přiřazení, zadat úkol, povinnosti, dítě, partner, kdo, osoba, rozdělit, zodpovědný
-translatedFrom: 2026-09-30
+title: Přiřadit někomu úkol, nebo si ho vzít
+summary: Dej úkolu jméno, rozděl ho mezi víc lidí, nebo si jedním klepnutím vezmi ten, který ještě nikdo nemá.
+keywords: přiřadit, přiřazení, zadat úkol, povinnosti, dítě, partner, osoba, rozdělit, udělám to, vzít si úkol, vrátit
+translatedFrom: 2026-12-20
 ---
-Úkol se jménem se udělá. Můžeš ho přiřadit jednomu člověku, nebo několika.
+Úkol se jménem se udělá. Přiřaď ho jednomu člověku nebo několika, nebo si ho vezmi.
 
 ![Panel Upravit položku u úkolu. Zakroužkované je pole Přiřazeno s vybranou Lenou.](lists-assign)
 
@@ -16,6 +16,8 @@ translatedFrom: 2026-09-30
 
 Úkol teď ukazuje jejich obrázky a počítá se každému z nich.
 
-Ve stejném panelu **Soukromý úkol** znamená, že úkol vidíš jen ty. Pak ho jde přiřadit jen tobě nebo dětem bez vlastního přihlášení, takže když ho zapneš, ostatní lidi se z úkolu odeberou.
+Ještě ho nikdo nemá? Klepni na malý čárkovaný kroužek s plusem v jeho řádku a je tvůj. Kdo ho přidal, dostane oznámení. Když ho chceš vrátit, klepni na svůj obličej a pak na **Už ne já**. Obojí potřebuje internet.
+
+V panelu úkolu **Soukromý úkol** znamená, že ho vidíš jen ty. Mít ho můžeš jen ty nebo děti bez vlastního přihlášení.
 
 > Note: Připomenutí dostanou jen lidé s vlastním přihlášením. Úkol přiřazený jen dítěti připomene všem.

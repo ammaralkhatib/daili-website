@@ -3,7 +3,7 @@ id: notes-pictures-voice
 title: Foto, gambar tangan, dan suara dalam catatan
 summary: Tambahkan foto, gambar tangan, atau rekaman suara ke catatan, dan pilih tempat file ini disimpan.
 keywords: gambar, foto, tangkapan layar, gambar tangan, menggambar, suara, rekaman, dikte, teks dalam gambar, cloud daili, penyimpanan, cadangan
-translatedFrom: 2026-11-10
+translatedFrom: 2026-12-20
 ---
 Catatan bisa berisi gambar atau rekaman saja, sesuai urutan Anda menambahkannya. Ketuk salah satu untuk membukanya.
 
@@ -11,7 +11,7 @@ Catatan bisa berisi gambar atau rekaman saja, sesuai urutan Anda menambahkannya.
 
 1. **Foto**: **Kamera**, **Galeri foto**, **Tempel gambar**. Aplikasi lain: Bagikan → **daili**, hingga 10 gambar.
 2. **Gambar**, setelah **Tautan**, membuka papan gambar. **Edit gambar** hanya berfungsi di ponsel tempat gambar itu dibuat.
-3. **Suara** merekam hingga 10 menit.
+3. **Suara** merekam hingga 10 menit. Pertama kali, daili menjelaskan mengapa perlu mikrofon: ketuk **Lanjutkan**.
 4. Saat Anda mengetik, mikrofon di sebelah **B** mengetik ucapan Anda, dengan pengenalan suara di ponsel Anda.
 5. daili membaca teks dalam gambar di ponsel Anda. Buka gambar untuk **Tambahkan ke catatan**; pencarian juga menemukan teks itu.
 

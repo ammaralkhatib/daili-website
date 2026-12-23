@@ -3,7 +3,7 @@ id: notes-pictures-voice
 title: Bilder, tegninger og stemme i et notat
 summary: Legg til bilder, en tegning eller et lydopptak i et notat, og velg hvor disse filene skal ligge.
 keywords: bilde, foto, skjermbilde, tegning, tegne, stemme, opptak, diktering, tekst i bilde, daili-skyen, lagring, sikkerhetskopi
-translatedFrom: 2026-11-10
+translatedFrom: 2026-12-20
 ---
 Et notat kan være bare bilder eller et opptak, i den rekkefølgen du la dem til. Trykk på ett for å åpne det.
 
@@ -11,7 +11,7 @@ Et notat kan være bare bilder eller et opptak, i den rekkefølgen du la dem til
 
 1. **Bilde**: **Kamera**, **Bildebibliotek**, **Lim inn bilde**. Andre apper: Del → **daili**, opptil 10 bilder.
 2. **Tegn**, etter **Lenke**, åpner tegneflaten. **Rediger tegning** fungerer bare på telefonen tegningen ble laget på.
-3. **Stemme** tar opp i opptil 10 minutter.
+3. **Stemme** tar opp i opptil 10 minutter. Første gang sier daili hvorfor den trenger mikrofonen: trykk på **Fortsett**.
 4. Mens du skriver, skriver mikrofonen ved siden av **B** det du sier, med telefonens talegjenkjenning.
 5. daili leser tekst i bilder på telefonen din. Åpne et bilde for å trykke på **Legg til i notatet**; søket finner teksten der.
 

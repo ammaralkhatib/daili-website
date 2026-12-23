@@ -3,9 +3,9 @@ id: vault-sharing
 title: Bagikan folder dan album dengan keluarga Anda
 summary: Bagikan satu folder Dokumen atau album Foto dengan satu keluarga. Berkas tetap terkunci dan masuk ke setiap ponsel keluarga.
 keywords: bagikan, berbagi, folder keluarga, folder bersama, album bersama, terenkripsi, end-to-end, terkunci, ipad, baru dihapus, pulihkan, berhenti berbagi
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Ketuk **⋮** di folder atau album (atau di dalamnya), lalu **Bagikan dengan …**. Atau nyalakan **Bagikan dengan keluarga** di **Edit**.
+1. Ketuk **⋯** di folder atau album (atau di dalamnya), lalu **Bagikan dengan …**. Atau nyalakan **Bagikan dengan keluarga** di **Edit**.
 2. Periksa siapa yang menerimanya, lalu ketuk **Bagikan dengan keluarga**.
 
 Setiap orang yang punya akun menerimanya di semua ponselnya; anak tanpa akun tidak menerimanya.

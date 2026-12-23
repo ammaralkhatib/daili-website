@@ -3,13 +3,13 @@ id: family-activity
 title: Voir qui a changé quoi
 summary: La liste d'activité montre ce que ta famille a ajouté, modifié ou supprimé, et qui l'a fait. Tu peux l'effacer rien que pour toi.
 keywords: activité, historique, changements, qui a modifié, qui a supprimé, nouveautés, cloche, fil, journal, effacer
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-20
 ---
 Tout le monde peut modifier un événement ou une liste partagés. La liste d'activité montre qui l'a fait.
 
 ![La liste d'activité avec des lignes comme Liste archivée et Liste restaurée. Le bouton Effacer est entouré.](family-activity)
 
-1. Sur l'écran d'accueil, touche la cloche en haut à droite. Un chiffre dessus veut dire qu'il y a du nouveau.
+1. Sur l'écran d'accueil, touche la cloche dans la barre en bas. Un chiffre dessus veut dire qu'il y a du nouveau.
 2. Fais défiler la liste. Les changements sont regroupés sous **Aujourd'hui**, **Hier** et des dates plus anciennes.
 3. Touche un changement pour ouvrir l'événement, la liste ou la recette concernés.
 4. Pour vider la liste, touche **Effacer** en haut et confirme.

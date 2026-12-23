@@ -5,9 +5,9 @@ summary: Zie het weer waar je bent of voor een stad die je kiest, en zet het in 
 keywords: weer, weerbericht, regen, temperatuur, locatie, stad, wind, uv, zonsopkomst, zonsondergang, dagoverzicht, per uur
 tipTitle: Het weer staat op Vandaag
 tipBody: Zie het weer van vandaag en wanneer er regen komt, waar je bent of voor een stad die je kiest.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Tik op het startscherm bovenaan op het weer of op de tegel **Weer**. De eerste keer tik je op **Mijn locatie gebruiken** of **Kies een stad**.
+Tik op het startscherm bovenaan op het weer of op **Weer**. De eerste keer tik je op **Mijn locatie gebruiken** of **Kies een stad**.
 
 1. Het scherm **Weer** toont de komende 24 uur en **10 dagen**.
 2. Tik op een dag om de uren te zien.
@@ -15,9 +15,9 @@ Tik op het startscherm bovenaan op het weer of op de tegel **Weer**. De eerste k
 
 ![Het scherm Weer met de lucht, de komende uren en 10 dagen. De rij van vandaag is omcirkeld.](start-weather)
 
-Op **Vandaag** opent de weerregel het ook. Het weer op Vandaag verbergen: hier **⋯** → **Weer op Vandaag verbergen**, of **Weer op Vandaag** in **Instellingen**.
+Op **Vandaag** tik je op de uren om het ook te openen. Het weer op Vandaag verbergen: hier **⋯** → **Weer op Vandaag verbergen**, of **Weer op Vandaag** in **Instellingen**.
 
-In de **Agenda** toont het venster van vandaag of een komende dag (of het dagpaneel op de tablet) het weer per uur onder de datum, vandaag vanaf **Nu**. Tik op het startscherm in de weekkaart op de afspraken voor het weer per uur.
+In de **Agenda** toont het venster van een dag (tablet: het dagpaneel) het weer per uur onder de datum, vandaag vanaf **Nu**. Op het startscherm tik je daarvoor in de weekkaart op de afspraken. Vandaag op je startscherm? Dan staat het onder de week.
 
 ![Het venster van vandaag met het weer per uur onder de datum, te beginnen met Nu. De rij met de uren is omcirkeld.](calendar-day-weather)
 

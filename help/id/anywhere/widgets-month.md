@@ -1,17 +1,19 @@
 ---
 id: anywhere-widgets-month
 title: Widget Bulan
-summary: Lihat satu bulan penuh di layar utama, ganti bulan, dan buka sebuah hari dengan satu ketukan.
-keywords: widget bulan, bulan, widget kalender, layar utama, widget, widget besar, transparan, latar belakang, bulan depan, iphone, ipad, android
-translatedFrom: 2026-12-10
+summary: Lihat sebulan, seminggu, atau sehari di layar utama, dan buka sebuah hari langsung di dalam widget.
+keywords: widget bulan, bulan, widget minggu, widget hari, tampilan, widget kalender, layar utama, transparan, latar belakang, iphone, ipad, android
+translatedFrom: 2026-12-20
 ---
-Widget **Bulan** menampilkan satu bulan penuh dari kalender Anda.
+Widget **Bulan** menampilkan sebulan, seminggu, atau sehari dari kalender Anda.
 
-1. Tambahkan seperti widget daili lainnya. Di iPhone, pilih ukuran besar (di iPad juga ekstra besar). Di Android, widget ini memakai 4×4; Anda bisa mengecilkannya sampai 3×3.
-2. Ketuk panah di atas untuk mengganti bulan, dari bulan lalu sampai 3 bulan ke depan.
-3. Ketuk **Hari ini** atau nama bulan untuk kembali ke bulan ini.
-4. Ketuk sebuah hari untuk membukanya di kalender. **+** menambahkan acara.
+1. Tambahkan seperti widget daili lainnya. Di iPhone, pilih ukuran sedang atau besar (di iPad juga ekstra besar). Di Android, ukurannya 4×4 dan bisa dikecilkan sampai 3×3.
+2. Di pengaturan widget, pilih **Bulan**, **Minggu**, atau **Hari** di bawah **Tampilan**.
+3. Panah bergerak dari bulan lalu sampai 3 bulan ke depan. **Hari ini** atau judulnya membawa Anda kembali.
+4. Ketuk sebuah hari untuk melihat acaranya di dalam widget. Tombol di kiri atas untuk kembali.
 
-Di Android, pengaturan widget (saat Anda menambahkannya, atau tekan lama lalu Konfigurasi ulang) punya **Latar belakang** untuk membuatnya tembus pandang (100, 75, 50, 25, atau 0 %). Di widget yang sempit, hari menampilkan titik dan tidak ada **+**.
+**+** menambahkan acara.
 
-> Note: Di iPhone, panah butuh iOS 17 atau lebih baru. Setiap malam, widget kembali ke bulan ini.
+Di Android, pengaturannya juga punya **Latar belakang** untuk membuatnya tembus pandang (100, 75, 50, 25, atau 0 %). Di widget yang sempit, tampilan bulan memakai titik dan tidak ada **+**.
+
+> Note: Di iPhone, **Tampilan**, panah, ukuran sedang, dan melihat hari di dalam widget butuh iOS 17 atau lebih baru. Setiap malam, widget kembali ke hari ini.

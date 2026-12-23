@@ -3,7 +3,7 @@ id: vault-where
 title: Dove vengono conservati documenti e foto
 summary: Documenti e Foto restano su questo telefono. daili non carica mai online una cartella o un album che non condividi; il backup del telefono può conservarli.
 keywords: backup, copia di sicurezza, cloud, sincronizzare, privato, sicuro, nuovo telefono, telefono perso, documenti, foto, condividere, dove
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Documenti e Foto sono il tuo cassetto privato, conservato su questo telefono.
 
@@ -16,6 +16,6 @@ Documenti e Foto sono il tuo cassetto privato, conservato su questo telefono.
 
 I file condivisi viaggiano con crittografia end-to-end: daili non può aprirli; aspettano sul nostro server al massimo 30 giorni. Vedi **Condividi cartelle e album con la famiglia**.
 
-daili tiene una sua copia: eliminare un file qui non elimina mai l'originale. Tieni gli originali importanti anche altrove.
+daili tiene una sua copia: eliminare un file qui non elimina mai l'originale. Tieni gli originali altrove.
 
-> Note: Un file allegato a un evento dice **Solo su questo dispositivo**. La tua famiglia vede l'evento, non il file.
+> Note: Con Daili Plus, la tua famiglia vede i file che alleghi a un evento condiviso. Senza Plus, restano **Solo su questo dispositivo**.

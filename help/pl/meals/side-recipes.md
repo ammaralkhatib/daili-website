@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Przepisy składowe: ryż, sos albo sałatka do twojego dania
 summary: Połącz inne przepisy z daniem głównym. Pokazują się na jego stronie, przeliczają się razem z jego porcjami i trafiają z nim na listę zakupów.
 keywords: przepis składowy, dodatek, sos, ryż, sałatka, danie główne, połącz przepisy, części, należy do, porcje, lista zakupów
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Przepis składowy to przepis, który gotujesz razem z innym, na przykład ryż albo sos.
 
-1. Otwórz przepis główny, dotknij **⋮**, a potem **Edytuj**.
+1. Otwórz przepis główny, dotknij **⋯**, a potem **Edytuj**.
 2. Na końcu, w sekcji **Przepisy składowe**, dotknij **Dodaj przepis składowy**.
 3. Zaznacz przepisy i dotknij przycisku, na przykład **Dodaj 2**.
 4. Dotknij **Zapisz**.

@@ -1,19 +1,19 @@
 ---
 id: cycle-privacy
 title: Pripomienky Cyklu, zámok, kalendár a tvoje údaje
-summary: Nastav si súkromné pripomienky, zamkni Cyklus, zobraz ho vo svojom kalendári a nechaj si údaje v telefóne.
+summary: Nastav si súkromné pripomienky, zamkni Cyklus, zobraz ho vo svojom kalendári a pozri sa, kde sú tvoje údaje.
 keywords: pripomienka, zámok, face id, odtlačok prsta, súkromie, kalendár, export, import, záloha, vymazať
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-V Cykle ťukni na ozubené koliesko, otvoria sa **Nastavenia cyklu**.
+V Cykle ťukni na ozubené koliesko.
 
-1. **Pripomienky**: **Pripomienka menštruácie** príde pár dní vopred. **Pýtať sa, či začala menštruácia** sa opýta deň po očakávanom rozsahu. Na uzamknutej obrazovke sa ukáže len „Máš pripomienku. Ťuknutím ju otvoríš“.
-2. **Súkromie**: **Zamknúť Cyklus** si vypýta Face ID, odtlačok prsta alebo kód telefónu. Prepínač aplikácií Cyklus skryje a Android zablokuje jeho snímky obrazovky. **Zobraziť jasný text na uzamknutej obrazovke** ukáže celé pripomienky.
-3. Tiež v časti **Súkromie**, **Zobraziť v mojom kalendári**: kalendár v telefóne ukáže kvapku, plnú pri zapísaných dňoch, obrys pri predpovedaných. Rodina to nikdy neuvidí.
-4. **Importovať (CSV)** vráti súbor z **Exportovať (CSV)** a dni, ktoré tu už sú, ponechá.
+1. **Pripomienky**: **Pripomienka menštruácie** príde pár dní vopred. **Pýtať sa, či začala menštruácia** sa opýta po očakávanom rozsahu. Na uzamknutej obrazovke sa ukáže len „Máš pripomienku. Ťuknutím ju otvoríš“.
+2. **Súkromie**: **Zamknúť Cyklus** si vypýta Face ID, odtlačok prsta alebo kód telefónu. Prepínač aplikácií ho skryje, Android zablokuje jeho snímky obrazovky. **Zobraziť jasný text na uzamknutej obrazovke** ukáže celé pripomienky.
+3. Tiež tam, **Zobraziť v mojom kalendári**: kalendár v tomto telefóne ukáže kvapku, plnú pri zapísaných dňoch, obrys pri predpovedaných. Rodina to nikdy neuvidí.
+4. **Importovať (CSV)** vráti súbor z **Exportovať (CSV)**. Dni, ktoré tu už sú, zostanú.
 
 ![Nastavenia cyklu s bežnými dĺžkami, Pripomienkami s prepínačom zásob a časťou Súkromie. Zakrúžkované je Zamknúť Cyklus.](cycle-settings)
 
-Tvoje údaje zostávajú v tomto telefóne a v jeho zálohe, nikdy nie na serveri daili. Nechaj zapnuté iCloud Backup alebo zálohu Google.
+Tvoje údaje zostávajú v tomto telefóne a v jeho zálohe, okrem častí, ktoré zdieľaš s blízkou osobou. Tie sa posielajú zamknuté: daili ich nemôže prečítať. Nechaj túto zálohu zapnutú.
 
-> Note: Po odhlásení prestanú pripomienky. Vymazaním účtu v aplikácii sa údaje v tomto telefóne zmažú. Viac v našich zásadách ochrany súkromia.
+> Note: Po odhlásení prestanú pripomienky. Vymazaním účtu v aplikácii sa údaje v tomto telefóne zmažú. Pozri naše zásady ochrany súkromia.

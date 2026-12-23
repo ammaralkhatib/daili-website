@@ -5,9 +5,9 @@ summary: Guarda il meteo dove sei o per una città che scegli, e aggiungilo al t
 keywords: meteo, previsioni, pioggia, temperatura, posizione, città, vento, uv, alba, tramonto, riepilogo giornaliero, ora per ora
 tipTitle: Il meteo è su Oggi
 tipBody: Guarda il meteo di oggi e quando arriva la pioggia, dove sei o per una città che scegli.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Nella schermata iniziale, tocca il meteo in alto o il riquadro **Meteo**. La prima volta, tocca **Usa la mia posizione** o **Scegli una città**.
+Nella schermata iniziale, tocca il meteo in alto o **Meteo**. La prima volta, tocca **Usa la mia posizione** o **Scegli una città**.
 
 1. La schermata **Meteo** mostra le prossime 24 ore e **10 giorni**.
 2. Tocca un giorno per vederne le ore.
@@ -15,9 +15,9 @@ Nella schermata iniziale, tocca il meteo in alto o il riquadro **Meteo**. La pri
 
 ![La schermata Meteo con il cielo, le prossime ore e 10 giorni. La riga di oggi è cerchiata.](start-weather)
 
-Anche su **Oggi** la riga del meteo la apre. Per nascondere il meteo su Oggi: **⋯** → **Nascondi il meteo su Oggi** qui, oppure **Meteo su Oggi** in **Impostazioni**.
+Su **Oggi**, tocca le ore per aprire la stessa pagina. Per nascondere il meteo su Oggi: **⋯** → **Nascondi il meteo su Oggi** qui, oppure **Meteo su Oggi** in **Impostazioni**.
 
-In **Calendario**, il pannello di oggi o di un giorno futuro (o il pannello del giorno sul tablet) mostra il meteo ora per ora sotto la data, oggi a partire da **Ora**. Nella schermata iniziale, tocca gli eventi della scheda della settimana per il meteo ora per ora.
+In **Calendario**, il pannello di un giorno (tablet: il pannello del giorno) mostra il meteo ora per ora sotto la data, oggi a partire da **Ora**. Nella schermata iniziale, tocca gli eventi della scheda della settimana per vederlo. Oggi è nella schermata iniziale? Lo trovi sotto la settimana.
 
 ![Il pannello di oggi con il meteo ora per ora sotto la data, a partire da Ora. La riga delle ore è cerchiata.](calendar-day-weather)
 

@@ -3,7 +3,7 @@ id: meals-find
 title: Găsește rețete: căutare, sortare și etichete proprii
 summary: Caută rețete după titlu sau ingredient, sortează lista și grupează rețetele cu etichetele proprii ale familiei tale.
 keywords: caută, găsește, ingredient, etichete, gătite recent, filtru, sortare, cele mai noi, cele mai rapide, fără gluten, preferate, gestionează etichetele
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Pe ecranul **Rețete**, apasă pe lupă și scrie un cuvânt. Căutarea se uită în titlu și în fiecare ingredient, așa că „dovleac” găsește orice rețetă cu dovleac.
 
@@ -18,7 +18,7 @@ Etichetele sunt marcajele proprii ale familiei tale, cum ar fi Petrecere sau Fă
 ![Rândul de filtre cu Petrecere ales. Apar doar Lasagna bunicii și Clătite pufoase.](meals-tags)
 
 1. Apasă pe **Etichetă nouă** în rândul de filtre sau la **Etichete** în formularul rețetei. Dă-i un nume, alege o culoare și apasă pe **Salvează**.
-2. Deschide o rețetă, apasă pe **⋮** → **Editează**, apasă pe etichetele ei, apoi pe **Salvează**.
+2. Deschide o rețetă, apasă pe **⋯** → **Editează**, apasă pe etichetele ei, apoi pe **Salvează**.
 3. Apasă pe etichete sau categorii în rândul de filtre. Dacă alegi mai multe, vezi rețetele care au oricare dintre ele. **Șterge filtrul** le arată din nou pe toate.
 
 Ca să redenumești, să recolorezi sau să ștergi o etichetă, ține apăsat pe ea sau apasă pe **Gestionează etichetele**.

@@ -7,7 +7,7 @@ keywords: cook mode, screen on, keep awake, screen off, display, cooking, recipe
 routes: /recipes/:id
 tryIt: /recipes
 since: 1.15.0
-updated: 2026-12-10
+updated: 2026-12-20
 media: meals-cook-mode
 order: 15
 related: meals-add-recipe, meals-side-recipes, meals-plan-week
@@ -23,6 +23,6 @@ The screen now stays on while the recipe is open.
 
 Cook mode is off each time you open a recipe. It turns itself off after 1 hour without a touch.
 
-Turn your phone sideways to cook: ingredients on the left, steps on the right, each scrolling on its own. **Cook mode**, **Plan** and **⋮** sit in a thin bar on top. The picture, notes and **Who likes it** show only upright.
+Turn your phone sideways to cook: ingredients on the left, steps on the right, each scrolling on its own. **Cook mode**, **Plan** and **⋯** sit in a thin bar on top. The picture, notes and **Who likes it** show only upright.
 
 Side recipes show under their own title, and their steps start at 1.

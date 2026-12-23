@@ -3,9 +3,9 @@ id: notifications-choose
 title: Choisir tes notifications, et les heures calmes
 summary: Active ou désactive chaque type de notification, et garde tes soirées et tes nuits au calme.
 keywords: heures calmes, trop de notifications, désactiver, muet, nuit, sommeil, faire les courses, changements dans la famille, rappels, envies de repas, résumé quotidien, factures
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-C'est toi qui choisis ce que daili te signale.
+Choisis ce que daili te signale.
 
 ![Les réglages des notifications. L'interrupteur Quelqu'un part faire les courses, sous Changements dans la famille (ce que font les membres), est entouré.](notifications-choose)
 
@@ -18,8 +18,8 @@ C'est toi qui choisis ce que daili te signale.
 
 Sur iPhone, **Prochain événement sur l’écran verrouillé et la Dynamic Island** y affiche les rappels jusqu'à 1 heure avant un événement, pas en bannières.
 
-Pendant les heures calmes, les changements de la famille attendent, sauf **Quelqu'un part faire les courses**. Les notifications des habitudes sont aussi retenues. Les rappels des événements, des tâches et des anniversaires arrivent quand même.
+Pendant les heures calmes, les changements de la famille attendent, sauf **Quelqu'un part faire les courses**. Les notifications des habitudes sont aussi retenues. Les alertes de position et les rappels des événements, des tâches et des anniversaires arrivent quand même.
 
-Ton résumé quotidien se trouve dans **Réglages de l'agenda** → **Résumé quotidien**.
+Le **Résumé quotidien** se trouve dans **Réglages de l'agenda**.
 
-> Note: Ces interrupteurs sont liés à ton compte. Chaque membre de la famille choisit les siens.
+> Note: Ces interrupteurs sont liés à ton compte. Chacun choisit les siens.

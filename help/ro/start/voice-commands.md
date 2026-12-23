@@ -3,9 +3,9 @@ id: start-voice-commands
 title: Comenzi vocale: spune ce să adaugi sau să schimbi
 summary: Apasă pe microfon pe ecranul principal și spune ce vrei. daili adaugă sau îți arată mai întâi ce va modifica ori șterge.
 keywords: voce, comandă vocală, microfon, vorbește, spune, dictare, adaugă cu vocea, mâini libere, asistent, modifică, șterge, anulează
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Pe ecranul principal, apasă pe microfonul de deasupra **+**. Sau ține apăsat **+** și apasă pe **Vorbește**.
+1. Pe ecranul principal, apasă pe microfonul de lângă **+**. Sau ține apăsat **+** și apasă pe **Vorbește**.
 2. Vorbește, de exemplu „Adaugă mere și pâine pe lista de cumpărături”. Ca să corectezi cuvinte, apasă pe ele sau pe **Scrie**.
 3. Nu mai vorbi sau apasă pe **Oprește și trimite**.
 

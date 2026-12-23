@@ -3,15 +3,15 @@ id: calendar-views
 title: Kalendervyer: månad, vecka, dag, lista, personer och år
 summary: Byt mellan månad, vecka, 3 dagar, dag, lista, personer och år, och filtrera på person, kategori eller kalender.
 keywords: vy, månad, vecka, lista, filter, personer, årsvy, dölj kalender, alla händelser, ränder, veckonummer, födelsedagschip
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 ![Kalendern i månadsvyn. Knappen Vy i fältet längst ned är inringad.](calendar-views)
 
-1. Tryck på veckokortet på startskärmen och sedan på **Vy** längst ned.
+1. Tryck på dagarna i veckokortet på startskärmen (med en fäst vecka: på dess kalenderikon). Längst ned (surfplatta: högst upp) trycker du på ikonen **Vy**.
 2. Välj **Månad**, **Vecka**, **3 dagar**, **Dag**, **Lista**, **Personer** eller **År**. Med **Skiftschema** planerar du dina skift.
-3. Bara vissa personer eller kategorier? Tryck på **Filter**.
+3. Bara vissa personer eller kategorier? Tryck på ikonen **Filter**.
 
-Färgade ränder visar vem en händelse är för (upp till tre), annars vem som skapade den.
+Färgade ränder visar vem en händelse är för (upp till tre), annars vem som skapade den. En dags ruta visar ansikten i stället.
 
 ![Dagsrutan för i dag. Familjemiddag har tre färgade ränder och tre ansikten. Kortet är inringat.](calendar-stripes)
 
@@ -27,6 +27,6 @@ Under **Kalendrar** i **Filter** döljer du **Familjekalender** eller en länkad
 
 ![Filtrera kalendern. Avsnittet Kalendrar med Familjekalender, Skola och Jobb är inringat.](calendar-filter-calendars)
 
-Kugghjulet → **Visa i kalendern** lägger till födelsedagar, måltider, uppgifter och mer, och **Veckonummer**. **Måltider vid sin tid** visar måltider vid sin timme. I **Månad** är firanden som födelsedagar färgade chips med emoji och namn. En lång händelse behåller sin rad på en helgdag.
+Kugghjulet → **Visa i kalendern** lägger till födelsedagar, måltider, uppgifter, **Veckonummer** och mer. **Måltider vid sin tid** visar måltider vid sin timme.
 
 På app.daili.app sparas dolda kalendrar, kategorier och **Alla händelser** per webbläsare.

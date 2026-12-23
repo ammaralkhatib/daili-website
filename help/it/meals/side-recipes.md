@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Sottoricette: riso, una salsa o un'insalata con il tuo piatto
 summary: Collega altre ricette a un piatto principale. Compaiono nella sua pagina, seguono le sue porzioni e vanno con lui nella lista della spesa.
 keywords: sottoricetta, contorno, salsa, riso, insalata, piatto principale, collegare ricette, parti, fa parte di, porzioni, lista della spesa
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Una sottoricetta è una ricetta che cucini insieme a un'altra, come il riso o una salsa.
 
-1. Apri la ricetta principale, tocca **⋮**, poi **Modifica**.
+1. Apri la ricetta principale, tocca **⋯**, poi **Modifica**.
 2. In fondo, sotto **Sottoricette**, tocca **Aggiungi una sottoricetta**.
 3. Spunta le ricette e tocca il pulsante, come **Aggiungi 2**.
 4. Tocca **Salva**.

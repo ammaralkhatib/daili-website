@@ -3,19 +3,19 @@ id: account-plus
 title: Daili Plus: flere AI-handlinger og Daili-skyen
 summary: Ét årsabonnement til hele familien: 50 AI-handlinger om måneden og 5 GB i Daili-skyen. Alt andet er stadig gratis.
 keywords: hvor meget, priser, link, opgrader, abonnere, betaling, stripe, web, opsig, refusion, faktura, penge
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-Gratis familier får 3 AI-handlinger pr. kalendermåned. Plus giver familien 50 og 5 GB i Daili-skyen. Stemmekommandoer: 50 om dagen pr. person, ikke 5.
+Gratis: 3 AI-handlinger om måneden. Plus: 50 til familien og 5 GB i Daili-skyen. Stemmekommandoer: 50 om dagen pr. person, ikke 5. Familien ser billeder og dokumenter på begivenheder.
 
 ![Arket Daili Plus: hvad du får, årsprisen og knappen Få Plus.](plus-sheet)
 
 1. Åbn **Indstillinger**, og tryk på **Daili Plus**.
-2. Tryk på **Få Plus**: €9.99 om året i euroområdet, vist i din valuta. Ingen prøveperiode.
+2. Tryk på **Få Plus**: 9,99 € om året i euroområdet, vist i din valuta. Ingen prøveperiode.
 3. Ny telefon? Tryk på **Gendan køb**.
 
-På app.daili.app klikker du på dit navn og derefter på **Daili Plus**. Stripe står for betalingen under navnet **Link**: betalingssiden, kvitteringen på e-mail og dit kortudtog viser Link (beløbet starter med LINK.COM).
+På app.daili.app klikker du på dit navn og derefter på **Daili Plus**. Stripe tager imod betalingen under navnet **Link**: betalingssiden, kvitteringen og kortudtoget viser Link (beløbet starter med LINK.COM).
 
-Plus tilhører den familie, der er åben, når du køber. Kun ét abonnement pr. person, også med flere familier.
+Plus tilhører den familie, der er åben, når du køber. Ét abonnement pr. person.
 
 Opsig i App Store eller Google Play, eller på nettet under **Administrer betaling** (også kort og fakturaer). At slette din konto opsiger ikke. Købt på nettet? Fuld refusion inden for 14 dage: skriv til support@daili.app. Når Plus udløber, bliver intet slettet; nye filer i skyen venter, til Plus er tilbage.
 

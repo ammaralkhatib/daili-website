@@ -5,14 +5,14 @@ summary: Lim inn lenken til en matlagingsvideo, så skriver daili ingrediensene 
 keywords: youtube, video, oppskriftsvideo, matvideo, importer video, lenke, ai, lagre oppskrift, shorts
 tipTitle: Gjør en YouTube-video om til en oppskrift
 tipBody: Lim inn lenken til en matlagingsvideo, så skriver daili ingrediensene og stegene for deg.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Har du sett en rett på YouTube? daili skriver oppskriften.
 
 ![Skjermen Oppskrifter med menyen + åpen. Fra YouTube, Instagram eller TikTok er ringet inn.](meals-youtube)
 
 1. I YouTube-appen trykker du på Del → Kopier linken.
-2. Trykk på **Oppskrifter** på startskjermen, så på **+** og så på **Fra YouTube, Instagram eller TikTok**.
+2. Trykk på **Oppskrifter** på startskjermen, så på **+** og så på **Fra en YouTube-video**.
 3. Lim inn lenken under **YouTube-, Instagram- eller TikTok-lenke**, eller trykk på **Lim inn**. Trykk så på **Les**.
 4. Sjekk hva daili fant, og trykk så på **Lagre**.
 

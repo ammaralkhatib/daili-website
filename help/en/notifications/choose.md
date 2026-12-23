@@ -7,12 +7,12 @@ keywords: quiet hours, too many notifications, turn off, mute, night, sleep, goi
 routes: /settings/notifications
 tryIt: /settings/notifications
 since: 1.1.0
-updated: 2026-11-29
+updated: 2026-12-20
 order: 2
 media: notifications-choose
-related: notifications-turn-on, notifications-tips, notifications-help, budget-bills, start-weather, notifications-family, notifications-spoken, calendar-reminders
+related: notifications-turn-on, notifications-tips, notifications-help, budget-bills, start-weather, notifications-family, notifications-spoken, calendar-reminders, family-places
 ---
-You choose what daili tells you.
+Choose what daili tells you.
 
 ![Notification settings. The Someone is going shopping switch, under Family changes (what members do), is circled.](notifications-choose)
 
@@ -25,8 +25,8 @@ You choose what daili tells you.
 
 On iPhone, **Next event on lock screen & Dynamic Island** shows reminders up to 1 hour before an event there, not as banners.
 
-During quiet hours, family changes wait, except **Someone is going shopping**. Habit notifications are held back too. Reminders for events, to-dos and birthdays still come through.
+During quiet hours, family changes wait, except **Someone is going shopping**. Habit notifications are held back too. Location alerts and reminders for events, to-dos and birthdays still come through.
 
-Your daily summary is in **Calendar settings** → **Daily summary**.
+**Daily summary** is in **Calendar settings**.
 
-> Note: These switches belong to your account. Everyone in the family chooses their own.
+> Note: These switches belong to your account. Everyone chooses their own.

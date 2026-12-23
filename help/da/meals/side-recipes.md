@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Delopskrifter: ris, en sauce eller en salat til din ret
 summary: Knyt andre opskrifter til en hovedret. De vises på dens side, følger dens portioner og kommer med på indkøbslisten.
 keywords: delopskrift, tilbehør, sauce, ris, salat, hovedret, knyt opskrifter, dele, hører til, portioner, indkøbsliste
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 En delopskrift er en opskrift, du laver sammen med en anden, fx ris eller en sauce.
 
-1. Åbn hovedopskriften, tryk på **⋮** og så på **Rediger**.
+1. Åbn hovedopskriften, tryk på **⋯** og så på **Rediger**.
 2. Nederst under **Delopskrifter** trykker du på **Tilføj en delopskrift**.
 3. Sæt flueben ved opskrifter, og tryk på knappen, fx **Tilføj 2**.
 4. Tryk på **Gem**.

@@ -7,7 +7,7 @@ keywords: picture, photo, screenshot, drawing, draw, voice, recording, dictation
 routes: /notes, /notes/new
 tryIt: /notes/new
 since: 1.9.0
-updated: 2026-11-10
+updated: 2026-12-20
 media: notes-pictures
 order: 2
 related: notes-notes, notes-files, account-plus, vault-where
@@ -18,7 +18,7 @@ A note can be just pictures or a recording, in the order you added them. Tap one
 
 1. **Photo**: **Camera**, **Photo library**, **Paste picture**. Other apps: Share → **daili** (max 10 pictures).
 2. **Draw**, after **Link**, opens the drawing pad. **Edit drawing** works only on the phone it was made on.
-3. **Voice** records up to 10 minutes.
+3. **Voice** records up to 10 minutes. The first time, daili says why it needs the microphone: tap **Continue**.
 4. While you type, the mic next to **B** types what you say, with your phone's speech recognition.
 5. daili reads text in pictures on your phone; search finds it there. Open one to **Add to note**.
 

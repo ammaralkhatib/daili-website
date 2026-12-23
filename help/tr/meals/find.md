@@ -3,7 +3,7 @@ id: meals-find
 title: Tarif bul: arama, sıralama ve kendi etiketlerin
 summary: Tarifleri başlığa ya da malzemeye göre ara, listeyi sırala ve tarifleri ailenin kendi etiketleriyle grupla.
 keywords: ara, bul, malzeme, etiketler, son pişirilenler, filtre, sırala, en yeni, en hızlı, glutensiz, favori, etiketleri yönet
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 **Tarifler** ekranında büyütece dokun ve bir kelime yaz. Arama başlığa ve her malzemeye bakar, yani "balkabağı" balkabaklı her tarifi bulur.
 
@@ -18,7 +18,7 @@ Etiketler ailenin kendi adlarıdır, örneğin Parti ya da Glutensiz. Tüm aile 
 ![Parti seçili filtre satırı. Yalnızca Anneannemin lazanyası ve Pofuduk pankek görünüyor.](meals-tags)
 
 1. Filtre satırındaki ya da tarif formunda **Etiketler** altındaki **Yeni etiket** seçeneğine dokun. Bir ad ver, bir renk seç ve **Kaydet** düğmesine dokun.
-2. Bir tarifi aç, **⋮** → **Düzenle** seçeneğine dokun, etiketlerini seç, sonra **Kaydet** düğmesine dokun.
+2. Bir tarifi aç, **⋯** → **Düzenle** seçeneğine dokun, etiketlerini seç, sonra **Kaydet** düğmesine dokun.
 3. Filtre satırında etiketlere ya da kategorilere dokun. Birkaçını seçersen bunlardan herhangi birini taşıyan tarifleri görürsün. **Temizle** hepsini yeniden gösterir.
 
 Bir etiketi yeniden adlandırmak, rengini değiştirmek ya da silmek için ona uzun bas ya da **Etiketleri yönet** seçeneğine dokun.

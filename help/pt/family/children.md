@@ -5,7 +5,7 @@ summary: Adicione crianças que não têm celular, para dar tarefas a elas e ver
 keywords: criança, filho, filha, crianças, bebê, sem celular, sem conta, gerenciada, adicionar criança
 tipTitle: Adicione seus filhos, mesmo sem celular
 tipBody: Adicione uma criança à família e depois dê tarefas a ela. Não precisa de login.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Crianças pequenas não precisam de conta própria. Você adiciona, e elas aparecem em **Crianças**.
 
@@ -17,6 +17,6 @@ Crianças pequenas não precisam de conta própria. Você adiciona, e elas apare
 
 Agora você pode escolher a criança quando der uma tarefa para alguém.
 
-Quando a criança ganhar o próprio celular, um admin toca em **⋮** ao lado do nome dela, depois em **Transformar em conta…**, e digita o e-mail dela. Ela recebe um convite e continua no mesmo lugar na família.
+Quando a criança ganhar o próprio celular, um admin toca em **⋯** ao lado do nome dela, depois em **Transformar em conta…**, e digita o e-mail dela. Ela recebe um convite e continua no mesmo lugar na família.
 
-> Note: Só os admins podem mudar ou excluir uma criança. Toque em **⋮** ao lado do nome da criança para **Editar** e **Excluir**.
+> Note: Só os admins podem mudar ou excluir uma criança. Toque em **⋯** ao lado do nome da criança para **Editar** e **Excluir**.

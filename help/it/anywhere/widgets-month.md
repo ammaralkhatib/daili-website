@@ -1,17 +1,19 @@
 ---
 id: anywhere-widgets-month
 title: Il widget Mese
-summary: Guarda tutto il mese sulla schermata Home, cambia mese e apri un giorno con un tocco.
-keywords: widget mese, mese, widget calendario, schermata home, widget, widget grande, trasparente, sfondo, mese prossimo, iphone, ipad, android
-translatedFrom: 2026-12-10
+summary: Guarda un mese, una settimana o un giorno sulla schermata Home, e apri un giorno direttamente nel widget.
+keywords: widget mese, mese, widget settimana, widget giorno, vista, widget calendario, schermata home, trasparente, sfondo, iphone, ipad, android
+translatedFrom: 2026-12-20
 ---
-Il widget **Mese** mostra un mese intero del tuo calendario.
+Il widget **Mese** mostra un mese, una settimana o un giorno del tuo calendario.
 
-1. Aggiungilo come ogni widget di daili. Su iPhone scegli la dimensione grande (su iPad anche quella extra grande). Su Android occupa 4×4; puoi rimpicciolirlo fino a 3×3.
-2. Tocca le frecce in alto per cambiare mese, dal mese scorso fino a 3 mesi avanti.
-3. Tocca **Oggi** o il nome del mese per tornare al mese corrente.
-4. Tocca un giorno per aprirlo nel calendario. **+** aggiunge un evento.
+1. Aggiungilo come ogni widget di daili. Su iPhone scegli la dimensione media o grande (su iPad anche quella extra grande). Su Android occupa 4×4; puoi rimpicciolirlo a 3×3.
+2. Nelle sue impostazioni, scegli **Mese**, **Settimana** o **Giorno** sotto **Vista**.
+3. Le frecce vanno dal mese scorso fino a 3 mesi avanti. **Oggi** o il titolo ti riporta a oggi.
+4. Tocca un giorno per vedere i suoi eventi nel widget. Il pulsante in alto a sinistra torna indietro.
 
-Su Android, le impostazioni del widget (quando lo aggiungi, oppure tenendolo premuto e poi Riconfigura) hanno **Sfondo** per renderlo trasparente (100, 75, 50, 25 o 0 %). Su un widget stretto i giorni mostrano dei puntini e non c'è il **+**.
+**+** aggiunge un evento.
 
-> Note: Su iPhone le frecce richiedono iOS 17 o successivo. Ogni notte il widget torna al mese corrente.
+Su Android, le impostazioni hanno anche **Sfondo** per renderlo trasparente (100, 75, 50, 25 o 0 %). Su un widget stretto il mese mostra dei puntini e non c'è il **+**.
+
+> Note: Su iPhone, **Vista**, le frecce, la dimensione media e i giorni nel widget richiedono iOS 17 o successivo. Ogni notte il widget torna a oggi.

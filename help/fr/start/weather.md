@@ -5,9 +5,9 @@ summary: Vois la météo là où tu es ou pour une ville de ton choix, et ajoute
 keywords: météo, prévisions, pluie, température, position, ville, vent, uv, lever du soleil, coucher du soleil, résumé quotidien, heure par heure
 tipTitle: La météo est sur Aujourd'hui
 tipBody: Vois la météo du jour et quand la pluie arrive, là où tu es ou pour une ville de ton choix.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Sur l'écran d'accueil, touche la météo en haut ou la tuile **Météo**. La première fois, touche **Utiliser ma position** ou **Choisir une ville**.
+Sur l'écran d'accueil, touche la météo en haut ou **Météo**. La première fois, touche **Utiliser ma position** ou **Choisir une ville**.
 
 1. L'écran **Météo** montre les 24 prochaines heures et **10 jours**.
 2. Touche un jour pour voir ses heures.
@@ -15,9 +15,9 @@ Sur l'écran d'accueil, touche la météo en haut ou la tuile **Météo**. La pr
 
 ![L'écran Météo avec le ciel, les prochaines heures et 10 jours. La ligne d'aujourd'hui est entourée.](start-weather)
 
-Sur **Aujourd'hui**, la ligne météo l'ouvre aussi. Pour masquer la météo sur Aujourd'hui : **⋯** → **Masquer la météo sur Aujourd'hui** ici, ou **Météo sur Aujourd'hui** dans les **Paramètres**.
+Sur **Aujourd'hui**, touche les heures pour l'ouvrir aussi. Pour masquer la météo sur Aujourd'hui : **⋯** → **Masquer la météo sur Aujourd'hui** ici, ou **Météo sur Aujourd'hui** dans les **Paramètres**.
 
-Dans l'**Agenda**, la fiche d'aujourd'hui ou d'un jour à venir (ou le panneau du jour sur tablette) affiche la météo heure par heure sous la date, aujourd'hui à partir de **Maintenant**. Sur l'écran d'accueil, touche les événements de la carte de la semaine pour la météo heure par heure.
+Dans l'**Agenda**, la fiche d'un jour (tablette : le panneau du jour) affiche la météo heure par heure sous la date, aujourd'hui à partir de **Maintenant**. Sur l'écran d'accueil, touche les événements de la carte de la semaine pour la voir. Aujourd'hui est sur ton écran d'accueil ? Elle est sous la semaine.
 
 ![La fiche d'aujourd'hui avec la météo heure par heure sous la date, en commençant par Maintenant. La ligne des heures est entourée.](calendar-day-weather)
 

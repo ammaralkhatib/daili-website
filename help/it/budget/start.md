@@ -5,11 +5,11 @@ summary: Crea un bilancio per il mese o per un viaggio, scegli chi lo vede e sco
 keywords: bilancio, budget, soldi, spese, uscite, casa, limite, categorie, al giorno, cambiare bilancio, offline, finanze
 tipTitle: Scopri dove vanno i soldi di famiglia
 tipBody: Crea un bilancio, imposta un limite e aggiungi quello che spendi. Gratis per tutti.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Bilancio è gratis.
 
-1. Nella schermata iniziale, tocca **Bilancio**. Se si apre un bilancio, tocca il suo nome in alto. Poi tocca **Nuovo bilancio**.
+1. Nella schermata iniziale, tocca **Bilancio**, poi **Nuovo bilancio**. Se si apre un bilancio, tocca prima il suo nome. Se si apre un elenco, tocca il **+** rotondo.
 2. Scegli **Casa**, **Vacanza**, **Festa** o **Inizia da zero**.
 3. Scegli l'icona, il periodo e, se vuoi, un **Limite**. In **Inizia il** puoi scegliere **Ultimo giorno del mese**.
 4. Se in famiglia ci sono altre persone, scegli sotto **Chi può vederlo**: **Tutta la famiglia**, **Scegli le persone** o **Solo io**. Tocca **Crea bilancio**.

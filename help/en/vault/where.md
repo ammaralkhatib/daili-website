@@ -7,8 +7,8 @@ keywords: backup, back up, cloud, sync, private, safe, new phone, lost phone, do
 routes: /documents
 tryIt: /documents
 since: 1.0.0
-updated: 2026-12-07
-order: 3
+updated: 2026-12-20
+order: 2
 media: vault-where
 related: vault-sharing, vault-documents, vault-photos, account-delete, account-download-data
 ---
@@ -23,6 +23,6 @@ Documents and Photos are your private drawer, kept on this phone.
 
 Shared files travel end-to-end encrypted: daili can't open them; they wait on our server for 30 days at most. See **Share folders and albums with your family**.
 
-daili keeps its own copy: deleting a file here never deletes the original. Keep important originals elsewhere too.
+daili keeps its own copy: deleting a file here never deletes the original. Keep originals elsewhere.
 
-> Note: A file attached to an event says **Only on this device**. Your family sees the event, not the file.
+> Note: With Daili Plus, your family sees files you attach to a shared event. Without it, they stay **Only on this device**.

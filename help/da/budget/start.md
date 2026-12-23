@@ -5,11 +5,11 @@ summary: Lav et budget for måneden eller for en enkelt rejse, vælg hvem der se
 keywords: budget, penge, forbrug, udgifter, husholdning, grænse, kategorier, per dag, skift budget, offline, økonomi
 tipTitle: Se, hvor familiens penge bliver af
 tipBody: Lav et budget, sæt en grænse, og tilføj det, du bruger. Gratis for alle.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Husholdningsbudget er gratis.
 
-1. Tryk på **Husholdningsbudget** på startskærmen. Åbner der et budget, så tryk på dets navn øverst. Tryk derefter på **Nyt budget**.
+1. Tryk på **Husholdningsbudget** på startskærmen og så på **Nyt budget**. Åbner der et budget, så tryk først på dets navn. Åbner der en liste, så tryk på den runde **+**.
 2. Vælg **Husholdning**, **Ferie**, **Fest** eller **Start tomt**.
 3. Vælg ikon, periode og, hvis du vil, en **Grænse**. Under **Starter** kan du også vælge **Sidste dag i måneden**.
 4. Er der andre i familien, så vælg under **Hvem kan se det**: **Alle i familien**, **Vælg personer** eller **Kun mig**. Tryk på **Opret budget**.

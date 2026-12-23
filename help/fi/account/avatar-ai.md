@@ -3,11 +3,11 @@ id: account-avatar-ai
 title: Luo avatarisi tekoälyllä
 summary: Muuta selfie daili-tyyliseksi avatariksi tai valitse ulkonäkösi itse. Jokainen yritys piirtää 3 versiota, joista voit valita.
 keywords: avatar, tekoälyavatar, selfie, piirroshahmo, profiilikuva, piirrä minut, luo avatar, valitse ulkonäkö
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-20
 ---
 ![Vaihda kuva -paneeli. Luo avatar tekoälyllä on ympyröity. Valitse avatar -kohdassa Tekoälyavatarisi näyttää kolme versiota.](account-avatar-ai)
 
-1. Napauta profiilissasi **Vaihda kuva** ja sitten **Luo avatar tekoälyllä**. Lapsen avatarin luo ylläpitäjä: ⋮ näkymässä **Perhe** → **Vaihda kuva**.
+1. Napauta profiilissasi **Vaihda kuva** ja sitten **Luo avatar tekoälyllä**. Lapsen avatarin luo ylläpitäjä: ⋯ näkymässä **Perhe** → **Vaihda kuva**.
 2. **Selfiestä**: napauta **Ota selfie** tai **Valitse kuva**. Vain sinä, kasvot kameraan päin, hyvässä valossa.
 3. **Valitse ulkonäkö**: valitse ikä, ihonsävy, hiukset ja muuta, ja napauta sitten **Luo avatar**. Lapsille on vain tämä vaihtoehto: emme koskaan käytä heidän kuvaansa.
 4. Saat 3 versiota. Napauta suosikkiasi ja sitten **Käytä tätä avataria**.

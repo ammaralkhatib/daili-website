@@ -7,12 +7,12 @@ keywords: voice, voice command, microphone, speak, say it, talk, add by voice, h
 routes: /
 tryIt: /
 since: 1.19.0
-updated: 2026-12-10
+updated: 2026-12-20
 mediaPending: pictures come with the release help sync
 order: 10
 related: start-home, start-read-aloud, notes-pictures-voice, lists-shopping
 ---
-1. On Home, tap the microphone above **+**. Or hold **+** and tap **Say it**.
+1. On Home, tap the microphone next to **+**. Or hold **+** and tap **Say it**.
 2. Speak, like "Apples and bread on the shopping list". To fix words, tap them or **Type it**.
 3. Stop talking or tap **Stop and send**.
 

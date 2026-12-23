@@ -5,18 +5,18 @@ summary: Vytvoř rozpočet na měsíc nebo na jeden výlet, vyber, kdo ho uvidí
 keywords: rozpočet, peníze, výdaje, útraty, domácnost, limit, kategorie, na den, přepnout rozpočet, offline, finance
 tipTitle: Podívej se, kam jdou rodinné peníze
 tipBody: Vytvoř rozpočet, nastav limit a přidávej, co utratíš. Zdarma pro všechny.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Rozpočet je zdarma.
 
-1. Na domovské obrazovce klepni na **Rozpočet**. Když se otevře rozpočet, klepni nahoře na jeho název. Pak klepni na **Nový rozpočet**.
+1. Na domovské obrazovce klepni na **Rozpočet** a pak na **Nový rozpočet**. Když se otevře rozpočet, klepni nejdřív na jeho název. Když se otevře seznam, klepni na kulaté **+**.
 2. Vyber **Domácnost**, **Dovolená**, **Oslava** nebo **Začít od nuly**.
 3. Vyber ikonu, období a jestli chceš, nastav **Limit**. V poli **Začíná** můžeš zvolit **Poslední den v měsíci**.
 4. Jestli máš v rodině další lidi, vyber v části **Kdo ho uvidí**: **Celá rodina**, **Vybrat lidi** nebo **Jen já**. Klepni na **Vytvořit rozpočet**.
 
 ![Rozpočet Domácnost na říjen: nahoře účet po splatnosti, zbývající částka, barevný pruh a kategorie. Tlačítko Přidat výdaj je zakroužkované.](budget-start)
 
-Nahoře jsou účty po splatnosti, pak kolik zbývá, zhruba kolik to dělá na den, a barevný pruh útrat. Ještě nemáš limit? Klepni na **Nastavit limit**.
+Nahoře jsou účty po splatnosti, pak kolik zbývá, zhruba kolik na den, a barevný pruh útrat. Ještě nemáš limit? Klepni na **Nastavit limit**.
 
 Klepnutím na kategorii uvidíš, kolik zbývá, minulý měsíc, její položky a **Upravit limit**.
 

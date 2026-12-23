@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Kanta-asiakaskortit: näytä ne kassalla
 summary: Pidä kauppojesi kanta-asiakaskortit Dailissa ja näytä viivakoodi kassalla, myös ilman verkkoyhteyttä.
 keywords: kanta-asiakaskortti, asiakaskortti, bonuskortti, jäsenkortti, viivakoodi, qr-koodi, skannaa, kassa, payback, lompakko
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Pidä perheesi kanta-asiakaskortit Dailissa.
 
@@ -11,7 +11,7 @@ Pidä perheesi kanta-asiakaskortit Dailissa.
 2. Napauta **Skannaa**, **Kuva** tai **Syötä numero**. Daili lukee koodin kuvasta ja säilyttää kuvan kortin kanssa.
 3. Kirjoita **Kaupan nimi** ja napauta **Tallenna**.
 
-Jokaisen ostos- ja varastolistan yläreunassa oleva lompakkokuvake avaa myös korttisi.
+Jokaisen ostos- ja varastolistan yläreunan korttipainike avaa ne myös.
 
 Napauta korttia kassalla. Se avautuu isona viivakoodin ja numeron kanssa, ja näyttö kirkastuu. Se toimii ilman verkkoyhteyttä. Lisääminen, muuttaminen ja poistaminen vaativat yhteyden.
 

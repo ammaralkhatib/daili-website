@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Berikan tugas ke satu orang atau lebih
-summary: Beri nama pada tugas, atau bagi di antara dua orang, seperti pasangan atau orang tua dan anak.
-keywords: tugaskan, penanggung jawab, beri tugas, pekerjaan rumah, anak, pasangan, siapa, orang, bagi, tanggung jawab
-translatedFrom: 2026-09-30
+title: Berikan tugas ke seseorang, atau ambil sendiri
+summary: Beri nama pada tugas, bagi ke beberapa orang, atau ambil tugas yang belum ada pemiliknya dengan satu ketukan.
+keywords: tugaskan, penanggung jawab, beri tugas, pekerjaan rumah, anak, pasangan, orang, bagi, saya kerjakan, ambil tugas, kembalikan
+translatedFrom: 2026-12-20
 ---
-Tugas yang ada namanya akan dikerjakan. Anda bisa memberikannya ke satu orang atau beberapa.
+Tugas yang ada namanya akan dikerjakan. Berikan ke satu orang atau beberapa, atau ambil sendiri.
 
 ![Lembar Ubah item untuk sebuah tugas. Kolom Ditugaskan ke, berisi Sari, dilingkari.](lists-assign)
 
@@ -16,6 +16,8 @@ Tugas yang ada namanya akan dikerjakan. Anda bisa memberikannya ke satu orang at
 
 Tugas itu kini menampilkan foto mereka, dan dihitung untuk masing-masing.
 
-Di lembar yang sama, **Tugas pribadi** berarti hanya Anda yang bisa melihat tugas itu. Tugas itu lalu hanya bisa diberikan ke Anda, atau ke anak tanpa login, jadi menyalakannya melepas orang lain dari tugas itu.
+Belum ada yang mengambil? Ketuk lingkaran kecil putus-putus dengan tanda plus di barisnya, dan tugas itu jadi milik Anda. Orang yang menambahkannya mendapat notifikasi. Untuk mengembalikannya, ketuk wajah Anda, lalu **Bukan saya lagi**. Keduanya butuh internet.
+
+Di lembar tugas, **Tugas pribadi** berarti hanya Anda yang bisa melihatnya. Hanya Anda atau anak tanpa login yang bisa memegangnya.
 
 > Note: Pengingat hanya dikirim ke orang yang punya login. Tugas yang hanya diberikan ke anak mengingatkan semua orang.

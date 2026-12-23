@@ -3,7 +3,7 @@ id: chat-basics
 title: Chatea con tu familia
 summary: Escribe a tu familia, o solo a unos pocos en un grupo. Solo las personas del chat pueden leerlo.
 keywords: chat, mensaje, chat de grupo, chat familiar, escribir, hablar, silenciar, salir del grupo, privado, bloqueado, teléfono nuevo, sed amables
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Tu familia ya tiene un chat que se llama **Familia**. Están todas las personas con su propio acceso.
 
@@ -12,13 +12,13 @@ Tu familia ya tiene un chat que se llama **Familia**. Están todas las personas 
 
 Antes de tu primer mensaje ves **Sed amables**. Toca **Vale, lo prometo**.
 
-Solo las personas de un chat pueden leerlo. daili no. Debajo del nombre del chat ves quién está escribiendo.
+Solo las personas de un chat pueden leerlo. daili no.
 
 ¿No se envió? Toca **Reintentar**, o mantén pulsado el mensaje y toca **Eliminar**.
 
-Para unas pocas personas, toca **Nuevo grupo**, elige gente de tu familia y toca **Crear grupo**. Para irte, abre **Info del grupo** y toca **Salir del grupo**.
+Para unas pocas personas, toca el **+** redondo, elige gente de tu familia y toca **Crear grupo**.
 
-Para pausar un chat, abre su info y toca **Silenciar**.
+Para irte o pausarlo, toca el nombre del chat y luego **Salir del grupo** o **Silenciar**. Quien creó el grupo y los admins pueden tocar ahí la imagen del grupo, luego **Foto** y **Guardar**. El chat familiar muestra la foto de tu familia.
 
 ¿Teléfono nuevo? Abre daili en tu otro teléfono y toca **Sí, es mío**. Hasta entonces los chats siguen bloqueados.
 

@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Etkinlik ekle
 summary: Bir randevuyu, geziyi ya da maçı aile takvimine ekle, herkes görsün.
 keywords: etkinlik ekle, yeni etkinlik, etkinlik oluştur, randevu, program, plan, tarih, takvim kaydı, tüm gün, diğer günler, birkaç gün
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Ailendeki herkes yeni bir etkinliği hemen görür.
 
@@ -19,6 +19,6 @@ Aynı etkinlik başka günlerde de mi var, örneğin vardiyalar? **Diğer günle
 
 **Kimin için** altında etkinliğin kimin için olduğunu seç, çocuklar da dahil. Kimseyi seçmezsen **Herkes** demektir. Hatırlatıcılarını ve bildirimlerini yalnızca seçilen ve girişi olan kişiler alır.
 
-**Ekle** bir görev, bir alışveriş öğesi, bir belge ya da bir fotoğraf ekler. Kaydettikten sonra etkinlik açılır. Kapatınca, takvimde yerleştiği yerde kısa bir süre parlar.
+**Ekle** bir görev, bir alışveriş öğesi, bir belge ya da bir fotoğraf ekler. Kaydettikten sonra etkinlik açılır.
 
-> Note: Ana ekrandan da etkinlik ekleyebilirsin: yuvarlak **+** ya da hafta kartındaki **+** ile.
+> Note: Ana ekrandaki ya da **Bugün** ekranındaki **+** düğmesine de dokunabilirsin. İnternet yok mu? Yine de kaydet: daili onu sonra gönderir.

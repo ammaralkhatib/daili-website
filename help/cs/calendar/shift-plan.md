@@ -3,7 +3,7 @@ id: calendar-shift-plan
 title: Naplánuj si směny
 summary: Ulož si své směny jednou a pak je klepáním na dny v měsíci naplánuješ. Z každého dne se stane rodinná událost.
 keywords: směna, směny, plán směn, rozpis směn, rozpis služeb, pracovní doba, ranní směna, odpolední směna, noční směna, směnný provoz, služba, zdravotní sestra
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Z každého naplánovaného dne se stane rodinná událost.
 
@@ -12,7 +12,7 @@ Z každého naplánovaného dne se stane rodinná událost.
 3. Nahoře vyber směnu a klepej na dny. Dalším klepnutím ji odebereš, nebo použij **Volno**.
 4. Dole klepni na tlačítko pro uložení. Změněné dny mají tečku.
 
-Tužka otevře **Moje směny**. **Nová směna** nabídne hotové směny, které ještě nemáš. Klepni na směnu a změň její časy, barvu nebo připomenutí. Změny platí jen pro nové dny. Dny smazané směny zůstanou v kalendáři, ale Plán směn je už neukáže.
+Tužka otevře **Moje směny**. Tam **+** nabídne hotové směny, které ještě nemáš. Klepni na směnu a změň její časy, barvu nebo připomenutí. Změny platí jen pro nové dny. Dny smazané směny zůstanou v kalendáři, ale Plán směn je už neukáže.
 
 Otevři den v kalendáři a změň jen ten jeden den. Když tady den odebereš, smaže se jeho událost, i když ji někdo upravil.
 

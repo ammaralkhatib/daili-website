@@ -3,7 +3,7 @@ id: start-edit-home
 title: Startbildschirm anpassen: Kacheln ausblenden und sortieren
 summary: Leg die Kacheln, die du am meisten nutzt, nach oben, blende die aus, die du nicht brauchst, und wähl die Kachelgröße.
 keywords: startbildschirm, kacheln, sortieren, anordnen, verschieben, ausblenden, anzeigen, anpassen, layout, kachelgröße, zyklus
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Jede Kachel auf dem Startbildschirm lässt sich verschieben oder ausblenden, auch **Notizen**.
 
@@ -16,9 +16,11 @@ Jede Kachel auf dem Startbildschirm lässt sich verschieben oder ausblenden, auc
 
 ![Das Ende des Startbildschirms: die Kachel Familie, dann die gestrichelte Kachel Home bearbeiten, die eingekreist ist.](start-edit-home-tile)
 
-**Zyklus** funktioniert wie jede andere Kachel. Vor der Einrichtung zeigt sie nur ihren Namen; ein Tipp öffnet Zyklus.
+**Zyklus** funktioniert wie jede andere Kachel. Vor der Einrichtung zeigt sie nur ihren Namen.
 
-Dasselbe geht in den **Einstellungen** unter **Startbildschirm**: Wähl die **Kachelgröße**, schalte Kacheln ein oder aus und zieh sie am Griff.
+Heute auf deinem Startbildschirm? Tippe auf den runden Button unten links und dann in **Alle Funktionen** auf **Bearbeiten**.
+
+Dasselbe geht in den **Einstellungen** → **Startbildschirm**.
 
 Die Funktionen, die du für deine erste Familie gewählt hast, steuern diese Kacheln. Die Kachel **Familie** steht ganz am Ende, bis du sie verschiebst.
 

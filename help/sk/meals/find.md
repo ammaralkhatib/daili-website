@@ -3,7 +3,7 @@ id: meals-find
 title: Hľadanie receptov: vyhľadávanie, triedenie a vlastné štítky
 summary: Hľadaj recepty podľa názvu alebo suroviny, zoraď zoznam a zoskup recepty vlastnými štítkami vašej rodiny.
 keywords: hľadať, nájsť, surovina, štítky, naposledy varené, filter, zoradiť, najnovšie, najrýchlejšie, bez lepku, obľúbené, spravovať štítky
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Na obrazovke **Recepty** ťukni na lupu a napíš slovo. Vyhľadávanie prechádza názov aj každú surovinu, takže „tekvica“ nájde každý recept s tekvicou.
 
@@ -18,7 +18,7 @@ Recept nájdený podľa suroviny ukazuje **Obsahuje: …**. Rovnako hľadá aj v
 ![Riadok filtrov s vybraným štítkom Oslava. Vidno len Babkine lasagne a Nadýchané lievance.](meals-tags)
 
 1. Ťukni na **Nový štítok** v riadku filtrov alebo v časti **Štítky** vo formulári receptu. Pomenuj ho, vyber farbu a ťukni na **Uložiť**.
-2. Otvor recept, ťukni na **⋮** → **Upraviť**, ťuknutím vyber jeho štítky a potom ťukni na **Uložiť**.
+2. Otvor recept, ťukni na **⋯** → **Upraviť**, ťuknutím vyber jeho štítky a potom ťukni na **Uložiť**.
 3. V riadku filtrov ťukni na štítky alebo kategórie. Keď ich vyberieš viac, uvidíš recepty, ktoré majú aspoň jeden z nich. **Zrušiť filter** znova ukáže všetky.
 
 Štítok premenuješ, prefarbíš alebo vymažeš, keď ho podržíš alebo ťukneš na **Spravovať štítky**.

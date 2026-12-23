@@ -1,21 +1,24 @@
 ---
 id: lists-steps
 title: Pasos dentro de una tarea
-summary: Divide una tarea grande en pasos pequeños y márcalos uno a uno.
-keywords: pasos, subtareas, subtarea, checklist, lista de comprobación, dentro de una tarea, dividir, pasos pequeños, progreso, marcar, lista de equipaje
-translatedFrom: 2026-11-30
+summary: Divide una tarea grande en pasos pequeños, pon un día a un paso y márcalos uno a uno.
+keywords: pasos, subtareas, subtarea, checklist, dentro de una tarea, dividir, pasos pequeños, progreso, día del paso, siguiente paso, pegar
+translatedFrom: 2026-12-20
 ---
-Divide una tarea grande, como «Hacer la maleta», en pasos pequeños. Márcalos uno a uno.
+Divide una tarea grande, como «Hacer la maleta», en pasos pequeños.
 
 1. Abre una lista de tareas y toca una tarea.
 2. Debajo de **Nombre**, toca **Añadir un paso**.
-3. Escribe un paso, como «Pasaporte», y pulsa Intro. Se abre una línea nueva para el siguiente.
-4. Los pasos se guardan al momento. En una tarea nueva (la flecha pequeña, **Añadir con detalles**), se guardan al tocar **Guardar**.
+3. Escribe un paso y pulsa Intro. O pega varias líneas: cada una se convierte en un paso.
+4. Para poner un día a un paso, toca el calendario pequeño que tiene al lado.
+5. Los pasos se guardan al momento; en una tarea nueva, con **Guardar**.
 
-En la lista, la fila de la tarea muestra cuánto llevas, por ejemplo 2/5. Toca la flecha redonda para ver y marcar los pasos ahí mismo.
+El día aparece debajo del paso, en rojo si ya pasó. Desde ese día, Hoy muestra la tarea con «Siguiente paso: …». No envía ningún recordatorio.
 
-> Note: Marcar el último paso marca la tarea. Marcar la tarea marca todos sus pasos. Una tarea que se repite vuelve cada vez con todos sus pasos otra vez sin marcar.
+La lista muestra cuánto llevas, por ejemplo 2/5. Toca ahí la flecha redonda para marcar pasos.
 
-> Note: Solo las listas de tareas tienen pasos, hasta 50 por tarea. En la app, marcar funciona sin Internet, salvo en las tareas que se repiten. Los demás cambios en los pasos necesitan Internet.
+> Note: La última marca también marca la tarea; marcar la tarea marca todos los pasos. En las tareas que se repiten, los pasos se vuelven a abrir y sus días avanzan también.
 
-En app.daili.app puedes añadir pasos a las tareas que ya tienes.
+> Note: Hasta 50 pasos por tarea. Sin conexión solo puedes marcar, y no en las tareas que se repiten.
+
+app.daili.app tiene los pasos, pero no sus días.

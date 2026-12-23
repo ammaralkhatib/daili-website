@@ -3,9 +3,9 @@ id: notifications-choose
 title: Scegliere quali notifiche ricevi, e le ore di silenzio
 summary: Attiva o disattiva ogni tipo di notifica, e tieni tranquille le serate e le notti.
 keywords: ore di silenzio, troppe notifiche, disattivare, silenziare, notte, sonno, fare la spesa, cambiamenti in famiglia, promemoria, desideri per i pasti, riepilogo giornaliero, bollette
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Sei tu a scegliere di cosa ti avvisa daili.
+Scegli di cosa ti avvisa daili.
 
 ![Le impostazioni delle notifiche. L'interruttore Qualcuno va a fare la spesa, sotto Cambiamenti in famiglia (quello che fanno i membri), è cerchiato.](notifications-choose)
 
@@ -18,8 +18,8 @@ Sei tu a scegliere di cosa ti avvisa daili.
 
 Su iPhone, **Prossimo evento su schermata di blocco e Dynamic Island** mostra lì i promemoria fino a 1 ora prima di un evento, non come banner.
 
-Durante le ore di silenzio, i cambiamenti della famiglia aspettano, tranne **Qualcuno va a fare la spesa**. Anche le notifiche delle abitudini vengono trattenute. I promemoria di eventi, attività e compleanni arrivano lo stesso.
+Durante le ore di silenzio, i cambiamenti della famiglia aspettano, tranne **Qualcuno va a fare la spesa**. Anche le notifiche delle abitudini vengono trattenute. Gli avvisi di posizione e i promemoria di eventi, attività e compleanni arrivano lo stesso.
 
-Il tuo riepilogo giornaliero è in **Impostazioni del calendario** → **Riepilogo giornaliero**.
+Il **Riepilogo giornaliero** è in **Impostazioni del calendario**.
 
-> Note: Questi interruttori appartengono al tuo account. Ognuno in famiglia sceglie i suoi.
+> Note: Questi interruttori appartengono al tuo account. Ognuno sceglie i suoi.

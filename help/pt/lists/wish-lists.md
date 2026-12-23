@@ -2,12 +2,12 @@
 id: lists-wish-lists
 title: Listas de desejos e ideias de presente
 summary: Anote os seus desejos. Sua família marca o que vai comprar, e você nunca vê o que compram.
-keywords: lista de desejos, desejos, presente, aniversário, natal, ideias de presente, vou comprar, surpresa, criança, foto
-translatedFrom: 2026-12-10
+keywords: lista de desejos, desejos, presente, aniversário, natal, ideias de presente, vou comprar, criança, foto, colar
+translatedFrom: 2026-12-20
 ---
 1. Na tela inicial, toque em **Compras**, depois em **+** e em **Lista de desejos**.
 2. Deixe **Eu** em **Para quem?** Confira o **Nome** e toque em **Criar**.
-3. Digite um desejo em **Adicionar um desejo**. Ou toque em **+** nesse campo para **Link**, **Preço**, **Anotação** e **Adicionar uma foto**.
+3. Digite um desejo em **Adicionar um desejo**. Ou toque em **+** nesse campo para **Link**, **Preço**, **Anotação** e **Adicionar uma foto**. Cole várias linhas, e cada uma vira um desejo.
 4. Ganhou o presente? Marque o desejo.
 
 Toque em um desejo para mudá-lo, ou para **Trocar** ou **Remover** a foto.
@@ -18,4 +18,4 @@ Ideias de presente para alguém? Escolha a pessoa em **Para quem?** Ela não vê
 
 Num aniversário, escolha a pessoa em **De quem é o aniversário?** O aniversário então mostra os desejos dela.
 
-> Note: As mudanças precisam de internet. As listas de desejos também estão no app.daili.app. Elas não aparecem em widgets, no relógio nem em telas de parede.
+> Note: As mudanças precisam de internet. O app.daili.app tem listas de desejos; os widgets, o relógio e as telas de parede não.

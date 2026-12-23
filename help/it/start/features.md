@@ -3,7 +3,7 @@ id: start-features
 title: Scegliere cosa vedi nella schermata iniziale
 summary: Scegli le funzioni che usa la tua famiglia. Puoi cambiare la scelta quando vuoi.
 keywords: funzioni, scegliere, schermata iniziale, riquadri, configurare, primi passi, disattivare, ciclo, cosa usare
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Subito dopo che crei la tua prima famiglia o ci entri, daili ti chiede **Per cosa vuoi usare Daili?** All'inizio tutte le schede sono spuntate.
 
@@ -13,4 +13,4 @@ Subito dopo che crei la tua prima famiglia o ci entri, daili ti chiede **Per cos
 
 Calendario e Famiglia non sono nella lista; restano nella schermata iniziale. Puoi cambiare la scelta quando vuoi in **Impostazioni** sotto **Schermata iniziale**.
 
-> Note: La scheda Ciclo mette solo un riquadro nella schermata iniziale. Ciclo vero e proprio parte quando tocchi il riquadro e completi la breve configurazione. È privato: resta solo su questo telefono, e nessuno della tua famiglia può vederlo. Non fa per te? Togli la spunta alla scheda, o nascondi il riquadro più tardi.
+> Note: La scheda Ciclo mette solo un riquadro nella schermata iniziale. Ciclo vero e proprio parte quando tocchi il riquadro e completi la breve configurazione. È privato: nessuno della tua famiglia lo vede, a meno che tu non lo condivida. Non fa per te? Togli la spunta alla scheda, o nascondi il riquadro più tardi.

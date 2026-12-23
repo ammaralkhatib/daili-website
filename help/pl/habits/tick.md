@@ -3,7 +3,7 @@ id: habits-tick
 title: Odhacz nawyk: swój, wspólny, dziecka
 summary: Odhacz nawyk, gdy go zrobisz. Możesz też odhaczać nawyki wspólne, a admini mogą odhaczać za dziecko.
 keywords: odhacz, zaznacz, zrobione, ukończ nawyk, licznik, dziecko, dzieci, razem, cofnij, wczoraj, lista
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 ![Ekran Nawyki. Zakreślony jest okrągły przycisk odhaczania obok nawyku Rozciąganie.](habits-tick)
 
@@ -12,10 +12,12 @@ translatedFrom: 2026-12-10
 3. Coś wczoraj umknęło? Przytrzymaj nawyk typu tak/nie albo otwórz nawyk i dotknij ⋯, a potem **Uzupełnij wczoraj**. Inne dni z tego tygodnia: dotknij tam danego dnia.
 4. W widoku **Lista** dotknij kwadratu, żeby odhaczyć jeden z ostatnich 5 dni.
 
-Odhaczasz swoje nawyki i nawyki **Razem**. Admini odhaczają za dziecko bez własnego logowania przez **Zmień osobę** na górze.
-
 W widoku **Karty** nawyki, które nie przypadają na dziś, czekają w sekcji **Wkrótce**.
 
-Nawyki z porą dnia czekają w „2 później dziś”, dopóki nie zacznie się ich pora. **Pokaż** je rozwija, żeby można je było odhaczyć wcześniej, a **Ukryj** je zwija. Karta **Nawyki na dziś** na ekranie głównym i Dziś działają tak samo.
+Odhaczasz swoje nawyki i nawyki **Razem**. Admini odhaczają za dziecko bez własnego logowania przez **Zmień osobę** na górze.
+
+Nawyki z porą dnia czekają w „2 później dziś”, dopóki nie zacznie się ich pora: **Pokaż** je rozwija, żeby można je było odhaczyć wcześniej.
+
+Przy **Na zmianę** odhaczasz tylko w swoim dniu.
 
 > Note: Nikt nie może odhaczać za innego dorosłego.

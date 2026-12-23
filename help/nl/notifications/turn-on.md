@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Meldingen aanzetten
 summary: Laat daili herinneringen en updates van het gezin naar deze telefoon sturen.
 keywords: meldingen, notificaties, aanzetten, toestaan, inschakelen, push, waarschuwingen, herinneringen, toestemming, geluid
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 daili kan je herinneren aan afspraken, taken, verjaardagen en gewoontes, en je laten weten als iemand in je gezin iets verandert. Daarvoor moet je telefoon het toestaan.
 
@@ -16,4 +16,4 @@ daili kan je herinneren aan afspraken, taken, verjaardagen en gewoontes, en je l
 
 Het bericht verdwijnt zodra meldingen aan staan.
 
-> Note: daili vraagt het ook zelf: op je eerste dag, direct na de welkomststappen, en als je iets met een herinnering opslaat.
+> Note: daili vraagt het ook zelf: op je eerste dag, als je iets met een herinnering opslaat, of als je een **Focus**-timer start. Een kort venster zegt eerst waarom. Tik op **Niet nu** en je telefoon vraagt het niet.

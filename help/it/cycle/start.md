@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Tieni traccia delle mestruazioni con Ciclo
-summary: Segna le mestruazioni e vedi quando potrebbero arrivare le prossime. Privato: nessuno in famiglia lo vede.
+summary: Segna le mestruazioni e vedi quando potrebbero arrivare le prossime. Privato: nessuno in famiglia lo vede, a meno che tu non lo condivida.
 keywords: ciclo, mestruazioni, ciclo mestruale, segnare, previsione, prossime mestruazioni, mestruazioni iniziate, flusso, privato, nascondere, riquadro, non fa per me
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Ciclo è disattivato finché non lo attivi, ed è gratis. Nessuno in famiglia vede il tuo Ciclo, né che lo usi.
+Ciclo è disattivato finché non lo attivi, ed è gratis. Nessuno in famiglia vede il tuo Ciclo, a meno che tu non lo condivida con il tuo o la tua partner.
 
 1. Tocca **Ciclo** nella schermata iniziale o in **Impostazioni**, poi **Inizia**.
 2. Scegli il giorno in cui sono iniziate le ultime mestruazioni e le tue durate abituali.
@@ -19,4 +19,4 @@ Finché non tocchi **Sono finite**, Ciclo conta la tua durata abituale delle mes
 
 Non fa per te? Tocca **Non fa per me — nascondi Ciclo** sotto **Inizia**. Da **Impostazioni** → **Schermata iniziale** puoi far tornare il riquadro.
 
-> Note: Solo stime. Ciclo non è un dispositivo medico e non è un metodo contraccettivo. Altre informazioni nei termini di utilizzo su daili.app.
+> Note: Solo stime. Ciclo non è un dispositivo medico e non è un metodo contraccettivo. Altre informazioni nei termini su daili.app.

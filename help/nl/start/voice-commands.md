@@ -3,9 +3,9 @@ id: start-voice-commands
 title: Spraakopdrachten: zeg wat erbij moet of verandert
 summary: Tik op het startscherm op de microfoon en zeg het. daili voegt het toe of laat je eerst zien wat het wijzigt of verwijdert.
 keywords: spraak, spraakopdracht, microfoon, spreken, zeggen, inspreken, toevoegen met je stem, handsfree, assistent, wijzigen, verwijderen, ongedaan maken
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Tik op het startscherm op de microfoon boven **+**. Of houd **+** ingedrukt en tik op **Inspreken**.
+1. Tik op het startscherm op de microfoon naast **+**. Of houd **+** ingedrukt en tik op **Inspreken**.
 2. Spreek, bijvoorbeeld „Appels en brood op de boodschappenlijst”. Om woorden te verbeteren, tik je erop of op **Typen**.
 3. Stop met praten of tik op **Stoppen en versturen**.
 

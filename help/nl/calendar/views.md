@@ -3,15 +3,15 @@ id: calendar-views
 title: Agendaweergaven: maand, week, dag, lijst, personen en jaar
 summary: Wissel tussen maand, week, 3 dagen, dag, lijst, personen en jaar, en filter op persoon, categorie of agenda.
 keywords: weergave, maand, week, lijst, filter, personen, jaaroverzicht, agenda verbergen, alle afspraken, strepen, weeknummer, verjaardagschip
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 ![De agenda in de maandweergave. De knop Weergave in de balk onderaan is omcirkeld.](calendar-views)
 
-1. Tik op het startscherm op de weekkaart en dan onderaan op **Weergave**.
+1. Tik op het startscherm op de dagen van de weekkaart (bij een vastgezette week: op het agenda-icoon ervan). Tik onderaan (tablet: bovenaan) op het icoon **Weergave**.
 2. Kies **Maand**, **Week**, **3 dagen**, **Dag**, **Lijst**, **Personen** of **Jaar**. Met **Dienstrooster** plan je je diensten.
-3. Alleen bepaalde mensen of categorieën? Tik op **Filter**.
+3. Alleen bepaalde mensen of categorieën? Tik op het icoon **Filter**.
 
-Gekleurde streepjes tonen voor wie een afspraak is (tot drie), anders wie hem maakte.
+Gekleurde streepjes tonen voor wie een afspraak is (tot drie), anders wie hem maakte. Het venster van een dag toont in plaats daarvan gezichten.
 
 ![Het dagoverzicht van vandaag. Familiediner heeft drie gekleurde streepjes en drie gezichten. De kaart is omcirkeld.](calendar-stripes)
 
@@ -27,6 +27,6 @@ Onder **Agenda's** in **Filter** verberg je de **Gezinsagenda** of een gekoppeld
 
 ![Agenda filteren. Het onderdeel Agenda's met Gezinsagenda, School en Werk is omcirkeld.](calendar-filter-calendars)
 
-Via het tandwiel → **Tonen in agenda** voeg je verjaardagen, maaltijden, taken en meer toe, en **Weeknummers**. **Maaltijden op hun tijd** toont maaltijden op hun uur. In de weergave **Maand** zijn gelegenheden zoals verjaardagen gekleurde chips met emoji en naam. Een lange afspraak houdt zijn regel op een feestdag.
+Via het tandwiel → **Tonen in agenda** voeg je verjaardagen, maaltijden, taken, **Weeknummers** en meer toe. **Maaltijden op hun tijd** toont maaltijden op hun uur.
 
 Op app.daili.app blijven verborgen agenda's, categorieën en **Alle afspraken** per browser bewaard.

@@ -3,11 +3,11 @@ id: account-avatar-ai
 title: Yapay zekâ ile avatarını oluştur
 summary: Bir selfie'yi daili tarzı bir avatara dönüştür ya da görünümünü seç. Her denemede seçmen için 3 sürüm çizilir.
 keywords: avatar, yapay zekâ avatar, ai avatar, selfie, çizgi film, profil resmi, beni çiz, avatar oluştur, görünümünü seç
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-20
 ---
 ![Resmi değiştir menüsü. Yapay zekâ ile avatar oluştur daire içine alınmış. Bir avatar seç altında, yapay zekâ avatarların üç sürüm gösteriyor.](account-avatar-ai)
 
-1. Profilinde **Resmi değiştir** seçeneğine, sonra **Yapay zekâ ile avatar oluştur** seçeneğine dokun. Bir çocuk için yöneticiler **Aile** ekranında ⋮ → **Resmi değiştir** yolunu kullanır.
+1. Profilinde **Resmi değiştir** seçeneğine, sonra **Yapay zekâ ile avatar oluştur** seçeneğine dokun. Bir çocuk için yöneticiler **Aile** ekranında ⋯ → **Resmi değiştir** yolunu kullanır.
 2. **Selfie'den**: **Selfie çek** ya da **Fotoğraf seç** seçeneğine dokun. Fotoğrafta yalnızca sen ol, yüzün kameraya dönük ve ışık iyi olsun.
 3. **Görünümünü seç**: yaşı, ten rengini, saçı ve diğerlerini seç, sonra **Avatar oluştur** düğmesine dokun. Çocuklar yalnızca bunu kullanır: onların fotoğrafını asla kullanmayız.
 4. 3 sürüm gelir. En sevdiğine, sonra **Bu avatarı kullan** seçeneğine dokun.

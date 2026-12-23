@@ -5,14 +5,14 @@ summary: Tempelkan tautan video masak, dan daili menuliskan bahan dan langkahnya
 keywords: youtube, video, video resep, video masak, impor video, tautan, ai, simpan resep, shorts
 tipTitle: Ubah video YouTube jadi resep
 tipBody: Tempelkan tautan video masak, dan daili menuliskan bahan dan langkahnya untuk Anda.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Melihat masakan enak di YouTube? daili menuliskan resepnya.
 
 ![Layar Resep dengan menu + terbuka. Dari YouTube, Instagram, atau TikTok dilingkari.](meals-youtube)
 
 1. Di aplikasi YouTube, ketuk Bagikan → Salin link.
-2. Di Beranda, ketuk **Resep**, lalu **+**, lalu **Dari YouTube, Instagram, atau TikTok**.
+2. Di Beranda, ketuk **Resep**, lalu **+**, lalu **Dari video YouTube**.
 3. Tempelkan tautannya di **Tautan YouTube, Instagram, atau TikTok**, atau ketuk **Tempel**. Lalu ketuk **Baca**.
 4. Periksa apa yang ditemukan daili, lalu ketuk **Simpan**.
 

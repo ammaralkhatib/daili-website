@@ -3,7 +3,7 @@ id: calendar-shift-plan
 title: Rencanakan shift Anda
 summary: Simpan shift Anda sekali, lalu ketuk hari dalam bulan untuk menjadwalkannya. Setiap hari menjadi acara keluarga.
 keywords: shift, jadwal shift, jadwal kerja, giliran kerja, roster, shift pagi, shift siang, shift malam, kerja shift, perawat, jadwal dinas
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Setiap hari yang Anda jadwalkan menjadi acara keluarga.
 
@@ -12,7 +12,7 @@ Setiap hari yang Anda jadwalkan menjadi acara keluarga.
 3. Pilih shift di atas, lalu ketuk hari. Ketuk lagi untuk menghapus, atau pakai **Libur**.
 4. Ketuk tombol simpan di bawah. Hari yang diubah tapi belum disimpan diberi titik.
 
-Pensil membuka **Shift saya**. **Shift baru** menawarkan shift siap pakai yang belum Anda punya. Ketuk shift untuk mengubah waktu, warna, atau pengingatnya. Perubahan hanya berlaku untuk hari baru. Jika shift dihapus, harinya tetap ada di kalender, tetapi tidak lagi muncul di Jadwal shift.
+Pensil membuka **Shift saya**. Di sana, **+** menawarkan shift siap pakai yang belum Anda punya. Ketuk shift untuk mengubah waktu, warna, atau pengingatnya. Perubahan hanya berlaku untuk hari baru. Jika shift dihapus, harinya tetap ada di kalender, tetapi tidak lagi muncul di Jadwal shift.
 
 Buka hari di kalender untuk mengubah hari itu saja. Menghapus hari di sini akan menghapus acaranya, meskipun sudah ada yang mengubahnya.
 

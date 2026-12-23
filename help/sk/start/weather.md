@@ -5,9 +5,9 @@ summary: Pozri si počasie tam, kde si, alebo pre mesto, ktoré si vyberieš, a 
 keywords: počasie, predpoveď, dážď, teplota, poloha, mesto, vietor, uv, východ slnka, západ slnka, denný prehľad, po hodinách
 tipTitle: Počasie nájdeš v Dnes
 tipBody: Pozri si dnešné počasie a kedy príde dážď, tam, kde si, alebo pre mesto, ktoré si vyberieš.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Na domovskej obrazovke ťukni na počasie navrchu alebo na dlaždicu **Počasie**. Prvýkrát ťukni na **Použiť moju polohu** alebo **Vybrať mesto**.
+Na domovskej obrazovke ťukni na počasie navrchu alebo na **Počasie**. Prvýkrát ťukni na **Použiť moju polohu** alebo **Vybrať mesto**.
 
 1. Obrazovka **Počasie** ukazuje najbližších 24 hodín a **10 dní**.
 2. Ťukni na deň a uvidíš ho po hodinách.
@@ -15,9 +15,9 @@ Na domovskej obrazovke ťukni na počasie navrchu alebo na dlaždicu **Počasie*
 
 ![Obrazovka Počasie s oblohou, najbližšími hodinami a 10 dňami. Zakrúžkovaný je dnešný riadok.](start-weather)
 
-Na obrazovke **Dnes** ju otvorí aj riadok s počasím. Ak chceš počasie v Dnes skryť: tu **⋯** → **Skryť počasie v Dnes**, alebo v **Nastavenia** vypni **Počasie v Dnes**.
+Na obrazovke **Dnes** ju otvoríš aj ťuknutím na hodiny počasia. Ak chceš počasie v Dnes skryť: tu **⋯** → **Skryť počasie v Dnes**, alebo **Počasie v Dnes** v **Nastavenia**.
 
-V **Kalendár** ukazuje panel dneška alebo niektorého z ďalších dní (alebo panel dňa na tablete) počasie po hodinách pod dátumom, dnes od **Teraz**. Na domovskej obrazovke ťukni na udalosti na karte týždňa a uvidíš počasie po hodinách.
+V **Kalendár** ukazuje panel dňa (aj na tablete) počasie po hodinách pod dátumom, dnes od **Teraz**. Na domovskej obrazovke naň ťukni cez udalosti na karte týždňa. Máš na domovskej obrazovke dnešok? Je pod týždňom.
 
 ![Panel dneška s počasím po hodinách pod dátumom, od Teraz. Zakrúžkovaný je riadok s hodinami.](calendar-day-weather)
 

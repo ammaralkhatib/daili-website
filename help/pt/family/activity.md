@@ -3,13 +3,13 @@ id: family-activity
 title: Ver quem mudou o quê
 summary: A lista de novidades mostra o que sua família adicionou, mudou ou excluiu, e quem fez isso. Você pode limpá-la só para você.
 keywords: novidades, atividade, histórico, mudanças, quem mudou, quem excluiu, o que há de novo, sino, feed, limpar
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-20
 ---
 Qualquer pessoa pode mudar um evento ou uma lista compartilhada. A lista de novidades mostra quem fez isso.
 
 ![A lista de novidades com linhas como Lista arquivada e Lista restaurada. O botão Limpar está circulado.](family-activity)
 
-1. Na tela inicial, toque no sino, no canto superior direito. Um número nele quer dizer que há algo novo.
+1. Na tela inicial, toque no sino, na barra de baixo. Um número nele quer dizer que há algo novo.
 2. Role a lista. As mudanças ficam agrupadas em **Hoje**, **Ontem** e datas mais antigas.
 3. Toque em uma mudança para abrir o evento, a lista ou a receita de que ela fala.
 4. Para esvaziar a lista, toque em **Limpar**, no alto, e confirme.

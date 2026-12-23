@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Dă o sarcină uneia sau mai multor persoane
-summary: Pune un nume pe o sarcină sau împarte-o între două persoane, de exemplu un cuplu sau un părinte și un copil.
-keywords: alocă, responsabil, dă sarcina, treburi, copil, partener, cine, persoană, împarte, responsabilitate
-translatedFrom: 2026-09-30
+title: Dă o sarcină cuiva sau ia-o tu
+summary: Pune un nume pe o sarcină, împarte-o între mai mulți sau ia, cu o atingere, una pe care n-o are încă nimeni.
+keywords: alocă, responsabil, dă sarcina, treburi, copil, partener, persoană, împarte, o fac eu, ia o sarcină, dă înapoi
+translatedFrom: 2026-12-20
 ---
-O sarcină cu un nume pe ea se face. O poți da unei singure persoane sau mai multora.
+O sarcină cu un nume pe ea se face. Dă-o unei persoane sau mai multora, sau ia-o tu.
 
 ![Panoul de editare pentru o sarcină. Câmpul Cine se ocupă, setat pe Lena, este încercuit.](lists-assign)
 
@@ -16,6 +16,8 @@ O sarcină cu un nume pe ea se face. O poți da unei singure persoane sau mai mu
 
 Acum sarcina le arată pozele și contează pentru fiecare dintre ei.
 
-Pe același panou, **Sarcină privată** înseamnă că doar tu vezi sarcina. Atunci o poți da doar ție sau copiilor fără cont, așa că, dacă o pornești, celelalte persoane sunt scoase de pe ea.
+N-o are încă nimeni? Apasă pe cercul mic punctat, cu plus, de pe rândul ei și e a ta. Cine a adăugat-o primește o notificare. Ca s-o dai înapoi, apasă pe fața ta, apoi pe **Nu mai eu**. Amândouă au nevoie de internet.
+
+Pe panoul sarcinii, **Sarcină privată** înseamnă că doar tu o vezi. O poți avea doar tu sau copiii fără cont.
 
 > Note: Un memento ajunge doar la persoanele cu cont. O sarcină dată doar unui copil le amintește tuturor.

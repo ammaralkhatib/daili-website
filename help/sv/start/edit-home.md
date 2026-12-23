@@ -3,7 +3,7 @@ id: start-edit-home
 title: Ändra din startskärm: dölj och sortera rutor
 summary: Lägg rutorna du använder mest överst, dölj dem du inte behöver och välj storlek på rutorna.
 keywords: startskärm, rutor, sortera, ordna om, flytta, dölja, visa, anpassa, layout, rutstorlek, menscykel
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Varje ruta på startskärmen går att flytta eller dölja, även **Anteckningar**.
 
@@ -16,9 +16,11 @@ Varje ruta på startskärmen går att flytta eller dölja, även **Anteckningar*
 
 ![Slutet av startskärmen: rutan Familj, sedan den streckade rutan Redigera startskärmen, som är inringad.](start-edit-home-tile)
 
-**Menscykel** fungerar som alla andra rutor. Innan du har ställt in den visar den bara sitt namn; ett tryck öppnar Menscykel.
+**Menscykel** fungerar som alla andra rutor. Innan du har ställt in den visar den bara sitt namn.
 
-Samma sak går att göra i **Inställningar** under **Startskärm**: välj **Rutstorlek**, slå på eller av rutor och dra dem i handtaget.
+Har du I dag på startskärmen? Tryck på den runda knappen längst ned till vänster och sedan på **Redigera** i **Alla funktioner**.
+
+Samma sak går att göra i **Inställningar** → **Startskärm**.
 
 Funktionerna du valde för din första familj styr de här rutorna. Rutan **Familj** ligger sist tills du flyttar den.
 

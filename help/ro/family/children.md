@@ -5,7 +5,7 @@ summary: Adaugă copiii care n-au telefon, ca să le poți da sarcini și să-i 
 keywords: copil, copii, fiu, fiică, bebeluș, fără telefon, fără cont, gestionat, adaugă copil
 tipTitle: Adaugă-ți copiii, chiar și fără telefon
 tipBody: Adaugă un copil în familie, apoi dă-i sarcini. Nu are nevoie de cont.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Copiii mici n-au nevoie de cont propriu. Îi adaugi tu și apar la **Copii**.
 
@@ -17,6 +17,6 @@ Copiii mici n-au nevoie de cont propriu. Îi adaugi tu și apar la **Copii**.
 
 Acum îl poți alege când dai cuiva o sarcină.
 
-Când copilul primește telefon propriu, un admin apasă pe **⋮** lângă numele lui, apoi pe **Transformă în cont…**, și scrie e-mailul copilului. Copilul primește o invitație și își păstrează locul în familie.
+Când copilul primește telefon propriu, un admin apasă pe **⋯** lângă numele lui, apoi pe **Transformă în cont…**, și scrie e-mailul copilului. Copilul primește o invitație și își păstrează locul în familie.
 
-> Note: Doar adminii pot modifica sau șterge un copil. Apasă pe **⋮** lângă numele copilului pentru **Editează** și **Șterge**.
+> Note: Doar adminii pot modifica sau șterge un copil. Apasă pe **⋯** lângă numele copilului pentru **Editează** și **Șterge**.

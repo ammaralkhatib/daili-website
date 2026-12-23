@@ -3,7 +3,7 @@ id: vault-where
 title: Où sont gardés tes documents et tes photos
 summary: Documents et Photos restent sur ce téléphone. daili n'envoie jamais en ligne un dossier ou un album que tu ne partages pas ; la sauvegarde de ton téléphone peut les garder.
 keywords: sauvegarde, sauvegarder, cloud, synchroniser, privé, sécurité, nouveau téléphone, téléphone perdu, documents, photos, partager, où
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Les documents et les photos sont ton tiroir privé, gardé sur ce téléphone.
 
@@ -16,6 +16,6 @@ Les documents et les photos sont ton tiroir privé, gardé sur ce téléphone.
 
 Les fichiers partagés circulent chiffrés de bout en bout : daili ne peut pas les ouvrir ; ils attendent sur notre serveur 30 jours au plus. Voir **Partager des dossiers et des albums avec ta famille**.
 
-daili garde sa propre copie : supprimer un fichier ici ne supprime jamais l'original. Garde aussi les originaux importants ailleurs.
+daili garde sa propre copie : supprimer un fichier ici ne supprime jamais l'original. Garde les originaux ailleurs.
 
-> Note: Un fichier joint à un événement indique **Uniquement sur cet appareil**. Ta famille voit l'événement, pas le fichier.
+> Note: Avec Daili Plus, ta famille voit les fichiers que tu joins à un événement partagé. Sans Plus, ils restent **Uniquement sur cet appareil**.

@@ -3,7 +3,7 @@ id: chat-basics
 title: Chat med familien din
 summary: Skriv til familien din, eller til noen få av dere i en gruppe. Bare de som er med i en chat, kan lese den.
 keywords: chat, melding, gruppechat, familiechat, skrive, snakke, dempe, forlat gruppen, privat, låst, ny telefon, vær snille
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Familien din har allerede en chat som heter **Familie**. Alle med egen innlogging er med.
 
@@ -12,13 +12,13 @@ Familien din har allerede en chat som heter **Familie**. Alle med egen innloggin
 
 Før din første melding ser du **Vær snille**. Trykk på **OK, det skal jeg**.
 
-Bare de som er med i en chat, kan lese den. Det kan ikke daili. Under navnet på chatten ser du hvem som skriver.
+Bare de som er med i en chat, kan lese den. Det kan ikke daili.
 
 Ikke sendt? Trykk på **Prøv igjen**, eller hold inne meldingen og trykk på **Slett**.
 
-For noen få personer trykker du på **Ny gruppe**, velger folk fra familien din og trykker på **Opprett gruppe**. For å gå ut åpner du **Gruppeinfo** og trykker på **Forlat gruppen**.
+For noen få personer trykker du på den runde **+**, velger folk fra familien din og trykker på **Opprett gruppe**.
 
-Vil du ha ro, åpne infoen til chatten og trykk på **Demp**.
+Vil du ut eller ha en pause, trykker du på navnet på chatten, og så på **Forlat gruppen** eller **Demp**. Den som laget gruppen, og admins kan trykke på gruppebildet der, og så på **Bilde** og **Lagre**. Familiechatten viser bildet til familien.
 
 Ny telefon? Åpne daili på den andre telefonen din og trykk på **Ja, min**. Til da forblir chattene låst.
 

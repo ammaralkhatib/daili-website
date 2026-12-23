@@ -3,11 +3,11 @@ id: habits-chores
 topic: habits
 title: Chores: share jobs at home
 summary: Parents add chores like the dishes. Everyone does it, take turns, or first one gets it, and chores earn stars.
-keywords: chores, chore, jobs, housework, dishes, take turns, first one gets it, rota, kids, stars, archive, wall screen
+keywords: chores, chore, jobs, housework, dishes, take turns, first one gets it, reminder, kids, stars, archive, wall screen
 routes: /habits/chores/new, /habits/:id/chore
 tryIt: /habits
 since: 1.17.0
-updated: 2026-12-10
+updated: 2026-12-20
 media: habits-chores
 order: 3
 related: habits-what, habits-stars, habits-rewards, family-roles, habits-archived, anywhere-wall-tick
@@ -19,9 +19,10 @@ Only admins add and change chores.
 1. On **Habits**, tap **+**, then **Chore**.
 2. Tap a suggestion or type a name. Pick **Stars**.
 3. Under **Who does it?**, pick people.
-4. With two or more, under **How is it shared?** pick **Everyone does it**, **Take turns** or **First one gets it**. Drag ≡ to order turns.
-5. Under **When?**, pick **Every day**, **Some days**, **A few times a week** or **Just once**. A **Time of day** holds it in "1 later today" until 5:00, 12:00 or 17:00.
-6. Tap **Add chore**.
+4. Two or more? Under **How is it shared?** pick **Everyone does it**, **Take turns** or **First one gets it**. Drag ≡ to order turns.
+5. Under **When?**, pick how often. **Some days** can **Repeat** every 2 to 8 weeks. A **Time of day** holds it back until that part of the day.
+6. Under **Remind**, turn on **Reminder**. **Add time** adds more.
+7. Tap **Add chore**.
 
 ![What do you want to add? with Habit and Chore. Chore is circled.](habits-new-chooser)
 
@@ -31,6 +32,6 @@ Only admins add and change chores.
 
 ![The Habits screen with No chores yet — add one under Chores. The card is circled.](habits-chores-empty)
 
-A weekly **First one gets it** chore is taken once enough are done. **This month** on a chore shows who did it. The pencil opens **Edit chore**, with **Archive** and **Delete**.
+Only whoever's job it is gets the reminder. Tap a chore: **This month** shows who did it. The pencil opens **Edit chore**, with **Archive** and **Delete**.
 
 > Note: Everyone ticks their own; with **Take turns**, whoever's turn it is. A parent can undo a child's done chore with **Not done**; its stars go back. On a wall screen, kids tick them too.

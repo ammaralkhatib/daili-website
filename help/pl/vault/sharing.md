@@ -3,9 +3,9 @@ id: vault-sharing
 title: Udostępniaj foldery i albumy rodzinie
 summary: Udostępnij jeden folder z Dokumentów albo album ze Zdjęć jednej rodzinie. Pliki pozostają zabezpieczone i trafiają na każdy telefon w rodzinie.
 keywords: udostępnij, udostępnianie, folder rodzinny, wspólny folder, wspólny album, szyfrowanie, end-to-end, zabezpieczone, ipad, ostatnio usunięte, przywróć, przestań udostępniać
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Dotknij **⋮** przy folderze albo albumie (albo w jego środku), a potem **Udostępnij: …**. Możesz też włączyć **Udostępnij rodzinie** w **Edytuj**.
+1. Dotknij **⋯** przy folderze albo albumie (albo w jego środku), a potem **Udostępnij: …**. Możesz też włączyć **Udostępnij rodzinie** w **Edytuj**.
 2. Sprawdź, kto go dostanie, i dotknij **Udostępnij rodzinie**.
 
 Każdy, kto ma własne logowanie, dostaje go na wszystkich swoich telefonach; dzieci bez logowania go nie dostaną.

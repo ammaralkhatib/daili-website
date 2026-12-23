@@ -3,9 +3,9 @@ id: notifications-choose
 title: Wählen, welche Benachrichtigungen du bekommst, und Ruhezeiten
 summary: Schalte jede Art von Benachrichtigung ein oder aus, und halte deine Abende und Nächte ruhig.
 keywords: ruhezeiten, zu viele benachrichtigungen, ausschalten, stumm, nacht, schlafen, einkaufen gehen, familienänderungen, erinnerungen, essenswünsche, tageszusammenfassung, rechnungen
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Du entscheidest, was daili dir meldet.
+Entscheide, was daili dir meldet.
 
 ![Die Benachrichtigungseinstellungen. Der Schalter Jemand geht einkaufen unter Familienänderungen (was Mitglieder tun) ist eingekreist.](notifications-choose)
 
@@ -18,8 +18,8 @@ Du entscheidest, was daili dir meldet.
 
 Auf dem iPhone zeigt **Nächster Termin auf Sperrbildschirm & Dynamic Island** Erinnerungen bis zu 1 Stunde vor einem Termin dort, nicht als Banner.
 
-Während der Ruhezeiten warten Familienänderungen, außer **Jemand geht einkaufen**. Auch Benachrichtigungen zu Gewohnheiten werden zurückgehalten. Erinnerungen an Termine, Aufgaben und Geburtstage kommen trotzdem.
+Während der Ruhezeiten warten Familienänderungen, außer **Jemand geht einkaufen**. Auch Benachrichtigungen zu Gewohnheiten werden zurückgehalten. Standort-Mitteilungen und Erinnerungen an Termine, Aufgaben und Geburtstage kommen trotzdem.
 
-Deine tägliche Zusammenfassung findest du unter **Kalendereinstellungen** → **Tägliche Zusammenfassung**.
+**Tägliche Zusammenfassung** findest du in den **Kalendereinstellungen**.
 
-> Note: Diese Schalter gehören zu deinem Konto. Alle in der Familie wählen ihre eigenen.
+> Note: Diese Schalter gehören zu deinem Konto. Alle wählen ihre eigenen.

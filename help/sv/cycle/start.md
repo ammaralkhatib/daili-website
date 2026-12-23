@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Håll koll på din mens med Menscykel
-summary: Registrera din mens och se när nästa kan komma. Privat: ingen i din familj ser det.
+summary: Registrera din mens och se när nästa kan komma. Privat: ingen i din familj ser det om du inte delar det.
 keywords: menscykel, mens, menstruation, cykel, registrera, prognos, nästa mens, blödning, privat, dölja, ruta, inte för mig
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Menscykel är avstängd tills du slår på den, och den är gratis. Ingen i din familj ser din Menscykel, eller att du använder den.
+Menscykel är avstängd tills du slår på den, och den är gratis. Ingen i din familj ser din Menscykel om du inte delar den med din partner.
 
 1. Tryck på **Menscykel** på startskärmen eller i **Inställningar**, och sedan på **Kom igång**.
 2. Välj dagen då din senaste mens började, och dina vanliga längder.
@@ -19,4 +19,4 @@ Tills du trycker på **Den är slut** räknar Menscykel med din vanliga menslän
 
 Inte något för dig? Tryck på **Inte för mig – dölj Menscykel** under **Kom igång**. Under **Inställningar** → **Startskärm** tar du tillbaka rutan.
 
-> Note: Bara uppskattningar. Menscykel är inte en medicinteknisk produkt och inte ett preventivmedel. Mer i användarvillkoren på daili.app.
+> Note: Bara uppskattningar. Menscykel är inte en medicinteknisk produkt och inte ett preventivmedel. Mer i villkoren på daili.app.

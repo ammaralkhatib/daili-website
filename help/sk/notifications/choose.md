@@ -3,9 +3,9 @@ id: notifications-choose
 title: Vyber, aké upozornenia dostávaš, a tichý režim
 summary: Zapni alebo vypni každý druh upozornení a maj pokojné večery a noci.
 keywords: tichý režim, príliš veľa upozornení, vypnúť, stlmiť, noc, spánok, idem nakupovať, zmeny v rodine, pripomienky, priania k jedlu, denný prehľad, účty
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Ty rozhoduješ, o čom ti daili dá vedieť.
+Vyber si, o čom ti daili dá vedieť.
 
 ![Nastavenia upozornení. Zakrúžkovaný je prepínač Niekto ide nakupovať v časti Zmeny v rodine (čo robia členovia).](notifications-choose)
 
@@ -18,8 +18,8 @@ Ty rozhoduješ, o čom ti daili dá vedieť.
 
 Na iPhone ukáže **Ďalšia udalosť na zamknutej obrazovke a v Dynamic Islande** pripomienky najviac 1 hodinu pred udalosťou tam, nie ako bannery.
 
-Počas tichého režimu zmeny v rodine počkajú, okrem **Niekto ide nakupovať**. Zadržia sa aj upozornenia na návyky. Pripomienky udalostí, úloh a narodenín prídu aj tak.
+Počas tichého režimu zmeny v rodine počkajú, okrem **Niekto ide nakupovať**. Zadržia sa aj upozornenia na návyky. Upozornenia na polohu a pripomienky udalostí, úloh a narodenín prídu aj tak.
 
-Tvoj denný prehľad nájdeš v **Nastavenia kalendára** → **Denný prehľad**.
+**Denný prehľad** nájdeš v **Nastavenia kalendára**.
 
-> Note: Tieto prepínače patria k tvojmu účtu. Každý v rodine si vyberá sám.
+> Note: Tieto prepínače patria k tvojmu účtu. Každý si vyberá sám.

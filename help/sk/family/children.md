@@ -5,7 +5,7 @@ summary: Pridaj deti, ktoré nemajú telefón. Potom im môžeš dávať úlohy 
 keywords: dieťa, deti, syn, dcéra, bábätko, bez telefónu, bez účtu, spravované, pridať dieťa
 tipTitle: Pridaj deti, aj bez telefónu
 tipBody: Pridaj dieťa do rodiny a potom mu dávaj úlohy. Prihlásenie netreba.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Malé deti nepotrebujú vlastný účet. Pridáš ich ty a objavia sa v sekcii **Deti**.
 
@@ -17,6 +17,6 @@ Malé deti nepotrebujú vlastný účet. Pridáš ich ty a objavia sa v sekcii *
 
 Teraz ho môžeš vybrať, keď niekomu dávaš úlohu.
 
-Keď dieťa dostane vlastný telefón, správca ťukne na **⋮** vedľa jeho mena, potom na **Previesť na účet…** a zadá e-mail dieťaťa. Dieťa dostane pozvánku a zostane na svojom mieste v rodine.
+Keď dieťa dostane vlastný telefón, správca ťukne na **⋯** vedľa jeho mena, potom na **Previesť na účet…** a zadá e-mail dieťaťa. Dieťa dostane pozvánku a zostane na svojom mieste v rodine.
 
-> Note: Dieťa môžu meniť alebo vymazať len správcovia. Ťukni na **⋮** vedľa mena dieťaťa a nájdeš **Upraviť** a **Vymazať**.
+> Note: Dieťa môžu meniť alebo vymazať len správcovia. Ťukni na **⋯** vedľa mena dieťaťa a nájdeš **Upraviť** a **Vymazať**.

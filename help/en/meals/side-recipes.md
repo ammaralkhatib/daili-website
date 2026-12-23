@@ -7,14 +7,14 @@ keywords: side recipe, side dish, sauce, rice, salad, main dish, link recipes, p
 routes: /recipes/:id, /recipes/:id/edit
 tryIt: /recipes
 since: 1.19.0
-updated: 2026-12-10
+updated: 2026-12-20
 order: 4
 mediaPending: a recipe with a side recipe's title row, and the Side recipes part of the form
 related: meals-recipe-screen, meals-add-recipe, meals-to-shopping
 ---
 A side recipe is one you cook with another, like rice or a sauce.
 
-1. Open the main recipe, tap **⋮**, then **Edit**.
+1. Open the main recipe, tap **⋯**, then **Edit**.
 2. At the end, under **Side recipes**, tap **Add a side recipe**.
 3. Tick recipes and tap the button, like **Add 2**.
 4. Tap **Save**.

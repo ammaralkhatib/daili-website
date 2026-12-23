@@ -6,7 +6,7 @@ summary: See your plans, tick off to-dos and shopping, or add something new — 
 keywords: widget, widgets, home screen, lock screen, iphone, android, habits widget, dinner widget, quick add, birthday countdown, tick off, add widget
 routes: /
 since: 1.4.0
-updated: 2026-12-10
+updated: 2026-12-20
 order: 1
 mediaPending: hand-made screenshot of the phone home screen with daili widgets
 related: anywhere-widgets-month, anywhere-widgets-lock-screen, anywhere-widgets-settings, anywhere-watch, start-home, habits-tick, notes-notes
@@ -24,9 +24,9 @@ daili has widgets for your calendar (**Calendar**, **Next up**, **Month**), **Sh
 3. Find daili, pick a widget and a size.
 4. On iPhone, tap **Add Widget**. On Android, drag it into place.
 
-Tick off to-dos, shopping and habits right on the widget. **+** adds something; tap elsewhere to open daili.
+Tick off to-dos, shopping and habits right on the widget. **Habits** also shows today's chores. **+** adds something; tap elsewhere to open daili.
 
-On Android, bigger Calendar, Next up, Shopping, To-dos and Habits widgets scroll.
+On Android, bigger list widgets scroll.
 
 The **Calendar** widget also shows linked and phone calendars, and hides events that are over. A new phone event shows once you open daili.
 

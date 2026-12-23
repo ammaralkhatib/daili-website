@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Zapni upozornenia
 summary: Dovoľ daili posielať do tohto telefónu pripomienky a novinky z rodiny.
 keywords: upozornenia, zapnúť, povoliť, aktivovať, push, oznámenia, pripomienky, povolenie, zvuk, nezvoní
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 daili ti môže pripomínať udalosti, úlohy, narodeniny a návyky a dať ti vedieť, keď niekto v rodine niečo zmení. Na to to musí tvoj telefón povoliť.
 
@@ -16,4 +16,4 @@ daili ti môže pripomínať udalosti, úlohy, narodeniny a návyky a dať ti ve
 
 Poznámka zmizne, hneď ako sú upozornenia zapnuté.
 
-> Note: daili sa opýta aj samo prvý deň, hneď po uvítacích krokoch, a keď uložíš niečo s pripomienkou.
+> Note: daili sa opýta aj samo v tvoj prvý deň, keď uložíš niečo s pripomienkou alebo keď spustíš časovač **Sústredenie**. Krátky panel najprv povie prečo. Ťukni na **Teraz nie** a telefón sa nepýta.

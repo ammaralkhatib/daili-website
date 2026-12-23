@@ -5,11 +5,11 @@ summary: Maak een budget voor de maand of voor één reis, kies wie het ziet en 
 keywords: budget, geld, uitgaven, huishouden, huishoudboekje, limiet, categorieën, per dag, budget wisselen, offline, financiën
 tipTitle: Zie waar het gezinsgeld naartoe gaat
 tipBody: Maak een budget, stel een limiet in en noteer wat je uitgeeft. Gratis voor iedereen.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Budget is gratis.
 
-1. Tik op het startscherm op **Budget**. Opent er een budget, tik dan bovenaan op de naam. Tik daarna op **Nieuw budget**.
+1. Tik op het startscherm op **Budget** en dan op **Nieuw budget**. Opent er een budget, tik dan eerst op de naam. Opent er een lijst, tik dan op de ronde **+**.
 2. Kies **Huishouden**, **Vakantie**, **Feest** of **Leeg beginnen**.
 3. Kies het icoon, de periode en, als je wilt, een **Limiet**. Bij **Begint op** kun je ook **Laatste dag van de maand** kiezen.
 4. Zitten er anderen in je gezin, kies dan onder **Wie het kan zien**: **Iedereen in het gezin**, **Personen kiezen** of **Alleen ik**. Tik op **Budget maken**.

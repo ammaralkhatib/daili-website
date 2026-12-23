@@ -2,12 +2,12 @@
 id: lists-wish-lists
 title: Wunschlisten und Geschenkideen
 summary: Schreib deine Wünsche auf. Deine Familie markiert, was sie kauft, und du siehst nie, was gekauft wird.
-keywords: wunschliste, wünsche, wunschzettel, geschenk, geschenkideen, geburtstag, weihnachten, überraschung, das kaufe ich, kind, foto
-translatedFrom: 2026-12-10
+keywords: wunschliste, wünsche, wunschzettel, geschenk, geschenkideen, geburtstag, weihnachten, überraschung, das kaufe ich, kind, foto, einfügen
+translatedFrom: 2026-12-20
 ---
 1. Tippe auf dem Startbildschirm auf **Einkaufen**, dann auf **+** und auf **Wunschliste**.
 2. Lass **Ich** unter **Für wen?** ausgewählt, prüf das Feld **Name** und tippe auf **Erstellen**.
-3. Gib einen Wunsch in **Wunsch hinzufügen** ein. Oder tippe in diesem Feld auf **+** für einen **Link**, einen **Preis**, eine **Notiz** und **Foto hinzufügen**.
+3. Gib einen Wunsch in **Wunsch hinzufügen** ein. Oder tippe in diesem Feld auf **+** für einen **Link**, einen **Preis**, eine **Notiz** und **Foto hinzufügen**. Fügst du mehrere Zeilen ein, wird jede ein Wunsch.
 4. Geschenk bekommen? Hak es ab.
 
 Tippe auf einen Wunsch, um ihn zu ändern, oder um sein Foto zu **Ändern** oder zu **Entfernen**.
@@ -18,4 +18,4 @@ Geschenkideen für jemanden? Wähl die Person unter **Für wen?** Sie sieht dies
 
 Wähl bei einem Geburtstag die Person unter **Wessen Geburtstag?** Der Geburtstag zeigt dann ihre Wünsche.
 
-> Note: Änderungen brauchen Internet. Wunschlisten gibt es auch auf app.daili.app. Sie erscheinen nicht in Widgets, auf der Uhr oder auf Wandbildschirmen.
+> Note: Änderungen brauchen Internet. app.daili.app hat Wunschlisten; Widgets, die Uhr und Wandbildschirme nicht.

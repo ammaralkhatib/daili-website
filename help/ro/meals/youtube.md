@@ -5,14 +5,14 @@ summary: Lipește linkul unui videoclip de gătit, iar daili scrie pentru tine i
 keywords: youtube, video, videoclip, rețetă video, videoclip de gătit, import video, link, ai, salvează rețeta, shorts
 tipTitle: Transformă un videoclip YouTube într-o rețetă
 tipBody: Lipește linkul unui videoclip de gătit, iar daili scrie pentru tine ingredientele și pașii.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Ai văzut un preparat pe YouTube? daili scrie rețeta.
 
 ![Ecranul Rețete cu meniul + deschis. Din YouTube, Instagram sau TikTok este încercuit.](meals-youtube)
 
 1. În aplicația YouTube, apasă pe Distribuie → Copiază linkul.
-2. Pe ecranul principal, apasă pe **Rețete**, apoi pe **+**, apoi pe **Din YouTube, Instagram sau TikTok**.
+2. Pe ecranul principal, apasă pe **Rețete**, apoi pe **+**, apoi pe **Dintr-un videoclip YouTube**.
 3. Lipește linkul la **Link YouTube, Instagram sau TikTok** sau apasă pe **Lipește**. Apoi apasă pe **Citește**.
 4. Verifică ce a găsit daili, apoi apasă pe **Salvează**.
 

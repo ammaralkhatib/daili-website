@@ -3,7 +3,7 @@ id: contacts-from-phone
 title: Hent kontakter fra telefonen
 summary: Velg personer i telefonens egen kontaktliste. daili får bare personene du velger.
 keywords: importer, fra telefonen, telefonkontakter, adressebok, velg, legg til mange, kopi, iphone, android, allerede lagret
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 1. Trykk på **Kontakter** på startskjermen, så på **+** og **Fra telefonen**.
 2. Telefonens egen kontaktliste åpnes. Velg personene du vil ha.
@@ -11,7 +11,7 @@ translatedFrom: 2026-12-10
 4. Bare for deg? Slå på **Bare meg**. Det gjelder for alle sammen.
 5. Trykk på lagreknappen nederst. Den viser hvor mange det er.
 
-På iPhone og Android 17 eller nyere velger du flere samtidig. På Android 16 og eldre spør Android først én gang om tilgang til kontaktene dine. Så velger du én person og trykker på **En til** for den neste. Sa du nei? Trykk på **Prøv igjen** eller **Åpne innstillinger**, eller på **Skriv inn selv**.
+På iPhone og Android 17 eller nyere velger du flere samtidig. På Android 16 og eldre sier daili hvorfor: trykk på **Fortsett**, og gi så tillatelse. Så velger du én person og trykker på **En til** for den neste. Sa du nei? Trykk på **Prøv igjen** eller **Åpne innstillinger**, eller på **Skriv inn selv**.
 
 Noen som allerede er i listen din, med samme navn og nummer, vises med **Allerede lagret**.
 

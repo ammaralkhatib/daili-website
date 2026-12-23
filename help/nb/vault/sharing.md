@@ -3,9 +3,9 @@ id: vault-sharing
 title: Del mapper og album med familien
 summary: Del én mappe i Dokumenter eller ett album i Bilder med én familie. Filene forblir låst og havner på hver telefon i familien.
 keywords: dele, delt mappe, delt album, familiemappe, kryptert, ende-til-ende, låst, ipad, nylig slettet, legg tilbake, slutt å dele, venter
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Trykk på **⋮** på en mappe eller et album (eller inni den), og så på **Del med …**. Eller slå på **Del med familien** under **Rediger**.
+1. Trykk på **⋯** på en mappe eller et album (eller inni den), og så på **Del med …**. Eller slå på **Del med familien** under **Rediger**.
 2. Sjekk hvem som får den, og trykk på **Del med familien**.
 
 Alle som har egen innlogging, får den på alle telefonene sine; barn uten innlogging får den ikke.

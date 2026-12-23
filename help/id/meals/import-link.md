@@ -5,14 +5,14 @@ summary: Tempelkan tautan ke halaman resep, dan daili mengisi bahan, langkah, da
 keywords: impor, tautan, url, situs web, resep, simpan resep, blog, tempel tautan, web, salin resep
 tipTitle: Simpan resep dari situs mana saja
 tipBody: Tempelkan tautan ke halaman resep, dan daili mengisi bahan dan langkahnya untuk Anda.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Menemukan resep enak di internet? Simpan tanpa mengetik ulang.
 
 ![Layar Resep dengan menu + terbuka. Impor dari tautan dilingkari.](meals-import-link)
 
 1. Salin tautan halaman resepnya.
-2. Di Beranda, ketuk **Resep**, lalu **+**, lalu **Impor dari tautan**.
+2. Di Beranda, ketuk **Resep**, lalu **+**, lalu **Dari tautan**.
 3. Tempelkan tautannya di **Tautan resep**, atau ketuk **Tempel**. Lalu ketuk **Impor**.
 4. Periksa apa yang ditemukan daili dan perbaiki yang kurang pas. Lalu ketuk **Simpan**.
 
@@ -20,4 +20,4 @@ Kalau halamannya tidak punya data resep, daili tetap menyimpan judul dan fotonya
 
 Lebih cepat: di browser atau aplikasi YouTube, bagikan halamannya ke **daili** dan pilih **Resep**.
 
-> Note: Tautan Facebook tidak berisi data resep. Salin teks resepnya saja, lalu pakai **Tempel teks resep**. Tautan YouTube, Instagram, atau TikTok dibaca seperti di **Dari YouTube, Instagram, atau TikTok**.
+> Note: Tautan Facebook tidak berisi data resep. Salin teks resepnya saja, lalu pakai **Tempel teks**. Tautan YouTube, Instagram, atau TikTok dibaca seperti di **Dari video YouTube**.

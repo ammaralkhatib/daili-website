@@ -2,8 +2,8 @@
 id: habits-chores
 title: Sysslor: dela på jobben hemma
 summary: Föräldrar lägger till sysslor som disken. Alla gör det, ni turas om eller först till kvarn, och sysslor ger stjärnor.
-keywords: sysslor, syssla, hushållsarbete, hemsysslor, disk, turas om, först till kvarn, schema, barn, stjärnor, arkivera, väggskärm
-translatedFrom: 2026-12-10
+keywords: sysslor, syssla, hushållsarbete, hemsysslor, disk, turas om, först till kvarn, påminnelse, barn, stjärnor, arkivera, väggskärm
+translatedFrom: 2026-12-20
 ---
 Bara admins lägger till och ändrar sysslor.
 
@@ -12,9 +12,10 @@ Bara admins lägger till och ändrar sysslor.
 1. Tryck på **+** i **Vanor** och sedan på **Syssla**.
 2. Tryck på ett förslag eller skriv ett namn. Välj antal **Stjärnor**.
 3. Under **Vem gör det?** väljer du personer.
-4. Med två eller fler väljer du under **Hur delas den?** mellan **Alla gör det**, **Turas om** och **Först till kvarn**. När ni turas om drar du i ≡ för att ändra vem som börjar.
-5. Under **När?** väljer du **Varje dag**, **Vissa dagar**, **Några gånger i veckan** eller **Bara en gång**. En **Tid på dagen** håller sysslan i ”1 senare i dag” till 5:00, 12:00 eller 17:00.
-6. Tryck på **Lägg till syssla**.
+4. Två eller fler? Under **Hur delas den?** väljer du **Alla gör det**, **Turas om** eller **Först till kvarn**. Dra i ≡ för att ordna turerna.
+5. Under **När?** väljer du hur ofta. **Vissa dagar** kan du **Upprepa** med 2 till 8 veckors mellanrum. En **Tid på dagen** håller tillbaka sysslan till den delen av dagen.
+6. Under **Påminn** slår du på **Påminnelse**. **Lägg till tid** lägger till fler.
+7. Tryck på **Lägg till syssla**.
 
 ![Vad vill du lägga till? med Vana och Syssla. Syssla är inringad.](habits-new-chooser)
 
@@ -24,6 +25,6 @@ Bara admins lägger till och ändrar sysslor.
 
 ![Skärmen Vanor med Inga sysslor än — lägg till en under Sysslor. Kortet är inringat.](habits-chores-empty)
 
-En veckosyssla med **Först till kvarn** är tagen när den har gjorts tillräckligt många gånger den veckan. Öppna en syssla: **Den här månaden** visar vem som gjorde den. Dess penna öppnar **Redigera syssla**, med **Arkivera** och **Ta bort** i menyn.
+Bara den som ska göra sysslan får påminnelsen. Tryck på en syssla: **Den här månaden** visar vem som gjorde den. Pennan öppnar **Redigera syssla**, med **Arkivera** och **Ta bort**.
 
 > Note: Var och en bockar av sin egen; med **Turas om** den som står på tur. En förälder kan trycka på ett barns gjorda syssla och sedan på **Inte gjord**; stjärnorna tas tillbaka. På en väggskärm bockar barn också av dem.

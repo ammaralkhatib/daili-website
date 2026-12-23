@@ -3,7 +3,7 @@ id: lists-archive-templates
 title: Archiver une liste, ou l'enregistrer comme modèle
 summary: Range une liste terminée et ressors-la plus tard, ou enregistre une liste comme modèle pour en créer de nouvelles.
 keywords: archiver, archivée, restaurer, modèle, modèles, réutiliser, liste de valise, liste terminée, ranger, copier une liste, faire une copie, dupliquer
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 ![L'écran Listes archivées avec deux listes. Restaurer dans le menu d'une liste est entouré.](lists-archive)
 
@@ -12,12 +12,12 @@ translatedFrom: 2026-11-30
 3. Pour en faire revenir une, touche **⋯** à côté → **Restaurer**. **Supprimer** l'efface pour de bon.
 4. Pour réutiliser une liste, ouvre-la et touche **⋯** → **Enregistrer comme modèle**.
 5. La prochaine fois, touche **+** sur tes listes, puis **Partir d’un modèle**. Dans Courses, choisis d'abord **Liste de courses**.
-6. Pour utiliser, renommer ou supprimer des modèles : **⋯** en haut de tes listes → **Modèles**.
+6. Pour gérer les modèles : **⋯** en haut de tes listes → **Modèles**.
 
 ![L'écran Nouvelle liste avec Choisir un modèle ouvert et deux modèles. La liste des modèles est entourée.](lists-templates)
 
-Un modèle garde les éléments, sans coches, dates ni personnes. Ta famille partage les modèles. Un modèle créé à partir d'une liste **Moi seul** reste à toi.
+Un modèle garde les éléments et les étapes des tâches, sans coches, dates ni personnes. Ta famille partage les modèles. Un modèle créé à partir d'une liste **Moi seul** reste à toi.
 
-Dans une liste, **⋯** → **Faire une copie** copie la liste avec ses éléments ouverts, sans coches, personnes ni dates.
+Dans une liste, **⋯** → **Faire une copie** copie les éléments ouverts et les étapes, sans personnes ni dates.
 
 > Note: Une liste archivée n'envoie aucun rappel.

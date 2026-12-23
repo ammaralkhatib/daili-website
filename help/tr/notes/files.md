@@ -3,16 +3,16 @@ id: notes-files
 title: Not resimleri ve kayıtları nerede saklanır
 summary: Not resimlerini ve kayıtlarını ücretsiz olarak bu telefonda ya da Daili Plus ile Daili bulutunda sakla.
 keywords: daili bulutu, depolama, yedekleme, resimler, fotoğraflar, kayıtlar, dosyalar, telefon, yükleme, plus
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-20
 ---
 1. **Ayarlar** → **Notlar** → **Resimler ve kayıtlar** bölümünü aç.
 2. **Bu telefonda** ya da **Daili bulutu** seçeneğini seç.
 
 ![Resimler ve kayıtlar; Bu telefonda seçili, altında Daili bulutu.](notes-files)
 
-**Bu telefonda** ücretsizdir ve varsayılandır. Dosyalar yalnızca bu telefonda ve iPhone'da onun yedeğinde olur. Diğerleri bunların yerine küçük bir çip görür.
+**Bu telefonda** ücretsizdir. Dosyalar yalnızca bu telefonda ve iPhone'da onun yedeğinde olur. Diğerleri bunların yerine küçük bir çip görür.
 
-**Daili bulutu**, Daili Plus'ın bir parçasıdır: aile başına 5 GB. Notun paylaşıldığı herkes dosyaları her cihazda görür.
+**Daili bulutu**, Daili Plus'ın bir parçasıdır: notlar ve etkinlikler için aile başına 5 GB. Notu gören herkes dosyaları her cihazda görür.
 
 Dosyaları yalnızca telefonda olan bir notu paylaşırken daili sorar: **Yalnızca metni paylaş** ya da **Resimleri buluta taşı**. Yüklenmeyi bekleyen bir dosyada bulut rozeti görünür. Yeniden denemek için ona dokun.
 

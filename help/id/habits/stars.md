@@ -1,23 +1,23 @@
 ---
 id: habits-stars
 title: Bintang dan teman Anda
-summary: Cara kebiasaan dan pekerjaan rumah tangga memberi bintang, dan teman hewan yang ikut bersorak saat Anda mendapatkannya.
-keywords: bintang, teman, hewan, pilih temanmu, tampilan game, pesta, klip bergerak, dapat bintang, anak, motivasi, hadiah, maskot
-translatedFrom: 2026-12-10
+summary: Cara kebiasaan dan pekerjaan rumah tangga memberi bintang, di mana melihatnya per minggu atau bulan, dan teman yang ikut bersorak.
+keywords: bintang, teman, hewan, pilih temanmu, tampilan game, pesta, riwayat bintang, dapat bintang, anak, bintang per minggu, hadiah
+translatedFrom: 2026-12-20
 ---
 Setiap hari kebiasaan atau pekerjaan rumah tangga yang selesai memberi bintang yang diatur orang tua.
 
 1. Bintang dihitung dari paling banyak 5 kebiasaan selesai per orang per hari. Selebihnya tetap terhitung, tapi tanpa bintang. Pekerjaan rumah tangga dihitung di luar itu.
-2. Hari istirahat dan kebiasaan pribadi tidak mendapat bintang.
+2. Hari istirahat dan kebiasaan pribadi: tidak ada bintang.
 3. Kebiasaan **Bersama** hanya mengisi hadiah keluarga.
 
-Teman hewan ikut bersorak bersama Anda. Di **Hadiah**, ketuk **Temanmu**. Pilih salah satu dari 12 hewan atau **Tanpa teman, bintang saja**.
+Kartu bintang di **Hadiah** menampilkan bintang yang bisa dipakai, total yang didapat, dan yang disisihkan. Ketuk untuk melihat tiap **Minggu** atau **Bulan** dan apa yang memberi bintang paling banyak.
+
+Teman hewan ikut bersorak bersama Anda. Di **Hadiah**, ketuk **Temanmu**. Pilih hewan atau **Tanpa teman, bintang saja**.
 
 ![Lembar Pilih temanmu dengan dua belas hewan dan Tanpa teman, bintang saja.](habits-buddy)
 
-Dengan **Tampilan game** menyala (di atas lembar itu), teman Anda berdiri di samping **+** dan melompat saat Anda mencentang. Semua beres? Sebuah pesta dimulai, sekali untuk tiap bagian hari. Jika mati, yang muncul adalah **Semua beres untuk sekarang!**, atau **Semua beres hari ini!** jika tidak ada lagi yang menunggu untuk nanti.
-
-Teman Anda bergerak. Di Wi-Fi, klipnya dimuat sendiri; dengan data seluler, ketuk **Muat klip bergerak** di sana.
+Dengan **Tampilan game** menyala (di atas lembar itu), teman Anda berdiri di bagian bawah layar dan melompat saat Anda mencentang. Semua beres? Sebuah pesta dimulai. Dengan data seluler, ketuk **Muat klip bergerak** di lembar itu.
 
 ![Kartu Semua beres hari ini! dengan kelinci, 4 selesai · +2 bintang hari ini, dan Hore!](habits-all-done)
 

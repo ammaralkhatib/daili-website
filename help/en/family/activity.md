@@ -7,7 +7,7 @@ keywords: activity, history, changes, who changed, who deleted, what's new, bell
 routes: /activities
 tryIt: /activities
 since: 1.1.0
-updated: 2026-10-30
+updated: 2026-12-20
 media: family-activity
 related: family-roles, calendar-edit-delete, lists-archive-templates
 ---
@@ -15,7 +15,7 @@ Anyone can change a shared event or list. The activity list shows who did it.
 
 ![The Activity list with rows like List archived and List restored. The Clear button is circled.](family-activity)
 
-1. On Home, tap the bell at the top right. A number on it means there's something new.
+1. On Home, tap the bell in the bar at the bottom. A number on it means there's something new.
 2. Scroll the list. Changes are grouped under **Today**, **Yesterday** and older dates.
 3. Tap a change to open the event, list or recipe it's about.
 4. To empty the list, tap **Clear** at the top and confirm.

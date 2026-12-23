@@ -6,7 +6,7 @@ summary: Pick the features your family uses. You can change your choice any time
 keywords: features, choose, pick, home, tiles, set up, first steps, turn off, cycle, what to use
 routes: /settings/home-tiles
 since: 1.10.0
-updated: 2026-11-26
+updated: 2026-12-20
 mediaPending: old shot is out of date; re-shoot help-shots id start-features
 order: 7
 related: start-edit-home, start-create-family, cycle-start, habits-exercise, habits-focus
@@ -19,4 +19,4 @@ Right after you create or join your first family, daili asks **What do you want 
 
 Calendar and Family are not on the list; they stay on Home. You can change your choice any time in **Settings** under **Home screen**.
 
-> Note: The Cycle card only puts a tile on Home. Cycle itself starts when you tap the tile and finish its short setup. It is private: it stays only on this phone, and nobody in your family can see it. Not for you? Untick the card, or hide the tile later.
+> Note: The Cycle card only puts a tile on Home. Cycle itself starts when you tap the tile and finish its short setup. It is private: nobody in your family sees it unless you share it. Not for you? Untick the card, or hide the tile later.

@@ -3,11 +3,11 @@ id: account-avatar-ai
 title: Deinen Avatar mit KI erstellen
 summary: Mach aus einem Selfie einen Avatar im daili-Stil oder wähl dein Aussehen. Jeder Versuch zeichnet 3 Versionen zur Auswahl.
 keywords: avatar, ki-avatar, selfie, comic, profilbild, zeichne mich, avatar erstellen, aussehen wählen
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-20
 ---
 ![Das Fenster Bild ändern. Avatar mit KI erstellen ist eingekreist. Unter Avatar auswählen zeigt Deine KI-Avatare drei Versionen.](account-avatar-ai)
 
-1. Tippe in deinem Profil auf **Bild ändern** und dann auf **Avatar mit KI erstellen**. Für ein Kind nutzen Admins ⋮ in **Familie** → **Bild ändern**.
+1. Tippe in deinem Profil auf **Bild ändern** und dann auf **Avatar mit KI erstellen**. Für ein Kind nutzen Admins ⋯ in **Familie** → **Bild ändern**.
 2. **Aus einem Selfie**: Tippe auf **Selfie aufnehmen** oder **Foto auswählen**. Nur du, mit Blick in die Kamera und bei gutem Licht.
 3. **Aussehen wählen**: Wähl Alter, Hautton, Haare und mehr und tippe dann auf **Avatar erstellen**. Kinder bekommen nur diese Variante: Ihr Foto nutzen wir nie.
 4. Du bekommst 3 Versionen. Tippe auf deinen Favoriten und dann auf **Diesen Avatar nehmen**.

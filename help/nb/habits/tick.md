@@ -3,7 +3,7 @@ id: habits-tick
 title: Hak av en vane: din egen, en felles, et barns
 summary: Hak av en vane når du har gjort den. Du kan også hake av felles vaner, og admins kan hake av for et barn.
 keywords: hak av, avhaking, kryss av, ferdig, fullfør vane, teller, barn, sammen, angre, i går, sjekkliste
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 ![Skjermen Vaner. Den runde avhakingsknappen ved siden av Tøy ut er ringet inn.](habits-tick)
 
@@ -12,10 +12,12 @@ translatedFrom: 2026-12-10
 3. Glemte du i går? Hold fingeren på en ja/nei-vane, eller åpne den og trykk på ⋯, og trykk så på **Fyll inn i går**. Andre dager denne uken: trykk på dagen der.
 4. I **Sjekkliste** trykker du på en rute for å hake av en av de siste 5 dagene.
 
+I **Kort** venter vaner som ikke skal gjøres i dag, under **Kommer snart**.
+
 Du haker av dine egne vaner og vaner med **Sammen**. Admins haker av for et barn uten innlogging med **Bytt person** øverst.
 
-I **Kort** venter de som ikke skal gjøres i dag, under **Kommer snart**.
+Vaner med en tid på dagen venter i «2 senere i dag» til delen av dagen deres starter: **Vis** åpner dem så du kan hake av tidlig.
 
-Vaner med en tid på dagen venter i «2 senere i dag» til delen av dagen deres starter: **Vis** åpner dem så du kan hake av tidlig, **Skjul** legger dem sammen igjen. **Igjen i dag** på startskjermen og I dag gjør det samme.
+Med **Etter tur** haker du bare av på din egen dag.
 
 > Note: Ingen kan hake av for en annen voksen.

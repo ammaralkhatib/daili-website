@@ -7,7 +7,7 @@ keywords: import, from your phone, phone contacts, address book, pick, add many,
 routes: /contacts/import
 tryIt: /contacts
 since: 1.19.0
-updated: 2026-12-10
+updated: 2026-12-20
 mediaPending: pictures come with the release help sync
 order: 2
 related: contacts-basics, contacts-only-me-and-events
@@ -18,7 +18,7 @@ related: contacts-basics, contacts-only-me-and-events
 4. Just for you? Switch on **Only me**. It counts for all of them.
 5. Tap the save button at the bottom. It shows how many.
 
-On iPhone and Android 17 or newer you pick several at once. On Android 16 and older, Android first asks once for access to your contacts. Then you pick one person, and tap **Add another** for the next. Said no? Tap **Try again** or **Open settings**, or **Type it in**.
+On iPhone and Android 17 or newer you pick several at once. On Android 16 and older, daili says why: tap **Continue**, then allow it. Then you pick one person, and tap **Add another** for the next. Said no? Tap **Try again** or **Open settings**, or **Type it in**.
 
 Someone already in your list, with the same name and number, shows **Already saved**.
 

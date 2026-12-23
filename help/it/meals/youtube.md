@@ -5,14 +5,14 @@ summary: Incolla il link di un video di cucina, e daili scrive per te ingredient
 keywords: youtube, video, video ricetta, video di cucina, importare video, link, ia, salvare ricetta, shorts
 tipTitle: Trasforma un video di YouTube in una ricetta
 tipBody: Incolla il link di un video di cucina, e daili scrive per te ingredienti e passaggi.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Hai visto un piatto su YouTube? daili scrive la ricetta.
 
 ![La schermata Ricette con il menu + aperto. Da YouTube, Instagram o TikTok è cerchiato.](meals-youtube)
 
 1. Nell'app YouTube, tocca Condividi → Copia link.
-2. Nella schermata iniziale, tocca **Ricette**, poi **+**, poi **Da YouTube, Instagram o TikTok**.
+2. Nella schermata iniziale, tocca **Ricette**, poi **+**, poi **Da un video YouTube**.
 3. Incolla il link sotto **Link di YouTube, Instagram o TikTok**, oppure tocca **Incolla**. Poi tocca **Leggi**.
 4. Controlla cosa ha trovato daili, poi tocca **Salva**.
 

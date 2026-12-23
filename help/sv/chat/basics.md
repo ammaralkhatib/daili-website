@@ -3,7 +3,7 @@ id: chat-basics
 title: Chatta med din familj
 summary: Skriv till din familj, eller till några av er i en grupp. Bara de som är med i en chatt kan läsa den.
 keywords: chatt, meddelande, gruppchatt, familjechatt, skriva, prata, tysta, lämna grupp, privat, låst, ny telefon, var snälla
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Din familj har redan en chatt som heter **Familj**. Alla med egen inloggning är med.
 
@@ -12,13 +12,13 @@ Din familj har redan en chatt som heter **Familj**. Alla med egen inloggning är
 
 Före ditt första meddelande ser du **Var snälla**. Tryck på **Okej, det lovar jag**.
 
-Bara de som är med i en chatt kan läsa den. Det kan inte daili. Under chattens namn ser du vem som skriver.
+Bara de som är med i en chatt kan läsa den. Det kan inte daili.
 
 Inte skickat? Tryck på **Försök igen**, eller håll in meddelandet och tryck på **Radera**.
 
-För några få personer trycker du på **Ny grupp**, väljer personer ur din familj och trycker på **Skapa grupp**. För att gå ur öppnar du **Gruppinfo** och trycker på **Lämna gruppen**.
+För några få personer trycker du på den runda **+**, väljer personer ur din familj och trycker på **Skapa grupp**.
 
-Vill du ha lugn och ro, öppna chattens info och tryck på **Tysta**.
+För att gå ur eller ta en paus trycker du på chattens namn, sedan på **Lämna gruppen** eller **Tysta**. Den som skapade gruppen och admins kan trycka på gruppbilden där, sedan på **Foto** och **Spara**. Familjechatten visar familjens foto.
 
 Ny telefon? Öppna daili på din andra telefon och tryck på **Ja, min**. Tills dess förblir chattarna låsta.
 

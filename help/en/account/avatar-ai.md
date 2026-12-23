@@ -7,14 +7,14 @@ keywords: avatar, ai avatar, selfie, cartoon, profile picture, draw me, create a
 routes: /settings/profile
 tryIt: /settings/profile
 since: 1.12.0
-updated: 2026-11-23
+updated: 2026-12-20
 order: 2
 media: account-avatar-ai
 related: account-profile, account-plus
 ---
 ![The Change picture sheet. Create avatar with AI is circled. Under Choose an avatar, Your AI avatars shows three versions.](account-avatar-ai)
 
-1. In your profile, tap **Change picture**, then **Create avatar with AI**. For a child, admins use ⋮ in **Family** → **Change picture**.
+1. In your profile, tap **Change picture**, then **Create avatar with AI**. For a child, admins use ⋯ in **Family** → **Change picture**.
 2. **From a selfie**: tap **Take a selfie** or **Choose a photo**. Only you, facing the camera, in good light.
 3. **Pick your look**: pick age, skin tone, hair and more, then tap **Create avatar**. Children only get this: we never use their photo.
 4. You get 3 versions. Tap your favourite, then **Use this avatar**.

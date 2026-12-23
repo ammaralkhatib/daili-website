@@ -2,17 +2,17 @@
 id: cycle-start
 topic: cycle
 title: Track your period with Cycle
-summary: Log your period and see when the next one may come. Private: nobody in your family sees it.
+summary: Log your period and see when the next one may come. Private: nobody in your family sees it unless you share it.
 keywords: cycle, period, menstruation, log, prediction, next period, period started, flow, private, hide, tile, not for me
 routes: /cycle
 tryIt: /cycle
 since: 1.10.0
-updated: 2026-11-26
+updated: 2026-12-20
 media: cycle-start
 order: 1
-related: cycle-calendar, cycle-privacy, cycle-supplies, start-edit-home
+related: cycle-calendar, cycle-privacy, cycle-partner, cycle-supplies, start-edit-home
 ---
-Cycle is off until you turn it on, and it's free. Nobody in your family sees your Cycle, or that you use it.
+Cycle is off until you turn it on, and it's free. Nobody in your family sees your Cycle unless you share it with your partner.
 
 1. Tap **Cycle** on Home or in **Settings**, then **Start**.
 2. Pick the day your last period started and your usual lengths.
@@ -26,4 +26,4 @@ Until you tap **It ended**, Cycle counts your usual period length. The next peri
 
 Not for you? Tap **Not for me — hide Cycle** under **Start**. **Settings** → **Home screen** brings the tile back.
 
-> Note: Estimates only. Cycle is not a medical device and not for birth control. More in the terms of use on daili.app.
+> Note: Estimates only. Cycle is not a medical device and not for birth control. More in the terms on daili.app.

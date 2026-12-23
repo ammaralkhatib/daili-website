@@ -5,7 +5,7 @@ summary: Aggiungi i bambini che non hanno un telefono, così puoi dar loro delle
 keywords: bambino, bambini, figli, figlio, figlia, neonato, senza telefono, senza account, gestito, aggiungere bambino
 tipTitle: Aggiungi i tuoi bambini, anche senza telefono
 tipBody: Aggiungi un bambino alla famiglia, poi dagli delle attività. Non serve un accesso.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 I bambini piccoli non hanno bisogno di un account tutto loro. Li aggiungi tu, e compaiono sotto **Bambini**.
 
@@ -17,6 +17,6 @@ I bambini piccoli non hanno bisogno di un account tutto loro. Li aggiungi tu, e 
 
 Ora puoi sceglierlo quando dai un'attività a qualcuno.
 
-Quando tuo figlio ha un telefono tutto suo, un admin tocca **⋮** accanto al suo nome, poi **Trasforma in account…**, e inserisce l'e-mail del bambino. Riceve un invito e mantiene il suo posto in famiglia.
+Quando tuo figlio ha un telefono tutto suo, un admin tocca **⋯** accanto al suo nome, poi **Trasforma in account…**, e inserisce l'e-mail del bambino. Riceve un invito e mantiene il suo posto in famiglia.
 
-> Note: Solo gli admin possono modificare o eliminare un bambino. Tocca **⋮** accanto al nome del bambino per **Modifica** ed **Elimina**.
+> Note: Solo gli admin possono modificare o eliminare un bambino. Tocca **⋯** accanto al nome del bambino per **Modifica** ed **Elimina**.

@@ -3,7 +3,7 @@ id: vault-where
 title: Waar je documenten en foto’s bewaard worden
 summary: Documenten en Foto's blijven op deze telefoon. daili uploadt nooit een map of album dat je niet deelt; de eigen back-up van je telefoon kan ze bewaren.
 keywords: back-up, backup, cloud, synchroniseren, privé, veilig, nieuwe telefoon, telefoon kwijt, documenten, foto’s, delen, waar
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Documenten en Foto’s zijn je eigen la, bewaard op deze telefoon.
 
@@ -16,6 +16,6 @@ Documenten en Foto’s zijn je eigen la, bewaard op deze telefoon.
 
 Gedeelde bestanden gaan end-to-end versleuteld: daili kan ze niet openen; ze wachten hoogstens 30 dagen op onze server. Zie **Mappen en albums delen met je gezin**.
 
-daili bewaart een eigen kopie: een bestand hier verwijderen verwijdert nooit het origineel. Bewaar belangrijke originelen ook ergens anders.
+daili bewaart een eigen kopie: een bestand hier verwijderen verwijdert nooit het origineel. Bewaar originelen ergens anders.
 
-> Note: Een bestand dat aan een afspraak hangt, toont **Alleen op dit apparaat**. Je gezin ziet de afspraak, niet het bestand.
+> Note: Met Daili Plus ziet je gezin bestanden die je bij een gedeelde afspraak voegt. Zonder Plus blijven ze **Alleen op dit apparaat**.

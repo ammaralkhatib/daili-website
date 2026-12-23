@@ -5,11 +5,11 @@ summary: Tee budjetti kuukaudelle tai yhdelle matkalle, valitse kuka sen näkee 
 keywords: budjetti, raha, rahankäyttö, menot, kulut, kotitalous, raja, luokat, päivässä, vaihda budjettia, offline, talous
 tipTitle: Katso, mihin perheen rahat menevät
 tipBody: Tee budjetti, aseta raja ja lisää, mihin rahaa menee. Maksuton kaikille.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Budjetti on maksuton.
 
-1. Napauta aloitusnäytöllä **Budjetti**. Jos jokin budjetti aukeaa, napauta sen nimeä ylhäällä. Napauta sitten **Uusi budjetti**.
+1. Napauta aloitusnäytöllä **Budjetti** ja sitten **Uusi budjetti**. Jos jokin budjetti aukeaa, napauta ensin sen nimeä. Jos lista aukeaa, napauta pyöreää **+**-painiketta.
 2. Valitse **Kotitalous**, **Loma**, **Juhlat** tai **Aloita tyhjästä**.
 3. Valitse kuvake, jakso ja halutessasi **Raja**. Kohtaan **Alkaa** voi valita **Kuukauden viimeinen päivä**.
 4. Jos perheessä on muitakin, valitse kohdassa **Kuka näkee sen**: **Kaikki perheessä**, **Valitse henkilöt** tai **Vain minä**. Napauta **Luo budjetti**.

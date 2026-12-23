@@ -3,7 +3,7 @@ id: anywhere-wall
 title: Pasang daili di layar dinding atau tablet lama
 summary: Jadikan tablet di dapur atau lorong sebagai layar keluarga yang bisa dibaca semua orang.
 keywords: dinding, layar dinding, display dinding, tablet, ipad, dapur, papan keluarga, tampilan, kode pasangan, qr, kulkas, panduan penyiapan
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Tablet lama bisa menjadi layar keluarga: **Beranda**, **Kalender** (Hari, Minggu, Bulan), **Menu**, **Tugas**, **Belanja**, **Kebiasaan**, dan **Fokus & Latihan**, dengan cuaca. Saat jam tenang orang tua yang menghubungkannya, layar meredup menjadi **Malam**.
 
@@ -15,10 +15,10 @@ Tablet lama bisa menjadi layar keluarga: **Beranda**, **Kalender** (Hari, Minggu
 
 **Panduan penyiapan** berisi tips untuk tiap tablet. Di komputer: **Layar dinding**, di menu kiri.
 
-Ketuk acara untuk melihat detailnya, atau wajah untuk melihat rencana satu orang. **Masak** pada resep membuka layar penuh, termasuk resep pelengkapnya.
+Ketuk acara untuk melihat detailnya, atau wajah untuk melihat rencana satu orang. **Masak** pada resep membuka layar penuh.
 
 > Note: Layar ini tidak pernah menampilkan hal pribadi (termasuk milik Anda), Catatan, Anggaran, Siklus, atau Dokumen.
 
-Di tablet, **Pengaturan** (kiri bawah) berisi **Suara**, **Bahasa** (**Otomatis**: bahasa orang tua tersebut), dan **Keluar dari papan keluarga**: tahan **Tahan untuk keluar**, lalu **Berhenti pakai**.
+Di tablet, **Pengaturan** (kiri bawah) berisi **Suara**, **Bahasa**, **Layar utama** (kartu mana yang tampil), dan **Keluar dari papan keluarga**: tahan **Tahan untuk keluar**, lalu **Berhenti pakai**.
 
 Atau di aplikasi: **Layar dinding** → **Layar dinding** → **Hapus**.

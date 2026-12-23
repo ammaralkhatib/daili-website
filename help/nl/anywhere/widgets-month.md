@@ -1,17 +1,19 @@
 ---
 id: anywhere-widgets-month
 title: De widget Maand
-summary: Zie de hele maand op je beginscherm, wissel van maand en open een dag met één tik.
-keywords: maandwidget, maand, agendawidget, beginscherm, widget, grote widget, doorzichtig, achtergrond, volgende maand, iphone, ipad, android
-translatedFrom: 2026-12-10
+summary: Zie een maand, een week of een dag op je beginscherm, en open een dag gewoon in de widget.
+keywords: maandwidget, maand, weekwidget, dagwidget, weergave, agendawidget, beginscherm, doorzichtig, achtergrond, iphone, ipad, android
+translatedFrom: 2026-12-20
 ---
-De widget **Maand** toont een hele maand van je agenda.
+De widget **Maand** toont een maand, een week of een dag van je agenda.
 
-1. Voeg hem toe zoals elke daili-widget. Kies op iPhone het grote formaat (op iPad ook extra groot). Op Android neemt hij 4×4 in; je kunt hem kleiner maken, tot 3×3.
-2. Tik op de pijlen bovenaan om van maand te wisselen, van vorige maand tot 3 maanden vooruit.
-3. Tik op **Vandaag** of op de naam van de maand om terug te gaan naar deze maand.
-4. Tik op een dag om hem in de agenda te openen. **+** voegt een afspraak toe.
+1. Voeg hem toe zoals elke daili-widget. Kies op iPhone middelgroot of groot (op iPad ook extra groot). Op Android neemt hij 4×4 in; je kunt hem verkleinen tot 3×3.
+2. Kies in de instellingen van de widget onder **Weergave** voor **Maand**, **Week** of **Dag**.
+3. De pijlen gaan van vorige maand tot 3 maanden vooruit. **Vandaag** of de titel brengt je terug.
+4. Tik op een dag om de afspraken in de widget te zien. De knop linksboven gaat terug.
 
-Op Android hebben de instellingen van de widget (als je hem toevoegt, of lang indrukken en Opnieuw configureren) **Achtergrond** om hem doorzichtig te maken (100, 75, 50, 25 of 0%). Op een smalle widget tonen dagen stippen en is er geen **+**.
+**+** voegt een afspraak toe.
 
-> Note: Op iPhone hebben de pijlen iOS 17 of nieuwer nodig. Elke nacht gaat de widget terug naar deze maand.
+Op Android hebben de instellingen ook **Achtergrond** om de widget doorzichtig te maken (100, 75, 50, 25 of 0%). Op een smalle widget toont de maand stippen en is er geen **+**.
+
+> Note: Op iPhone hebben **Weergave**, de pijlen, het middelgrote formaat en dagen in de widget iOS 17 of nieuwer nodig. Elke nacht gaat de widget terug naar vandaag.

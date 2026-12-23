@@ -1,21 +1,24 @@
 ---
 id: lists-steps
 title: Étapes dans une tâche
-summary: Découpe une grande tâche en petites étapes et coche-les une par une.
-keywords: étapes, sous-tâches, sous-tâche, checklist, liste de contrôle, dans une tâche, découper, petites étapes, progression, cocher, liste de bagages
-translatedFrom: 2026-11-30
+summary: Découpe une grande tâche en petites étapes, donne un jour à une étape et coche-les une par une.
+keywords: étapes, sous-tâches, sous-tâche, checklist, dans une tâche, découper, petites étapes, progression, jour d'une étape, prochaine étape, coller
+translatedFrom: 2026-12-20
 ---
-Découpe une grande tâche, comme « Préparer les bagages », en petites étapes. Coche-les une par une.
+Découpe une grande tâche, comme « Préparer les bagages », en petites étapes.
 
 1. Ouvre une liste de tâches et touche une tâche.
 2. Sous **Nom**, touche **Ajouter une étape**.
-3. Saisis une étape, comme « Passeport », et appuie sur Entrée. Une nouvelle ligne s'ouvre pour la suivante.
-4. Les étapes sont enregistrées tout de suite. Dans une nouvelle tâche (la petite flèche, **Ajouter avec détails**), elles sont enregistrées quand tu touches **Enregistrer**.
+3. Saisis une étape et appuie sur Entrée. Ou colle plusieurs lignes : chacune devient une étape.
+4. Pour donner un jour à une étape, touche le petit calendrier à côté.
+5. Les étapes sont enregistrées tout de suite ; dans une nouvelle tâche, avec **Enregistrer**.
 
-Dans la liste, la ligne de la tâche montre où tu en es, par exemple 2/5. Touche la flèche ronde pour voir et cocher les étapes sur place.
+Le jour s'affiche sous l'étape, en rouge s'il est dépassé. À partir de ce jour, Aujourd'hui montre la tâche avec « Prochaine étape : … ». Il n'envoie pas de rappel.
 
-> Note: Cocher la dernière étape coche la tâche. Cocher la tâche coche toutes ses étapes. Une tâche récurrente revient à chaque fois avec toutes ses étapes à nouveau non cochées.
+La liste montre où tu en es, par exemple 2/5. Touche la flèche ronde pour y cocher des étapes.
 
-> Note: Seules les listes de tâches ont des étapes, jusqu'à 50 par tâche. Dans l'app, cocher marche sans Internet, sauf pour les tâches récurrentes. Les autres changements d'étapes demandent Internet.
+> Note: La dernière coche coche aussi la tâche ; cocher la tâche coche toutes les étapes. Pour les tâches récurrentes, les étapes se rouvrent et leurs jours avancent aussi.
 
-Sur app.daili.app, tu peux ajouter des étapes aux tâches que tu as déjà.
+> Note: Jusqu'à 50 étapes par tâche. Hors ligne, tu peux seulement cocher, et pas pour les tâches récurrentes.
+
+app.daili.app a les étapes, mais pas leurs jours.

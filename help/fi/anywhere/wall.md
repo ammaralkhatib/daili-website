@@ -3,7 +3,7 @@ id: anywhere-wall
 title: Käytä dailia seinänäytöllä tai vanhalla tabletilla
 summary: Tee keittiön tai eteisen tabletista perhenäyttö, jota kaikki voivat lukea.
 keywords: seinä, seinänäyttö, tabletti, ipad, keittiö, perhetaulu, näyttö, perhenäyttö, yhdistämiskoodi, qr, jääkaappi, asennusopas
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Vanhasta tabletista tulee perhenäyttö: **Koti**, **Kalenteri** (Päivä, Viikko, Kuukausi), **Ateriat**, **Tehtävät**, **Ostokset**, **Tavat** ja **Keskittyminen & Liikunta**, ja sää. Näytön yhdistäneen vanhemman hiljaisina tunteina se himmenee näkymään **Yö**.
 
@@ -15,10 +15,10 @@ Vanhasta tabletista tulee perhenäyttö: **Koti**, **Kalenteri** (Päivä, Viikk
 
 **Asennusopas** antaa vinkkejä kullekin tabletille. Tietokoneella: **Seinänäyttö** vasemmassa valikossa.
 
-Napauta tapahtumaa, niin näet sen tiedot, tai kasvoja, niin näet yhden henkilön menot. Reseptin **Kokkaa** täyttää koko näytön, osareseptit mukaan lukien.
+Napauta tapahtumaa, niin näet sen tiedot, tai kasvoja, niin näet yhden henkilön menot. Reseptin **Kokkaa** täyttää koko näytön.
 
 > Note: Näyttö ei koskaan näytä mitään yksityistä (ei edes sinun asioitasi) eikä osioita Muistiinpanot, Budjetti, Kierto tai Asiakirjat.
 
-Tabletin **Asetukset** (vasemmassa alakulmassa) sisältää kohdat **Ääni**, **Kieli** (**Automaattinen**: näytön yhdistäneen vanhemman kieli) ja **Poistu perhetaulusta**: pidä painettuna **Poistu pitämällä painettuna** ja napauta sitten **Lopeta käyttö**.
+Tabletin **Asetukset** (vasemmassa alakulmassa) sisältää kohdat **Ääni**, **Kieli**, **Aloitusnäyttö** (mitkä kortit näkyvät) ja **Poistu perhetaulusta**: pidä painettuna **Poistu pitämällä painettuna** ja napauta sitten **Lopeta käyttö**.
 
 Tai sovelluksessa: **Seinänäyttö** → **Seinänäytöt** → **Poista**.

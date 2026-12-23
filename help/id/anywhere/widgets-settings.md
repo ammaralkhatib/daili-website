@@ -1,23 +1,25 @@
 ---
 id: anywhere-widgets-settings
 title: Pilih apa yang ditampilkan widget
-summary: Pilih keluarga yang ditampilkan widget, acara, tugas, dan kebiasaan siapa, daftar belanjanya, strip minggu, dan tombol Tambah cepat.
-keywords: widget, pengaturan widget, edit widget, konfigurasi ulang, keluarga, daftar belanja, tugas, kebiasaan, hanya milik saya, tampilkan minggu, tambah cepat, layar utama
-translatedFrom: 2026-12-10
+summary: Pilih keluarga yang ditampilkan widget, acara, tugas, dan kebiasaan siapa, daftar belanjanya, tampilan bulan, dan tombol Tambah cepat.
+keywords: widget, pengaturan widget, edit widget, konfigurasi ulang, keluarga, daftar belanja, tugas, kebiasaan, hanya milik saya, tampilan bulan, tambah cepat, latar belakang
+translatedFrom: 2026-12-20
 ---
 1. Tekan lama widget-nya.
 2. Di iPhone, ketuk **Edit Widget**. Di Android 12 atau lebih baru, ketuk ikon pensil, atau Konfigurasi ulang. Android yang lebih lama: saat Anda menambahkan widget.
 3. Pilih apa yang ditampilkan. Di Android, ketuk **Selesai**.
 
-**Keluarga atau grup**: **Keluarga aktif** mengikuti daili, atau pilih salah satu.
+**Keluarga atau grup**: **Keluarga aktif** atau yang lain.
 
-**Kalender**: **Tampilkan** berisi **Semua orang**, **Milik saya + tanpa penugasan**, atau **Hanya milik saya**. Di widget yang besar, matikan **Tampilkan minggu** agar lebih banyak acara terlihat.
+**Kalender**: **Tampilkan** berisi **Semua orang**, **Milik saya + tanpa penugasan**, atau **Hanya milik saya**. Matikan **Tampilkan minggu** agar lebih banyak acara terlihat.
+
+**Bulan**: **Tampilan** berisi **Bulan**, **Minggu**, atau **Hari**. Di Android juga ada **Latar belakang**.
 
 **Belanja**: **Daftar** berisi **Terbaru** atau salah satu daftar Anda.
 
-**Tugas**: **Tampilkan** berisi **Milik saya** atau **Semua orang**. **Rentang waktu**: **Hari ini**, **Minggu ini**, atau **Semua**. **Tambahkan ke**: daftar yang dibuka **+**, **Daftar terakhir dipakai** atau daftar yang Anda pilih.
+**Tugas**: **Tampilkan** berisi **Milik saya** atau **Semua orang**. **Rentang waktu**: **Hari ini**, **Minggu ini**, atau **Semua**. **Tambahkan ke**: daftar yang dibuka **+**.
 
-**Kebiasaan**: **Tampilkan** berisi **Keluarga** atau **Hanya milik saya**.
+**Kebiasaan** (dan pekerjaan rumah tangga): **Tampilkan** berisi **Keluarga** atau **Hanya milik saya**.
 
 **Tambah cepat**: **Tombol 1** sampai **Tombol 4**, masing-masing **Acara**, **Tugas**, **Barang**, **Catatan**, **Kebiasaan**, atau **Menu**.
 

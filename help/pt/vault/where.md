@@ -3,7 +3,7 @@ id: vault-where
 title: Onde ficam seus documentos e fotos
 summary: Documentos e Fotos ficam neste celular. O daili nunca envia para a nuvem uma pasta ou um álbum que você não compartilha; o backup do próprio celular pode guardá-los.
 keywords: backup, cópia de segurança, nuvem, sincronizar, privado, seguro, celular novo, celular perdido, documentos, fotos, compartilhar, onde
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Documentos e Fotos são sua gaveta particular, guardada neste celular.
 
@@ -16,6 +16,6 @@ Documentos e Fotos são sua gaveta particular, guardada neste celular.
 
 Arquivos compartilhados viajam com criptografia de ponta a ponta: o daili não consegue abri-los; eles esperam no nosso servidor por no máximo 30 dias. Veja **Compartilhe pastas e álbuns com sua família**.
 
-O daili guarda a própria cópia: excluir um arquivo aqui nunca exclui o original. Guarde os originais importantes em outro lugar também.
+O daili guarda a própria cópia: excluir um arquivo aqui nunca exclui o original. Guarde os originais em outro lugar.
 
-> Note: Um arquivo anexado a um evento mostra **Só neste aparelho**. Sua família vê o evento, não o arquivo.
+> Note: Com o Daili Plus, sua família vê os arquivos que você anexa a um evento compartilhado. Sem ele, eles ficam **Só neste aparelho**.

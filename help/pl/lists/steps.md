@@ -1,21 +1,24 @@
 ---
 id: lists-steps
 title: Kroki w zadaniu
-summary: Podziel duże zadanie na małe kroki i odhaczaj je po kolei.
-keywords: kroki, podzadania, podzadanie, checklista, w zadaniu, podziel zadanie, małe kroki, postęp, odhacz, lista do spakowania, pakowanie
-translatedFrom: 2026-11-30
+summary: Podziel duże zadanie na małe kroki, daj krokowi własny dzień i odhaczaj je po kolei.
+keywords: kroki, podzadania, podzadanie, checklista, w zadaniu, podziel zadanie, małe kroki, postęp, dzień kroku, następny krok, wklej
+translatedFrom: 2026-12-20
 ---
-Podziel duże zadanie, np. „Spakuj się na wyjazd”, na małe kroki. Odhaczaj je po kolei.
+Podziel duże zadanie, np. „Spakuj się na wyjazd”, na małe kroki.
 
 1. Otwórz listę zadań i dotknij zadania.
 2. Pod polem **Nazwa** dotknij **Dodaj krok**.
-3. Wpisz krok, np. „Paszport”, i naciśnij Enter. Otworzy się nowa linia na kolejny.
-4. Kroki zapisują się od razu. W nowym zadaniu (mała strzałka, **Dodaj ze szczegółami**) zapiszą się, gdy dotkniesz **Zapisz**.
+3. Wpisz krok i naciśnij Enter. Albo wklej kilka linii: z każdej powstanie krok.
+4. Żeby dać krokowi dzień, dotknij małego kalendarza obok niego.
+5. Kroki zapisują się od razu; w nowym zadaniu przez **Zapisz**.
 
-Na liście wiersz zadania pokazuje postęp, np. 2/5. Dotknij okrągłej strzałki, żeby zobaczyć i odhaczyć kroki od razu tam.
+Dzień widać pod krokiem, na czerwono, gdy minął. Od tego dnia Dziś pokazuje zadanie z napisem „Następny krok: …”. Przypomnienie nie przychodzi.
 
-> Note: Odhaczenie ostatniego kroku odhacza zadanie. Odhaczenie zadania odhacza wszystkie jego kroki. Gdy powtarzające się zadanie wraca, wszystkie jego kroki są znów nieodhaczone.
+Lista pokazuje postęp, np. 2/5. Dotknij tam okrągłej strzałki, żeby odhaczać kroki.
 
-> Note: Kroki mają tylko listy zadań, do 50 na zadanie. W aplikacji odhaczanie działa bez internetu, oprócz powtarzających się zadań. Inne zmiany kroków wymagają internetu.
+> Note: Ostatnie odhaczenie odhacza też zadanie; odhaczenie zadania odhacza wszystkie kroki. W powtarzających się zadaniach kroki otwierają się znowu, a ich dni przesuwają się razem z zadaniem.
 
-Na app.daili.app możesz dodawać kroki do zadań, które już masz.
+> Note: Do 50 kroków na zadanie. Bez internetu możesz tylko odhaczać, i to nie w powtarzających się zadaniach.
+
+W app.daili.app są kroki, ale nie ma dni kroków.

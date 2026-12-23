@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Ge en uppgift till en eller flera personer
-summary: Sätt ett namn på en uppgift, eller dela den mellan två personer, som ett par eller en förälder och ett barn.
-keywords: tilldela, vem gör det, ge uppgift, sysslor, barn, partner, vem, person, dela, ansvarig
-translatedFrom: 2026-09-30
+title: Ge en uppgift till någon, eller ta den själv
+summary: Sätt ett namn på en uppgift, dela den mellan flera, eller ta en som ingen har än med ett tryck.
+keywords: tilldela, vem gör det, ge uppgift, sysslor, barn, partner, person, dela, jag gör det, ta en uppgift, lämna tillbaka
+translatedFrom: 2026-12-20
 ---
-En uppgift med ett namn på blir gjord. Du kan ge den till en person eller till flera.
+En uppgift med ett namn på blir gjord. Ge den till en person eller flera, eller ta den själv.
 
 ![Rutan för att redigera en uppgift. Fältet Vem gör det, inställt på Lena, är inringat.](lists-assign)
 
@@ -16,6 +16,8 @@ En uppgift med ett namn på blir gjord. Du kan ge den till en person eller till 
 
 Uppgiften visar nu deras bilder, och den räknas för var och en av dem.
 
-I samma ruta betyder **Privat uppgift** att bara du kan se uppgiften. Då kan den bara ges till dig, eller till barn utan inloggning, så när du slår på den tas de andra personerna bort från den.
+Har ingen den än? Tryck på den lilla streckade cirkeln med ett plus på raden, så är den din. Den som lade till uppgiften får en avisering. För att lämna tillbaka den trycker du på ditt ansikte och sedan på **Inte jag längre**. Båda kräver internet.
+
+I uppgiftens ruta betyder **Privat uppgift** att bara du kan se den. Bara du eller barn utan inloggning kan ha den.
 
 > Note: En påminnelse går bara till personer med inloggning. En uppgift som bara är tilldelad ett barn påminner alla.

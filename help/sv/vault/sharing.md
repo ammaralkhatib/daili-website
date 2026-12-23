@@ -3,9 +3,9 @@ id: vault-sharing
 title: Dela mappar och album med familjen
 summary: Dela en mapp i Dokument eller ett album i Foton med en familj. Filerna förblir skyddade och hamnar på varje telefon i familjen.
 keywords: dela, familjemapp, delad mapp, delat album, krypterad, end-to-end, skyddad, ipad, nyligen borttagna, lägg tillbaka, sluta dela, väntar
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Tryck på **⋮** på en mapp eller ett album (eller inuti), och sedan på **Dela med …**. Eller slå på **Dela med familjen** under **Redigera**.
+1. Tryck på **⋯** på en mapp eller ett album (eller inuti), och sedan på **Dela med …**. Eller slå på **Dela med familjen** under **Redigera**.
 2. Kontrollera vem som får det och tryck på **Dela med familjen**.
 
 Alla med en inloggning får det på alla sina telefoner; barn utan inloggning får det inte.

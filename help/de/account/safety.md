@@ -3,20 +3,22 @@ id: account-safety
 title: So schützt daili die Daten deiner Familie
 summary: Was wir zum Schutz deiner Daten tun, was auf deinem Handy bleibt und wie du die Kontrolle behältst.
 keywords: sicher, sicherheit, datensicherheit, privatsphäre, datenschutz, dsgvo, verschlüsselung, passwort, vertrauen, gehackt, wer kann sehen, ist daili sicher
-translatedFrom: 2026-11-08
+translatedFrom: 2026-12-20
 ---
-**Nur die Familie.** Deine Daten sieht nur deine Familie. Dazu kommen Links, Bildschirme oder Apps, die du hinzufügst. Private Einträge (**Nur ich**, **Privater Termin**) bleiben vor der Familie verborgen.
+**Nur die Familie.** Deine Daten sieht nur deine Familie. Dazu kommen Links, Bildschirme oder Apps, die du hinzufügst. Private Einträge (**Nur ich**, **Privater Termin**) bleiben verborgen.
 
-**Geschützt.** App, Web-App und Website nutzen nur HTTPS. Passwörter speichern wir als Einweg-Hash, den niemand lesen kann.
+**Geschützt.** Nur HTTPS. Passwörter werden als Hash gespeichert. Unser Server steht in der EU (DSGVO), bei Host Europe.
 
-**In der EU.** Unser Server steht bei Host Europe. Es gilt die DSGVO.
+**Auf deinem Handy.** **Zyklus**, **Dokumente**, **Fotos** und Handykalender erreichen uns nur, wenn du etwas kopierst oder teilst.
 
-**Auf deinem Handy.** **Zyklus**, **Dokumente**, **Fotos** und Handykalender erreichen uns nur, wenn du etwas in daili kopierst.
+**Verschlüsselt.** Chat, geteilte Ordner, geteilte Teile des Zyklus und deine Position auf der Karte sind Ende-zu-Ende-verschlüsselt.
 
-**Keine Werbung, kein Tracking, kein Verkauf von Daten.** Die eingebaute KI (nur für Erwachsene) schickt nur dann Daten an Google (Gemini), wenn du sie startest, und nie fürs KI-Training.
+**Erst gefragt.** daili sagt dir den Grund, bevor dein Handy nach Benachrichtigungen, Standort, Mikrofon, Kalender oder Kontakten fragt.
 
-**Du behältst die Kontrolle.** **Meine Daten herunterladen** und **Konto löschen** findest du in deinem Profil. Wir prüfen die Sicherheit regelmäßig und beheben Probleme sofort.
+**Keine Werbung, kein Tracking, kein Verkauf von Daten.** Die eingebaute KI (nur für Erwachsene) schickt nur dann Daten an Google (Gemini), wenn du sie startest, nicht fürs Training.
 
-> Note: daili ist nicht Ende-zu-Ende-verschlüsselt. Unser Server liest deine Einträge für Erinnerungen und die Synchronisierung. Admin-Zugriff hat nur der Entwickler von daili.
+**Du behältst die Kontrolle.** **Meine Daten herunterladen** und **Konto löschen** findest du in deinem Profil.
 
-Sicherheitsproblem gefunden? Schreib eine E-Mail an support@daili.app mit „Sicherheit“ im Betreff.
+> Note: Der Rest ist nicht Ende-zu-Ende-verschlüsselt: Unser Server liest ihn für Erinnerungen und die Synchronisierung. Admin-Zugriff hat nur der Entwickler von daili.
+
+Sicherheitsproblem? Schreib eine E-Mail an support@daili.app.

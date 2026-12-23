@@ -3,9 +3,9 @@ id: start-voice-commands
 title: Äänikomennot: sano, mitä lisätään tai muutetaan
 summary: Napauta aloitusnäytöllä mikrofonia ja sano se. daili lisää sen tai näyttää ensin, mitä se muuttaa tai poistaa.
 keywords: ääni, äänikomento, mikrofoni, puhu, sano, lisää äänellä, sanele, handsfree, avustaja, muuta, poista, kumoa
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Napauta aloitusnäytöllä mikrofonia **+**-painikkeen yläpuolella. Tai paina **+**-painiketta pitkään ja napauta **Puhu**.
+1. Napauta aloitusnäytöllä mikrofonia **+**-painikkeen vieressä. Tai paina **+**-painiketta pitkään ja napauta **Puhu**.
 2. Puhu, esimerkiksi ”Lisää omenat ja ruisleipä ostoslistalle”. Korjaa sanoja napauttamalla niitä tai napauta **Kirjoita**.
 3. Lopeta puhuminen tai napauta **Lopeta ja lähetä**.
 

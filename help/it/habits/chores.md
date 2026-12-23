@@ -2,8 +2,8 @@
 id: habits-chores
 title: Faccende: dividersi i lavori di casa
 summary: I genitori aggiungono faccende come lavare i piatti. Lo fanno tutti, a turno o chi arriva prima, e le faccende fanno guadagnare stelle.
-keywords: faccende, faccenda, lavori di casa, pulizie, piatti, a turno, chi arriva prima, turni, bambini, stelle, archivia, schermo a parete
-translatedFrom: 2026-12-10
+keywords: faccende, faccenda, lavori di casa, pulizie, piatti, a turno, chi arriva prima, promemoria, bambini, stelle, archivia, schermo a parete
+translatedFrom: 2026-12-20
 ---
 Solo gli admin aggiungono e modificano le faccende.
 
@@ -12,9 +12,10 @@ Solo gli admin aggiungono e modificano le faccende.
 1. In **Abitudini**, tocca **+**, poi **Faccenda**.
 2. Tocca un suggerimento o scrivi un nome. Scegli le **Stelle**.
 3. Sotto **Chi la fa?**, scegli le persone.
-4. Con due o più persone, sotto **Come si divide?** scegli **Lo fanno tutti**, **A turno** o **Chi arriva prima**. Trascina ≡ per ordinare i turni.
-5. Sotto **Quando?**, scegli **Tutti i giorni**, **Alcuni giorni**, **Alcune volte a settimana** o **Solo una volta**. Un **Momento della giornata** la tiene in «1 più tardi oggi» fino alle 5:00, 12:00 o 17:00.
-6. Tocca **Aggiungi faccenda**.
+4. Due o più persone? Sotto **Come si divide?** scegli **Lo fanno tutti**, **A turno** o **Chi arriva prima**. Trascina ≡ per ordinare i turni.
+5. Sotto **Quando?**, scegli la frequenza. Con **Alcuni giorni** puoi usare **Ripeti** ogni 2–8 settimane. Un **Momento della giornata** la tiene da parte fino a quel momento.
+6. Sotto **Ricorda**, attiva **Promemoria**. **Aggiungi orario** ne aggiunge altri.
+7. Tocca **Aggiungi faccenda**.
 
 ![Cosa vuoi aggiungere? con Abitudine e Faccenda. Faccenda è cerchiata.](habits-new-chooser)
 
@@ -24,6 +25,6 @@ Solo gli admin aggiungono e modificano le faccende.
 
 ![La schermata Abitudini con Ancora nessuna faccenda — aggiungine una sotto Faccende. La scheda è cerchiata.](habits-chores-empty)
 
-Una faccenda settimanale **Chi arriva prima** risulta presa quando è stata fatta abbastanza volte. **Questo mese**, su una faccenda, mostra chi l'ha fatta. La matita apre **Modifica faccenda**, con **Archivia** ed **Elimina**.
+Il promemoria arriva solo a chi deve farla. Tocca una faccenda: **Questo mese** mostra chi l'ha fatta. La matita apre **Modifica faccenda**, con **Archivia** ed **Elimina**.
 
 > Note: Ognuno spunta la propria; con **A turno**, chi ha il turno. Un genitore può annullare la faccenda fatta da un bambino con **Non fatto**; le stelle vengono tolte. Su uno schermo a parete, anche i bambini le spuntano.

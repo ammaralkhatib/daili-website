@@ -5,7 +5,7 @@ summary: Telefonu olmayan çocukları ekle, böylece onlara görev verebilir ve 
 keywords: çocuk, çocuklar, oğul, kız, bebek, telefonsuz, hesapsız, yönetilen, çocuk ekle
 tipTitle: Çocuklarını ekle, telefonları olmasa da
 tipBody: Ailene bir çocuk ekle, sonra ona görev ver. Giriş gerekmez.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Küçük çocukların kendi hesabına ihtiyacı yok. Onları sen eklersin ve **Çocuklar** altında görünürler.
 
@@ -17,6 +17,6 @@ Küçük çocukların kendi hesabına ihtiyacı yok. Onları sen eklersin ve **�
 
 Artık birine görev verirken onu seçebilirsin.
 
-Çocuğun kendi telefonu olduğunda, bir yönetici adının yanındaki **⋮** simgesine, sonra **Hesaba dönüştür…** seçeneğine dokunur ve çocuğun e-postasını yazar. Çocuk bir davet alır ve ailedeki yerini korur.
+Çocuğun kendi telefonu olduğunda, bir yönetici adının yanındaki **⋯** simgesine, sonra **Hesaba dönüştür…** seçeneğine dokunur ve çocuğun e-postasını yazar. Çocuk bir davet alır ve ailedeki yerini korur.
 
-> Note: Bir çocuğu yalnızca yöneticiler değiştirebilir ya da silebilir. **Düzenle** ve **Sil** için çocuğun adının yanındaki **⋮** simgesine dokun.
+> Note: Bir çocuğu yalnızca yöneticiler değiştirebilir ya da silebilir. **Düzenle** ve **Sil** için çocuğun adının yanındaki **⋯** simgesine dokun.

@@ -1,21 +1,24 @@
 ---
 id: lists-steps
 title: Stappen in een taak
-summary: Deel een grote taak op in kleine stappen en vink ze een voor een af.
-keywords: stappen, subtaken, deeltaken, checklist, taak opdelen, kleine stappen, voortgang, afvinken, paklijst, tussenstappen
-translatedFrom: 2026-11-30
+summary: Deel een grote taak op in kleine stappen, geef een stap een eigen dag en vink ze een voor een af.
+keywords: stappen, subtaken, deeltaken, checklist, taak opdelen, kleine stappen, voortgang, stap met datum, volgende stap, plakken, tussenstappen
+translatedFrom: 2026-12-20
 ---
-Deel een grote taak, zoals 'Inpakken voor de reis', op in kleine stappen. Vink ze een voor een af.
+Deel een grote taak, zoals 'Inpakken voor de reis', op in kleine stappen.
 
 1. Open een takenlijst en tik op een taak.
 2. Tik onder **Naam** op **Stap toevoegen**.
-3. Typ een stap, zoals 'Paspoort', en druk op Enter. Er verschijnt een nieuwe regel voor de volgende stap.
-4. Stappen worden meteen opgeslagen. Bij een nieuwe taak (het kleine pijltje, **Toevoegen met details**) worden ze opgeslagen met **Opslaan**.
+3. Typ een stap en druk op Enter. Of plak meerdere regels: elke regel wordt een stap.
+4. Om een stap een dag te geven, tik je op de kleine kalender ernaast.
+5. Stappen worden meteen opgeslagen; bij een nieuwe taak met **Opslaan**.
 
-In de lijst laat de regel zien hoe ver je bent, bijvoorbeeld 2/5. Tik op de ronde pijl om de stappen daar te zien en af te vinken.
+De dag staat onder de stap, rood als je te laat bent. Vanaf die dag toont Vandaag de taak met „Volgende stap: …”. Er komt geen herinnering.
 
-> Note: Vink je de laatste stap af, dan is de taak afgevinkt. Vink je de taak af, dan zijn al zijn stappen afgevinkt. Een herhalende taak begint elke nieuwe ronde met alle stappen open.
+De lijst laat zien hoe ver je bent, bijvoorbeeld 2/5. Tik daar op de ronde pijl om stappen af te vinken.
 
-> Note: Alleen takenlijsten hebben stappen, tot 50 per taak. In de app werkt afvinken ook zonder internet, behalve bij herhalende taken. Voor andere wijzigingen aan stappen heb je internet nodig.
+> Note: Het laatste vinkje vinkt ook de taak af; vink je de taak af, dan zijn alle stappen afgevinkt. Bij herhalende taken gaan de stappen weer open en schuiven hun dagen mee.
 
-Op app.daili.app kun je stappen toevoegen aan taken die je al hebt.
+> Note: Tot 50 stappen per taak. Offline kun je alleen afvinken, en niet bij herhalende taken.
+
+app.daili.app heeft stappen, maar geen dagen voor stappen.

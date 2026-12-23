@@ -3,9 +3,9 @@ id: notifications-choose
 title: Vælg, hvilke notifikationer du får, og stilletimer
 summary: Slå hver slags notifikation til eller fra, og hold dine aftener og nætter stille.
 keywords: stilletimer, for mange notifikationer, slå fra, lydløs, nat, søvn, ud og handle, ændringer i familien, påmindelser, madønsker, daglig oversigt, regninger
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Du vælger, hvad daili fortæller dig.
+Vælg, hvad daili fortæller dig.
 
 ![Indstillingerne for notifikationer. Kontakten Nogen skal ud og handle under Ændringer i familien (hvad medlemmerne gør) er markeret med en cirkel.](notifications-choose)
 
@@ -18,8 +18,8 @@ Du vælger, hvad daili fortæller dig.
 
 På iPhone viser **Næste begivenhed på låseskærm og Dynamic Island** påmindelser op til 1 time før en begivenhed dér, ikke som bannere.
 
-I stilletimerne venter ændringer i familien, undtagen **Nogen skal ud og handle**. Notifikationer om vaner bliver også holdt tilbage. Påmindelser om begivenheder, opgaver og fødselsdage kommer stadig igennem.
+I stilletimerne venter ændringer i familien, undtagen **Nogen skal ud og handle**. Notifikationer om vaner bliver også holdt tilbage. Notifikationer om placering og påmindelser om begivenheder, opgaver og fødselsdage kommer stadig igennem.
 
-Din daglige oversigt finder du i **Kalenderindstillinger** → **Daglig oversigt**.
+**Daglig oversigt** finder du i **Kalenderindstillinger**.
 
-> Note: Kontakterne hører til din konto. Alle i familien vælger selv.
+> Note: Kontakterne hører til din konto. Alle vælger selv.

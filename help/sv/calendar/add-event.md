@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Lägg till en händelse
 summary: Lägg in ett besök, en resa eller en match i familjens kalender, så att alla ser det.
 keywords: lägg till händelse, ny händelse, skapa händelse, möte, tid, planera, datum, kalenderpost, heldag, fler dagar, flera dagar
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Alla i din familj ser en ny händelse direkt.
 
@@ -19,6 +19,6 @@ Samma händelse på andra dagar, som skift? Tryck på **Fler dagar** (finns ocks
 
 Under **För** väljer du vem händelsen är för, barn också. Väljer du ingen gäller **Alla**. Bara de valda personerna med inloggning får dess påminnelser och aviseringar.
 
-**Bifoga** lägger till en uppgift, en vara att handla, ett dokument eller ett foto. När du har sparat öppnas händelsen. Stäng den, så lyser den upp där den hamnade.
+**Bifoga** lägger till en uppgift, en vara att handla, ett dokument eller ett foto. När du har sparat öppnas händelsen.
 
-> Note: Du kan också lägga till en händelse från startskärmen: den runda **+**, eller **+** på veckokortet.
+> Note: Du kan också trycka på **+** på startskärmen eller i **I dag**. Inget internet? Spara ändå: daili skickar det senare.

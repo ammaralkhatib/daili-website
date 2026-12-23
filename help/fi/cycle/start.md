@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Seuraa kuukautisiasi Kierron avulla
-summary: Merkitse kuukautisesi ja näe, milloin seuraavat voivat alkaa. Yksityinen: kukaan perheessäsi ei näe sitä.
+summary: Merkitse kuukautisesi ja näe, milloin seuraavat voivat alkaa. Yksityinen: kukaan perheessäsi ei näe sitä, ellet jaa sitä.
 keywords: kierto, kuukautiset, kuukautiskierto, merkintä, ennuste, seuraavat kuukautiset, kuukautiset alkoivat, vuoto, yksityinen, piilota, ruutu, ei minulle
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Kierto on pois päältä, kunnes otat sen käyttöön, ja se on maksuton. Kukaan perheessäsi ei näe Kiertoasi eikä sitä, että käytät sitä.
+Kierto on pois päältä, kunnes otat sen käyttöön, ja se on maksuton. Kukaan perheessäsi ei näe Kiertoasi, ellet jaa sitä kumppanillesi.
 
 1. Napauta **Kierto** aloitusnäytöllä tai kohdassa **Asetukset** ja sitten **Aloita**.
 2. Valitse päivä, jolloin viimeiset kuukautisesi alkoivat, ja tavalliset pituutesi.
@@ -19,4 +19,4 @@ Kunnes napautat **Ne loppuivat**, Kierto laskee kuukautistesi kestävän tavalli
 
 Ei sinun juttusi? Napauta **Ei minulle – piilota Kierto** painikkeen **Aloita** alla. Kohdasta **Asetukset** → **Aloitusnäyttö** saat ruudun takaisin.
 
-> Note: Vain arvioita. Kierto ei ole lääkinnällinen laite eikä ehkäisymenetelmä. Lisää tietoa käyttöehdoissa osoitteessa daili.app.
+> Note: Vain arvioita. Kierto ei ole lääkinnällinen laite eikä ehkäisymenetelmä. Lisää tietoa ehdoissa osoitteessa daili.app.

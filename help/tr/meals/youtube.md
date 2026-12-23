@@ -5,14 +5,14 @@ summary: Bir yemek videosunun bağlantısını yapıştır, daili malzemeleri ve
 keywords: youtube, video, tarif videosu, yemek videosu, video içe aktar, bağlantı, link, yapay zeka, tarifi kaydet, shorts
 tipTitle: Bir YouTube videosunu tarife dönüştür
 tipBody: Bir yemek videosunun bağlantısını yapıştır, daili malzemeleri ve adımları senin için yazsın.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 YouTube'da bir yemek mi gördün? daili tarifi yazar.
 
 ![+ menüsü açık Tarifler ekranı. YouTube, Instagram veya TikTok'tan daire içine alınmış.](meals-youtube)
 
 1. YouTube uygulamasında Paylaş → Bağlantıyı kopyala'ya dokun.
-2. Ana ekranda **Tarifler** kutucuğuna, sonra **+** simgesine, sonra **YouTube, Instagram veya TikTok'tan** seçeneğine dokun.
+2. Ana ekranda **Tarifler** kutucuğuna, sonra **+** simgesine, sonra **Bir YouTube videosundan** seçeneğine dokun.
 3. Bağlantıyı **YouTube, Instagram veya TikTok bağlantısı** alanına yapıştır ya da **Yapıştır** düğmesine dokun. Sonra **Oku** düğmesine dokun.
 4. daili'nin bulduklarını kontrol et, sonra **Kaydet** düğmesine dokun.
 

@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Subrețete: orez, un sos sau o salată lângă felul tău
 summary: Leagă alte rețete de un fel principal. Apar pe pagina lui, se ajustează după porțiile lui și ajung cu el pe lista de cumpărături.
 keywords: subrețetă, garnitură, sos, orez, salată, fel principal, leagă rețete, părți, face parte din, porții, listă de cumpărături
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 O subrețetă e o rețetă pe care o gătești împreună cu alta, de exemplu orez sau un sos.
 
-1. Deschide rețeta principală, apasă pe **⋮**, apoi pe **Editează**.
+1. Deschide rețeta principală, apasă pe **⋯**, apoi pe **Editează**.
 2. La final, la **Subrețete**, apasă pe **Adaugă o subrețetă**.
 3. Bifează rețetele și apasă pe buton, de exemplu **Adaugă 2**.
 4. Apasă pe **Salvează**.

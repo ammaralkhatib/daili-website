@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Tambah acara
 summary: Masukkan janji temu, perjalanan, atau pertandingan ke kalender keluarga, supaya semua orang melihatnya.
 keywords: tambah acara, acara baru, buat acara, janji temu, jadwal, rencana, tanggal, entri kalender, sepanjang hari, hari lainnya, beberapa hari
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Semua orang di keluarga Anda langsung melihat acara baru.
 
@@ -19,6 +19,6 @@ Acara yang sama di hari lain, misalnya shift? Ketuk **Hari lainnya** (juga di ap
 
 Di bawah **Untuk**, pilih untuk siapa acara itu, termasuk anak-anak. Kalau tidak ada yang dipilih, artinya **Semua orang**. Hanya orang terpilih yang punya login yang mendapat pengingat dan notifikasinya.
 
-**Lampirkan** menambahkan tugas, barang belanja, dokumen, atau foto. Setelah disimpan, acaranya terbuka. Tutup, dan acara itu menyala di tempatnya.
+**Lampirkan** menambahkan tugas, barang belanja, dokumen, atau foto. Setelah disimpan, acaranya terbuka.
 
-> Note: Anda juga bisa menambah acara dari Beranda: tombol bulat **+**, atau **+** di kartu minggu.
+> Note: Anda juga bisa mengetuk **+** di Beranda atau **Hari ini**. Tidak ada internet? Simpan saja: daili mengirimnya nanti.

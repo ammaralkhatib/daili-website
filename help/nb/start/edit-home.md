@@ -3,7 +3,7 @@ id: start-edit-home
 title: Tilpass startskjermen: skjul og flytt ruter
 summary: Legg rutene du bruker mest, øverst, skjul dem du ikke trenger, og velg størrelsen på rutene.
 keywords: startskjerm, ruter, flytt, omorganiser, rekkefølge, skjul, vis, tilpass, oppsett, feltstørrelse, syklus
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Alle ruter på startskjermen kan flyttes eller skjules, også **Notater**.
 
@@ -16,9 +16,11 @@ Alle ruter på startskjermen kan flyttes eller skjules, også **Notater**.
 
 ![Nederst på startskjermen: ruten Familie, så den stiplede ruten Rediger startskjermen, som er ringet inn.](start-edit-home-tile)
 
-**Syklus** fungerer som alle andre ruter. Før oppsettet viser den bare navnet sitt; et trykk åpner Syklus.
+**Syklus** fungerer som alle andre ruter. Før oppsettet viser den bare navnet sitt.
 
-Du kan gjøre det samme i **Innstillinger** under **Startskjerm**: velg **Feltstørrelse**, slå ruter av eller på, og dra dem i håndtaket.
+Står dagens plan på startskjermen? Trykk på den runde knappen nede til venstre, og så på **Rediger** i **Alle funksjoner**.
+
+Du kan gjøre det samme i **Innstillinger** → **Startskjerm**.
 
 Funksjonene du valgte for din første familie, styrer disse rutene. Ruten **Familie** ligger sist til du flytter den.
 

@@ -3,9 +3,9 @@ id: vault-sharing
 title: Partager des dossiers et des albums avec ta famille
 summary: Partage un dossier de Documents ou un album de Photos avec une famille. Les fichiers restent verrouillés et arrivent sur chaque téléphone de la famille.
 keywords: partager, dossier partagé, album partagé, dossier familial, chiffré, chiffrement de bout en bout, verrouillé, ipad, supprimés récemment, remettre, arrêter le partage, en attente
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Touche **⋮** sur un dossier ou un album (ou à l'intérieur), puis **Partager avec …**. Ou active **Partager avec la famille** sous **Modifier**.
+1. Touche **⋯** sur un dossier ou un album (ou à l'intérieur), puis **Partager avec …**. Ou active **Partager avec la famille** sous **Modifier**.
 2. Vérifie qui le reçoit, puis touche **Partager avec la famille**.
 
 Chaque personne qui a un compte le reçoit sur tous ses téléphones ; les enfants sans compte, non.

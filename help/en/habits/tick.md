@@ -7,10 +7,10 @@ keywords: tick, check off, done, complete habit, counter, kid, child, together, 
 routes: /habits/:id
 tryIt: /habits
 since: 1.6.0
-updated: 2026-12-10
+updated: 2026-12-20
 media: habits-tick
 order: 4
-related: habits-streaks, habits-rewards, family-children
+related: habits-streaks, habits-turns, habits-rewards, family-children
 ---
 ![The Habits screen. The round tick button next to Stretch is circled.](habits-tick)
 
@@ -19,10 +19,12 @@ related: habits-streaks, habits-rewards, family-children
 3. Forgot yesterday? Hold a yes/no habit, or open it and tap ⋯, then **Fill in yesterday**. Other days this week: tap the day there.
 4. In **Checklist**, tap a square to tick one of the last 5 days.
 
+In **Cards**, habits not due today wait under **Coming up**.
+
 You tick your own and **Together** habits. Admins tick for a child without a login with **Switch person** at the top.
 
-In **Cards**, those not due today wait under **Coming up**.
+Habits with a time of day wait in "2 later today" until their part starts: **Show** opens them to tick early.
 
-Habits with a time of day wait in "2 later today" until their part starts: **Show** opens them to tick early, **Hide** folds them. Home's **Habits left today** and Today do the same.
+With **Take turns**, you tick only on your day.
 
 > Note: Nobody can tick for another adult.

@@ -3,7 +3,7 @@ id: calendar-shift-plan
 title: Vardiyalarını planla
 summary: Vardiyalarını bir kez kaydet, sonra planlamak için ayın günlerine dokun. Her gün bir aile etkinliği olur.
 keywords: vardiya, vardiyalar, vardiya planı, vardiya çizelgesi, nöbet, çalışma programı, sabah vardiyası, akşam vardiyası, gece vardiyası, vardiyalı çalışma, hemşire
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Planladığın her gün bir aile etkinliği olur.
 
@@ -12,7 +12,7 @@ Planladığın her gün bir aile etkinliği olur.
 3. Üstten bir vardiya seç, sonra günlere dokun. Kaldırmak için tekrar dokun ya da **İzin** seçeneğini kullan.
 4. Alttaki kaydet düğmesine dokun. Değiştirdiğin günlerde bir nokta görünür.
 
-Kalem **Vardiyalarım** listesini açar. **Yeni vardiya** henüz sende olmayan hazır vardiyaları sunar. Saatlerini, rengini ya da hatırlatıcısını değiştirmek için bir vardiyaya dokun. Değişiklikler yalnızca yeni günler için geçerli. Silinen bir vardiyanın günleri takvimde kalır ama Vardiya planı ekranından çıkar.
+Kalem **Vardiyalarım** listesini açar. Orada **+** henüz sende olmayan hazır vardiyaları sunar. Saatlerini, rengini ya da hatırlatıcısını değiştirmek için bir vardiyaya dokun. Değişiklikler yalnızca yeni günler için geçerli. Silinen bir vardiyanın günleri takvimde kalır ama Vardiya planı ekranından çıkar.
 
 Yalnızca o günü değiştirmek için günü takvimde aç. Bir günü burada kaldırırsan etkinliği de silinir, düzenlenmiş olsa bile.
 

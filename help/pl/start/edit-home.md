@@ -3,7 +3,7 @@ id: start-edit-home
 title: Edytuj ekran główny: ukryj i przestaw kafelki
 summary: Przenieś kafelki, których używasz najczęściej, na górę, ukryj te, których nie potrzebujesz, i wybierz rozmiar kafelków.
 keywords: ekran główny, kafelki, kolejność, przestaw, przenieś, ukryj, pokaż, dostosuj, układ, rozmiar kafelków, cykl
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Każdy kafelek na ekranie głównym można przesunąć albo ukryć, także **Notatki**.
 
@@ -16,9 +16,11 @@ Każdy kafelek na ekranie głównym można przesunąć albo ukryć, także **Not
 
 ![Koniec ekranu głównego: kafelek Rodzina, a za nim kafelek z przerywaną ramką Edytuj ekran główny, który jest zakreślony.](start-edit-home-tile)
 
-**Cykl** działa jak każdy kafelek. Przed konfiguracją pokazuje tylko swoją nazwę; dotknięcie otwiera Cykl.
+**Cykl** działa jak każdy kafelek. Przed konfiguracją pokazuje tylko swoją nazwę.
 
-To samo możesz zrobić na ekranie **Ustawienia**, w sekcji **Ekran główny**: wybierz **Rozmiar kafelków**, włączaj i wyłączaj kafelki i przeciągaj je za uchwyt.
+Masz Dziś na ekranie głównym? Dotknij okrągłego przycisku w lewym dolnym rogu, a potem **Edytuj** na ekranie **Wszystkie funkcje**.
+
+To samo możesz zrobić w **Ustawienia** → **Ekran główny**.
 
 Funkcje wybrane dla pierwszej rodziny ustawiają te kafelki. Kafelek **Rodzina** jest ostatni, dopóki go nie przeniesiesz.
 

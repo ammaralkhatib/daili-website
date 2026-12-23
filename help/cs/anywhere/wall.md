@@ -3,7 +3,7 @@ id: anywhere-wall
 title: daili na nástěnném displeji nebo starém tabletu
 summary: Udělej z tabletu v kuchyni nebo v předsíni rodinný displej, který si přečte každý.
 keywords: nástěnný displej, tablet, ipad, kuchyně, rodinná nástěnka, zeď, nástěnná obrazovka, kód, qr, lednice, návod k nastavení
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Ze starého tabletu se stane rodinný displej: **Domov**, **Kalendář** (Den, Týden, Měsíc), **Jídla**, **Úkoly**, **Nákupy**, **Návyky** a **Soustředění & Cvičení**, s počasím. Během tichých hodin rodiče, který ho připojil, se displej ztlumí a přepne na **Noc**.
 
@@ -15,10 +15,10 @@ Ze starého tabletu se stane rodinný displej: **Domov**, **Kalendář** (Den, T
 
 **Návod k nastavení** má tipy pro každý tablet. Na počítači: **Nástěnný displej** v levém menu.
 
-Klepni na událost a uvidíš podrobnosti, nebo na obličej a uvidíš plány jednoho člověka. **Vařit** u receptu ho roztáhne na celou obrazovku, i s dílčími recepty.
+Klepni na událost a uvidíš podrobnosti, nebo na obličej a uvidíš plány jednoho člověka. **Vařit** u receptu ho roztáhne na celou obrazovku.
 
 > Note: Nikdy neukazuje soukromé věci (ani ty tvoje) a ani sekce Poznámky, Rozpočet, Cyklus a Dokumenty.
 
-Na tabletu jsou v **Nastavení** (vlevo dole) volby **Zvuk**, **Jazyk** (**Automaticky**: jazyk rodiče, který ho připojil) a **Opustit rodinnou nástěnku**: podrž **Podrž pro odchod** a pak klepni na **Přestat používat**.
+Na tabletu jsou v **Nastavení** (vlevo dole) volby **Zvuk**, **Jazyk**, **Domovská obrazovka** (které karty se ukazují) a **Opustit rodinnou nástěnku**: podrž **Podrž pro odchod** a pak klepni na **Přestat používat**.
 
 Nebo v aplikaci: **Nástěnný displej** → **Nástěnné displeje** → **Odebrat**.

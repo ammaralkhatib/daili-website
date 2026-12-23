@@ -3,7 +3,7 @@ id: start-edit-home
 title: Modificare la schermata iniziale: nascondere e riordinare i riquadri
 summary: Metti in alto i riquadri che usi di più, nascondi quelli che non ti servono e scegli la dimensione dei riquadri.
 keywords: schermata iniziale, riquadri, riordinare, sistemare, spostare, nascondere, mostrare, personalizzare, layout, dimensione riquadri, ciclo
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Ogni riquadro della schermata iniziale si può spostare o nascondere, anche **Note**.
 
@@ -16,9 +16,11 @@ Ogni riquadro della schermata iniziale si può spostare o nascondere, anche **No
 
 ![La fine della schermata iniziale: il riquadro Famiglia, poi il riquadro tratteggiato Modifica la schermata iniziale, che è cerchiato.](start-edit-home-tile)
 
-**Ciclo** funziona come ogni altro riquadro. Prima della configurazione mostra solo il nome; se lo tocchi, si apre Ciclo.
+**Ciclo** funziona come ogni altro riquadro. Prima della configurazione mostra solo il nome.
 
-Puoi fare lo stesso in **Impostazioni** sotto **Schermata iniziale**: scegli la **Dimensione riquadri**, attiva o disattiva i riquadri, e trascinali dalla maniglia.
+Nella tua schermata iniziale c'è Oggi? Tocca il pulsante rotondo in basso a sinistra, poi **Modifica** in **Tutte le funzioni**.
+
+Puoi fare lo stesso in **Impostazioni** → **Schermata iniziale**.
 
 Le funzioni scelte per la tua prima famiglia impostano questi riquadri. Il riquadro **Famiglia** resta l'ultimo finché non lo sposti.
 

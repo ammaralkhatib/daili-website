@@ -5,14 +5,14 @@ summary: Cole o link de um vídeo de culinária, e o daili escreve os ingredient
 keywords: youtube, vídeo, receita em vídeo, vídeo de culinária, importar vídeo, link, ia, salvar receita, shorts
 tipTitle: Transforme um vídeo do YouTube em receita
 tipBody: Cole o link de um vídeo de culinária, e o daili escreve os ingredientes e os passos para você.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Viu um prato no YouTube? O daili escreve a receita.
 
 ![A tela Receitas com o menu + aberto. Do YouTube, Instagram ou TikTok está circulado.](meals-youtube)
 
 1. No app do YouTube, toque em Compartilhar → Copiar link.
-2. Na tela inicial, toque em **Receitas**, depois em **+** e depois em **Do YouTube, Instagram ou TikTok**.
+2. Na tela inicial, toque em **Receitas**, depois em **+** e depois em **De um vídeo do YouTube**.
 3. Cole o link em **Link do YouTube, Instagram ou TikTok**, ou toque em **Colar**. Depois toque em **Ler**.
 4. Confira o que o daili encontrou e depois toque em **Salvar**.
 

@@ -5,11 +5,11 @@ summary: Vytvor rozpočet na mesiac alebo na jeden výlet, vyber, kto ho vidí, 
 keywords: rozpočet, peniaze, míňanie, výdavky, domácnosť, limit, kategórie, na deň, prepnúť rozpočet, offline, financie
 tipTitle: Pozri sa, kam idú rodinné peniaze
 tipBody: Vytvor rozpočet, nastav limit a pridávaj, čo míňaš. Zadarmo pre všetkých.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Rozpočet je zadarmo.
 
-1. Na domovskej obrazovke ťukni na **Rozpočet**. Ak sa otvorí rozpočet, ťukni hore na jeho názov. Potom ťukni na **Nový rozpočet**.
+1. Na domovskej obrazovke ťukni na **Rozpočet** a potom na **Nový rozpočet**. Ak sa otvorí rozpočet, ťukni najprv na jeho názov. Ak sa otvorí zoznam, ťukni na okrúhle **+**.
 2. Vyber **Domácnosť**, **Dovolenka**, **Oslava** alebo **Začať od nuly**.
 3. Vyber ikonu, obdobie a ak chceš, aj **Limit**. V poli **Začína** môžeš vybrať **Posledný deň v mesiaci**.
 4. Ak sú v rodine aj ďalší, vyber v časti **Kto ho vidí**: **Všetci v rodine**, **Vybrať ľudí** alebo **Len ja**. Ťukni na **Vytvoriť rozpočet**.

@@ -7,7 +7,7 @@ keywords: instagram, reel, post, caption, recipe, share, save recipe, ai, import
 routes: /recipes
 tryIt: /recipes
 since: 1.16.0
-updated: 2026-11-30
+updated: 2026-12-20
 media: meals-instagram
 order: 4
 related: meals-tiktok, meals-youtube, meals-share-sheet, meals-photo, meals-paste, meals-add-recipe, account-plus
@@ -17,7 +17,7 @@ Found a recipe on Instagram? daili saves it for you, on iPhone and Android.
 ![The Recipes screen with the + menu open. From YouTube, Instagram or TikTok is circled.](meals-instagram)
 
 1. In Instagram, tap Share on the post, then **daili**, then **Continue**. On iPhone, daili is under **More** the first time.
-2. Or copy the post's link. On Home, tap **Recipes**, then **+**, then **From YouTube, Instagram or TikTok**. Paste the link and tap **Read**.
+2. Or copy the post's link. On Home, tap **Recipes**, then **+**, then **From a YouTube video** (Instagram too). Paste the link and tap **Read**.
 3. Check the recipe and the post's picture, then tap **Create**.
 
 daili reads only the post's text, not its pictures or video. No written recipe, or **Couldn't read this post** (for example offline)? Tap **Choose screenshots** or **Paste text**.

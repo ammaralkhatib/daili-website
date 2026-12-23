@@ -7,10 +7,10 @@ keywords: wall, tablet, ipad, kitchen, family board, display, wall screen, wall 
 routes: /settings/wall-display, /settings/wall-display/connect, /settings/wall-display/connect/scan, /settings/wall-display/screens
 tryIt: /settings/wall-display
 since: 1.2.0
-updated: 2026-12-10
+updated: 2026-12-20
 order: 4
 media: anywhere-wall
-related: anywhere-wall-focus, anywhere-wall-tick, anywhere-web, anywhere-trmnl
+related: anywhere-wall-focus, anywhere-wall-tick, anywhere-wall-rewards, anywhere-web, anywhere-trmnl
 ---
 An old tablet becomes a family screen: **Home**, **Calendar** (Day, Week, Month), **Meals**, **To-dos**, **Shopping**, **Habits** and **Focus & Exercise**, with the weather. It dims to **Night** in the quiet hours of the parent who paired it.
 
@@ -22,10 +22,10 @@ An old tablet becomes a family screen: **Home**, **Calendar** (Day, Week, Month)
 
 **Setup guide** has tips for each tablet. On a computer: **Wall display**, left menu.
 
-Tap an event for details, a face for one person's plans. A recipe's **Cook** fills the screen, sides included.
+Tap an event for details, a face for one person's plans. A recipe's **Cook** fills the screen.
 
 > Note: It never shows private things (not even yours), Notes, Budget, Cycle or Documents.
 
-On the tablet, **Settings** (bottom left) has **Sound**, **Language** (**Automatic**: that parent's language) and **Leave the family board**: hold **Hold to leave**, **Stop using**.
+On the tablet, **Settings** (bottom left) has **Sound**, **Language**, **Home screen** (which cards show) and **Leave the family board**: hold **Hold to leave**, **Stop using**.
 
 Or in the app: **Wall display** → **Wall screens** → **Remove**.

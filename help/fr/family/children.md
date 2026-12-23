@@ -5,7 +5,7 @@ summary: Ajoute des enfants qui n'ont pas de téléphone, pour leur donner des t
 keywords: enfant, enfants, gamin, fils, fille, bébé, sans téléphone, sans compte, géré, ajouter un enfant
 tipTitle: Ajoute tes enfants, même sans téléphone
 tipBody: Ajoute un enfant à ta famille, puis donne-lui des tâches. Pas besoin de compte.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Les jeunes enfants n'ont pas besoin de leur propre compte. Tu les ajoutes, et ils apparaissent sous **Enfants**.
 
@@ -17,6 +17,6 @@ Les jeunes enfants n'ont pas besoin de leur propre compte. Tu les ajoutes, et il
 
 Tu peux maintenant le choisir quand tu donnes une tâche à quelqu'un.
 
-Quand ton enfant a son propre téléphone, un admin touche **⋮** à côté de son nom, puis **Convertir en compte…**, et saisit l'e-mail de l'enfant. L'enfant reçoit une invitation et garde sa place dans la famille.
+Quand ton enfant a son propre téléphone, un admin touche **⋯** à côté de son nom, puis **Convertir en compte…**, et saisit l'e-mail de l'enfant. L'enfant reçoit une invitation et garde sa place dans la famille.
 
-> Note: Seuls les admins peuvent modifier ou supprimer un enfant. Touche **⋮** à côté du nom de l'enfant pour **Modifier** et **Supprimer**.
+> Note: Seuls les admins peuvent modifier ou supprimer un enfant. Touche **⋯** à côté du nom de l'enfant pour **Modifier** et **Supprimer**.

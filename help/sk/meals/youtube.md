@@ -5,14 +5,14 @@ summary: Vlož odkaz na video s varením a daili za teba spíše suroviny a post
 keywords: youtube, video, videorecept, video s varením, import videa, odkaz, ai, uložiť recept, shorts
 tipTitle: Urob z videa na YouTube recept
 tipBody: Vlož odkaz na video s varením a daili za teba spíše suroviny a postup.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Na YouTube ťa zaujalo jedlo? daili spíše recept.
 
 ![Obrazovka Recepty s otvorenou ponukou +. Zakrúžkované je Z YouTube, Instagramu alebo TikToku.](meals-youtube)
 
 1. V aplikácii YouTube ťukni na Zdieľať → Kopírovať odkaz.
-2. Na domovskej obrazovke ťukni na **Recepty**, potom na **+** a potom na **Z YouTube, Instagramu alebo TikToku**.
+2. Na domovskej obrazovke ťukni na **Recepty**, potom na **+** a potom na **Z videa na YouTube**.
 3. Vlož odkaz do poľa **Odkaz na YouTube, Instagram alebo TikTok** alebo ťukni na **Vložiť**. Potom ťukni na **Prečítať**.
 4. Skontroluj, čo daili našlo, a potom ťukni na **Uložiť**.
 

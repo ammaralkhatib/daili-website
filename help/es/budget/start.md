@@ -5,11 +5,11 @@ summary: Crea un presupuesto para el mes o para un viaje, elige quién lo ve y m
 keywords: presupuesto, dinero, gastos, hogar, límite, categorías, por día, cambiar de presupuesto, sin conexión, finanzas, ahorro
 tipTitle: Mira en qué se va el dinero de la familia
 tipBody: Crea un presupuesto, pon un límite y añade lo que gastas. Gratis para todos.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Presupuesto es gratis.
 
-1. En Inicio, toca **Presupuesto**. Si se abre un presupuesto, toca su nombre arriba. Luego toca **Nuevo presupuesto**.
+1. En Inicio, toca **Presupuesto** y luego **Nuevo presupuesto**. Si se abre un presupuesto, toca antes su nombre. Si se abre una lista, toca el **+** redondo.
 2. Elige **Hogar**, **Vacaciones**, **Fiesta** o **Empezar de cero**.
 3. Elige el icono, el periodo y, si quieres, un **Límite**. En **Empieza el** puedes elegir **Último día del mes**.
 4. Si hay más personas en tu familia, elige en **Quién puede verlo**: **Toda la familia**, **Elegir personas** o **Solo yo**. Toca **Crear presupuesto**.

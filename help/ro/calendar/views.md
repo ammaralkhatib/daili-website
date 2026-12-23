@@ -3,15 +3,15 @@ id: calendar-views
 title: Vizualizările calendarului: lună, săptămână, zi, agendă, persoane și an
 summary: Treci între lună, săptămână, 3 zile, zi, agendă, persoane și an și filtrează după persoană, categorie sau calendar.
 keywords: vizualizare, lună, săptămână, agendă, filtru, persoane, an, ascunde calendarul, toate evenimentele, dungi, numărul săptămânii, etichetă zi de naștere
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 ![Calendarul în vizualizarea Lună. Butonul Vizualizare din bara de jos este încercuit.](calendar-views)
 
-1. Pe ecranul principal, apasă pe cardul săptămânii, apoi pe **Vizualizare** jos.
+1. Pe ecranul principal, apasă pe zilele de pe cardul săptămânii (dacă e fixată săptămâna: pe pictograma ei de calendar). Jos (pe tabletă: sus), apasă pe pictograma **Vizualizare**.
 2. Alege **Lună**, **Săptămână**, **3 zile**, **Zi**, **Agendă**, **Persoane** sau **An**. **Plan de ture** îți planifică turele.
-3. Doar pentru unele persoane sau categorii, apasă pe **Filtru**.
+3. Doar unele persoane sau categorii? Apasă pe pictograma **Filtru**.
 
-Dungile colorate arată pentru cine e un eveniment (până la trei), altfel cine l-a creat.
+Dungile colorate arată pentru cine e un eveniment (până la trei), altfel cine l-a creat. Fișa unei zile arată în schimb fețe.
 
 ![Fișa zilei de azi. Cină în familie are trei dungi colorate și trei fețe. Cardul este încercuit.](calendar-stripes)
 
@@ -27,6 +27,6 @@ Apasă pe **Filtru** și, la **Calendare**, ascunde **Calendarul familiei** sau 
 
 ![Filtrează calendarul. Secțiunea Calendare, cu Calendarul familiei, Școală și Muncă, este încercuită.](calendar-filter-calendars)
 
-Rotița → **Afișează în calendar** adaugă zile de naștere, mese, sarcini și altele, plus **Numerele săptămânilor**. **Mesele la ora lor** arată fiecare masă la ora ei. În **Lună**, zilele de naștere și alte aniversări apar ca etichete colorate cu emoji și nume. Un eveniment lung își păstrează rândul și într-o zi de sărbătoare legală.
+Rotița → **Afișează în calendar** adaugă zile de naștere, mese, sarcini, **Numerele săptămânilor** și altele. **Mesele la ora lor** arată fiecare masă la ora ei.
 
 Pe app.daili.app, calendarele ascunse, categoriile și **Toate evenimentele** rămân salvate separat în fiecare browser.

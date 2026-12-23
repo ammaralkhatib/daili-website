@@ -5,14 +5,14 @@ summary: Klistra in länken till en matlagningsvideo, så skriver daili ingredie
 keywords: youtube, video, receptvideo, matlagningsvideo, importera video, länk, ai, spara recept, shorts
 tipTitle: Gör ett recept av en YouTube-video
 tipBody: Klistra in länken till en matlagningsvideo, så skriver daili ingredienserna och stegen åt dig.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Sett en rätt på YouTube? daili skriver receptet.
 
 ![Skärmen Recept med menyn + öppen. Från YouTube, Instagram eller TikTok är inringat.](meals-youtube)
 
 1. Tryck på Dela → Kopiera länk i YouTube-appen.
-2. Tryck på **Recept** på startskärmen, sedan på **+** och på **Från YouTube, Instagram eller TikTok**.
+2. Tryck på **Recept** på startskärmen, sedan på **+** och på **Från en YouTube-video**.
 3. Klistra in länken under **YouTube-, Instagram- eller TikTok-länk**, eller tryck på **Klistra in**. Tryck sedan på **Läs**.
 4. Kontrollera det daili hittade och tryck sedan på **Spara**.
 

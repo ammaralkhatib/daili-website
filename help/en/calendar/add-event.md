@@ -7,10 +7,10 @@ keywords: add event, new event, create event, appointment, schedule, plan, date,
 routes: /calendar/new
 tryIt: /calendar/new
 since: 1.3.0
-updated: 2026-11-26
+updated: 2026-12-20
 media: calendar-add-event
 order: 2
-related: calendar-repeating, calendar-reminders, calendar-private, calendar-photo, meals-share-sheet, calendar-shift-plan
+related: calendar-event-files, calendar-offline, calendar-repeating, calendar-reminders, calendar-private, calendar-photo, meals-share-sheet, calendar-shift-plan
 checklist: 1
 checklistDoneIf: hasEvent
 ---
@@ -28,6 +28,6 @@ Same event on other days, like shifts? Tap **More days** (also on app.daili.app)
 
 Under **For**, pick who the event is for, children too. Nobody picked means **Everyone**. Only the picked people with a login get its reminders and notifications.
 
-**Attach** adds a to-do, a shopping item, a document or a photo. After saving, the event opens. Close it and it lights up where it landed.
+**Attach** adds a to-do, a shopping item, a document or a photo. After saving, the event opens.
 
-> Note: You can also add an event from Home: the round **+**, or the **+** on the week card.
+> Note: You can also tap **+** on Home or **Today**. No internet? Save anyway: daili sends it later.

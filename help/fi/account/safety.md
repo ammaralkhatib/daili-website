@@ -3,20 +3,22 @@ id: account-safety
 title: Näin daili pitää perheesi tiedot turvassa
 summary: Mitä teemme tietojesi suojaamiseksi, mikä pysyy puhelimessasi ja miten pidät hallinnan itselläsi.
 keywords: turvallinen, turvallisuus, tietoturva, suojattu, yksityisyys, tietosuoja, gdpr, salaus, salasana, luotettava, hakkerointi, kuka näkee
-translatedFrom: 2026-11-08
+translatedFrom: 2026-12-20
 ---
-**Vain perhe.** Tietosi näkyvät vain perheellesi sekä lisäämiesi linkkien, näyttöjen tai sovellusten kautta. Yksityiset kohteet (**Vain minä**, **Yksityinen tapahtuma**) pysyvät piilossa perheeltä.
+**Vain perhe.** Tietosi näkyvät vain perheellesi sekä lisäämiesi linkkien, näyttöjen tai sovellusten kautta. Yksityiset kohteet (**Vain minä**, **Yksityinen tapahtuma**) pysyvät piilossa.
 
-**Suojattu.** Sovellus, verkkosovellus ja verkkosivusto käyttävät vain HTTPS:ää. Salasanat tallennetaan yksisuuntaisena tiivisteenä, jota kukaan ei voi lukea.
+**Suojattu.** Vain HTTPS. Salasanat tallennetaan tiivisteenä. Palvelimemme on EU:ssa (GDPR), Host Europella.
 
-**EU:ssa.** Palvelimemme on Host Europella, ja sitä koskee tietosuoja-asetus.
+**Puhelimessasi.** **Kierto**, **Asiakirjat**, **Kuvat** ja puhelimen kalenterit päätyvät meille vain, jos kopioit tai jaat jotain.
 
-**Puhelimessasi.** **Kierto**, **Asiakirjat**, **Kuvat** ja puhelimen kalenterit päätyvät meille vain, jos kopioit jotain dailiin.
+**Lukittu.** Chat, jaetut kansiot, jaetut kierron osat ja sijaintisi kartalla on salattu päästä päähän.
 
-**Ei mainoksia, ei seurantaa, ei tietojen myyntiä.** Sisäänrakennettu tekoäly (vain aikuisille) lähettää tietoja Googlelle (Gemini) vain, kun käynnistät sen, eikä koskaan mallien kouluttamiseen.
+**Ensin selitys.** daili kertoo syyn, ennen kuin puhelimesi kysyy ilmoituksista, sijainnista, mikrofonista, kalenterista tai yhteystiedoista.
 
-**Sinun hallinnassasi.** **Lataa omat tietoni** ja **Poista tili** ovat profiilissasi. Tarkistamme tietoturvan säännöllisesti ja korjaamme ongelmat heti.
+**Ei mainoksia, ei seurantaa, ei tietojen myyntiä.** Sisäänrakennettu tekoäly (vain aikuisille) lähettää tietoja Googlelle (Gemini) vain, kun käynnistät sen, ei koulutusta varten.
 
-> Note: daili ei ole päästä päähän -salattu. Palvelimemme lukee kohteesi muistutuksia ja synkronointia varten. Vain dailin kehittäjällä on ylläpito-oikeudet.
+**Sinun hallinnassasi.** **Lataa omat tietoni** ja **Poista tili** ovat profiilissasi.
 
-Löysitkö tietoturvaongelman? Lähetä sähköpostia osoitteeseen support@daili.app ja kirjoita aihekenttään ”Tietoturva”.
+> Note: Muut tiedot eivät ole päästä päähän -salattuja: palvelimemme lukee niitä muistutuksia ja synkronointia varten. Vain dailin kehittäjällä on ylläpito-oikeudet.
+
+Tietoturvaongelma? Lähetä sähköpostia osoitteeseen support@daili.app.

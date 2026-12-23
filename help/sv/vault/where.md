@@ -3,7 +3,7 @@ id: vault-where
 title: Var dina dokument och foton sparas
 summary: Dokument och Foton stannar på den här telefonen. daili laddar aldrig upp en mapp eller ett album som du inte delar; telefonens egen säkerhetskopia kan spara dem.
 keywords: säkerhetskopia, backup, moln, synka, privat, säker, ny telefon, tappad telefon, dokument, foton, dela, var
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Dokument och Foton är din privata byrålåda, sparad på den här telefonen.
 
@@ -16,6 +16,6 @@ Dokument och Foton är din privata byrålåda, sparad på den här telefonen.
 
 Delade filer skickas end-to-end-krypterade: daili kan inte öppna dem; de väntar på vår server i högst 30 dagar. Se **Dela mappar och album med familjen**.
 
-daili har en egen kopia: att ta bort en fil här tar aldrig bort originalet. Spara viktiga original någon annanstans också.
+daili har en egen kopia: att ta bort en fil här tar aldrig bort originalet. Spara original någon annanstans.
 
-> Note: En fil som du kopplar till en händelse visar **Bara på den här enheten**. Familjen ser händelsen, inte filen.
+> Note: Med Daili Plus ser familjen filer som du bifogar till en delad händelse. Utan Plus stannar de **Bara på den här enheten**.

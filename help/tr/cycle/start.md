@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Döngü ile reglini takip et
-summary: Reglini kaydet ve bir sonrakinin ne zaman gelebileceğini gör. Özel: ailenden kimse görmez.
+summary: Reglini kaydet ve bir sonrakinin ne zaman gelebileceğini gör. Özel: sen paylaşmadıkça ailenden kimse görmez.
 keywords: döngü, regl, adet, kayıt, tahmin, sonraki regl, regl başladı, akış, gizli, gizle, kutucuk, bana göre değil
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Döngü sen açana kadar kapalıdır ve ücretsizdir. Ailenden kimse senin Döngü'nü ya da onu kullandığını görmez.
+Döngü sen açana kadar kapalıdır ve ücretsizdir. Partnerinle paylaşmadıkça ailenden kimse senin Döngü'nü görmez.
 
 1. Ana ekranda ya da **Ayarlar** içinde **Döngü** seçeneğine, sonra **Başla** düğmesine dokun.
 2. Son reglinin başladığı günü ve olağan sürelerini seç.
@@ -19,4 +19,4 @@ Döngü sen açana kadar kapalıdır ve ücretsizdir. Ailenden kimse senin Döng
 
 Sana göre değil mi? **Başla** düğmesinin altındaki **Bana göre değil — Döngü'yü gizle** düğmesine dokun. Kutucuğu **Ayarlar** → **Ana ekran** ile geri getirebilirsin.
 
-> Note: Yalnızca tahmindir. Döngü tıbbi bir cihaz değildir ve doğum kontrolü için değildir. Ayrıntılar daili.app'teki kullanım koşullarında.
+> Note: Yalnızca tahmindir. Döngü tıbbi bir cihaz değildir ve doğum kontrolü için değildir. Ayrıntılar daili.app'teki koşullarda.

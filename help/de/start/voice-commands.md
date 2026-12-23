@@ -3,9 +3,9 @@ id: start-voice-commands
 title: Sprachbefehle: sag, was dazu soll oder sich ändert
 summary: Tippe auf dem Startbildschirm auf das Mikrofon und sag es. daili trägt es ein oder zeigt dir erst, was es ändert oder löscht.
 keywords: sprache, sprachbefehl, mikrofon, sprechen, sagen, diktieren, per sprache eintragen, freihändig, assistent, ändern, löschen, rückgängig
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Tippe auf dem Startbildschirm auf das Mikrofon über **+**. Oder halte **+** gedrückt und tippe auf **Sagen**.
+1. Tippe auf dem Startbildschirm auf das Mikrofon neben **+**. Oder halte **+** gedrückt und tippe auf **Sagen**.
 2. Sprich, zum Beispiel „Äpfel und Brot auf die Einkaufsliste“. Um die Wörter zu korrigieren, tippe auf sie oder auf **Tippen**.
 3. Hör auf zu sprechen oder tippe auf **Stoppen und senden**.
 

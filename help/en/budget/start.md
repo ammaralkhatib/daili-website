@@ -7,7 +7,7 @@ keywords: budget, money, spending, expenses, household, limit, categories, per d
 routes: /budget, /budget/new
 tryIt: /budget
 since: 1.10.0
-updated: 2026-10-16
+updated: 2026-12-20
 media: budget-start
 order: 1
 related: budget-add, budget-bills, budget-settings, budget-trends, start-edit-home
@@ -17,14 +17,14 @@ tipPriority: 35
 ---
 Budget is free.
 
-1. On Home, tap **Budget**. If a budget opens, tap its name at the top. Then tap **New budget**.
+1. On Home, tap **Budget**, then **New budget**. If a budget opens, tap its name first. If a list opens, tap the round **+**.
 2. Pick **Household**, **Holiday**, **Party** or **Start empty**.
 3. Choose the icon, the period and, if you like, a **Limit**. **Starts on** can be **Last day of the month**.
 4. If others are in your family, pick under **Who can see it**: **Everyone in the family**, **Choose people** or **Only me**. Tap **Create budget**.
 
 ![A household budget for October: an overdue bill on top, what is left, the colour stripe and the categories. The Add expense button is circled.](budget-start)
 
-Overdue bills sit on top, then what's left, about how much per day, and a colour stripe of the spending. No limit yet? Tap **Set a limit**.
+Overdue bills sit on top, then what's left, about how much per day, and a colour stripe of spending. No limit yet? Tap **Set a limit**.
 
 Tap a category for what's left, last month, its entries and **Edit limit**.
 

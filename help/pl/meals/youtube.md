@@ -5,14 +5,14 @@ summary: Wklej link do filmu kulinarnego, a daili samo spisze składniki i kroki
 keywords: youtube, film, wideo, przepis wideo, film kulinarny, import filmu, link, ai, zapisz przepis, shorts
 tipTitle: Zrób przepis z filmu na YouTube
 tipBody: Wklej link do filmu kulinarnego, a daili samo spisze składniki i kroki.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Danie z YouTube wpadło ci w oko? daili spisze przepis.
 
 ![Ekran Przepisy z otwartym menu +. Zakreślona jest opcja Z YouTube, Instagrama lub TikToka.](meals-youtube)
 
 1. W aplikacji YouTube dotknij Udostępnij → Kopiuj link.
-2. Na ekranie głównym dotknij **Przepisy**, potem **+**, a potem **Z YouTube, Instagrama lub TikToka**.
+2. Na ekranie głównym dotknij **Przepisy**, potem **+**, a potem **Z filmu na YouTube**.
 3. Wklej link w polu **Link do YouTube, Instagrama lub TikToka** albo dotknij **Wklej**. Potem dotknij **Przeczytaj**.
 4. Sprawdź, co znalazło daili, a potem dotknij **Zapisz**.
 

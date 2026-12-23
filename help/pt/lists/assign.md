@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Dar uma tarefa a uma ou mais pessoas
-summary: Coloque um nome em uma tarefa, ou divida ela entre duas pessoas, como um casal ou um pai e um filho.
-keywords: atribuir, responsável, dar tarefa, afazeres, criança, parceiro, quem, pessoa, dividir, quem faz
-translatedFrom: 2026-09-30
+title: Dar uma tarefa a alguém, ou pegar uma para você
+summary: Coloque um nome em uma tarefa, divida-a entre várias pessoas, ou pegue com um toque uma que ainda não é de ninguém.
+keywords: atribuir, responsável, dar tarefa, afazeres, criança, parceiro, pessoa, dividir, eu faço, pegar uma tarefa, devolver
+translatedFrom: 2026-12-20
 ---
-Uma tarefa com um nome é uma tarefa feita. Você pode dar a uma pessoa ou a várias.
+Uma tarefa com um nome é uma tarefa feita. Dê a uma pessoa ou a várias, ou pegue você.
 
 ![A janela Editar o item de uma tarefa. O campo Quem faz, com Lena, está circulado.](lists-assign)
 
@@ -16,6 +16,8 @@ Uma tarefa com um nome é uma tarefa feita. Você pode dar a uma pessoa ou a vá
 
 Agora a tarefa mostra as fotos dessas pessoas, e conta para cada uma delas.
 
-Na mesma janela, **Tarefa privada** quer dizer que só você vê a tarefa. Aí ela só pode ser dada a você, ou a crianças sem acesso próprio. Por isso, ligar essa opção tira as outras pessoas da tarefa.
+Ainda não é de ninguém? Toque no pequeno círculo tracejado com um mais na linha dela, e ela é sua. Quem adicionou recebe uma notificação. Para devolver, toque no seu rosto e depois em **Não sou mais eu**. As duas coisas precisam de internet.
+
+Na janela da tarefa, **Tarefa privada** quer dizer que só você a vê. Ela só pode ser sua ou de crianças sem acesso próprio.
 
 > Note: Um lembrete só vai para quem tem acesso próprio. Uma tarefa dada só a uma criança lembra todo mundo.

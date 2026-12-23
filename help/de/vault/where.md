@@ -3,7 +3,7 @@ id: vault-where
 title: Wo deine Dokumente und Fotos gespeichert sind
 summary: Dokumente und Fotos bleiben auf diesem Handy. daili lädt nie einen Ordner oder ein Album hoch, das du nicht teilst; die eigene Sicherung deines Handys kann sie aufbewahren.
 keywords: backup, sicherung, cloud, synchronisieren, privat, sicher, neues handy, handy verloren, dokumente, fotos, teilen, wo
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Dokumente und Fotos sind deine private Schublade, aufbewahrt auf diesem Handy.
 
@@ -16,6 +16,6 @@ Dokumente und Fotos sind deine private Schublade, aufbewahrt auf diesem Handy.
 
 Geteilte Dateien werden Ende-zu-Ende-verschlüsselt übertragen: daili kann sie nicht öffnen; sie warten höchstens 30 Tage auf unserem Server. Siehe **Ordner und Alben mit deiner Familie teilen**.
 
-daili behält eine eigene Kopie: Das Löschen einer Datei hier löscht nie das Original. Bewahre wichtige Originale auch woanders auf.
+daili behält eine eigene Kopie: Das Löschen einer Datei hier löscht nie das Original. Bewahre Originale woanders auf.
 
-> Note: Eine Datei, die an einem Termin hängt, zeigt **Nur auf diesem Gerät**. Deine Familie sieht den Termin, nicht die Datei.
+> Note: Mit Daili Plus sieht deine Familie Dateien, die du an einen gemeinsamen Termin anhängst. Ohne Plus bleiben sie **Nur auf diesem Gerät**.

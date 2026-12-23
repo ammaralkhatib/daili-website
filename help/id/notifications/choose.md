@@ -3,9 +3,9 @@ id: notifications-choose
 title: Pilih notifikasi yang Anda terima, dan jam tenang
 summary: Nyalakan atau matikan tiap jenis notifikasi, dan jaga malam Anda tetap tenang.
 keywords: jam tenang, terlalu banyak notifikasi, matikan, bisukan, malam, tidur, mau belanja, perubahan keluarga, pengingat, keinginan makanan, ringkasan harian, tagihan
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Anda yang memilih apa yang diberitahukan daili.
+Pilih apa yang diberitahukan daili kepada Anda.
 
 ![Pengaturan notifikasi. Tombol Seseorang akan belanja, di bawah Perubahan keluarga (apa yang dilakukan anggota), dilingkari.](notifications-choose)
 
@@ -18,8 +18,8 @@ Anda yang memilih apa yang diberitahukan daili.
 
 Di iPhone, **Acara berikutnya di layar terkunci & Dynamic Island** menampilkan pengingat hingga 1 jam sebelum acara di sana, bukan sebagai banner.
 
-Selama jam tenang, perubahan keluarga menunggu, kecuali **Seseorang akan belanja**. Notifikasi kebiasaan juga ditahan. Pengingat untuk acara, tugas, dan ulang tahun tetap masuk.
+Selama jam tenang, perubahan keluarga menunggu, kecuali **Seseorang akan belanja**. Notifikasi kebiasaan juga ditahan. Pemberitahuan lokasi dan pengingat untuk acara, tugas, dan ulang tahun tetap masuk.
 
-Ringkasan harian Anda ada di **Pengaturan kalender** → **Ringkasan harian**.
+**Ringkasan harian** ada di **Pengaturan kalender**.
 
-> Note: Tombol-tombol ini milik akun Anda. Setiap orang di keluarga memilih sendiri.
+> Note: Tombol-tombol ini milik akun Anda. Setiap orang memilih sendiri.

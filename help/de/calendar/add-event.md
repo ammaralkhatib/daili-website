@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Einen Termin hinzufügen
 summary: Trag einen Arzttermin, eine Reise oder ein Spiel in den Familienkalender ein, damit alle es sehen.
 keywords: termin hinzufügen, neuer termin, termin erstellen, arzttermin, verabredung, planen, datum, kalendereintrag, ganztägig, weitere tage, mehrere tage
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Alle in deiner Familie sehen einen neuen Termin sofort.
 
@@ -19,6 +19,6 @@ Derselbe Termin an anderen Tagen, etwa Schichten? Tippe auf **Weitere Tage** (au
 
 Unter **Für** wählst du, für wen der Termin ist, auch Kinder. Wählst du niemanden, gilt **Alle**. Nur die gewählten Personen mit Anmeldung bekommen seine Erinnerungen und Benachrichtigungen.
 
-**Anhängen** fügt eine Aufgabe, einen Einkauf, ein Dokument oder ein Foto hinzu. Nach dem Speichern öffnet sich der Termin. Schließt du ihn, leuchtet er dort auf, wo er gelandet ist.
+**Anhängen** fügt eine Aufgabe, einen Einkauf, ein Dokument oder ein Foto hinzu. Nach dem Speichern öffnet sich der Termin.
 
-> Note: Du kannst einen Termin auch auf dem Startbildschirm hinzufügen: mit dem runden **+** oder dem **+** auf der Wochenkarte.
+> Note: Auf dem Startbildschirm oder in **Heute** kannst du auch auf **+** tippen. Kein Internet? Speichere trotzdem: daili sendet es später.

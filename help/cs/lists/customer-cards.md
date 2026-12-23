@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Zákaznické karty: ukaž je u pokladny
 summary: Měj zákaznické karty svých obchodů v Daili a ukaž čárový kód u pokladny, i bez internetu.
 keywords: zákaznická karta, věrnostní karta, klubová karta, členská karta, čárový kód, qr kód, naskenovat, skenovat, pokladna, payback, peněženka
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Měj zákaznické karty své rodiny v Daili.
 
@@ -11,7 +11,7 @@ Měj zákaznické karty své rodiny v Daili.
 2. Klepni na **Naskenovat**, **Fotka** nebo **Zadat číslo**. Daili přečte kód z fotky a fotku si ponechá u karty.
 3. Vyplň **Název obchodu** a klepni na **Uložit**.
 
-Ikona peněženky nahoře v každém nákupním seznamu a seznamu zásob taky otevře tvoje karty.
+Tlačítko s kartou nahoře v každém nákupním seznamu a seznamu zásob je otevře taky.
 
 U pokladny klepni na kartu. Otevře se ve velkém s čárovým kódem a číslem a obrazovka se rozjasní. Funguje to i bez internetu. Přidávání, změny a mazání potřebují připojení.
 

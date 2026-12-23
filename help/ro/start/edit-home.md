@@ -3,7 +3,7 @@ id: start-edit-home
 title: Editează ecranul principal: ascunde și reordonează dalele
 summary: Pune sus dalele pe care le folosești cel mai des, ascunde-le pe cele de care nu ai nevoie și alege mărimea dalelor.
 keywords: ecran principal, dale, carduri, reordonare, rearanjare, mutare, ascundere, afișare, personalizare, aspect, mărimea cardurilor, ciclu
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Orice dală de pe ecranul principal poate fi mutată sau ascunsă, inclusiv **Notițe**.
 
@@ -16,9 +16,11 @@ Orice dală de pe ecranul principal poate fi mutată sau ascunsă, inclusiv **No
 
 ![Capătul ecranului principal: dala Familie, apoi dala punctată Editează ecranul principal, care este încercuită.](start-edit-home-tile)
 
-**Ciclu** funcționează ca orice altă dală. Înainte de configurare arată doar numele; dacă apeși pe ea, se deschide Ciclu.
+**Ciclu** funcționează ca orice altă dală. Înainte de configurare, arată doar numele.
 
-Poți face același lucru în **Setări**, la **Ecran principal**: alege **Mărimea cardurilor**, pornește sau oprește dalele și trage-le de mâner.
+Ai ziua de azi pe ecranul principal? Apasă pe butonul rotund din stânga jos, apoi pe **Editează** în **Toate funcțiile**.
+
+Poți face același lucru în **Setări** → **Ecran principal**.
 
 Funcțiile alese pentru prima ta familie setează aceste dale. Dala **Familie** e ultima până o muți.
 

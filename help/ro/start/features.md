@@ -3,7 +3,7 @@ id: start-features
 title: Alege ce vezi pe ecranul principal
 summary: Alege funcțiile pe care le folosește familia ta. Poți schimba alegerea oricând.
 keywords: funcții, alegere, alege, ecran principal, dale, configurare, primii pași, dezactivare, ciclu, ce folosesc
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Imediat după ce creezi prima ta familie sau te alături ei, daili te întreabă **Pentru ce vrei să folosești Daili?** Toate cardurile pornesc bifate.
 
@@ -13,4 +13,4 @@ Imediat după ce creezi prima ta familie sau te alături ei, daili te întreabă
 
 Calendar și Familie nu sunt pe listă; ele rămân pe ecranul principal. Poți schimba alegerea oricând în **Setări**, la **Ecran principal**.
 
-> Note: Cardul Ciclu doar pune o dală pe ecranul principal. Ciclu pornește abia când apeși pe dală și termini configurarea scurtă. E privat: rămâne doar pe acest telefon și nimeni din familie nu-l poate vedea. Nu e pentru tine? Debifează cardul sau ascunde dala mai târziu.
+> Note: Cardul Ciclu doar pune o dală pe ecranul principal. Ciclu pornește abia când apeși pe dală și termini configurarea scurtă. E privat: nimeni din familie nu-l vede, decât dacă îl partajezi tu. Nu e pentru tine? Debifează cardul sau ascunde dala mai târziu.

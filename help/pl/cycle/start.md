@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Śledź swój okres w Cyklu
-summary: Zapisuj okres i zobacz, kiedy może przyjść następny. Prywatnie: nikt z rodziny tego nie widzi.
+summary: Zapisuj okres i zobacz, kiedy może przyjść następny. Prywatnie: nikt z rodziny tego nie widzi, chyba że to udostępnisz.
 keywords: cykl, okres, miesiączka, menstruacja, prognoza, następny okres, okres się zaczął, krwawienie, prywatne, ukryj, kafelek, nie dla mnie
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Cykl jest wyłączony, dopóki go nie włączysz, i jest za darmo. Nikt z rodziny nie widzi twojego Cyklu ani tego, że go używasz.
+Cykl jest wyłączony, dopóki go nie włączysz, i jest za darmo. Nikt z rodziny nie widzi twojego Cyklu, chyba że udostępnisz go bliskiej osobie.
 
 1. Dotknij **Cykl** na ekranie głównym albo na ekranie **Ustawienia**, a potem **Zaczynamy**.
 2. Wybierz dzień, w którym zaczął się ostatni okres, i swoje zwykłe długości.
@@ -19,4 +19,4 @@ Dopóki nie dotkniesz **Skończył się**, Cykl liczy twoją zwykłą długość
 
 Nie dla ciebie? Dotknij **Nie dla mnie — ukryj Cykl** pod przyciskiem **Zaczynamy**. Kafelek wróci przez **Ustawienia** → **Ekran główny**.
 
-> Note: To tylko szacunki. Cykl nie jest wyrobem medycznym ani metodą antykoncepcji. Więcej w warunkach korzystania na daili.app.
+> Note: To tylko szacunki. Cykl nie jest wyrobem medycznym ani metodą antykoncepcji. Więcej w warunkach na daili.app.

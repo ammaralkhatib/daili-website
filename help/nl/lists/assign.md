@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Een taak aan één of meer mensen geven
-summary: Zet een naam op een taak, of deel hem tussen twee mensen, zoals een stel of een ouder en een kind.
-keywords: toewijzen, wie doet het, taak geven, klusjes, kind, partner, wie, persoon, delen, verantwoordelijk
-translatedFrom: 2026-09-30
+title: Een taak aan iemand geven, of zelf oppakken
+summary: Zet een naam op een taak, deel hem tussen mensen, of pak met één tik een taak op die nog niemand heeft.
+keywords: toewijzen, wie doet het, taak geven, klusjes, kind, partner, persoon, delen, ik doe het, taak oppakken, teruggeven
+translatedFrom: 2026-12-20
 ---
-Een taak met een naam erop wordt gedaan. Je kunt hem aan één persoon geven of aan meerdere.
+Een taak met een naam erop wordt gedaan. Geef hem aan één persoon of aan meerdere, of pak hem zelf op.
 
 ![Het venster om een taak te bewerken. Het veld Wie doet het, ingesteld op Lena, is omcirkeld.](lists-assign)
 
@@ -16,6 +16,8 @@ Een taak met een naam erop wordt gedaan. Je kunt hem aan één persoon geven of 
 
 De taak toont nu hun foto’s, en telt voor ieder van hen.
 
-In hetzelfde venster betekent **Privétaak** dat alleen jij de taak ziet. Hij kan dan alleen aan jou gegeven worden, of aan kinderen zonder login. Zet je hem aan, dan gaan de andere mensen er dus af.
+Heeft nog niemand hem? Tik op de regel op het kleine gestippelde rondje met een plus, en hij is van jou. Wie hem toevoegde, krijgt een melding. Teruggeven? Tik op je gezicht en dan op **Niet meer ik**. Voor allebei heb je internet nodig.
+
+In het venster van de taak betekent **Privétaak** dat alleen jij hem ziet. Alleen jij of kinderen zonder login kunnen hem hebben.
 
 > Note: Een herinnering gaat alleen naar mensen met een login. Een taak die alleen aan een kind is gegeven, herinnert iedereen.

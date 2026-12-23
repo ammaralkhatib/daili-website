@@ -5,7 +5,7 @@ summary: Guarda i tuoi impegni, spunta attività e spesa o aggiungi qualcosa —
 keywords: widget, schermata home, schermata di blocco, iphone, android, abitudini, cena, aggiunta rapida, compleanno, spuntare, aggiungere widget, conto alla rovescia
 tipTitle: Il tuo programma sulla schermata Home
 tipBody: Aggiungi un widget di daili e guarda cosa c'è dopo senza aprire l'app.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 daili ha widget per i tuoi impegni (**Calendario**, **Prossimo**, **Mese**), **Spesa**, **Attività**, **Abitudini**, **Conto alla rovescia compleanno**, **Cena di stasera**, **Aggiunta rapida** e **Nota veloce**.
 
@@ -14,9 +14,9 @@ daili ha widget per i tuoi impegni (**Calendario**, **Prossimo**, **Mese**), **S
 3. Cerca daili, scegli un widget e una dimensione.
 4. Su iPhone, tocca **Aggiungi widget**. Su Android, trascinalo al suo posto.
 
-Spunta attività, spesa e abitudini direttamente sul widget. **+** aggiunge qualcosa; tocca altrove per aprire daili.
+Spunta attività, spesa e abitudini direttamente sul widget. **Abitudini** mostra anche le faccende di oggi. **+** aggiunge qualcosa; tocca altrove per aprire daili.
 
-Su Android, i widget Calendario, Prossimo, Spesa, Attività e Abitudini più grandi si possono scorrere.
+Su Android, i widget più grandi con un elenco si possono scorrere.
 
 Il widget **Calendario** mostra anche i calendari collegati e quelli del telefono, e nasconde gli eventi già finiti. Un nuovo evento del telefono compare quando apri daili.
 

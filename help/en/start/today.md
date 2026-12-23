@@ -7,25 +7,23 @@ keywords: today, agenda, daily, overview, what's on, schedule, due today, sheet,
 routes: /today
 tryIt: /today
 since: 1.1.0
-updated: 2026-12-10
+updated: 2026-12-20
 media: start-today
 order: 6
-related: start-home, calendar-views, start-weather, start-read-aloud
+related: start-pin-home, start-home, calendar-views, start-weather, start-read-aloud
 ---
-Today shows your family's day. On a phone, it's a sheet over Home.
+Your family's day, on a phone as a sheet over Home.
 
 ![The Today screen. The weather card at the top is circled.](start-today)
 
-1. It opens once a day by itself, or tap the calendar icon on Home.
-2. Today's birthdays come first. Then events, timed to-dos and meals.
-3. Free time (30 min or more) shows between them. What's on now shows the time left.
-4. To-dos without a time are chips you swipe sideways: tap the circle to tick, the words to open. Then **Habits** (later ones wait in "2 later today") and **Shopping**.
-5. Swipe down, tap Home above it, or tap the X to close.
+1. Opens once a day by itself, or tap the calendar icon at the bottom of Home.
+2. First the hourly weather. Then a card for each event, meal and to-do with a time.
+3. A blinking green dot marks what's on now. Free time (30 min or more) shows in between.
+4. **Any time today** has **To-dos**, **Habits** (later ones wait in "2 later today"), **Shopping** and birthdays. Tap a circle to tick, the card to open.
+5. Swipe down or tap the X to close.
 
-The gear next to the X opens **Today settings**: **Show Today when I open Daili**, **Weather on Today** and **Temperature unit**, then **All settings**.
+On a phone, the pin at the top puts today on Home. The gear next to the X opens **Today settings**: **Show Today when I open Daili**, **Weather on Today** and **Temperature unit**, then **All settings**.
 
-With a place set, the weather line opens **Weather**.
+A tap on the weather opens **Weather**.
 
-A free day says **Nothing on for today**.
-
-On a tablet, Today is a full screen with the weather card and **Meals today**.
+On a tablet, Today is full screen with the weather card and **Meals today**.

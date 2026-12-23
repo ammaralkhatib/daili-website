@@ -5,9 +5,9 @@ summary: Katso sää sijainnissasi tai valitsemassasi kaupungissa, ja lisää se
 keywords: sää, sääennuste, sade, lämpötila, sijainti, kaupunki, tuuli, uv, auringonnousu, auringonlasku, päivän kooste, tunneittain
 tipTitle: Sää näkyy Tänään-näkymässä
 tipBody: Katso päivän sää ja milloin sade alkaa, sijainnissasi tai valitsemassasi kaupungissa.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Napauta aloitusnäytöllä yläreunan säätä tai ruutua **Sää**. Valitse ensimmäisellä kerralla **Käytä sijaintiani** tai **Valitse kaupunki**.
+Napauta aloitusnäytöllä yläreunan säätä tai kohtaa **Sää**. Valitse ensimmäisellä kerralla **Käytä sijaintiani** tai **Valitse kaupunki**.
 
 1. Näkymä **Sää** näyttää seuraavat 24 tuntia ja **10 päivää**.
 2. Napauta päivää, niin näet sen tunnit.
@@ -15,9 +15,9 @@ Napauta aloitusnäytöllä yläreunan säätä tai ruutua **Sää**. Valitse ens
 
 ![Sää-näkymä, jossa on taivas, seuraavat tunnit ja 10 päivää. Tämän päivän rivi on ympyröity.](start-weather)
 
-Myös näkymän **Tänään** säärivi avaa sen. Piilota sää Tänään-näkymästä: **⋯** → **Piilota sää Tänään-näkymästä** tässä näkymässä, tai **Sää Tänään-näkymässä** kohdassa **Asetukset**.
+Näkymässä **Tänään** saat sen auki myös napauttamalla tunteja. Piilota sää Tänään-näkymästä: **⋯** → **Piilota sää Tänään-näkymästä** tässä näkymässä, tai **Sää Tänään-näkymässä** kohdassa **Asetukset**.
 
-Näkymässä **Kalenteri** tämän tai tulevan päivän paneeli (tai tabletin päiväpaneeli) näyttää sään tunneittain päivämäärän alla, tänään alkaen kohdasta **Nyt**. Napauta aloitusnäytöllä viikkokortin tapahtumia, niin näet sään tunneittain.
+Näkymässä **Kalenteri** päivän paneeli (tabletilla päiväpaneeli) näyttää sään tunneittain päivämäärän alla, tänään alkaen kohdasta **Nyt**. Aloitusnäytöllä näet sen napauttamalla viikkokortin tapahtumia. Onko tämä päivä aloitusnäytöllä? Silloin sää on viikon alla.
 
 ![Tämän päivän paneeli, jossa sää näkyy tunneittain päivämäärän alla alkaen kohdasta Nyt. Tuntirivi on ympyröity.](calendar-day-weather)
 

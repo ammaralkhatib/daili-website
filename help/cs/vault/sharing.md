@@ -3,9 +3,9 @@ id: vault-sharing
 title: Sdílej složky a alba s rodinou
 summary: Sdílej jednu složku z Dokumentů nebo album z Fotek s jednou rodinou. Soubory zůstanou zabezpečené a dostanou se do každého telefonu v rodině.
 keywords: sdílet, sdílení, rodinná složka, sdílená složka, sdílené album, šifrování, end-to-end, zabezpečené, ipad, nedávno smazané, vrátit zpět, přestat sdílet
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Klepni u složky nebo alba (nebo v nich) na **⋮** a pak na **Sdílet s: …**. Nebo zapni **Sdílet s rodinou** v nabídce **Upravit**.
+1. Klepni u složky nebo alba (nebo v nich) na **⋯** a pak na **Sdílet s: …**. Nebo zapni **Sdílet s rodinou** v nabídce **Upravit**.
 2. Zkontroluj, kdo to dostane, a klepni na **Sdílet s rodinou**.
 
 Každý s vlastním přihlášením to dostane do všech svých telefonů; děti bez přihlášení ne.

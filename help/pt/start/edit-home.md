@@ -3,7 +3,7 @@ id: start-edit-home
 title: Editar sua tela inicial: esconder e reordenar os blocos
 summary: Coloque os blocos que você mais usa no topo, esconda os que você não precisa e escolha o tamanho dos blocos.
 keywords: tela inicial, blocos, reordenar, reorganizar, mover, esconder, mostrar, personalizar, layout, tamanho dos blocos, ciclo
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Todo bloco da tela inicial pode ser movido ou ocultado, inclusive **Notas**.
 
@@ -16,9 +16,11 @@ Todo bloco da tela inicial pode ser movido ou ocultado, inclusive **Notas**.
 
 ![O fim da tela inicial: o bloco Família e depois o bloco tracejado Editar início, que está circulado.](start-edit-home-tile)
 
-**Ciclo** funciona como qualquer bloco. Antes da configuração, ele mostra só o nome; um toque abre o Ciclo.
+**Ciclo** funciona como qualquer bloco. Antes da configuração, ele mostra só o nome.
 
-Você pode fazer o mesmo em **Configurações**, em **Tela inicial**: escolha o **Tamanho dos blocos**, ligue ou desligue os blocos, e arraste pela alça.
+Hoje está na sua tela inicial? Toque no botão redondo no canto inferior esquerdo e depois em **Editar**, em **Todas as funções**.
+
+Você pode fazer o mesmo em **Configurações** → **Tela inicial**.
 
 Os recursos escolhidos para a sua primeira família definem esses blocos. **Família** é o último bloco até você movê-lo.
 

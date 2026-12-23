@@ -2,8 +2,8 @@
 id: habits-chores
 title: Domáce práce: rozdeľte si úlohy doma
 summary: Rodičia pridávajú domáce práce, napríklad umývanie riadu. Robí to každý, striedate sa alebo kto prv príde, a domáce práce prinášajú hviezdy.
-keywords: domáce práce, domáca práca, povinnosti, upratovanie, riad, striedať sa, kto prv príde, rozpis, deti, hviezdy, archivovať, nástenný displej
-translatedFrom: 2026-12-10
+keywords: domáce práce, domáca práca, povinnosti, upratovanie, riad, striedať sa, kto prv príde, pripomienka, deti, hviezdy, archivovať, nástenný displej
+translatedFrom: 2026-12-20
 ---
 Pridávať a meniť domáce práce môžu len správcovia.
 
@@ -12,9 +12,10 @@ Pridávať a meniť domáce práce môžu len správcovia.
 1. Na obrazovke **Návyky** ťukni na **+** a potom na **Domáca práca**.
 2. Ťukni na návrh alebo napíš názov. Vyber **Hviezdy**.
 3. V časti **Kto to robí?** vyber ľudí.
-4. Pri dvoch a viacerých vyber v časti **Ako sa delí?** možnosť **Robí to každý**, **Striedať sa** alebo **Kto prv príde**. Potiahni ≡ a zmeň poradie.
-5. V časti **Kedy?** vyber **Každý deň**, **Vo vybrané dni**, **Niekoľkokrát týždenne** alebo **Len raz**. **Denná doba** ju podrží v „Dnes neskôr: 1“ až do 5:00, 12:00 alebo 17:00.
-6. Ťukni na **Pridať domácu prácu**.
+4. Dvaja a viacerí? V časti **Ako sa delí?** vyber **Robí to každý**, **Striedať sa** alebo **Kto prv príde**. Potiahnutím ≡ zmeníš poradie.
+5. V časti **Kedy?** vyber, ako často. **Vo vybrané dni** sa dá **Opakovať** každé 2 až 8 týždňov. **Denná doba** ju podrží, kým nezačne tá časť dňa.
+6. V časti **Pripomenúť** zapni **Pripomienka**. **Pridať čas** pridá ďalšie.
+7. Ťukni na **Pridať domácu prácu**.
 
 ![Čo chceš pridať? s možnosťami Návyk a Domáca práca. Zakrúžkovaná je Domáca práca.](habits-new-chooser)
 
@@ -24,6 +25,6 @@ Pridávať a meniť domáce práce môžu len správcovia.
 
 ![Obrazovka Návyky s kartou Zatiaľ žiadne domáce práce — pridaj nejakú v časti Domáce práce. Karta je zakrúžkovaná.](habits-chores-empty)
 
-Týždenná domáca práca **Kto prv príde** je obsadená, keď sa splní toľkokrát, koľko treba. **Tento mesiac** pri domácej práci ukazuje, kto ju urobil. Ceruzka otvorí **Upraviť domácu prácu** s **Archivovať** a **Zmazať**.
+Pripomienku dostane len ten, kto má prácu na starosti. Ťukni na domácu prácu: **Tento mesiac** ukazuje, kto ju urobil. Ceruzka otvorí **Upraviť domácu prácu** s **Archivovať** a **Zmazať**.
 
 > Note: Každý odškrtáva za seba; pri **Striedať sa** ten, kto je na rade. Rodič môže hotovú domácu prácu dieťaťa vrátiť cez **Nehotové**; hviezdy za ňu sa vrátia. Na nástennom displeji ich odškrtávajú aj deti.

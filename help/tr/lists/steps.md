@@ -1,21 +1,24 @@
 ---
 id: lists-steps
 title: Görevin içindeki adımlar
-summary: Büyük bir görevi küçük adımlara böl ve onları tek tek işaretle.
-keywords: adımlar, alt görevler, alt görev, kontrol listesi, görevin içinde, böl, küçük adımlar, ilerleme, işaretle, bavul listesi
-translatedFrom: 2026-11-30
+summary: Büyük bir görevi küçük adımlara böl, bir adıma kendi gününü ver ve onları tek tek işaretle.
+keywords: adımlar, alt görevler, alt görev, kontrol listesi, görevin içinde, böl, küçük adımlar, ilerleme, adım günü, sonraki adım, yapıştır
+translatedFrom: 2026-12-20
 ---
-"Tatil için bavul hazırla" gibi büyük bir görevi küçük adımlara böl. Onları tek tek işaretle.
+"Tatil için bavul hazırla" gibi büyük bir görevi küçük adımlara böl.
 
 1. Bir görev listesi aç ve bir göreve dokun.
 2. **Ad** alanının altında **Adım ekle** seçeneğine dokun.
-3. "Pasaport" gibi bir adım yaz ve Enter tuşuna bas. Sonraki adım için yeni bir satır açılır.
-4. Adımlar hemen kaydedilir. Yeni bir görevde (küçük ok, **Ayrıntılarla ekle**) adımlar **Kaydet** ile kaydedilir.
+3. Bir adım yaz ve Enter tuşuna bas. Ya da birkaç satır yapıştır: her biri bir adım olur.
+4. Bir adıma gün vermek için yanındaki küçük takvime dokun.
+5. Adımlar hemen kaydedilir; yeni bir görevde **Kaydet** ile.
 
-Listede satır, ne kadar ilerlediğini gösterir, örneğin 2/5. Adımları orada görmek ve işaretlemek için yuvarlak oka dokun.
+Gün, adımın altında görünür; gecikince kırmızı olur. O günden itibaren Bugün, görevi "Sonraki adım: …" ile gösterir. Hatırlatıcı göndermez.
 
-> Note: Son adımı işaretlediğinde görev de işaretlenir. Görevi işaretlediğinde tüm adımları işaretlenir. Yinelenen bir görev her yeni turda tüm adımları açık olarak başlar.
+Liste ne kadar ilerlediğini gösterir, örneğin 2/5. Adımları işaretlemek için oradaki yuvarlak oka dokun.
 
-> Note: Yalnızca görev listelerinde adım olur, görev başına en fazla 50. Uygulamada işaretleme internetsiz çalışır, yinelenen görevler hariç. Adımlardaki diğer değişiklikler için internet gerekir.
+> Note: Son işaret görevi de işaretler; görevi işaretlemek tüm adımları işaretler. Yinelenen görevlerde adımlar yeniden açılır ve günleri de ileri kayar.
 
-app.daili.app üzerinde, zaten var olan görevlere adım ekleyebilirsin.
+> Note: Görev başına en fazla 50 adım. Çevrimdışıyken yalnızca işaretleyebilirsin, yinelenen görevlerde o da olmaz.
+
+app.daili.app'te adımlar var ama adım günleri yok.

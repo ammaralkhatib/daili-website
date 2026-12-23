@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Sous-recettes : du riz, une sauce ou une salade avec ton plat
 summary: Relie d'autres recettes à un plat principal. Elles s'affichent sur sa page, suivent ses portions et vont avec lui sur la liste de courses.
 keywords: sous-recette, accompagnement, sauce, riz, salade, plat principal, relier des recettes, parties, fait partie de, portions, liste de courses
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Une sous-recette est une recette que tu cuisines avec une autre, comme du riz ou une sauce.
 
-1. Ouvre la recette principale, touche **⋮**, puis **Modifier**.
+1. Ouvre la recette principale, touche **⋯**, puis **Modifier**.
 2. À la fin, sous **Sous-recettes**, touche **Ajouter une sous-recette**.
 3. Coche des recettes et touche le bouton, comme **Ajouter 2**.
 4. Touche **Enregistrer**.

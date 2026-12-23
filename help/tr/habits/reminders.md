@@ -2,10 +2,10 @@
 id: habits-reminders
 title: Alışkanlık hatırlatmaları
 summary: Seçtiğin saatte ya da her sayım için bir hatırlatma al ve alışkanlığı doğrudan bildirimden işaretle.
-keywords: hatırlatma, bildirim, dürtme, alarm, saat, alışkanlık hatırlatması, bana hatırlat, her seferinde, sayaç, tamamlandı
-translatedFrom: 2026-11-13
+keywords: hatırlatma, bildirim, dürtme, ev işi hatırlatması, saat, alışkanlık hatırlatması, bana hatırlat, her seferinde, sayaç, tamamlandı
+translatedFrom: 2026-12-20
 ---
-Doğru zamanda gelen küçük bir hatırlatma, alışkanlığı sürdürmeyi kolaylaştırır.
+Doğru zamanda gelen küçük bir hatırlatma işe yarar.
 
 ![Her seferinde (8) seçili ve sekiz saatli bir sayacın Alışkanlığı düzenle formu. Hatırlatma anahtarı daire içine alınmış.](habits-reminders)
 
@@ -14,8 +14,12 @@ Doğru zamanda gelen küçük bir hatırlatma, alışkanlığı sürdürmeyi kol
 3. Bir sayaç **Günde bir kez** ya da **Her seferinde** hatırlatabilir: en fazla 8 kez; sayıya ulaşınca hatırlatmalar durur.
 4. **Alışkanlığı başlat** düğmesine ya da birini değiştiriyorsan **Kaydet** düğmesine dokun.
 
-Hatırlatma geldiğinde, daili'yi açmadan alışkanlığı işaretlemek için **Tamamlandı** seçeneğine dokun. Ya da hatırlatmanın kendisine dokun: alışkanlıkların o alışkanlıkta, işaretlemeye hazır açılır. Sayaçlı bir alışkanlıkta bu gerekir, çünkü **Tamamlandı** sayamaz.
+Geldiğinde, daili'yi açmadan alışkanlığı işaretlemek için **Tamamlandı** seçeneğine dokun. Ya da hatırlatmaya dokun: alışkanlıkların o alışkanlıkta açılır. Sayaçlı bir alışkanlıkta bu gerekir, çünkü **Tamamlandı** sayamaz.
 
-**Her birimiz** alışkanlığında herkes aynı saatle başlar. Sonra alışkanlığı oluşturan kişi ya da bir yönetici kendi saatini değiştirebilir.
+**Her birimiz** alışkanlığında herkes aynı saatle başlar. Alışkanlığı oluşturan kişi ya da bir yönetici kendi saatini sonra değiştirebilir.
+
+**Sırayla** ile hatırlatma yalnızca sıra sendeyken gelir. **İlk yapan alır** ile yalnızca henüz kimse yapmadıysa gelir.
+
+Ev işleri: saatleri yöneticiler, ev işinin **Hatırlat** bölümünde ayarlar.
 
 > Note: **Birlikte** alışkanlıklarının hatırlatması yoktur.

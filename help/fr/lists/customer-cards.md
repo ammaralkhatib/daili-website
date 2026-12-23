@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Cartes de fidélité : à montrer en caisse
 summary: Garde les cartes de fidélité de tes magasins dans Daili et montre le code-barres en caisse, même sans internet.
 keywords: carte de fidélité, carte client, carte magasin, carte de membre, code-barres, qr code, scanner, caisse, payback, portefeuille, wallet
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Garde les cartes de fidélité de ta famille dans Daili.
 
@@ -11,7 +11,7 @@ Garde les cartes de fidélité de ta famille dans Daili.
 2. Touche **Scanner**, **Photo** ou **Saisir le numéro**. Daili lit le code sur une photo et garde la photo avec la carte.
 3. Saisis le **Nom du magasin** et touche **Enregistrer**.
 
-L'icône de portefeuille en haut de chaque liste de courses et de stock ouvre aussi tes cartes.
+Le bouton carte en haut de chaque liste de courses et de stock les ouvre aussi.
 
 En caisse, touche une carte. Elle s'ouvre en grand avec le code-barres et le numéro, et l'écran devient lumineux. Ça marche sans internet. Ajouter, modifier et supprimer demandent une connexion.
 

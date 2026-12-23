@@ -3,9 +3,9 @@ id: vault-sharing
 title: Compartilhe pastas e álbuns com sua família
 summary: Compartilhe uma pasta de Documentos ou um álbum de Fotos com uma família. Os arquivos continuam protegidos e vão para todos os celulares da família.
 keywords: compartilhar, pasta da família, pasta compartilhada, álbum compartilhado, criptografia, ponta a ponta, protegido, ipad, excluídos recentemente, recuperar, parar de compartilhar, esperando
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Toque em **⋮** em uma pasta ou álbum (ou dentro dele) e depois em **Compartilhar com …**. Ou ative **Compartilhar com a família** em **Editar**.
+1. Toque em **⋯** em uma pasta ou álbum (ou dentro dele) e depois em **Compartilhar com …**. Ou ative **Compartilhar com a família** em **Editar**.
 2. Confira quem vai receber e toque em **Compartilhar com a família**.
 
 Todos que têm uma conta recebem em todos os seus celulares; crianças sem conta, não.

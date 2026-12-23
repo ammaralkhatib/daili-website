@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Bildirimleri aç
 summary: daili'nin bu telefona hatırlatıcılar ve aile güncellemeleri göndermesine izin ver.
 keywords: bildirimler, aç, izin ver, etkinleştir, anlık bildirim, uyarılar, hatırlatıcılar, izin, ses, çalmıyor
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 daili sana etkinlikleri, görevleri, doğum günlerini ve alışkanlıkları hatırlatabilir, ailenden biri bir şeyi değiştirdiğinde haber verebilir. Bunun için telefonunun izin vermesi gerekir.
 
@@ -16,4 +16,4 @@ daili sana etkinlikleri, görevleri, doğum günlerini ve alışkanlıkları hat
 
 Bildirimler açılır açılmaz not kaybolur.
 
-> Note: daili ilk gününde, karşılama adımlarından hemen sonra ve hatırlatıcılı bir şey kaydettiğinde de kendiliğinden sorar.
+> Note: daili ilk gününde, hatırlatıcılı bir şey kaydettiğinde ya da bir **Odak** zamanlayıcısı başlattığında kendiliğinden de sorar. Önce kısa bir panel nedenini söyler. **Şimdi değil** seçeneğine dokunursan telefonun sormaz.

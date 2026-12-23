@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Sleduj menštruáciu s Cyklom
-summary: Zapisuj si menštruáciu a pozri sa, kedy môže prísť ďalšia. Súkromné: nikto z rodiny to nevidí.
+summary: Zapisuj si menštruáciu a pozri sa, kedy môže prísť ďalšia. Súkromné: nikto z rodiny to nevidí, pokiaľ to nezdieľaš.
 keywords: cyklus, menštruácia, perióda, zápis, predpoveď, ďalšia menštruácia, menštruácia začala, krvácanie, súkromné, skryť, dlaždica, nie pre mňa
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Cyklus je vypnutý, kým ho nezapneš, a je zadarmo. Nikto z rodiny nevidí tvoj Cyklus ani to, že ho používaš.
+Cyklus je vypnutý, kým ho nezapneš, a je zadarmo. Nikto z rodiny nevidí tvoj Cyklus, pokiaľ ho nezdieľaš s blízkou osobou.
 
 1. Ťukni na **Cyklus** na domovskej obrazovke alebo v časti **Nastavenia**, potom na **Začať**.
 2. Vyber deň, keď začala tvoja posledná menštruácia, a svoje bežné dĺžky.
@@ -19,4 +19,4 @@ Kým neťukneš na **Skončila sa**, Cyklus počíta s tvojou bežnou dĺžkou m
 
 Nie je to pre teba? Ťukni na **Nie pre mňa – skryť Cyklus** pod **Začať**. Cez **Nastavenia** → **Domovská obrazovka** dlaždicu vrátiš späť.
 
-> Note: Len odhady. Cyklus nie je zdravotnícka pomôcka ani antikoncepcia. Viac v podmienkach používania na daili.app.
+> Note: Len odhady. Cyklus nie je zdravotnícka pomôcka ani antikoncepcia. Viac v podmienkach na daili.app.

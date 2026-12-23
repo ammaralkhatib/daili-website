@@ -1,19 +1,19 @@
 ---
 id: cycle-privacy
 title: Cyclus: herinneringen, vergrendeling, agenda en je gegevens
-summary: Stel privéherinneringen in, vergrendel Cyclus, toon het in je eigen agenda en houd je gegevens op je telefoon.
+summary: Stel privéherinneringen in, vergrendel Cyclus, toon het in je eigen agenda en zie waar je gegevens zijn.
 keywords: herinnering, vergrendelen, face id, vingerafdruk, privacy, agenda, exporteren, importeren, back-up, verwijderen
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Tik in Cyclus op het tandwiel voor **Cyclusinstellingen**.
+Tik in Cyclus op het tandwiel.
 
-1. **Herinneringen**: de **Menstruatieherinnering** komt een paar dagen van tevoren. **Vragen of mijn menstruatie is begonnen** vraagt het de dag na de verwachte reeks dagen. Het vergrendelscherm zegt alleen "Je hebt een herinnering. Tik om te openen".
-2. **Privacy**: **Cyclus vergrendelen** vraagt om Face ID, vingerafdruk of telefooncode. De appkiezer verbergt Cyclus, en Android blokkeert screenshots ervan. **Duidelijke tekst tonen op het vergrendelscherm** toont de volledige herinneringen.
-3. Ook onder **Privacy**, **Tonen in mijn agenda**: de agenda van je telefoon toont een druppel, gevuld als je noteerde, alleen een rand als voorspeld. Je gezin ziet het nooit.
-4. **Importeren (CSV)** haalt een bestand van **Exporteren (CSV)** terug en houdt de dagen die er al zijn.
+1. **Herinneringen**: de **Menstruatieherinnering** komt een paar dagen van tevoren. **Vragen of mijn menstruatie is begonnen** vraagt het na de verwachte reeks dagen. Het vergrendelscherm zegt alleen "Je hebt een herinnering. Tik om te openen".
+2. **Privacy**: **Cyclus vergrendelen** vraagt om Face ID, vingerafdruk of telefooncode. De appkiezer verbergt het, Android blokkeert screenshots ervan. **Duidelijke tekst tonen op het vergrendelscherm** toont de volledige herinneringen.
+3. Ook daar, **Tonen in mijn agenda**: de agenda van deze telefoon toont een druppel, gevuld als je noteerde, alleen een rand als voorspeld. Je gezin ziet het nooit.
+4. **Importeren (CSV)** haalt een bestand van **Exporteren (CSV)** terug. Dagen die er al zijn, blijven.
 
 ![Cyclusinstellingen met je gebruikelijke lengtes, de Herinneringen met de schakelaar voor voorraad, en het onderdeel Privacy. Cyclus vergrendelen is omcirkeld.](cycle-settings)
 
-Je gegevens blijven op deze telefoon en in de back-up ervan, nooit op de server van daili. Laat iCloud Backup of de Google-back-up aanstaan.
+Je gegevens blijven op deze telefoon en in de back-up ervan, behalve de delen die je met je partner deelt. Die worden vergrendeld verstuurd: daili kan ze niet lezen. Laat die back-up aanstaan.
 
-> Note: Als je uitlogt, stoppen de herinneringen. Verwijder je je account in de app, dan worden de gegevens op deze telefoon gewist. Meer in ons privacybeleid.
+> Note: Als je uitlogt, stoppen de herinneringen. Verwijder je je account in de app, dan worden de gegevens op deze telefoon gewist. Zie ons privacybeleid.

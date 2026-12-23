@@ -3,15 +3,15 @@ id: calendar-views
 title: Widoki kalendarza: miesiąc, tydzień, dzień, lista, osoby i rok
 summary: Przełączaj między miesiącem, tygodniem, 3 dniami, dniem, listą, osobami i rokiem, i filtruj według osoby, kategorii albo kalendarza.
 keywords: widok, miesiąc, tydzień, lista, filtr, osoby, rok, ukryj kalendarz, wszystkie wydarzenia, paski, numer tygodnia, chip urodzin
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 ![Kalendarz w widoku miesiąca. Zakreślony jest przycisk Widok na dolnym pasku.](calendar-views)
 
-1. Na ekranie głównym dotknij karty tygodnia, a potem **Widok** na dole.
+1. Na ekranie głównym dotknij dni na karcie tygodnia (gdy tydzień jest przypięty: jego ikony kalendarza). Na dole (na tablecie: na górze) dotknij ikony **Widok**.
 2. Wybierz **Miesiąc**, **Tydzień**, **3 dni**, **Dzień**, **Lista**, **Osoby** albo **Rok**. **Grafik zmian** planuje twoje zmiany.
-3. Żeby zobaczyć tylko niektóre osoby albo kategorie, dotknij **Filtr**.
+3. Tylko niektóre osoby albo kategorie? Dotknij ikony **Filtr**.
 
-Kolorowe paski pokazują, dla kogo jest wydarzenie (maksymalnie trzy osoby), a jeśli nikogo nie wybrano, kto je utworzył.
+Kolorowe paski pokazują, dla kogo jest wydarzenie (maksymalnie trzy osoby), a jeśli nikogo nie wybrano, kto je utworzył. Panel dnia pokazuje zamiast nich twarze.
 
 ![Panel dzisiejszego dnia. Obiad rodzinny ma trzy kolorowe paski i trzy twarze. Zakreślona jest karta.](calendar-stripes)
 
@@ -27,6 +27,6 @@ W oknie **Filtr**, w sekcji **Kalendarze**, ukryj **Kalendarz rodzinny** albo ka
 
 ![Filtruj kalendarz. Zakreślona jest sekcja Kalendarze z opcjami Kalendarz rodzinny, Szkoła i Praca.](calendar-filter-calendars)
 
-Zębatka → **Pokaż w kalendarzu** dodaje urodziny, posiłki, zadania i więcej, a także **Numery tygodni**. **Posiłki o swojej godzinie** pokazuje posiłki o ich godzinie. W widoku **Miesiąc** okazje, takie jak urodziny, to kolorowe chipy z emoji i imieniem. Długie wydarzenie zachowuje swoją linię także w święto.
+Zębatka → **Pokaż w kalendarzu** dodaje urodziny, posiłki, zadania, **Numery tygodni** i więcej. **Posiłki o swojej godzinie** pokazuje posiłki o ich godzinie.
 
 W app.daili.app ukryte kalendarze, kategorie i **Wszystkie wydarzenia** zapamiętuje każda przeglądarka osobno.

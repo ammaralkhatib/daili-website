@@ -5,18 +5,18 @@ summary: Utwórz budżet na miesiąc albo na jeden wyjazd, wybierz, kto go widzi
 keywords: budżet, pieniądze, wydatki, koszty, dom, limit, kategorie, dziennie, zmiana budżetu, offline, finanse
 tipTitle: Zobacz, na co idą rodzinne pieniądze
 tipBody: Utwórz budżet, ustaw limit i dodawaj wydatki. Za darmo dla wszystkich.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Budżet jest za darmo.
 
-1. Na ekranie głównym dotknij **Budżet**. Jeśli otworzy się budżet, dotknij jego nazwy u góry. Potem dotknij **Nowy budżet**.
+1. Na ekranie głównym dotknij **Budżet**, a potem **Nowy budżet**. Jeśli otworzy się budżet, najpierw dotknij jego nazwy. Jeśli otworzy się lista, dotknij okrągłego **+**.
 2. Wybierz **Dom**, **Wakacje**, **Impreza** albo **Zacznij od zera**.
 3. Wybierz ikonę, okres i, jeśli chcesz, **Limit**. W polu **Zaczyna się** możesz wybrać **Ostatni dzień miesiąca**.
 4. Jeśli w rodzinie są inne osoby, wybierz w sekcji **Kto może to widzieć**: **Cała rodzina**, **Wybrane osoby** albo **Tylko ja**. Dotknij **Utwórz budżet**.
 
 ![Budżet Dom na październik: zaległy rachunek u góry, kwota, która została, kolorowy pasek i kategorie. Przycisk Dodaj wydatek jest zakreślony.](budget-start)
 
-Zaległe rachunki są na górze, pod nimi to, co zostało, mniej więcej ile na dzień i kolorowy pasek wydatków. Nie masz jeszcze limitu? Dotknij **Ustaw limit**.
+Zaległe rachunki są na górze, potem to, co zostało, mniej więcej ile na dzień i kolorowy pasek wydatków. Nie masz jeszcze limitu? Dotknij **Ustaw limit**.
 
 Dotknij kategorii, żeby zobaczyć, ile zostało, poprzedni miesiąc, wpisy i **Zmień limit**.
 

@@ -5,14 +5,14 @@ summary: Plak de link van een kookvideo, en daili schrijft de ingrediënten en s
 keywords: youtube, video, receptvideo, kookvideo, video importeren, link, ai, recept bewaren, shorts
 tipTitle: Maak van een YouTube-video een recept
 tipBody: Plak de link van een kookvideo, en daili schrijft de ingrediënten en stappen voor je uit.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Een gerecht gezien op YouTube? daili schrijft het recept uit.
 
 ![Het scherm Recepten met het menu + open. Uit YouTube, Instagram of TikTok is omcirkeld.](meals-youtube)
 
 1. Tik in de YouTube-app op Delen → Link kopiëren.
-2. Tik op het startscherm op **Recepten**, dan op **+** en dan op **Uit YouTube, Instagram of TikTok**.
+2. Tik op het startscherm op **Recepten**, dan op **+** en dan op **Uit een YouTube-video**.
 3. Plak de link onder **YouTube-, Instagram- of TikTok-link**, of tik op **Plakken**. Tik dan op **Lezen**.
 4. Controleer wat daili heeft gevonden en tik dan op **Opslaan**.
 

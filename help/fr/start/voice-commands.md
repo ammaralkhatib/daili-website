@@ -3,9 +3,9 @@ id: start-voice-commands
 title: Commandes vocales : dis ce qu'il faut ajouter ou modifier
 summary: Touche le micro sur l'écran d'accueil et parle. daili l'ajoute, ou te montre d'abord ce qu'il va modifier ou supprimer.
 keywords: voix, commande vocale, micro, microphone, parler, dicter, ajouter à la voix, mains libres, assistant, modifier, supprimer, annuler
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Sur l'écran d'accueil, touche le micro au-dessus de **+**. Ou maintiens **+** appuyé et touche **Parler**.
+1. Sur l'écran d'accueil, touche le micro à côté de **+**. Ou maintiens **+** appuyé et touche **Parler**.
 2. Parle, par exemple « Ajoute des pommes et une baguette à la liste de courses ». Pour corriger des mots, touche-les ou touche **Écrire**.
 3. Arrête de parler ou touche **Arrêter et envoyer**.
 

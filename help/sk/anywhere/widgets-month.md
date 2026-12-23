@@ -1,17 +1,19 @@
 ---
 id: anywhere-widgets-month
 title: Widget Mesiac
-summary: Pozri si celý mesiac na ploche, prepínaj mesiace a otvor deň jedným ťuknutím.
-keywords: widget mesiac, mesiac, widget kalendára, plocha, widget, veľký widget, priehľadný, pozadie, ďalší mesiac, iphone, ipad, android
-translatedFrom: 2026-12-10
+summary: Pozri si na ploche mesiac, týždeň alebo deň a otvor deň priamo vo widgete.
+keywords: widget mesiac, mesiac, widget týždeň, widget deň, zobrazenie, widget kalendára, plocha, priehľadný, pozadie, iphone, ipad, android
+translatedFrom: 2026-12-20
 ---
-Widget **Mesiac** ukazuje celý mesiac tvojho kalendára.
+Widget **Mesiac** ukazuje mesiac, týždeň alebo deň z tvojho kalendára.
 
-1. Pridaj ho ako každý widget daili. Na iPhone vyber veľkú veľkosť (na iPade aj extra veľkú). V Androide zaberá 4 × 4; môžeš ho zmenšiť až na 3 × 3.
-2. Šípkami hore prepínaš mesiac, od minulého mesiaca až o 3 mesiace dopredu.
-3. Ťukni na **Dnes** alebo na názov mesiaca a vrátiš sa na tento mesiac.
-4. Ťukni na deň a otvorí sa v kalendári. **+** pridá udalosť.
+1. Pridaj ho ako každý widget daili. Na iPhone vyber strednú alebo veľkú veľkosť (na iPade aj extra veľkú). V Androide zaberá 4 × 4; dá sa zmenšiť na 3 × 3.
+2. V jeho nastaveniach vyber v časti **Zobrazenie** možnosť **Mesiac**, **Týždeň** alebo **Deň**.
+3. Šípky vedú od minulého mesiaca až 3 mesiace dopredu. **Dnes** alebo nadpis ťa vráti späť.
+4. Ťukni na deň a jeho udalosti uvidíš priamo vo widgete. Tlačidlo vľavo hore ťa vráti späť.
 
-V Androide majú nastavenia widgetu (keď ho pridávaš alebo keď ho podržíš a zvolíš zmenu konfigurácie) **Pozadie**, ktorým ho spravíš priehľadným (100, 75, 50, 25 alebo 0 %). Na úzkom widgete ukazujú dni bodky a **+** tam nie je.
+**+** pridá udalosť.
 
-> Note: Na iPhone potrebujú šípky iOS 17 alebo novší. Každú noc sa widget vráti na tento mesiac.
+V Androide majú nastavenia aj **Pozadie**, ktorým ho spravíš priehľadným (100, 75, 50, 25 alebo 0 %). Na úzkom widgete ukazuje mesiac bodky a **+** tam nie je.
+
+> Note: Na iPhone potrebujú **Zobrazenie**, šípky, stredná veľkosť a dni vo widgete iOS 17 alebo novší. Každú noc sa widget vráti na dnešok.

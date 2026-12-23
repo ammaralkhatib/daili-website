@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Houd je menstruatie bij met Cyclus
-summary: Noteer je menstruatie en zie wanneer de volgende kan komen. Privé: niemand in je gezin ziet het.
+summary: Noteer je menstruatie en zie wanneer de volgende kan komen. Privé: niemand in je gezin ziet het, tenzij je het deelt.
 keywords: cyclus, menstruatie, ongesteld, periode, noteren, voorspelling, volgende menstruatie, privé, verbergen, tegel, niets voor mij
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Cyclus staat uit tot je het aanzet, en het is gratis. Niemand in je gezin ziet je Cyclus, of dat je het gebruikt.
+Cyclus staat uit tot je het aanzet, en het is gratis. Niemand in je gezin ziet je Cyclus, tenzij je die met je partner deelt.
 
 1. Tik op het startscherm of in **Instellingen** op **Cyclus** en dan op **Starten**.
 2. Kies de dag waarop je laatste menstruatie begon, en je gebruikelijke lengtes.
@@ -19,4 +19,4 @@ Tot je op **Is gestopt** tikt, rekent Cyclus met je gebruikelijke menstruatielen
 
 Niets voor jou? Tik onder **Starten** op **Niets voor mij – Cyclus verbergen**. Via **Instellingen** → **Startscherm** haal je de tegel terug.
 
-> Note: Alleen schattingen. Cyclus is geen medisch hulpmiddel en niet bedoeld als anticonceptie. Meer in de gebruiksvoorwaarden op daili.app.
+> Note: Alleen schattingen. Cyclus is geen medisch hulpmiddel en niet bedoeld als anticonceptie. Meer in de voorwaarden op daili.app.

@@ -1,21 +1,24 @@
 ---
 id: lists-steps
 title: Etapas dentro de uma tarefa
-summary: Divida uma tarefa grande em etapas pequenas e marque uma por uma.
-keywords: etapas, subtarefas, subtarefa, checklist, dentro da tarefa, dividir, passos, etapas pequenas, progresso, marcar, lista de bagagem, fazer as malas
-translatedFrom: 2026-11-30
+summary: Divida uma tarefa grande em etapas pequenas, dê a uma etapa o próprio dia e marque uma por uma.
+keywords: etapas, subtarefas, subtarefa, checklist, dentro da tarefa, dividir, passos, etapas pequenas, progresso, dia da etapa, próximo passo, colar
+translatedFrom: 2026-12-20
 ---
-Divida uma tarefa grande, como “Fazer as malas para a viagem”, em etapas pequenas. Marque uma por uma.
+Divida uma tarefa grande, como “Fazer as malas para a viagem”, em etapas pequenas.
 
 1. Abra uma lista de tarefas e toque em uma tarefa.
 2. Embaixo de **Nome**, toque em **Adicionar uma etapa**.
-3. Digite uma etapa, como “Passaporte”, e aperte Enter. Uma linha nova se abre para a próxima.
-4. As etapas são salvas na hora. Em uma tarefa nova (a setinha, **Adicionar com detalhes**), elas são salvas quando você toca em **Salvar**.
+3. Digite uma etapa e aperte Enter. Ou cole várias linhas: cada uma vira uma etapa.
+4. Para dar um dia a uma etapa, toque no pequeno calendário ao lado dela.
+5. As etapas são salvas na hora; em uma tarefa nova, com **Salvar**.
 
-Na lista, a linha da tarefa mostra quanto já foi feito, como 2/5. Toque na seta redonda para ver e marcar as etapas ali mesmo.
+O dia aparece embaixo da etapa, em vermelho quando está atrasado. A partir desse dia, Hoje mostra a tarefa com "Próximo passo: …". Isso não envia lembrete.
 
-> Note: Marcar a última etapa marca a tarefa. Marcar a tarefa marca todas as etapas dela. Quando uma tarefa que se repete volta, todas as etapas dela ficam desmarcadas de novo.
+A lista mostra quanto já foi feito, como 2/5. Toque ali na seta redonda para marcar as etapas.
 
-> Note: Só listas de tarefas têm etapas, até 50 por tarefa. No app, marcar funciona sem internet, exceto em tarefas que se repetem. Outras mudanças nas etapas precisam de internet.
+> Note: Marcar a última etapa também marca a tarefa; marcar a tarefa marca todas as etapas. Em tarefas que se repetem, as etapas reabrem e os dias delas avançam junto.
 
-Em app.daili.app, você pode adicionar etapas às tarefas que já existem.
+> Note: Até 50 etapas por tarefa. Sem internet, só dá para marcar, e não em tarefas que se repetem.
+
+O app.daili.app tem etapas, mas não dias de etapa.

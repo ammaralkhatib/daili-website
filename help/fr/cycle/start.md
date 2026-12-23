@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Suis tes règles avec Cycle
-summary: Note tes règles et vois quand les prochaines pourraient arriver. Privé : personne dans ta famille ne le voit.
+summary: Note tes règles et vois quand les prochaines pourraient arriver. Privé : personne dans ta famille ne le voit, sauf si tu le partages.
 keywords: cycle, règles, menstruations, noter, prévision, prochaines règles, règles commencées, flux, privé, masquer, tuile, pas pour moi
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Cycle reste désactivé tant que tu ne l'actives pas, et il est gratuit. Personne dans ta famille ne voit ton Cycle, ni même que tu l'utilises.
+Cycle reste désactivé tant que tu ne l'actives pas, et il est gratuit. Personne dans ta famille ne voit ton Cycle, sauf si tu le partages avec ton ou ta partenaire.
 
 1. Touche **Cycle** sur l'écran d'accueil ou dans les **Paramètres**, puis **Commencer**.
 2. Choisis le jour où tes dernières règles ont commencé et tes durées habituelles.
@@ -19,4 +19,4 @@ Tant que tu n'as pas touché **C'est fini**, Cycle compte ta durée de règles h
 
 Ce n'est pas pour toi ? Touche **Pas pour moi — masquer Cycle** sous **Commencer**. Dans **Paramètres** → **Écran d'accueil**, tu peux faire revenir la tuile.
 
-> Note: Estimations uniquement. Cycle n'est ni un dispositif médical ni un moyen de contraception. Plus d'infos dans les conditions d'utilisation sur daili.app.
+> Note: Estimations uniquement. Cycle n'est ni un dispositif médical ni un moyen de contraception. Plus d'infos dans les conditions sur daili.app.

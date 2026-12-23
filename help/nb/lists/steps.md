@@ -1,21 +1,24 @@
 ---
 id: lists-steps
 title: Steg i en oppgave
-summary: Del en stor oppgave opp i små steg, og hak dem av ett etter ett.
-keywords: steg, deloppgaver, underoppgaver, sjekkliste, i en oppgave, dele opp, små steg, fremdrift, hak av, pakkeliste
-translatedFrom: 2026-11-30
+summary: Del en stor oppgave opp i små steg, gi et steg sin egen dag, og hak dem av ett etter ett.
+keywords: steg, deloppgaver, underoppgaver, sjekkliste, i en oppgave, dele opp, små steg, fremdrift, dag for et steg, neste steg, lim inn
+translatedFrom: 2026-12-20
 ---
-Del en stor oppgave, som «Pakk til turen», opp i små steg. Hak dem av ett etter ett.
+Del en stor oppgave, som «Pakk til turen», opp i små steg.
 
 1. Åpne en oppgaveliste, og trykk på en oppgave.
 2. Trykk på **Legg til et steg** under **Navn**.
-3. Skriv inn et steg, som «Pass», og trykk på Enter. En ny linje åpnes for det neste.
-4. Steg lagres med en gang. I en ny oppgave (den lille pilen, **Legg til med detaljer**) lagres de når du trykker på **Lagre**.
+3. Skriv inn et steg, og trykk på Enter. Eller lim inn flere linjer: hver linje blir et steg.
+4. Vil du gi et steg en dag, trykker du på den lille kalenderen ved siden av det.
+5. Steg lagres med en gang; i en ny oppgave med **Lagre**.
 
-I listen viser raden hvor langt du har kommet, som 2/5. Trykk på den runde pilen for å se stegene og hake dem av der.
+Dagen vises under steget, i rødt når steget er forsinket. Fra den dagen viser I dag oppgaven med «Neste trinn: …». Det sender ingen påminnelse.
 
-> Note: Haker du av det siste steget, blir oppgaven haket av. Haker du av oppgaven, blir alle stegene haket av. En gjentakende oppgave starter hver ny runde med alle steg åpne.
+Listen viser hvor langt du har kommet, som 2/5. Trykk på den runde pilen der for å hake av steg.
 
-> Note: Bare oppgavelister har steg, opptil 50 per oppgave. I appen fungerer avhaking uten internett, unntatt på gjentakende oppgaver. Andre endringer av steg krever internett.
+> Note: Den siste avhakingen haker også av oppgaven; haker du av oppgaven, hakes alle stegene av. I gjentakende oppgaver åpnes stegene igjen, og dagene deres flytter med.
 
-På app.daili.app kan du legge til steg i oppgaver du allerede har.
+> Note: Opptil 50 steg per oppgave. Uten nett kan du bare hake av, og ikke på gjentakende oppgaver.
+
+app.daili.app har steg, men ikke dager for steg.

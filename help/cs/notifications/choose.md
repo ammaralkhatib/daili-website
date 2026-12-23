@@ -3,9 +3,9 @@ id: notifications-choose
 title: Vyber, jaká oznámení dostáváš, a tichý režim
 summary: Zapni nebo vypni každý druh oznámení a měj klid večer i v noci.
 keywords: tichý režim, moc oznámení, vypnout, ztlumit, noc, spánek, jdu nakupovat, změny v rodině, připomenutí, přání k jídlu, denní přehled, účty
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Ty si vybereš, o čem tě daili upozorní.
+Vyber si, o čem tě daili upozorní.
 
 ![Nastavení oznámení. Zakroužkovaný je přepínač Někdo jde nakupovat ve skupině Změny v rodině (co dělají členové).](notifications-choose)
 
@@ -18,8 +18,8 @@ Ty si vybereš, o čem tě daili upozorní.
 
 Na iPhonu **Další událost na zamčené obrazovce a v Dynamic Islandu** ukáže připomenutí až 1 hodinu před událostí tam, ne jako bannery.
 
-Během tichého režimu změny v rodině počkají, kromě **Někdo jde nakupovat**. Oznámení návyků se taky pozdrží. Připomenutí událostí, úkolů a narozenin chodí dál.
+Během tichého režimu změny v rodině počkají, kromě **Někdo jde nakupovat**. Oznámení návyků se taky pozdrží. Oznámení o poloze a připomenutí událostí, úkolů a narozenin chodí dál.
 
-Denní přehled najdeš v **Nastavení kalendáře** → **Denní přehled**.
+**Denní přehled** najdeš v **Nastavení kalendáře**.
 
-> Note: Tyto přepínače patří k tvému účtu. Každý v rodině si vybírá sám.
+> Note: Tyto přepínače patří k tvému účtu. Každý si vybírá sám.

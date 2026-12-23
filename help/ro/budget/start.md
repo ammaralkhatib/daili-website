@@ -5,11 +5,11 @@ summary: Fă un buget pentru lună sau pentru o călătorie, alege cine îl vede
 keywords: buget, bani, cheltuieli, casă, limită, categorii, pe zi, schimbă bugetul, offline, finanțe
 tipTitle: Vezi unde se duc banii familiei
 tipBody: Fă un buget, stabilește o limită și adaugă ce cheltuiești. Gratuit pentru toată lumea.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Bugetul este gratuit.
 
-1. Pe ecranul principal, apasă pe **Buget**. Dacă se deschide un buget, apasă pe numele lui, sus. Apoi apasă pe **Buget nou**.
+1. Pe ecranul principal, apasă pe **Buget**, apoi pe **Buget nou**. Dacă se deschide un buget, apasă întâi pe numele lui. Dacă se deschide o listă, apasă pe **+** rotund.
 2. Alege **Casă**, **Vacanță**, **Petrecere** sau **Începe de la zero**.
 3. Alege pictograma, perioada și, dacă vrei, o **Limită**. La **Începe pe** poți alege **Ultima zi a lunii**.
 4. Dacă mai sunt și alții în familie, alege la **Cine îl poate vedea**: **Toată familia**, **Alege persoane** sau **Doar eu**. Apasă pe **Creează bugetul**.

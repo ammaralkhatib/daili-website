@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Añadir un evento
 summary: Pon una cita, un viaje o un partido en el calendario familiar, para que todos lo vean.
 keywords: añadir evento, evento nuevo, crear evento, cita, programar, planificar, fecha, entrada del calendario, todo el día, más días, varios días
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Toda tu familia ve un evento nuevo al momento.
 
@@ -19,6 +19,6 @@ Toda tu familia ve un evento nuevo al momento.
 
 En **Para**, elige para quién es el evento, niños incluidos. Si no eliges a nadie, es para **Todos**. Solo las personas elegidas que tienen acceso reciben sus recordatorios y notificaciones.
 
-**Adjuntar** añade una tarea, un artículo de la compra, un documento o una foto. Al guardar, se abre el evento. Ciérralo y se ilumina donde ha quedado.
+**Adjuntar** añade una tarea, un artículo de la compra, un documento o una foto. Al guardar, se abre el evento.
 
-> Note: También puedes añadir un evento desde la pantalla de inicio: el **+** redondo, o el **+** de la tarjeta de la semana.
+> Note: También puedes tocar **+** en la pantalla de inicio o en **Hoy**. ¿Sin internet? Guarda igualmente: daili lo envía más tarde.

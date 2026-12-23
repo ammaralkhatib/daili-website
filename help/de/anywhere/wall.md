@@ -3,7 +3,7 @@ id: anywhere-wall
 title: daili auf einem Wandbildschirm oder alten Tablet
 summary: Mach aus einem Tablet in der Küche oder im Flur einen Familienbildschirm, den alle lesen können.
 keywords: wand, tablet, ipad, küche, familienbildschirm, wandbildschirm, wanddisplay, display, kopplungscode, qr, kühlschrank, einrichtungsanleitung
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Ein altes Tablet wird zum Familienbildschirm: **Start**, **Kalender** (Tag, Woche, Monat), **Mahlzeiten**, **Aufgaben**, **Einkaufen**, **Gewohnheiten** und **Fokus & Training**, mit dem Wetter. In den Ruhezeiten des Elternteils, das ihn verbunden hat, wird er dunkler und zeigt **Nacht**.
 
@@ -15,10 +15,10 @@ Ein altes Tablet wird zum Familienbildschirm: **Start**, **Kalender** (Tag, Woch
 
 **Einrichtungsanleitung** hat Tipps für jedes Tablet. Am Computer: **Wandbildschirm** im linken Menü.
 
-Tippe auf einen Termin für Details oder auf ein Gesicht für die Pläne einer Person. **Kochen** bei einem Rezept füllt den ganzen Bildschirm, samt Teilrezepten.
+Tippe auf einen Termin für Details oder auf ein Gesicht für die Pläne einer Person. **Kochen** bei einem Rezept füllt den ganzen Bildschirm.
 
 > Note: Er zeigt nie Privates, auch nicht deins, und weder Notizen, Budget, Zyklus noch Dokumente.
 
-Auf dem Tablet hat **Einstellungen** (unten links) **Ton**, **Sprache** (**Automatisch**: die Sprache des Elternteils, das ihn verbunden hat) und **Familientafel verlassen**: Halte den Button **Zum Verlassen gedrückt halten** und tippe dann auf **Nicht mehr nutzen**.
+Auf dem Tablet hat **Einstellungen** (unten links) **Ton**, **Sprache**, **Startbildschirm** (welche Karten zu sehen sind) und **Familientafel verlassen**: Halte den Button **Zum Verlassen gedrückt halten** und tippe dann auf **Nicht mehr nutzen**.
 
 Oder in der App: **Wandbildschirm** → **Wandbildschirme** → **Entfernen**.

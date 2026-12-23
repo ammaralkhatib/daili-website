@@ -5,9 +5,9 @@ summary: Sieh das Wetter, wo du bist, oder für eine Stadt deiner Wahl, und füg
 keywords: wetter, wettervorhersage, regen, temperatur, standort, stadt, wind, uv, sonnenaufgang, sonnenuntergang, tageszusammenfassung, stündlich
 tipTitle: Das Wetter steht auf Heute
 tipBody: Sieh das Wetter von heute und wann Regen kommt, wo du bist oder für eine Stadt deiner Wahl.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Tippe auf dem Startbildschirm oben auf das Wetter oder auf die Kachel **Wetter**. Beim ersten Mal tippst du auf **Meinen Standort nutzen** oder **Stadt wählen**.
+Tippe auf dem Startbildschirm oben auf das Wetter oder auf **Wetter**. Beim ersten Mal tippst du auf **Meinen Standort nutzen** oder **Stadt wählen**.
 
 1. Der Bildschirm **Wetter** zeigt die nächsten 24 Stunden und **10 Tage**.
 2. Tippe auf einen Tag, um seine Stunden zu sehen.
@@ -15,9 +15,9 @@ Tippe auf dem Startbildschirm oben auf das Wetter oder auf die Kachel **Wetter**
 
 ![Der Bildschirm Wetter mit dem Himmel, den nächsten Stunden und 10 Tagen. Die Zeile für heute ist eingekreist.](start-weather)
 
-Auf **Heute** öffnet ihn auch die Wetterzeile. Um das Wetter auf Heute auszublenden: hier **⋯** → **Wetter auf Heute ausblenden**, oder **Wetter auf Heute** in den **Einstellungen**.
+Auf **Heute** tippst du auf die Stunden, um ihn auch zu öffnen. Um das Wetter auf Heute auszublenden: hier **⋯** → **Wetter auf Heute ausblenden**, oder **Wetter auf Heute** in den **Einstellungen**.
 
-Im **Kalender** zeigt das Fenster für heute oder einen kommenden Tag (oder die Tagesspalte auf dem Tablet) das Wetter Stunde für Stunde unter dem Datum, heute ab **Jetzt**. Tippe auf dem Startbildschirm in der Wochenkarte auf die Termine, um das Wetter Stunde für Stunde zu sehen.
+Im **Kalender** zeigt das Fenster eines Tages (Tablet: die Tagesspalte) das Wetter Stunde für Stunde unter dem Datum, heute ab **Jetzt**. Auf dem Startbildschirm tippst du dafür in der Wochenkarte auf die Termine. Heute auf dem Startbildschirm? Dann steht es unter der Woche.
 
 ![Das Fenster für heute mit dem Wetter Stunde für Stunde unter dem Datum, beginnend mit Jetzt. Die Zeile mit den Stunden ist eingekreist.](calendar-day-weather)
 

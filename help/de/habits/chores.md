@@ -2,19 +2,20 @@
 id: habits-chores
 title: Aufgaben: Arbeiten im Haushalt teilen
 summary: Eltern legen Aufgaben wie Abwaschen an. Alle machen es, abwechselnd oder wer zuerst kommt – und Aufgaben bringen Sterne.
-keywords: aufgaben, aufgabe, hausarbeit, haushalt, abwaschen, abwechselnd, wer zuerst kommt, putzplan, kinder, sterne, archivieren, wandbildschirm
-translatedFrom: 2026-12-10
+keywords: aufgaben, aufgabe, hausarbeit, haushalt, abwaschen, abwechselnd, wer zuerst kommt, erinnerung, kinder, sterne, archivieren, wandbildschirm
+translatedFrom: 2026-12-20
 ---
 Nur Admins legen Aufgaben an und ändern sie.
 
 ![Die Gewohnheiten von Emma mit dem Abschnitt Aufgaben: Abwaschen (heute ist Emma dran), Müll rausbringen (wer zuerst kommt), Zimmer aufräumen. Die Überschrift Aufgaben ist eingekreist.](habits-chores)
 
-1. Tippe in **Gewohnheiten** auf **+** und dann auf **Aufgabe**.
+1. Tippe in **Gewohnheiten** auf **+** und dann auf **Aufgabe im Haushalt**.
 2. Tippe auf einen Vorschlag oder gib einen Namen ein. Wähle die **Sterne**.
 3. Wähle unter **Wer macht es?** die Personen.
-4. Bei zwei oder mehr wählst du unter **Wie wird sie geteilt?** **Alle machen es**, **Abwechselnd** oder **Wer zuerst kommt**. Beim Abwechseln ziehst du an ≡, um zu ändern, wer anfängt.
-5. Wähle unter **Wann?** **Jeden Tag**, **An bestimmten Tagen**, **Ein paar Mal pro Woche** oder **Nur einmal**. Eine **Tageszeit** hält sie bis 5:00, 12:00 oder 17:00 Uhr in „1 später heute“.
-6. Tippe auf **Aufgabe hinzufügen**.
+4. Zwei oder mehr? Wähle unter **Wie wird sie geteilt?** **Alle machen es**, **Abwechselnd** oder **Wer zuerst kommt**. Zieh an ≡, um die Reihenfolge festzulegen.
+5. Wähle unter **Wann?**, wie oft. Mit **An bestimmten Tagen** kannst du sie alle 2 bis 8 Wochen **Wiederholen**. Eine **Tageszeit** hält sie bis zu diesem Teil des Tages zurück.
+6. Schalte unter **Erinnern** die **Erinnerung** ein. **Zeit hinzufügen** fügt weitere hinzu.
+7. Tippe auf **Aufgabe hinzufügen**.
 
 ![Was möchtest du hinzufügen? mit Gewohnheit und Aufgabe. Aufgabe ist eingekreist.](habits-new-chooser)
 
@@ -24,6 +25,6 @@ Nur Admins legen Aufgaben an und ändern sie.
 
 ![Der Bildschirm Gewohnheiten mit Noch keine Aufgaben – füge eine hinzu unter Aufgaben. Die Karte ist eingekreist.](habits-chores-empty)
 
-Eine wöchentliche Aufgabe mit **Wer zuerst kommt** ist vergeben, sobald sie in der Woche oft genug erledigt wurde. Öffne eine Aufgabe: **Diesen Monat** zeigt, wer sie gemacht hat. Ihr Stift öffnet **Aufgabe bearbeiten**, mit **Archivieren** und **Löschen** im Menü.
+Nur wer dran ist, bekommt die Erinnerung. Tippe auf eine Aufgabe: **Diesen Monat** zeigt, wer sie gemacht hat. Der Stift öffnet **Aufgabe bearbeiten**, mit **Archivieren** und **Löschen**.
 
 > Note: Jede Person hakt ihre eigene ab; bei **Abwechselnd**, wer gerade dran ist. Ein Elternteil kann auf die erledigte Aufgabe eines Kindes tippen und dann auf **Nicht erledigt**; ihre Sterne werden zurückgenommen. Auf einem Wandbildschirm haken Kinder sie auch ab.

@@ -2,8 +2,8 @@
 id: habits-chores
 title: Pekerjaan rumah tangga: bagi tugas di rumah
 summary: Orang tua menambahkan pekerjaan rumah tangga, seperti cuci piring. Semua mengerjakan, bergiliran, atau siapa cepat dia dapat, dan semuanya memberi bintang.
-keywords: pekerjaan rumah tangga, tugas rumah, beres-beres, cuci piring, bergiliran, siapa cepat dia dapat, jadwal piket, anak, bintang, arsipkan, layar dinding
-translatedFrom: 2026-12-10
+keywords: pekerjaan rumah tangga, tugas rumah, cuci piring, bergiliran, siapa cepat dia dapat, jadwal piket, pengingat, anak, bintang, arsipkan, layar dinding
+translatedFrom: 2026-12-20
 ---
 Hanya admin yang menambah dan mengubah pekerjaan rumah tangga.
 
@@ -12,9 +12,10 @@ Hanya admin yang menambah dan mengubah pekerjaan rumah tangga.
 1. Di **Kebiasaan**, ketuk **+**, lalu **Pekerjaan rumah tangga**.
 2. Ketuk saran atau ketik nama. Pilih **Bintang**.
 3. Di **Siapa yang melakukannya?**, pilih orangnya.
-4. Dengan dua orang atau lebih, di **Bagaimana pembagiannya?** pilih **Semua mengerjakan**, **Bergiliran**, atau **Siapa cepat dia dapat**. Seret ≡ untuk mengatur urutan giliran.
-5. Di **Kapan?**, pilih **Setiap hari**, **Hari tertentu**, **Beberapa kali seminggu**, atau **Sekali saja**. **Waktu dalam sehari** menahannya di "1 lagi nanti hari ini" sampai pukul 5:00, 12:00 atau 17:00.
-6. Ketuk **Tambah pekerjaan rumah tangga**.
+4. Dua orang atau lebih? Di **Bagaimana pembagiannya?** pilih **Semua mengerjakan**, **Bergiliran**, atau **Siapa cepat dia dapat**. Seret ≡ untuk mengatur urutan giliran.
+5. Di **Kapan?**, pilih seberapa sering. **Hari tertentu** bisa diatur dengan **Ulangi** setiap 2 sampai 8 minggu. **Waktu dalam sehari** menahannya sampai bagian hari itu.
+6. Di **Ingatkan**, nyalakan **Pengingat**. **Tambah waktu** menambahkan waktu lain.
+7. Ketuk **Tambah pekerjaan rumah tangga**.
 
 ![Mau menambahkan apa? dengan Kebiasaan dan Pekerjaan rumah tangga. Pekerjaan rumah tangga dilingkari.](habits-new-chooser)
 
@@ -24,6 +25,6 @@ Hanya admin yang menambah dan mengubah pekerjaan rumah tangga.
 
 ![Layar Kebiasaan dengan Belum ada pekerjaan rumah tangga — tambahkan satu di bawah Pekerjaan rumah tangga. Kartunya dilingkari.](habits-chores-empty)
 
-Pekerjaan rumah tangga mingguan dengan **Siapa cepat dia dapat** dianggap sudah diambil begitu cukup sering dikerjakan. **Bulan ini** pada sebuah pekerjaan menunjukkan siapa yang mengerjakannya. Ikon pensil membuka **Edit pekerjaan rumah tangga**, dengan **Arsipkan** dan **Hapus**.
+Hanya orang yang bertugas yang mendapat pengingat. Ketuk sebuah pekerjaan: **Bulan ini** menunjukkan siapa yang mengerjakannya. Ikon pensil membuka **Edit pekerjaan rumah tangga**, dengan **Arsipkan** dan **Hapus**.
 
 > Note: Setiap orang mencentang miliknya sendiri; dengan **Bergiliran**, yang sedang dapat giliran. Orang tua bisa membatalkan pekerjaan anak yang sudah selesai dengan **Belum selesai**; bintangnya dikembalikan. Di layar dinding, anak juga bisa mencentangnya.

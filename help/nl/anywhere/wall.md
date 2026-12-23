@@ -3,7 +3,7 @@ id: anywhere-wall
 title: daili op een wandscherm of een oude tablet
 summary: Maak van een tablet in de keuken of de gang een gezinsscherm dat iedereen kan lezen.
 keywords: wand, tablet, ipad, keuken, gezinsscherm, wandscherm, muurscherm, display, koppelcode, qr, koelkast, installatiegids
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Een oude tablet wordt een gezinsscherm: **Thuis**, **Agenda** (Dag, Week, Maand), **Maaltijden**, **Taken**, **Boodschappen**, **Gewoontes** en **Focus & Training**, met het weer. Tijdens de stille uren van de ouder die het heeft gekoppeld, wordt het donkerder en toont het **Nacht**.
 
@@ -15,10 +15,10 @@ Een oude tablet wordt een gezinsscherm: **Thuis**, **Agenda** (Dag, Week, Maand)
 
 **Installatiegids** heeft tips per tablet. Op een computer: **Wandscherm** in het menu links.
 
-Tik op een afspraak voor de details, of op een gezicht voor de plannen van één persoon. **Koken** bij een recept vult het hele scherm, deelrecepten inbegrepen.
+Tik op een afspraak voor de details, of op een gezicht voor de plannen van één persoon. **Koken** bij een recept vult het hele scherm.
 
 > Note: Het toont nooit iets privés (ook niet van jou), en ook geen Notities, Budget, Cyclus of Documenten.
 
-Op de tablet heeft **Instellingen** (linksonder) **Geluid**, **Taal** (**Automatisch**: de taal van de ouder die het heeft gekoppeld) en **Gezinsbord verlaten**: houd **Ingedrukt houden om te verlaten** ingedrukt en tik dan op **Stoppen**.
+Op de tablet heeft **Instellingen** (linksonder) **Geluid**, **Taal**, **Startscherm** (welke kaarten je ziet) en **Gezinsbord verlaten**: houd **Ingedrukt houden om te verlaten** ingedrukt en tik dan op **Stoppen**.
 
 Of in de app: **Wandscherm** → **Wandschermen** → **Verwijderen**.

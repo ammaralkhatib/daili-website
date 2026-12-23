@@ -7,7 +7,7 @@ keywords: child, kid, children, son, daughter, baby, no phone, no account, manag
 routes: /family
 tryIt: /family
 since: 1.0.0
-updated: 2026-09-24
+updated: 2026-12-20
 media: family-children
 related: family-roles, family-invite
 tipTitle: Add your kids, even without a phone
@@ -25,6 +25,6 @@ Young kids don't need their own account. You add them, and they show up under **
 
 Now you can pick them when you give someone a to-do.
 
-When your child gets their own phone, an admin taps **⋮** next to their name, then **Convert to account…**, and types the child's email. They get an invite and keep their place in the family.
+When your child gets their own phone, an admin taps **⋯** next to their name, then **Convert to account…**, and types the child's email. They get an invite and keep their place in the family.
 
-> Note: Only admins can change or delete a child. Tap **⋮** next to the child's name for **Edit** and **Delete**.
+> Note: Only admins can change or delete a child. Tap **⋯** next to the child's name for **Edit** and **Delete**.

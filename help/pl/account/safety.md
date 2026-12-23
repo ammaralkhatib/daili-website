@@ -3,20 +3,22 @@ id: account-safety
 title: Jak daili chroni dane twojej rodziny
 summary: Co robimy, żeby chronić twoje dane, co zostaje na twoim telefonie i jak zachowujesz kontrolę.
 keywords: bezpieczne, bezpieczeństwo, zabezpieczenia, prywatność, ochrona danych, rodo, szyfrowanie, hasło, zaufanie, włamanie, zhakowane, kto widzi
-translatedFrom: 2026-11-08
+translatedFrom: 2026-12-20
 ---
-**Tylko rodzina.** Twoje dane widzi tylko twoja rodzina. Mogą je też pokazywać linki, ekrany albo aplikacje, które dodasz. Prywatne wpisy (**Tylko ja**, **Prywatne wydarzenie**) pozostają ukryte przed rodziną.
+**Tylko rodzina.** Twoje dane widzi tylko twoja rodzina. Mogą je też pokazywać linki, ekrany albo aplikacje, które dodasz. Prywatne wpisy (**Tylko ja**, **Prywatne wydarzenie**) pozostają ukryte.
 
-**Ochrona.** Aplikacja, aplikacja webowa i strona internetowa używają tylko HTTPS. Hasła są przechowywane jako nieodwracalny hash, którego nikt nie może odczytać.
+**Chronione.** Tylko HTTPS. Hasła są przechowywane jako hash. Nasz serwer jest w UE (RODO), w Host Europe.
 
-**W UE.** Nasz serwer jest w Host Europe i podlega RODO.
+**Na twoim telefonie.** **Cykl**, **Dokumenty**, **Zdjęcia** i kalendarze z telefonu trafiają do nas tylko wtedy, gdy coś skopiujesz albo udostępnisz.
 
-**Na twoim telefonie.** **Cykl**, **Dokumenty**, **Zdjęcia** i kalendarze z telefonu trafiają do nas tylko wtedy, gdy skopiujesz coś do daili.
+**Zaszyfrowane.** Czat, udostępnione foldery, udostępnione części cyklu i twoja pozycja na mapie są szyfrowane end-to-end.
 
-**Bez reklam, bez śledzenia, bez sprzedaży danych.** Wbudowana AI (tylko dla osób od 18 lat) wysyła dane do Google (Gemini) tylko wtedy, gdy ją uruchomisz, i nigdy do trenowania modeli.
+**Najpierw pytamy.** daili mówi dlaczego, zanim telefon zapyta o powiadomienia, lokalizację, mikrofon, kalendarz albo kontakty.
 
-**Masz kontrolę.** **Pobierz moje dane** i **Usuń konto** znajdziesz w swoim profilu. Regularnie sprawdzamy bezpieczeństwo i od razu naprawiamy problemy.
+**Bez reklam, bez śledzenia, bez sprzedaży danych.** Wbudowana AI (tylko dla osób od 18 lat) wysyła dane do Google (Gemini) tylko wtedy, gdy ją uruchomisz, i nie do trenowania modeli.
 
-> Note: daili nie ma szyfrowania end-to-end. Nasz serwer odczytuje twoje wpisy na potrzeby przypomnień i synchronizacji. Dostęp administratora ma tylko deweloper daili.
+**Masz kontrolę.** **Pobierz moje dane** i **Usuń konto** znajdziesz w swoim profilu.
 
-Problem z bezpieczeństwem? Napisz na support@daili.app i w temacie wpisz "Bezpieczeństwo".
+> Note: Reszta nie jest szyfrowana end-to-end: nasz serwer odczytuje ją na potrzeby przypomnień i synchronizacji. Dostęp administratora ma tylko deweloper daili.
+
+Problem z bezpieczeństwem? Napisz na support@daili.app.

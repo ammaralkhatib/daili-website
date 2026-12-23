@@ -5,7 +5,7 @@ summary: Füge Kinder ohne eigenes Handy hinzu, damit du ihnen Aufgaben geben ka
 keywords: kind, kinder, sohn, tochter, baby, kein handy, kein konto, verwaltet, kind hinzufügen
 tipTitle: Füg deine Kinder hinzu, auch ohne Handy
 tipBody: Füge ein Kind zu deiner Familie hinzu und gib ihm Aufgaben. Ohne Anmeldung.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Kleine Kinder brauchen kein eigenes Konto. Du fügst sie hinzu, und sie erscheinen unter **Kinder**.
 
@@ -17,6 +17,6 @@ Kleine Kinder brauchen kein eigenes Konto. Du fügst sie hinzu, und sie erschein
 
 Jetzt kannst du das Kind auswählen, wenn du jemandem eine Aufgabe gibst.
 
-Bekommt dein Kind ein eigenes Handy, tippt ein Admin auf **⋮** neben seinem Namen, dann auf **In Konto umwandeln…**, und gibt die E-Mail des Kindes ein. Es bekommt eine Einladung und behält seinen Platz in der Familie.
+Bekommt dein Kind ein eigenes Handy, tippt ein Admin auf **⋯** neben seinem Namen, dann auf **In Konto umwandeln…**, und gibt die E-Mail des Kindes ein. Es bekommt eine Einladung und behält seinen Platz in der Familie.
 
-> Note: Nur Admins können ein Kind ändern oder löschen. Tippe auf **⋮** neben dem Namen des Kindes für **Bearbeiten** und **Löschen**.
+> Note: Nur Admins können ein Kind ändern oder löschen. Tippe auf **⋯** neben dem Namen des Kindes für **Bearbeiten** und **Löschen**.

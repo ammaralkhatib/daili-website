@@ -5,7 +5,7 @@ summary: Bulunduğun yerin ya da seçtiğin bir şehrin hava durumunu gör ve g�
 keywords: hava durumu, hava, tahmin, yağmur, sıcaklık, konum, şehir, rüzgâr, uv, gün doğumu, günlük özet, saatlik
 tipTitle: Hava durumu Bugün ekranında
 tipBody: Bugünün havasını ve yağmurun ne zaman geleceğini gör; bulunduğun yer ya da seçtiğin bir şehir için.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Ana ekranda üstteki hava durumuna ya da **Hava durumu** kutucuğuna dokun. İlk seferde **Konumumu kullan** ya da **Şehir seç** seçeneğine dokun.
 
@@ -15,9 +15,9 @@ Ana ekranda üstteki hava durumuna ya da **Hava durumu** kutucuğuna dokun. İlk
 
 ![Gökyüzü, sonraki saatler ve 10 günle Hava durumu ekranı. Bugünün satırı daire içine alınmış.](start-weather)
 
-**Bugün** ekranında hava durumu satırı da onu açar. Bugün ekranında hava durumunu gizlemek için: burada **⋯** → **Bugün ekranında hava durumunu gizle** ya da **Ayarlar** içinde **Bugün ekranında hava durumu**.
+**Bugün** ekranında saatlere dokununca da açılır. Bugün ekranında hava durumunu gizlemek için: burada **⋯** → **Bugün'de hava durumunu gizle** ya da **Ayarlar** içinde **Bugün'de hava durumu**.
 
-**Takvim** ekranında bugünün ya da yaklaşan bir günün paneli (ya da tabletteki gün paneli) saatlik hava durumunu tarihin altında gösterir, bugün için **Şimdi** ile başlar. Ana ekranda saatlik hava durumu için hafta kartındaki etkinliklere dokun.
+**Takvim** ekranında bir günün paneli saatlik hava durumunu tarihin altında gösterir (tablette de), bugün için **Şimdi** ile başlar. Ana ekranda bunun için hafta kartındaki etkinliklere dokun. Ana ekranında bugün mü var? Haftanın altındadır.
 
 ![Tarihin altında, Şimdi ile başlayan saat saat hava durumuyla bugünün gün paneli. Saatler satırı daire içine alınmış.](calendar-day-weather)
 

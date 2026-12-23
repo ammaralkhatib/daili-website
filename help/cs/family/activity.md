@@ -3,13 +3,13 @@ id: family-activity
 title: Kdo co změnil
 summary: Seznam aktivit ukazuje, co tvoje rodina přidala, změnila nebo smazala, a kdo to udělal. Můžeš ho vymazat jen pro sebe.
 keywords: aktivita, historie, změny, kdo změnil, kdo smazal, co je nového, zvonek, přehled, záznam, vymazat
-translatedFrom: 2026-10-30
+translatedFrom: 2026-12-20
 ---
 Společnou událost nebo seznam může změnit kdokoli. Seznam aktivit ukazuje, kdo to byl.
 
 ![Seznam aktivit s řádky jako Seznam archivován a Seznam obnoven. Zakroužkované je tlačítko Vymazat.](family-activity)
 
-1. Na domovské obrazovce klepni vpravo nahoře na zvonek. Číslo na něm znamená, že je tu něco nového.
+1. Na domovské obrazovce klepni na zvonek na liště dole. Číslo na něm znamená, že je tu něco nového.
 2. Projdi seznam. Změny jsou seskupené pod **Dnes**, **Včera** a staršími daty.
 3. Klepnutím na změnu otevřeš událost, seznam nebo recept, kterého se týká.
 4. Pokud chceš seznam vyprázdnit, klepni nahoře na **Vymazat** a potvrď.

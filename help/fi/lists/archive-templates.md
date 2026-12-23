@@ -3,7 +3,7 @@ id: lists-archive-templates
 title: Arkistoi lista tai tallenna se pohjaksi
 summary: Pane valmis lista talteen ja palauta se myöhemmin, tai tallenna lista pohjaksi, josta voit aloittaa uusia listoja.
 keywords: arkistoi, arkistoitu, palauta, pohja, pohjat, käytä uudelleen, pakkauslista, valmis lista, pane talteen, kopioi lista, tee kopio, monista
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 ![Arkistoidut listat -näkymä, jossa on kaksi listaa. Listan valikon Palauta on ympyröity.](lists-archive)
 
@@ -12,12 +12,12 @@ translatedFrom: 2026-11-30
 3. Palauta lista napauttamalla sen vieressä **⋯** → **Palauta**. **Poista** poistaa sen lopullisesti.
 4. Jos haluat käyttää listaa uudelleen, avaa se ja napauta **⋯** → **Tallenna pohjaksi**.
 5. Seuraavalla kerralla napauta listoissasi **+** ja sitten **Aloita pohjasta**. Ostoksissa valitse ensin **Ostoslista**.
-6. Pohjien käyttö, nimeäminen uudelleen tai poistaminen: listojesi yläreunan **⋯** → **Pohjat**.
+6. Pohjien hallinta: listojesi yläreunan **⋯** → **Pohjat**.
 
 ![Uusi lista -näkymä, jossa Valitse pohja on auki ja siinä kaksi pohjaa. Pohjien lista on ympyröity.](lists-templates)
 
-Pohjaan jäävät kohteet ilman merkintöjä, päivämääriä tai henkilöitä. Perheesi jakaa pohjat. Jos pohja on tehty listasta, jossa **Vain minä** on päällä, se pysyy vain sinun.
+Pohjaan jäävät kohteet ja tehtävien vaiheet ilman merkintöjä, päivämääriä tai henkilöitä. Perheesi jakaa pohjat. Jos pohja on tehty listasta, jossa **Vain minä** on päällä, se pysyy vain sinun.
 
-Listan sisällä **⋯** → **Tee kopio** kopioi listan avoimine kohteineen, ilman merkintöjä, henkilöitä tai päivämääriä.
+Listan sisällä **⋯** → **Tee kopio** kopioi avoimet kohteet ja vaiheet, ilman henkilöitä tai päivämääriä.
 
 > Note: Arkistoitu lista ei lähetä muistutuksia.

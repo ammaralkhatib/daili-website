@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Pantau haid dengan Siklus
-summary: Catat haid Anda dan lihat kapan haid berikutnya mungkin datang. Pribadi: tidak ada anggota keluarga yang melihatnya.
+summary: Catat haid Anda dan lihat kapan haid berikutnya mungkin datang. Pribadi: tidak ada anggota keluarga yang melihatnya, kecuali Anda membagikannya.
 keywords: siklus, haid, menstruasi, datang bulan, catat, perkiraan, haid berikutnya, haid dimulai, pribadi, sembunyikan, kartu, bukan untuk saya
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Siklus nonaktif sampai Anda menyalakannya, dan gratis. Tidak ada anggota keluarga yang melihat Siklus Anda, atau tahu bahwa Anda memakainya.
+Siklus nonaktif sampai Anda menyalakannya, dan gratis. Tidak ada anggota keluarga yang melihat Siklus Anda, kecuali Anda membagikannya ke pasangan.
 
 1. Ketuk **Siklus** di Beranda atau di **Pengaturan**, lalu **Mulai**.
 2. Pilih hari haid terakhir Anda dimulai, dan lama siklus serta haid Anda biasanya.

@@ -3,7 +3,7 @@ id: anywhere-wall
 title: daili'yi bir duvar ekranına ya da eski bir tablete koy
 summary: Mutfaktaki ya da koridordaki bir tableti herkesin okuyabileceği bir aile ekranına dönüştür.
 keywords: duvar, tablet, ipad, mutfak, aile panosu, ekran, duvar ekranı, eski tablet, eşleştirme kodu, qr, buzdolabı, kurulum kılavuzu
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Eski bir tablet bir aile ekranına dönüşür: **Ana sayfa**, **Takvim** (Gün, Hafta, Ay), **Öğünler**, **Görevler**, **Alışveriş**, **Alışkanlıklar** ve **Odak & Egzersiz**, hava durumuyla birlikte. Onu bağlayan ebeveynin sessiz saatlerinde ışığını kısar ve **Gece** görünümüne geçer.
 
@@ -15,10 +15,10 @@ Eski bir tablet bir aile ekranına dönüşür: **Ana sayfa**, **Takvim** (Gün,
 
 **Kurulum kılavuzu** her tablet için ipuçları verir. Bilgisayarda: sol menüde **Duvar ekranı**.
 
-Ayrıntılar için bir etkinliğe, bir kişinin planları için bir yüze dokun. Bir tarifteki **Pişir** ekranı doldurur, alt tarifler de dahil.
+Ayrıntılar için bir etkinliğe, bir kişinin planları için bir yüze dokun. Bir tarifteki **Pişir** ekranı doldurur.
 
 > Note: Özel şeyleri (seninkileri bile), Notlar, Bütçe, Döngü ve Belgeleri asla göstermez.
 
-Tablette **Ayarlar** (sol altta) içinde **Ses**, **Dil** (**Otomatik**: o ebeveynin dili) ve **Aile panosundan çık** var: **Çıkmak için basılı tut** düğmesini basılı tut, sonra **Kullanmayı bırak**.
+Tablette **Ayarlar** (sol altta) içinde **Ses**, **Dil**, **Ana ekran** (hangi kartların görüneceği) ve **Aile panosundan çık** var: **Çıkmak için basılı tut** düğmesini basılı tut, sonra **Kullanmayı bırak**.
 
 Ya da uygulamada: **Duvar ekranı** → **Duvar ekranları** → **Kaldır**.

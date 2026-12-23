@@ -3,9 +3,9 @@ id: start-voice-commands
 title: Röstkommandon: säg vad som ska läggas till eller ändras
 summary: Tryck på mikrofonen på startskärmen och säg det. daili lägger till det eller visar först vad det ändrar eller tar bort.
 keywords: röst, röstkommando, mikrofon, tala, säga, tala in, lägga till med rösten, handsfree, assistent, ändra, ta bort, ångra
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Tryck på mikrofonen ovanför **+** på startskärmen. Eller håll in **+** och tryck på **Tala in**.
+1. Tryck på mikrofonen bredvid **+** på startskärmen. Eller håll in **+** och tryck på **Tala in**.
 2. Tala, till exempel ”Lägg till äpplen och knäckebröd på inköpslistan”. För att rätta ord trycker du på dem eller på **Skriv**.
 3. Sluta prata eller tryck på **Stoppa och skicka**.
 

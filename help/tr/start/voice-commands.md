@@ -3,9 +3,9 @@ id: start-voice-commands
 title: Sesli komutlar: ne ekleneceğini ya da değişeceğini söyle
 summary: Ana ekranda mikrofona dokun ve söyle. daili ekler ya da önce neyi değiştireceğini veya sileceğini gösterir.
 keywords: ses, sesli komut, mikrofon, konuş, söyle, sesle ekle, eller serbest, asistan, değiştir, sil, geri al
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Ana ekranda **+** simgesinin üstündeki mikrofona dokun. Ya da **+** simgesini basılı tut ve **Söyle** seçeneğine dokun.
+1. Ana ekranda **+** simgesinin yanındaki mikrofona dokun. Ya da **+** simgesini basılı tut ve **Söyle** seçeneğine dokun.
 2. Konuş, örneğin “Alışveriş listesine elma ve ekmek ekle”. Kelimeleri düzeltmek için onlara ya da **Yaz** seçeneğine dokun.
 3. Konuşmayı bırak ya da **Durdur ve gönder** düğmesine dokun.
 

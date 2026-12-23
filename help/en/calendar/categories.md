@@ -7,7 +7,7 @@ keywords: category, categories, colour, color, label, tag, sort, order, drag, wo
 routes: /family/event-categories
 tryIt: /family/event-categories
 since: 1.3.0
-updated: 2026-12-10
+updated: 2026-12-20
 media: calendar-categories
 order: 8
 related: calendar-add-event, calendar-views, calendar-google-colours
@@ -19,7 +19,7 @@ An event's colour comes from its category. So "Sport" looks the same everywhere.
 1. On Home, tap **Family**.
 2. Under **Calendar**, tap **Event categories**.
 3. Tap **Add category**, type a **Name**, pick a **Color** and tap **Add**.
-4. Tap a category to rename it or change its colour. Tap **⋮** to delete it.
+4. Tap a category to rename it or change its colour. Tap **⋯** to delete it.
 5. To sort them, drag a category by the handle at the end of its row.
 
 To give an event a category, tap **Category** in the event. In **Calendar**, tap **Filter** to see just one category. Both list them in your order, the same for the whole family.

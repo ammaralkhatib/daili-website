@@ -1,17 +1,19 @@
 ---
 id: anywhere-widgets-month
 title: Kuukausi-widget
-summary: Näe koko kuukausi kotinäytöllä, vaihda kuukautta ja avaa päivä yhdellä napautuksella.
-keywords: kuukausiwidget, kuukausi, kalenteriwidget, kotinäyttö, widget, iso widget, läpinäkyvä, tausta, seuraava kuukausi, iphone, ipad, android
-translatedFrom: 2026-12-10
+summary: Näe kuukausi, viikko tai päivä kotinäytöllä ja avaa päivä suoraan widgetissä.
+keywords: kuukausiwidget, kuukausi, viikkowidget, päiväwidget, näkymä, kalenteriwidget, kotinäyttö, läpinäkyvä, tausta, iphone, ipad, android
+translatedFrom: 2026-12-20
 ---
-**Kuukausi**-widget näyttää kokonaisen kuukauden kalenteristasi.
+**Kuukausi**-widget näyttää kuukauden, viikon tai päivän kalenteristasi.
 
-1. Lisää se kuten minkä tahansa daili-widgetin. Valitse iPhonessa suuri koko (iPadissa myös erittäin suuri). Androidilla se vie tilaa 4×4; voit pienentää sitä 3×3:een asti.
-2. Vaihda kuukautta napauttamalla yläreunan nuolia, edellisestä kuukaudesta 3 kuukauden päähän.
-3. Palaa tähän kuukauteen napauttamalla **Tänään** tai kuukauden nimeä.
-4. Avaa päivä kalenterissa napauttamalla sitä. **+** lisää tapahtuman.
+1. Lisää se kuten minkä tahansa daili-widgetin. Valitse iPhonessa keskikokoinen tai suuri (iPadissa myös erittäin suuri). Androidilla se vie tilaa 4×4; sen voi pienentää 3×3:een.
+2. Valitse sen asetuksissa **Kuukausi**, **Viikko** tai **Päivä** kohdassa **Näkymä**.
+3. Nuolilla pääset edellisestä kuukaudesta 3 kuukauden päähän. **Tänään** tai otsikko tuo sinut takaisin.
+4. Napauta päivää, niin näet sen tapahtumat widgetissä. Vasemman yläkulman painike vie takaisin.
 
-Androidilla widgetin asetuksissa (kun lisäät sen, tai kun painat sitä pitkään ja valitset Määritä uudelleen) on **Tausta**, jolla widgetistä saa läpinäkyvän (100, 75, 50, 25 tai 0 %). Kapeassa widgetissä päivät näkyvät pisteinä, eikä **+**-painiketta ole.
+**+** lisää tapahtuman.
 
-> Note: iPhonessa nuolet vaativat iOS 17:n tai uudemman. Joka yö widget palaa tähän kuukauteen.
+Androidilla asetuksissa on myös **Tausta**, jolla widgetistä saa läpinäkyvän (100, 75, 50, 25 tai 0 %). Kapeassa widgetissä kuukausi näyttää pisteitä, eikä **+**-painiketta ole.
+
+> Note: iPhonessa **Näkymä**, nuolet, keskikoko ja päivät widgetin sisällä vaativat iOS 17:n tai uudemman. Joka yö widget palaa tähän päivään.

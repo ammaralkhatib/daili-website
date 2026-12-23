@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Ajouter un événement
 summary: Mets un rendez-vous, un voyage ou un match dans l'agenda familial, pour que tout le monde le voie.
 keywords: ajouter événement, nouvel événement, créer événement, rendez-vous, programmer, planifier, date, entrée d'agenda, journée entière, autres jours, plusieurs jours
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Toute ta famille voit un nouvel événement tout de suite.
 
@@ -19,6 +19,6 @@ Le même événement d'autres jours, comme des horaires de travail ? Touche **Au
 
 Sous **Pour**, choisis pour qui est l'événement, enfants compris. Personne de choisi, c'est **Tout le monde**. Seules les personnes choisies qui ont un compte reçoivent ses rappels et ses notifications.
 
-**Joindre** ajoute une tâche, un article de courses, un document ou une photo. Après l'enregistrement, l'événement s'ouvre. Ferme-le et il s'illumine là où il a été placé.
+**Joindre** ajoute une tâche, un article de courses, un document ou une photo. Après l'enregistrement, l'événement s'ouvre.
 
-> Note: Tu peux aussi ajouter un événement depuis l'écran d'accueil : le bouton rond **+**, ou le **+** sur la carte de la semaine.
+> Note: Tu peux aussi toucher **+** sur l'écran d'accueil ou dans **Aujourd'hui**. Pas d'Internet ? Enregistre quand même : daili l'enverra plus tard.

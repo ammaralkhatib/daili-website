@@ -5,7 +5,7 @@ summary: Lägg till barn som inte har en telefon, så att du kan ge dem uppgifte
 keywords: barn, unge, son, dotter, bebis, ingen telefon, inget konto, hanterad, lägg till barn
 tipTitle: Lägg till dina barn, även utan telefon
 tipBody: Lägg till ett barn i din familj och ge det uppgifter. Ingen inloggning behövs.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Små barn behöver inget eget konto. Du lägger till dem, och de visas under **Barn**.
 
@@ -17,6 +17,6 @@ Små barn behöver inget eget konto. Du lägger till dem, och de visas under **B
 
 Nu kan du välja barnet när du ger någon en uppgift.
 
-När ditt barn får en egen telefon trycker en admin på **⋮** bredvid barnets namn, sedan på **Gör om till konto…**, och skriver barnets e-post. Barnet får en inbjudan och behåller sin plats i familjen.
+När ditt barn får en egen telefon trycker en admin på **⋯** bredvid barnets namn, sedan på **Gör om till konto…**, och skriver barnets e-post. Barnet får en inbjudan och behåller sin plats i familjen.
 
-> Note: Bara admins kan ändra eller ta bort ett barn. Tryck på **⋮** bredvid barnets namn för **Redigera** och **Ta bort**.
+> Note: Bara admins kan ändra eller ta bort ett barn. Tryck på **⋯** bredvid barnets namn för **Redigera** och **Ta bort**.

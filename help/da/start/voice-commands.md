@@ -3,9 +3,9 @@ id: start-voice-commands
 title: Stemmekommandoer: sig, hvad der skal tilføjes eller ændres
 summary: Tryk på mikrofonen på startskærmen, og sig det. daili tilføjer det eller viser dig først, hvad det ændrer eller sletter.
 keywords: stemme, stemmekommando, mikrofon, tale, sige, indtale, tilføj med stemmen, håndfri, assistent, ændre, slette, fortryd
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Tryk på mikrofonen over **+** på startskærmen. Eller hold **+** nede, og tryk på **Indtal**.
+1. Tryk på mikrofonen ved siden af **+** på startskærmen. Eller hold **+** nede, og tryk på **Indtal**.
 2. Tal, fx »Sæt æbler og rugbrød på indkøbslisten«. Vil du rette ord, så tryk på dem eller på **Skriv**.
 3. Hold op med at tale, eller tryk på **Stop og send**.
 

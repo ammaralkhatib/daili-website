@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Een afspraak toevoegen
 summary: Zet een afspraak, een reisje of een wedstrijd in de gezinsagenda, zodat iedereen het ziet.
 keywords: afspraak toevoegen, nieuwe afspraak, afspraak maken, agenda, plannen, datum, agenda-item, hele dag, meer dagen, meerdere dagen
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Iedereen in je gezin ziet een nieuwe afspraak meteen.
 
@@ -19,6 +19,6 @@ Dezelfde afspraak op andere dagen, zoals diensten? Tik op **Meer dagen** (ook op
 
 Kies onder **Voor** voor wie de afspraak is, ook kinderen. Kies je niemand, dan geldt **Iedereen**. Alleen de gekozen mensen met een login krijgen de herinneringen en meldingen.
 
-**Bijvoegen** voegt een taak, een boodschap, een document of een foto toe. Na het opslaan opent de afspraak. Sluit je hem, dan licht hij op waar hij terechtkwam.
+**Bijvoegen** voegt een taak, een boodschap, een document of een foto toe. Na het opslaan opent de afspraak.
 
-> Note: Je kunt ook een afspraak toevoegen vanaf het startscherm: met de ronde **+**, of de **+** op de weekkaart.
+> Note: Je kunt ook op **+** tikken op het startscherm of in **Vandaag**. Geen internet? Sla toch op: daili verstuurt het later.

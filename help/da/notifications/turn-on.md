@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Slå notifikationer til
 summary: Lad daili sende påmindelser og opdateringer fra familien til denne telefon.
 keywords: notifikationer, slå til, tillad, aktivér, push, advarsler, påmindelser, tilladelse, lyd, ringer ikke
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 daili kan minde dig om begivenheder, opgaver, fødselsdage og vaner og fortælle dig, når nogen i familien ændrer noget. Det kræver, at din telefon tillader det.
 
@@ -16,4 +16,4 @@ daili kan minde dig om begivenheder, opgaver, fødselsdage og vaner og fortælle
 
 Beskeden forsvinder, så snart notifikationer er slået til.
 
-> Note: daili spørger også selv: på din første dag, lige efter velkomsttrinnene, og når du gemmer noget med en påmindelse.
+> Note: daili spørger også selv: på din første dag, når du gemmer noget med en påmindelse, eller når du starter en timer i **Fokus**. Et kort ark siger først hvorfor. Tryk på **Ikke nu**, så spørger din telefon ikke.

@@ -3,7 +3,7 @@ id: vault-where
 title: Kde jsou uložené tvoje dokumenty a fotky
 summary: Dokumenty a Fotky zůstávají v tomto telefonu. daili nikdy nenahrává složku ani album, které nesdílíš; vlastní záloha telefonu je může uchovat.
 keywords: záloha, zálohovat, cloud, synchronizace, soukromé, bezpečné, nový telefon, ztracený telefon, dokumenty, fotky, sdílet, kde
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Dokumenty a Fotky jsou tvůj soukromý šuplík, uložený v tomto telefonu.
 
@@ -16,6 +16,6 @@ Dokumenty a Fotky jsou tvůj soukromý šuplík, uložený v tomto telefonu.
 
 Sdílené soubory putují s end-to-end šifrováním: daili je nemůže otevřít; na našem serveru čekají nejvýš 30 dní. Viz **Sdílej složky a alba s rodinou**.
 
-daili si drží vlastní kopii: smazání souboru tady nikdy nesmaže originál. Originály důležitých věcí měj uložené i jinde.
+daili si drží vlastní kopii: smazání souboru tady nikdy nesmaže originál. Originály měj uložené jinde.
 
-> Note: Soubor připojený k události má u sebe **Jen na tomto zařízení**. Tvoje rodina vidí událost, ale ne soubor.
+> Note: S Daili Plus vidí tvoje rodina soubory, které připojíš ke sdílené události. Bez něj zůstanou **Jen na tomto zařízení**.

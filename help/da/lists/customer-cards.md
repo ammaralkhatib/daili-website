@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Kundekort: vis dem ved kassen
 summary: Gem dine butikkers kundekort i Daili, og vis stregkoden ved kassen, også uden internet.
 keywords: kundekort, loyalitetskort, bonuskort, medlemskort, stregkode, qr-kode, scan, scanne, kasse, payback, wallet, tegnebog
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Gem familiens kundekort i Daili.
 
@@ -11,7 +11,7 @@ Gem familiens kundekort i Daili.
 2. Tryk på **Scan**, **Billede** eller **Indtast nummer**. Daili læser koden fra et billede og gemmer billedet sammen med kortet.
 3. Udfyld **Butikkens navn**, og tryk på **Gem**.
 
-Tegnebogsikonet øverst på alle indkøbs- og lagerlister åbner også dine kort.
+Kortknappen øverst på alle indkøbs- og lagerlister åbner dem også.
 
 Tryk på et kort ved kassen. Det åbner stort med stregkoden og nummeret, og skærmen bliver lys. Det virker også uden internet. Vil du tilføje, ændre eller slette, kræver det forbindelse.
 

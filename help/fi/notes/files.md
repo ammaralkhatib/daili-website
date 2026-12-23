@@ -3,16 +3,16 @@ id: notes-files
 title: Missä muistiinpanojen kuvat ja tallenteet säilytetään
 summary: Säilytä muistiinpanojen kuvat ja tallenteet tässä puhelimessa ilmaiseksi tai Daili-pilvessä Daili Plusilla.
 keywords: daili-pilvi, tallennustila, varmuuskopio, kuvat, tallenteet, tiedostot, puhelin, lataus, plus
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-20
 ---
 1. Avaa **Asetukset** → **Muistiinpanot** → **Kuvat ja tallenteet**.
 2. Valitse **Tässä puhelimessa** tai **Daili-pilvi**.
 
 ![Kuvat ja tallenteet: Tässä puhelimessa on valittuna ja Daili-pilvi sen alla.](notes-files)
 
-**Tässä puhelimessa** on ilmainen ja oletus. Tiedostot ovat vain tässä puhelimessa, ja iPhonessa myös sen varmuuskopiossa. Muut näkevät niiden tilalla pienen merkinnän.
+**Tässä puhelimessa** on ilmainen. Tiedostot ovat vain tässä puhelimessa, ja iPhonessa myös sen varmuuskopiossa. Muut näkevät niiden tilalla pienen merkinnän.
 
-**Daili-pilvi** kuuluu Daili Plusiin: 5 Gt perhettä kohti. Kaikki, joiden kanssa muistiinpano on jaettu, näkevät tiedostot kaikilla laitteilla.
+**Daili-pilvi** kuuluu Daili Plusiin: 5 Gt perhettä kohti, muistiinpanoille ja tapahtumille. Kaikki, jotka näkevät muistiinpanon, näkevät tiedostot kaikilla laitteilla.
 
 Kun jaat muistiinpanon, jonka tiedostot ovat vain puhelimessa, daili kysyy: **Jaa vain teksti** vai **Siirrä kuvat pilveen**. Latausta odottavassa tiedostossa näkyy pilvimerkki. Yritä uudelleen napauttamalla sitä.
 

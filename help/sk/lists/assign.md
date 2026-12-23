@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Priraď úlohu jednej alebo viacerým osobám
-summary: Daj úlohe meno alebo ju rozdeľ medzi dvoch ľudí, napríklad pár alebo rodiča s dieťaťom.
-keywords: priradiť, priradené, dať úlohu, domáce práce, dieťa, partner, kto, osoba, zdieľať, zodpovedný
-translatedFrom: 2026-09-30
+title: Daj úlohu niekomu, alebo si ju vezmi
+summary: Daj úlohe meno, rozdeľ ju medzi ľudí, alebo si jedným ťuknutím vezmi takú, ktorú ešte nikto nemá.
+keywords: priradiť, priradené, dať úlohu, domáce práce, dieťa, partner, osoba, zdieľať, urobím to, vziať úlohu, vrátiť úlohu
+translatedFrom: 2026-12-20
 ---
-Úloha s menom sa splní. Môžeš ju dať jednej osobe alebo viacerým.
+Úloha s menom sa splní. Daj ju jednej osobe alebo viacerým, alebo si ju vezmi.
 
 ![Panel úpravy položky pre úlohu. Zakrúžkované je pole Priradené s menom Lena.](lists-assign)
 
@@ -16,6 +16,8 @@ translatedFrom: 2026-09-30
 
 Úloha teraz ukazuje ich obrázky a počíta sa každému z nich.
 
-V tom istom paneli znamená **Súkromná úloha**, že úlohu vidíš len ty. Potom ju môžeš dať len sebe alebo deťom bez prihlásenia, takže keď ju zapneš, ostatní ľudia sa z nej odoberú.
+Ešte ju nikto nemá? Ťukni v jej riadku na malý prerušovaný krúžok s plusom a je tvoja. Kto ju pridal, dostane upozornenie. Ak ju chceš vrátiť, ťukni na svoju tvár a potom na **Už nie ja**. Oboje potrebuje internet.
+
+V paneli úlohy znamená **Súkromná úloha**, že ju vidíš len ty. Mať ju môžeš len ty alebo deti bez prihlásenia.
 
 > Note: Pripomienka príde len ľuďom s prihlásením. Úloha priradená len dieťaťu pripomenie všetkým.

@@ -1,17 +1,19 @@
 ---
 id: anywhere-widgets-month
 title: Widgetten Måned
-summary: Se hele måneden på din hjemmeskærm, skift måned, og åbn en dag med ét tryk.
-keywords: månedswidget, måned, kalenderwidget, hjemmeskærm, widget, stor widget, gennemsigtig, baggrund, næste måned, iphone, ipad, android
-translatedFrom: 2026-12-10
+summary: Se en måned, en uge eller en dag på din hjemmeskærm, og åbn en dag direkte i widgetten.
+keywords: månedswidget, måned, ugewidget, dagswidget, visning, kalenderwidget, hjemmeskærm, gennemsigtig, baggrund, iphone, ipad, android
+translatedFrom: 2026-12-20
 ---
-Widgetten **Måned** viser en hel måned af din kalender.
+Widgetten **Måned** viser en måned, en uge eller en dag af din kalender.
 
-1. Tilføj den som enhver anden daili-widget. På iPhone vælger du den store størrelse (på iPad også ekstra stor). På Android fylder den 4×4; du kan gøre den mindre, ned til 3×3.
-2. Tryk på pilene øverst for at skifte måned, fra sidste måned til 3 måneder frem.
-3. Tryk på **I dag** eller på månedens navn for at gå tilbage til denne måned.
-4. Tryk på en dag for at åbne den i kalenderen. **+** tilføjer en begivenhed.
+1. Tilføj den som enhver anden daili-widget. På iPhone vælger du mellem eller stor (på iPad også ekstra stor). På Android fylder den 4×4; den kan gøres mindre, ned til 3×3.
+2. I dens indstillinger vælger du **Måned**, **Uge** eller **Dag** under **Visning**.
+3. Pilene går fra sidste måned til 3 måneder frem. **I dag** eller titlen fører dig tilbage.
+4. Tryk på en dag for at se dens begivenheder i widgetten. Knappen øverst til venstre går tilbage.
 
-På Android har widgettens indstillinger (når du tilføjer den, eller når du holder fingeren på den og vælger Omkonfigurer) **Baggrund**, så den kan blive gennemsigtig (100, 75, 50, 25 eller 0 %). På en smal widget viser dagene prikker, og der er ingen **+**.
+**+** tilføjer en begivenhed.
 
-> Note: På iPhone kræver pilene iOS 17 eller nyere. Hver nat går widgetten tilbage til denne måned.
+På Android har indstillingerne også **Baggrund**, så widgetten kan blive gennemsigtig (100, 75, 50, 25 eller 0 %). På en smal widget viser måneden prikker, og der er ingen **+**.
+
+> Note: På iPhone kræver **Visning**, pilene, mellemstørrelsen og dagene i widgetten iOS 17 eller nyere. Hver nat går widgetten tilbage til i dag.

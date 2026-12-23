@@ -3,7 +3,7 @@ id: habits-tick
 title: Bocka av en vana: din, gemensam, ett barns
 summary: Bocka av en vana när du har gjort den. Du kan också bocka av gemensamma vanor, och admins kan bocka av åt ett barn.
 keywords: bocka av, markera, klar, gjort, räknare, barn, tillsammans, ångra, i går, fyll i, checklista
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 ![Skärmen Vanor. Den runda bockknappen bredvid Stretcha är inringad.](habits-tick)
 
@@ -12,10 +12,12 @@ translatedFrom: 2026-12-10
 3. Glömde du i går? Håll fingret på en ja/nej-vana, eller öppna den och tryck på ⋯, och välj sedan **Fyll i i går**. Andra dagar den här veckan: tryck på dagen där.
 4. I **Checklista** trycker du på en ruta för att bocka av en av de senaste 5 dagarna.
 
-Du bockar av dina egna vanor och vanor med **Tillsammans**. Admins bockar av åt ett barn utan inloggning med **Byt person** högst upp.
-
 I **Kort** väntar vanor som inte ska göras i dag under **Kommande**.
 
-Vanor med en tid på dagen väntar i ”2 senare i dag” tills deras del av dagen börjar: **Visa** öppnar dem så att du kan bocka av tidigare, **Dölj** fäller ihop dem. **Kvar i dag** på startskärmen och I dag gör likadant.
+Du bockar av dina egna vanor och vanor med **Tillsammans**. Admins bockar av åt ett barn utan inloggning med **Byt person** högst upp.
+
+Vanor med en tid på dagen väntar i ”2 senare i dag” tills deras del av dagen börjar: **Visa** öppnar dem så att du kan bocka av tidigare.
+
+Med **Turas om** bockar du bara av på din dag.
 
 > Note: Ingen kan bocka av åt en annan vuxen.

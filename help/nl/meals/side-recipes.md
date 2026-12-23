@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Deelrecepten: rijst, een saus of een salade bij je gerecht
 summary: Koppel andere recepten aan een hoofdgerecht. Ze staan op de pagina ervan, rekenen mee met de porties en gaan mee op de boodschappenlijst.
 keywords: deelrecept, bijgerecht, saus, rijst, salade, hoofdgerecht, recepten koppelen, onderdelen, hoort bij, porties, boodschappenlijst
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Een deelrecept is een recept dat je samen met een ander kookt, zoals rijst of een saus.
 
-1. Open het hoofdrecept, tik op **⋮** en dan op **Bewerken**.
+1. Open het hoofdrecept, tik op **⋯** en dan op **Bewerken**.
 2. Tik helemaal onderaan, onder **Deelrecepten**, op **Deelrecept toevoegen**.
 3. Vink recepten aan en tik op de knop, zoals **2 toevoegen**.
 4. Tik op **Opslaan**.

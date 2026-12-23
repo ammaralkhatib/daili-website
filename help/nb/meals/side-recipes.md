@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Deloppskrifter: ris, en saus eller en salat til retten din
 summary: Knytt andre oppskrifter til en hovedrett. De vises på siden dens, følger porsjonene og kommer med på handlelisten.
 keywords: deloppskrift, tilbehør, saus, ris, salat, hovedrett, knytt oppskrifter, deler, hører til, porsjoner, handleliste
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 En deloppskrift er en oppskrift du lager sammen med en annen, som ris eller en saus.
 
-1. Åpne hovedoppskriften, trykk på **⋮** og så på **Rediger**.
+1. Åpne hovedoppskriften, trykk på **⋯** og så på **Rediger**.
 2. Nederst, under **Deloppskrifter**, trykker du på **Legg til en deloppskrift**.
 3. Huk av oppskrifter, og trykk på knappen, for eksempel **Legg til 2**.
 4. Trykk på **Lagre**.

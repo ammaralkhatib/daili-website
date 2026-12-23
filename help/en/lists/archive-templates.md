@@ -7,7 +7,7 @@ keywords: archive, archived, restore, template, templates, reuse, packing list, 
 routes: /lists/archived, /lists/templates
 tryIt: /lists/shopping
 since: 1.14.0
-updated: 2026-11-30
+updated: 2026-12-20
 media: lists-archive
 order: 11
 related: lists-edit-list, lists-shopping, lists-todos
@@ -19,12 +19,12 @@ related: lists-edit-list, lists-shopping, lists-todos
 3. To bring one back, tap **⋯** next to it → **Restore**. **Delete** removes it for good.
 4. To reuse a list, open it and tap **⋯** → **Save as template**.
 5. Next time, tap **+** on your lists, then **Start from a template**. On Shopping, pick **Shopping list** first.
-6. To use, rename or delete templates: **⋯** at the top of your lists → **Templates**.
+6. To manage templates: **⋯** at the top of your lists → **Templates**.
 
 ![The New list screen with Choose a template open, showing two templates. The template list is circled.](lists-templates)
 
-A template keeps the items, without ticks, dates or people. Your family shares templates. One made from an **Only me** list stays yours.
+A template keeps the items and the steps of to-dos, without ticks, dates or people. Your family shares templates. One made from an **Only me** list stays yours.
 
-Inside a list, **⋯** → **Make a copy** copies the list with its open items, without ticks, people or dates.
+Inside a list, **⋯** → **Make a copy** copies the open items and steps, without people or dates.
 
 > Note: An archived list sends no reminders.

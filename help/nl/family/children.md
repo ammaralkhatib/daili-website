@@ -5,7 +5,7 @@ summary: Voeg kinderen zonder telefoon toe, zodat je ze taken kunt geven en ze i
 keywords: kind, kinderen, zoon, dochter, baby, geen telefoon, geen account, beheerd, kind toevoegen
 tipTitle: Voeg je kinderen toe, ook zonder telefoon
 tipBody: Voeg een kind toe aan je gezin en geef het taken. Geen login nodig.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Jonge kinderen hebben geen eigen account nodig. Jij voegt ze toe, en ze staan onder **Kinderen**.
 
@@ -17,6 +17,6 @@ Jonge kinderen hebben geen eigen account nodig. Jij voegt ze toe, en ze staan on
 
 Nu kun je het kind kiezen als je iemand een taak geeft.
 
-Krijgt je kind een eigen telefoon? Dan tikt een beheerder op **⋮** naast de naam, daarna op **Omzetten naar account…**, en typt het e-mailadres van het kind. Het kind krijgt een uitnodiging en houdt zijn plek in het gezin.
+Krijgt je kind een eigen telefoon? Dan tikt een beheerder op **⋯** naast de naam, daarna op **Omzetten naar account…**, en typt het e-mailadres van het kind. Het kind krijgt een uitnodiging en houdt zijn plek in het gezin.
 
-> Note: Alleen beheerders kunnen een kind wijzigen of verwijderen. Tik op **⋮** naast de naam van het kind voor **Bewerken** en **Verwijderen**.
+> Note: Alleen beheerders kunnen een kind wijzigen of verwijderen. Tik op **⋯** naast de naam van het kind voor **Bewerken** en **Verwijderen**.

@@ -3,9 +3,9 @@ id: notifications-choose
 title: Hangi bildirimleri alacağını ve sessiz saatleri seç
 summary: Her bildirim türünü açıp kapat, akşamlarını ve gecelerini sessiz tut.
 keywords: sessiz saatler, çok fazla bildirim, kapat, sessize al, gece, uyku, alışverişe gidiyor, aile değişiklikleri, hatırlatıcılar, yemek istekleri, günlük özet, faturalar
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-daili'nin sana neyi bildireceğini sen seçersin.
+daili'nin sana neyi bildireceğini seç.
 
 ![Bildirim ayarları. Aile değişiklikleri (üyeler ne yapıyor) altındaki Biri alışverişe gidiyor anahtarı daire içine alınmış.](notifications-choose)
 
@@ -18,8 +18,8 @@ daili'nin sana neyi bildireceğini sen seçersin.
 
 iPhone'da **Kilitli ekranda ve Dynamic Island’da sonraki etkinlik**, bir etkinlikten en fazla 1 saat önceki hatırlatıcıları afiş olarak değil, orada gösterir.
 
-Sessiz saatlerde aile değişiklikleri, **Biri alışverişe gidiyor** dışında, bekler. Alışkanlık bildirimleri de bekletilir. Etkinlik, görev ve doğum günü hatırlatıcıları yine de gelir.
+Sessiz saatlerde aile değişiklikleri, **Biri alışverişe gidiyor** dışında, bekler. Alışkanlık bildirimleri de bekletilir. Konum uyarıları ile etkinlik, görev ve doğum günü hatırlatıcıları yine de gelir.
 
-Günlük özetin **Takvim ayarları** → **Günlük özet** içinde.
+**Günlük özet**, **Takvim ayarları** içinde.
 
-> Note: Bu anahtarlar senin hesabına aittir. Ailedeki herkes kendi ayarlarını seçer.
+> Note: Bu anahtarlar senin hesabına aittir. Herkes kendi ayarlarını seçer.

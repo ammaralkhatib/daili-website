@@ -3,7 +3,7 @@ id: vault-where
 title: Gdzie są przechowywane twoje dokumenty i zdjęcia
 summary: Dokumenty i Zdjęcia zostają na tym telefonie. daili nigdy nie wysyła folderu ani albumu, którego nie udostępniasz; kopia zapasowa telefonu może je zachować.
 keywords: kopia zapasowa, backup, chmura, synchronizacja, prywatne, bezpieczne, nowy telefon, zgubiony telefon, dokumenty, zdjęcia, udostępnij, gdzie
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Dokumenty i Zdjęcia to twoja prywatna szuflada, która zostaje na tym telefonie.
 
@@ -16,6 +16,6 @@ Dokumenty i Zdjęcia to twoja prywatna szuflada, która zostaje na tym telefonie
 
 Udostępnione pliki są przesyłane z szyfrowaniem end-to-end: daili nie może ich otworzyć; czekają na naszym serwerze najwyżej 30 dni. Zobacz **Udostępniaj foldery i albumy rodzinie**.
 
-daili trzyma własną kopię: usunięcie pliku tutaj nigdy nie usuwa oryginału. Ważne oryginały trzymaj też gdzie indziej.
+daili trzyma własną kopię: usunięcie pliku tutaj nigdy nie usuwa oryginału. Oryginały trzymaj gdzie indziej.
 
-> Note: Plik dołączony do wydarzenia ma napis **Tylko na tym urządzeniu**. Twoja rodzina widzi wydarzenie, ale nie plik.
+> Note: Z Daili Plus twoja rodzina widzi pliki, które załączasz do wspólnego wydarzenia. Bez Plusa zostają **Tylko na tym urządzeniu**.

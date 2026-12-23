@@ -2,8 +2,8 @@
 id: habits-chores
 title: Kotityöt: jakakaa kodin työt
 summary: Vanhemmat lisäävät kotitöitä, kuten tiskauksen. Kaikki tekevät, vuorotellen tai kuka ehtii ensin, ja kotityöt tuovat tähtiä.
-keywords: kotityöt, kotityö, kotiaskareet, tiskaus, vuorotellen, kuka ehtii ensin, vuorolista, lapset, tähdet, arkistoi, seinänäyttö
-translatedFrom: 2026-12-10
+keywords: kotityöt, kotityö, kotiaskareet, tiskaus, vuorotellen, kuka ehtii ensin, muistutus, lapset, tähdet, arkistoi, seinänäyttö
+translatedFrom: 2026-12-20
 ---
 Vain ylläpitäjät lisäävät ja muuttavat kotitöitä.
 
@@ -12,9 +12,10 @@ Vain ylläpitäjät lisäävät ja muuttavat kotitöitä.
 1. Napauta näkymässä **Tavat** **+** ja sitten **Kotityö**.
 2. Napauta ehdotusta tai kirjoita nimi. Valitse **Tähdet**.
 3. Valitse kohdassa **Kuka sen tekee?** henkilöt.
-4. Kun henkilöitä on kaksi tai enemmän, valitse kohdassa **Miten se jaetaan?** **Kaikki tekevät**, **Vuorotellen** tai **Kuka ehtii ensin**. Vedä ≡ vuorojärjestyksen muuttamiseksi.
-5. Valitse kohdassa **Milloin?** **Joka päivä**, **Tiettyinä päivinä**, **Muutaman kerran viikossa** tai **Vain kerran**. **Vuorokaudenaika** pitää sen kohdassa ”1 myöhemmin tänään” klo 5:00, 12:00 tai 17:00 asti.
-6. Napauta **Lisää kotityö**.
+4. Kaksi tai useampi? Valitse kohdassa **Miten se jaetaan?** **Kaikki tekevät**, **Vuorotellen** tai **Kuka ehtii ensin**. Vedä ≡ vuorojärjestyksen muuttamiseksi.
+5. Valitse kohdassa **Milloin?**, kuinka usein. Kun valittuna on **Tiettyinä päivinä**, **Toista** voi olla 2–8 viikon välein. **Vuorokaudenaika** pitää kotityön odottamassa siihen aikaan asti.
+6. Laita kohdassa **Muistuta** päälle **Muistutus**. **Lisää aika** lisää niitä.
+7. Napauta **Lisää kotityö**.
 
 ![Mitä haluat lisätä? ja vaihtoehdot Tapa ja Kotityö. Kotityö on ympyröity.](habits-new-chooser)
 
@@ -24,6 +25,6 @@ Vain ylläpitäjät lisäävät ja muuttavat kotitöitä.
 
 ![Tavat-näkymä, jossa Kotityöt-otsikon alla on Ei vielä kotitöitä — lisää yksi. Kortti on ympyröity.](habits-chores-empty)
 
-Viikoittainen **Kuka ehtii ensin** -kotityö on varattu, kun se on tehty tarpeeksi monta kertaa. Kotityön **Tämä kuukausi** näyttää, kuka sen teki. Kynä avaa näkymän **Muokkaa kotityötä**, jossa ovat **Arkistoi** ja **Poista**.
+Vain se, jonka tehtävä se on, saa muistutuksen. Napauta kotityötä: **Tämä kuukausi** näyttää, kuka sen teki. Kynä avaa näkymän **Muokkaa kotityötä**, jossa ovat **Arkistoi** ja **Poista**.
 
 > Note: Jokainen merkitsee omansa; valinnalla **Vuorotellen** se, jonka vuoro on. Vanhempi voi kumota lapsen tehdyn kotityön valinnalla **Ei tehty**; sen tähdet palautuvat. Seinänäytöllä lapsetkin merkitsevät niitä.

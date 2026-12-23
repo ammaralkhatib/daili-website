@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Bir görevi bir ya da daha fazla kişiye ver
-summary: Bir göreve isim koy ya da onu iki kişi arasında paylaştır, örneğin bir çift ya da bir ebeveynle bir çocuk.
-keywords: ata, sorumlu, görev ver, ev işleri, çocuk, eş, kim, kişi, paylaş, sorumluluk
-translatedFrom: 2026-09-30
+title: Bir görevi birine ver ya da kendin al
+summary: Bir göreve isim koy, onu kişiler arasında paylaştır ya da henüz kimsede olmayan bir görevi tek dokunuşla al.
+keywords: ata, sorumlu, görev ver, ev işleri, çocuk, eş, kişi, paylaş, ben yaparım, görev al, geri ver
+translatedFrom: 2026-12-20
 ---
-Üzerinde isim olan bir görev yapılır. Onu bir kişiye ya da birkaç kişiye verebilirsin.
+Üzerinde isim olan bir görev yapılır. Onu bir kişiye ya da birkaç kişiye ver veya kendin al.
 
 ![Bir görev için öğe düzenleme paneli. Lena olarak ayarlanmış Sorumlu alanı daire içine alınmış.](lists-assign)
 
@@ -16,6 +16,8 @@ translatedFrom: 2026-09-30
 
 Görev artık onların resimlerini gösterir ve her biri için sayılır.
 
-Aynı panelde **Özel görev**, görevi yalnızca senin görebileceğin anlamına gelir. O zaman görev yalnızca sana ya da girişi olmayan çocuklara verilebilir, bu yüzden açtığında diğer kişiler görevden çıkarılır.
+Henüz kimsede değil mi? Satırındaki artılı küçük kesik çizgili daireye dokun, görev senin olur. Onu ekleyen kişiye bildirim gider. Geri vermek için yüzüne, sonra **Artık ben değil** seçeneğine dokun. İkisi için de internet gerekir.
+
+Görevin panelinde **Özel görev**, onu yalnızca senin görebileceğin anlamına gelir. Görev yalnızca sende ya da girişi olmayan çocuklarda olabilir.
 
 > Note: Hatırlatıcı yalnızca girişi olan kişilere gider. Yalnızca bir çocuğa verilen görev herkese hatırlatır.

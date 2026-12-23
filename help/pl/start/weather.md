@@ -5,9 +5,9 @@ summary: Sprawdź pogodę tam, gdzie jesteś, albo w wybranym mieście i dodaj j
 keywords: pogoda, prognoza, deszcz, temperatura, lokalizacja, miasto, wiatr, uv, wschód słońca, zachód słońca, codzienne podsumowanie, godzinowa
 tipTitle: Pogoda jest na ekranie Dziś
 tipBody: Sprawdź dzisiejszą pogodę i kiedy będzie padać, tam gdzie jesteś albo w wybranym mieście.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Na ekranie głównym dotknij pogody na górze albo kafelka **Pogoda**. Za pierwszym razem dotknij **Użyj mojej lokalizacji** albo **Wybierz miasto**.
+Na ekranie głównym dotknij pogody na górze albo **Pogoda**. Za pierwszym razem dotknij **Użyj mojej lokalizacji** albo **Wybierz miasto**.
 
 1. Ekran **Pogoda** pokazuje najbliższe 24 godziny i **10 dni**.
 2. Dotknij dnia, żeby zobaczyć jego godziny.
@@ -15,9 +15,9 @@ Na ekranie głównym dotknij pogody na górze albo kafelka **Pogoda**. Za pierws
 
 ![Ekran Pogoda z niebem, najbliższymi godzinami i 10 dniami. Zakreślony jest wiersz z dzisiejszym dniem.](start-weather)
 
-Na ekranie **Dziś** otwiera go też wiersz pogody. Żeby ukryć pogodę w Dziś: tutaj **⋯** → **Ukryj pogodę w Dziś** albo **Pogoda w Dziś** na ekranie **Ustawienia**.
+Na ekranie **Dziś** też go otworzysz: dotknij godzin. Żeby ukryć pogodę w Dziś: tutaj **⋯** → **Ukryj pogodę w Dziś** albo **Pogoda w Dziś** na ekranie **Ustawienia**.
 
-W **Kalendarz** panel dzisiejszego albo nadchodzącego dnia (albo panel dnia na tablecie) pokazuje pod datą pogodę godzinową, dziś od **Teraz**. Na ekranie głównym dotknij wydarzeń na karcie tygodnia, żeby zobaczyć pogodę godzinową.
+W **Kalendarz** panel dnia (na tablecie: boczny panel dnia) pokazuje pod datą pogodę godzinową, dziś od **Teraz**. Na ekranie głównym dotknij wydarzeń na karcie tygodnia, żeby ją zobaczyć. Masz Dziś na ekranie głównym? Pogoda jest pod tygodniem.
 
 ![Panel dzisiejszego dnia z pogodą godzina po godzinie pod datą, zaczynając od Teraz. Zakreślony jest wiersz godzin.](calendar-day-weather)
 

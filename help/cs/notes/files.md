@@ -3,16 +3,16 @@ id: notes-files
 title: Kde se uchovávají obrázky a nahrávky z poznámek
 summary: Měj obrázky a nahrávky z poznámek zdarma v tomto telefonu, nebo v Cloudu Daili s Daili Plus.
 keywords: cloud daili, úložiště, záloha, obrázky, fotky, nahrávky, soubory, telefon, nahrávání, plus
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-20
 ---
 1. Otevři **Nastavení** → **Poznámky** → **Obrázky a nahrávky**.
 2. Vyber **V tomto telefonu**, nebo **Cloud Daili**.
 
 ![Obrázky a nahrávky, vybraná volba V tomto telefonu a pod ní Cloud Daili.](notes-files)
 
-Volba **V tomto telefonu** je zdarma a výchozí. Soubory jsou jen v tomto telefonu a na iPhonu i v jeho záloze. Ostatní místo nich uvidí malý popisek.
+Volba **V tomto telefonu** je zdarma. Soubory jsou jen v tomto telefonu a na iPhonu i v jeho záloze. Ostatní místo nich uvidí malý popisek.
 
-**Cloud Daili** je součástí Daili Plus: 5 GB na rodinu. Každý, s kým je poznámka sdílená, vidí soubory na každém zařízení.
+**Cloud Daili** je součástí Daili Plus: 5 GB na rodinu, pro poznámky a události. Každý, kdo vidí poznámku, vidí soubory na každém zařízení.
 
 Při sdílení poznámky se soubory jen v telefonu se daili zeptá: **Sdílet jen text**, nebo **Přesunout obrázky do cloudu**. Soubor, který čeká na nahrání, má odznak cloudu. Klepni na něj a zkus to znovu.
 

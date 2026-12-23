@@ -3,22 +3,20 @@ id: start-today
 title: Skärmen I dag
 summary: Allt som händer i dag, på en panel: händelser, uppgifter, vanor, inköp, måltider och födelsedagar.
 keywords: i dag, idag, dagsplan, översikt, vad händer, schema, att göra i dag, panel, ledig tid, väder, inställningar för i dag
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-I dag visar din familjs dag. På en telefon är den en panel över startskärmen.
+Din familjs dag, på en telefon som en panel över startskärmen.
 
 ![Skärmen I dag. Väderkortet högst upp är inringat.](start-today)
 
-1. Den öppnas av sig själv en gång om dagen, eller tryck på kalenderikonen på startskärmen.
-2. Dagens födelsedagar kommer först. Sedan händelser, uppgifter med tid och måltider.
-3. Ledig tid (30 min eller mer) visas mellan dem. Det som pågår nu visar hur lång tid som är kvar.
-4. Uppgifter utan tid är chips som du sveper i sidled: tryck på cirkeln för att bocka av, på texten för att öppna. Sedan kommer **Vanor** (vanor för senare väntar i ”2 senare i dag”) och **Inköp**.
-5. Svep nedåt, tryck på startskärmen ovanför eller tryck på X för att stänga.
+1. Öppnas av sig själv en gång om dagen, eller tryck på kalenderikonen längst ned på startskärmen.
+2. Först vädret timme för timme. Sedan ett kort för varje händelse, måltid och uppgift med tid.
+3. En blinkande grön prick visar vad som pågår nu. Ledig tid (30 min eller mer) visas emellan.
+4. **När som helst i dag** har **Uppgifter**, **Vanor** (senare vanor väntar i ”2 senare i dag”), **Inköp** och födelsedagar. Tryck på en cirkel för att bocka av, på kortet för att öppna.
+5. Svep nedåt eller tryck på X för att stänga.
 
-Kugghjulet bredvid X öppnar **Inställningar för I dag**: **Visa I dag när jag öppnar Daili**, **Väder på I dag** och **Temperaturenhet**, sedan **Alla inställningar**.
+På en telefon lägger nålen högst upp dagen i dag på startskärmen. Kugghjulet bredvid X öppnar **Inställningar för I dag**: **Visa I dag när jag öppnar Daili**, **Väder på I dag** och **Temperaturenhet**, sedan **Alla inställningar**.
 
-När en plats är vald öppnar väderraden **Väder**.
+Ett tryck på vädret öppnar **Väder**.
 
-En ledig dag ser du **Inget på gång i dag**.
-
-På en surfplatta är I dag en hel skärm med väderkortet och **Mat i dag**.
+På en surfplatta fyller I dag hela skärmen, med väderkortet och **Mat i dag**.

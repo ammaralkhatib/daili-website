@@ -5,7 +5,7 @@ summary: Tilføj børn, der ikke har en telefon, så du kan give dem opgaver og 
 keywords: barn, børn, søn, datter, baby, ingen telefon, ingen konto, administreret, tilføj barn
 tipTitle: Tilføj dine børn, også uden telefon
 tipBody: Tilføj et barn til familien, og giv det opgaver. Der skal ikke noget login til.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Små børn behøver ikke deres egen konto. Du tilføjer dem, og så står de under **Børn**.
 
@@ -17,6 +17,6 @@ Små børn behøver ikke deres egen konto. Du tilføjer dem, og så står de und
 
 Nu kan du vælge barnet, når du giver nogen en opgave.
 
-Når barnet får sin egen telefon, trykker en admin på **⋮** ved siden af navnet, så på **Lav om til konto…** og skriver barnets e-mail. Barnet får en invitation og beholder sin plads i familien.
+Når barnet får sin egen telefon, trykker en admin på **⋯** ved siden af navnet, så på **Lav om til konto…** og skriver barnets e-mail. Barnet får en invitation og beholder sin plads i familien.
 
-> Note: Kun admins kan ændre eller slette et barn. Tryk på **⋮** ved siden af barnets navn for **Rediger** og **Slet**.
+> Note: Kun admins kan ændre eller slette et barn. Tryk på **⋯** ved siden af barnets navn for **Rediger** og **Slet**.

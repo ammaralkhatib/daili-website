@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Urmărește-ți menstruația cu Ciclu
-summary: Notează-ți menstruația și vezi când ar putea veni următoarea. Privat: nimeni din familie nu vede.
+summary: Notează-ți menstruația și vezi când ar putea veni următoarea. Privat: nimeni din familie nu vede, decât dacă partajezi tu.
 keywords: ciclu, menstruație, perioadă, notare, estimare, următoarea menstruație, menstruația a început, flux, privat, ascunde, dală, nu e pentru mine
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Ciclu este oprit până îl pornești tu și este gratuit. Nimeni din familie nu vede Ciclul tău și nici că îl folosești.
+Ciclu este oprit până îl pornești tu și este gratuit. Nimeni din familie nu vede Ciclul tău, decât dacă îl partajezi cu persoana iubită.
 
 1. Apasă pe **Ciclu** pe ecranul principal sau în **Setări**, apoi pe **Începe**.
 2. Alege ziua în care a început ultima menstruație și duratele tale obișnuite.
@@ -19,4 +19,4 @@ Până apeși pe **S-a terminat**, Ciclu numără durata ta obișnuită a menstr
 
 Nu e pentru tine? Apasă pe **Nu e pentru mine – ascunde Ciclu**, sub **Începe**. Din **Setări** → **Ecran principal** aduci dala înapoi.
 
-> Note: Doar estimări. Ciclu nu este un dispozitiv medical și nu este pentru contracepție. Mai multe în termenii de utilizare pe daili.app.
+> Note: Doar estimări. Ciclu nu este un dispozitiv medical și nu este pentru contracepție. Mai multe în termenii de pe daili.app.

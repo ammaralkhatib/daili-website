@@ -3,9 +3,9 @@ id: budget-add
 title: Añade un gasto
 summary: Escribe el importe en el teclado numérico, elige una categoría y guarda. Añade desde Inicio, copia un movimiento o añade un ingreso.
 keywords: añadir, gasto, movimiento, gastar, importe, teclado numérico, categoría, ingreso, añadir rápido, copiar, deshacer
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-1. En un presupuesto, toca **Añadir gasto**.
+1. En un presupuesto, toca el **+** redondo. Si está vacío, toca **Añadir gasto**.
 2. Escribe el importe. Tu última categoría ya está elegida.
 3. El día está arriba: **Hoy**, **Ayer** u otro día.
 4. Toca la fila de quién pagó para cambiar quién pagó y, en un presupuesto dividido, si el gasto es compartido.
@@ -13,10 +13,10 @@ translatedFrom: 2026-11-29
 
 ![Un gasto de 34 € con el teclado numérico. El botón Hoy de arriba está marcado con un círculo.](budget-entry)
 
-Toca **Ingreso** arriba para el dinero que entra. Para repetirlo, marcarlo como factura o añadir una nota, abre **Más: repetir, factura, nota, tarjeta o efectivo**. Toca **Deshacer** justo después de guardar para anularlo.
+Toca **Ingreso** arriba para el dinero que entra. Lo demás está en **Más: repetir, factura, nota, tarjeta o efectivo**. **Deshacer**, justo después de guardar, lo anula.
 
 En Inicio, toca **+** en la tarjeta Presupuesto, o mantén pulsado el **+** redondo → **Gasto**.
 
-Para añadir un movimiento otra vez, deslízalo a la derecha, o ábrelo y toca **Añadir de nuevo** en **Más: repetir, factura, nota, tarjeta o efectivo**. Se abre una copia con la fecha de hoy; guárdala.
+Para añadir un movimiento otra vez, deslízalo a la derecha, o ábrelo y ve a **Más: repetir, factura, nota, tarjeta o efectivo** → **Añadir de nuevo**. Se abre una copia con la fecha de hoy; guárdala.
 
 > Note: Un gasto que no se pudo enviar sin conexión no se pierde. daili te lo ofrece la próxima vez que añadas uno.

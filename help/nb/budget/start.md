@@ -5,11 +5,11 @@ summary: Lag et budsjett for måneden eller for én tur, velg hvem som ser det, 
 keywords: budsjett, penger, forbruk, utgifter, husholdning, grense, kategorier, per dag, bytte budsjett, uten nett, økonomi
 tipTitle: Se hvor familiens penger går
 tipBody: Lag et budsjett, sett en grense og legg inn det du bruker. Gratis for alle.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Husholdningsbudsjett er gratis.
 
-1. Trykk på **Husholdningsbudsjett** på startskjermen. Hvis et budsjett åpnes, trykker du på navnet øverst. Trykk deretter på **Nytt budsjett**.
+1. Trykk på **Husholdningsbudsjett** på startskjermen, og så på **Nytt budsjett**. Hvis et budsjett åpnes, trykker du først på navnet. Hvis en liste åpnes, trykker du på den runde **+**.
 2. Velg **Husholdning**, **Ferie**, **Fest** eller **Start tomt**.
 3. Velg ikon, periode og, hvis du vil, en **Grense**. **Starter** kan være **Siste dag i måneden**.
 4. Er dere flere i familien, velger du under **Hvem kan se det**: **Alle i familien**, **Velg personer** eller **Bare meg**. Trykk på **Opprett budsjett**.

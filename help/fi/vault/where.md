@@ -3,7 +3,7 @@ id: vault-where
 title: Missä asiakirjasi ja kuvasi säilytetään
 summary: Dokumentit ja Kuvat pysyvät tässä puhelimessa. daili ei koskaan lähetä palvelimelle kansiota tai albumia, jota et jaa; puhelimen oma varmuuskopio voi säilyttää ne.
 keywords: varmuuskopio, varmuuskopiointi, pilvi, synkronointi, yksityinen, turvallinen, uusi puhelin, kadonnut puhelin, asiakirjat, kuvat, jaa, missä
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Asiakirjat ja Kuvat ovat yksityinen laatikkosi, joka pysyy tässä puhelimessa.
 
@@ -16,6 +16,6 @@ Asiakirjat ja Kuvat ovat yksityinen laatikkosi, joka pysyy tässä puhelimessa.
 
 Jaetut tiedostot kulkevat päästä päähän -salattuina: daili ei voi avata niitä; ne odottavat palvelimellamme enintään 30 päivää. Katso **Jaa kansioita ja albumeita perheesi kanssa**.
 
-daili pitää oman kopionsa: tiedoston poistaminen täältä ei koskaan poista alkuperäistä. Säilytä tärkeät alkuperäiset myös muualla.
+daili pitää oman kopionsa: tiedoston poistaminen täältä ei koskaan poista alkuperäistä. Säilytä alkuperäiset muualla.
 
-> Note: Tapahtumaan liitetyssä tiedostossa lukee **Vain tällä laitteella**. Perheesi näkee tapahtuman, ei tiedostoa.
+> Note: Daili Plusin kanssa perheesi näkee tiedostot, jotka liität jaettuun tapahtumaan. Ilman sitä ne pysyvät **Vain tällä laitteella**.

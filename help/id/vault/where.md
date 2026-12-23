@@ -3,7 +3,7 @@ id: vault-where
 title: Di mana dokumen dan foto Anda disimpan
 summary: Dokumen dan Foto tetap di ponsel ini. daili tidak pernah mengunggah folder atau album yang tidak Anda bagikan; cadangan ponsel sendiri bisa menyimpannya.
 keywords: cadangan, backup, cloud, sinkron, pribadi, aman, ponsel baru, ponsel hilang, dokumen, foto, bagikan, di mana
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Dokumen dan Foto adalah laci pribadi Anda, tersimpan di ponsel ini.
 
@@ -16,6 +16,6 @@ Dokumen dan Foto adalah laci pribadi Anda, tersimpan di ponsel ini.
 
 Berkas yang dibagikan dikirim terenkripsi end-to-end: daili tidak bisa membukanya; berkas menunggu di server kami paling lama 30 hari. Lihat **Bagikan folder dan album dengan keluarga Anda**.
 
-daili menyimpan salinannya sendiri: menghapus berkas di sini tidak pernah menghapus aslinya. Simpan juga berkas asli yang penting di tempat lain.
+daili menyimpan salinannya sendiri: menghapus berkas di sini tidak pernah menghapus aslinya. Simpan berkas asli di tempat lain.
 
-> Note: Berkas yang dilampirkan ke acara bertuliskan **Hanya di perangkat ini**. Keluarga Anda melihat acaranya, tapi tidak berkasnya.
+> Note: Dengan Daili Plus, keluarga Anda melihat berkas yang Anda lampirkan ke acara bersama. Tanpa itu, berkas tetap **Hanya di perangkat ini**.

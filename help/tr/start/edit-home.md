@@ -3,7 +3,7 @@ id: start-edit-home
 title: Ana ekranını düzenle: kutucukları gizle ve sırala
 summary: En çok kullandığın kutucukları en üste koy, ihtiyacın olmayanları gizle ve kutucuk boyutunu seç.
 keywords: ana ekran, kutucuklar, sırala, yeniden düzenle, taşı, gizle, göster, özelleştir, düzen, kutucuk boyutu, döngü
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Ana ekrandaki her kutucuk taşınabilir ya da gizlenebilir, **Notlar** da.
 
@@ -16,9 +16,11 @@ Ana ekrandaki her kutucuk taşınabilir ya da gizlenebilir, **Notlar** da.
 
 ![Ana ekranın sonu: Aile kutucuğu, ardından daire içine alınmış kesik çizgili Ana ekranı düzenle kutucuğu.](start-edit-home-tile)
 
-**Döngü** diğer kutucuklar gibi çalışır. Kurulumdan önce yalnızca adını gösterir; dokununca Döngü açılır.
+**Döngü** diğer kutucuklar gibi çalışır. Kurulumdan önce yalnızca adını gösterir.
 
-Aynısını **Ayarlar** içindeki **Ana ekran** bölümünde de yapabilirsin: **Kutucuk boyutu** seç, kutucukları açıp kapat ve tutamaklarından sürükle.
+Ana ekranında bugün mü var? Sol alttaki yuvarlak düğmeye, sonra **Tüm özellikler** içinde **Düzenle** düğmesine dokun.
+
+Aynısını **Ayarlar** → **Ana ekran** içinde de yapabilirsin.
 
 İlk ailende seçtiğin özellikler bu kutucukları belirler. Sen taşıyana kadar **Aile** son kutucuktur.
 

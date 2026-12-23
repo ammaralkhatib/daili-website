@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Subrecetas: arroz, una salsa o una ensalada con tu plato
 summary: Enlaza otras recetas a un plato principal. Aparecen en su página, se ajustan a sus porciones y van con él a la lista de la compra.
 keywords: subreceta, guarnición, acompañamiento, salsa, arroz, ensalada, plato principal, enlazar recetas, partes, forma parte de, porciones, lista de la compra
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Una subreceta es una receta que cocinas junto con otra, como un arroz o una salsa.
 
-1. Abre la receta principal, toca **⋮** y luego **Editar**.
+1. Abre la receta principal, toca **⋯** y luego **Editar**.
 2. Al final, en **Subrecetas**, toca **Añadir una subreceta**.
 3. Marca las recetas y toca el botón, como **Añadir 2**.
 4. Toca **Guardar**.

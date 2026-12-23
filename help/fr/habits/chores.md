@@ -2,8 +2,8 @@
 id: habits-chores
 title: Corvées : se partager les tâches de la maison
 summary: Les parents ajoutent des corvées comme la vaisselle. Tout le monde le fait, chacun son tour, ou premier arrivé, premier servi, et les corvées rapportent des étoiles.
-keywords: corvées, corvée, tâches ménagères, ménage, vaisselle, chacun son tour, premier arrivé premier servi, planning, enfants, étoiles, archiver, écran mural
-translatedFrom: 2026-12-10
+keywords: corvées, corvée, tâches ménagères, ménage, vaisselle, chacun son tour, premier arrivé premier servi, rappel, enfants, étoiles, archiver, écran mural
+translatedFrom: 2026-12-20
 ---
 Seuls les admins ajoutent et modifient les corvées.
 
@@ -12,9 +12,10 @@ Seuls les admins ajoutent et modifient les corvées.
 1. Dans **Habitudes**, touche **+**, puis **Corvée**.
 2. Touche une suggestion ou saisis un nom. Choisis des **Étoiles**.
 3. Sous **Qui le fait ?**, choisis des personnes.
-4. À partir de deux personnes, sous **Comment est-elle partagée ?**, choisis **Tout le monde le fait**, **Chacun son tour** ou **Premier arrivé, premier servi**. Fais glisser ≡ pour ordonner les tours.
-5. Sous **Quand ?**, choisis **Tous les jours**, **Certains jours**, **Quelques fois par semaine** ou **Une seule fois**. Un **Moment de la journée** la garde dans « 1 plus tard aujourd'hui » jusqu'à 5 h, 12 h ou 17 h.
-6. Touche **Ajouter la corvée**.
+4. Deux personnes ou plus ? Sous **Comment est-elle partagée ?**, choisis **Tout le monde le fait**, **Chacun son tour** ou **Premier arrivé, premier servi**. Fais glisser ≡ pour ordonner les tours.
+5. Sous **Quand ?**, choisis la fréquence. **Certains jours** peut se **Répéter** toutes les 2 à 8 semaines. Un **Moment de la journée** la garde de côté jusqu'à ce moment.
+6. Sous **Rappeler**, active **Rappel**. **Ajouter une heure** en ajoute d'autres.
+7. Touche **Ajouter la corvée**.
 
 ![Que veux-tu ajouter ? avec Habitude et Corvée. Corvée est entourée.](habits-new-chooser)
 
@@ -24,6 +25,6 @@ Seuls les admins ajoutent et modifient les corvées.
 
 ![L'écran Habitudes avec Pas encore de corvées — ajoutes-en une sous Corvées. La carte est entourée.](habits-chores-empty)
 
-Une corvée hebdomadaire **Premier arrivé, premier servi** est prise dès qu'elle a été faite assez de fois. **Ce mois-ci**, sur une corvée, montre qui l'a faite. Le crayon ouvre **Modifier la corvée**, avec **Archiver** et **Supprimer**.
+Seule la personne dont c'est le tour reçoit le rappel. Touche une corvée : **Ce mois-ci** montre qui l'a faite. Le crayon ouvre **Modifier la corvée**, avec **Archiver** et **Supprimer**.
 
 > Note: Chacun coche pour soi ; avec **Chacun son tour**, la personne dont c'est le tour. Un parent peut annuler la corvée faite d'un enfant avec **Non fait** ; ses étoiles sont retirées. Sur un écran mural, les enfants les cochent aussi.

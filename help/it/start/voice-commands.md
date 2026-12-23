@@ -3,9 +3,9 @@ id: start-voice-commands
 title: Comandi vocali: di' cosa aggiungere o cambiare
 summary: Nella schermata iniziale tocca il microfono e parla. daili lo aggiunge, oppure ti mostra prima cosa cambierà o eliminerà.
 keywords: voce, comando vocale, microfono, parlare, dire, dettare, aggiungere a voce, mani libere, assistente, modificare, eliminare, annullare
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Nella schermata iniziale, tocca il microfono sopra **+**. Oppure tieni premuto **+** e tocca **Parla**.
+1. Nella schermata iniziale, tocca il microfono accanto a **+**. Oppure tieni premuto **+** e tocca **Parla**.
 2. Parla, ad esempio «Aggiungi mele e pasta alla lista della spesa». Per correggere le parole, toccale o tocca **Scrivi**.
 3. Smetti di parlare o tocca **Ferma e invia**.
 

@@ -3,20 +3,22 @@ id: account-safety
 title: Jak daili chrání data tvojí rodiny
 summary: Co děláme pro ochranu tvých dat, co zůstává v telefonu a jak si udržíš kontrolu.
 keywords: bezpečí, bezpečnost, zabezpečení, soukromí, ochrana dat, gdpr, šifrování, heslo, důvěra, hacknutí, napadení, kdo vidí
-translatedFrom: 2026-11-08
+translatedFrom: 2026-12-20
 ---
-**Jen rodina.** Tvoje data vidí jen tvoje rodina. Můžou je ukazovat i odkazy, obrazovky nebo aplikace, které přidáš. Soukromé položky (**Jen já**, **Soukromá událost**) zůstávají před rodinou skryté.
+**Jen rodina.** Tvoje data vidí jen tvoje rodina. Můžou je ukazovat i odkazy, obrazovky nebo aplikace, které přidáš. Soukromé položky (**Jen já**, **Soukromá událost**) zůstávají skryté.
 
-**Ochrana.** Aplikace, webová aplikace i web používají jen HTTPS. Hesla se ukládají jako nevratný hash, který nikdo nepřečte.
+**Chráněné.** Jen HTTPS. Hesla se ukládají jako hash. Náš server je v EU (GDPR), u Host Europe.
 
-**V EU.** Náš server je u Host Europe a platí pro něj GDPR.
+**V telefonu.** **Cyklus**, **Dokumenty**, **Fotky** a kalendáře v telefonu se k nám dostanou, jen když něco zkopíruješ nebo sdílíš.
 
-**V telefonu.** **Cyklus**, **Dokumenty**, **Fotky** a kalendáře v telefonu se k nám dostanou, jen když něco zkopíruješ do daili.
+**Zamčené.** Chat, sdílené složky, sdílené části cyklu a tvoje poloha na mapě mají end-to-end šifrování.
 
-**Žádné reklamy, žádné sledování, žádný prodej dat.** Vestavěná AI (jen od 18 let) posílá data do Google (Gemini) jen tehdy, když ji spustíš, a nikdy ne k trénování modelů.
+**Nejdřív se ptáme.** daili řekne proč, než se telefon zeptá na oznámení, polohu, mikrofon, kalendář nebo kontakty.
 
-**Máš to pod kontrolou.** **Stáhnout moje data** a **Smazat účet** najdeš ve svém profilu. Bezpečnost pravidelně kontrolujeme a problémy hned opravujeme.
+**Žádné reklamy, žádné sledování, žádný prodej dat.** Vestavěná AI (jen od 18 let) posílá data do Google (Gemini) jen tehdy, když ji spustíš, a ne k trénování modelů.
 
-> Note: daili nemá end-to-end šifrování. Náš server čte tvoje položky kvůli připomenutím a synchronizaci. Administrátorský přístup má jen vývojář daili.
+**Máš to pod kontrolou.** **Stáhnout moje data** a **Smazat účet** najdeš ve svém profilu.
 
-Problém s bezpečností? Napiš na support@daili.app a do předmětu dej "Bezpečnost".
+> Note: Zbytek end-to-end šifrování nemá: náš server ho čte kvůli připomenutím a synchronizaci. Administrátorský přístup má jen vývojář daili.
+
+Problém s bezpečností? Napiš na support@daili.app.

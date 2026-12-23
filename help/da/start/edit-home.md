@@ -3,7 +3,7 @@ id: start-edit-home
 title: Tilpas din startskærm: skjul og flyt felter
 summary: Sæt de felter, du bruger mest, øverst, skjul dem, du ikke har brug for, og vælg feltstørrelsen.
 keywords: startskærm, felter, flyt, omarranger, rækkefølge, skjul, vis, tilpas, layout, feltstørrelse, cyklus
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Alle felter på startskærmen kan flyttes eller skjules, også **Noter**.
 
@@ -16,9 +16,11 @@ Alle felter på startskærmen kan flyttes eller skjules, også **Noter**.
 
 ![Slutningen af startskærmen: feltet Familie og derefter det stiplede felt Rediger startskærmen, som er markeret med en cirkel.](start-edit-home-tile)
 
-**Cyklus** fungerer som alle andre felter. Før opsætningen viser det kun sit navn; et tryk åbner Cyklus.
+**Cyklus** fungerer som alle andre felter. Før opsætningen viser det kun sit navn.
 
-Du kan gøre det samme i **Indstillinger** under **Startskærm**: vælg **Feltstørrelse**, slå felter til eller fra, og træk dem i håndtaget.
+Står dagens plan på din startskærm? Tryk på den runde knap nederst til venstre og så på **Rediger** i **Alle funktioner**.
+
+Du kan gøre det samme i **Indstillinger** → **Startskærm**.
 
 De funktioner, du valgte til din første familie, styrer disse felter. Feltet **Familie** er det sidste, indtil du flytter det.
 

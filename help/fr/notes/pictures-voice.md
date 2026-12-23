@@ -3,7 +3,7 @@ id: notes-pictures-voice
 title: Images, dessins et voix dans une note
 summary: Ajoute des photos, un dessin ou un enregistrement vocal à une note, et choisis où ces fichiers sont gardés.
 keywords: image, photo, capture d'écran, dessin, dessiner, voix, enregistrement, dictée, texte dans l'image, cloud daili, stockage, sauvegarde
-translatedFrom: 2026-11-10
+translatedFrom: 2026-12-20
 ---
 Une note peut contenir seulement des images ou un enregistrement, dans l'ordre où tu les as ajoutés. Touche-en un pour l'ouvrir.
 
@@ -11,7 +11,7 @@ Une note peut contenir seulement des images ou un enregistrement, dans l'ordre o
 
 1. **Photo** : **Appareil photo**, **Photothèque**, **Coller l'image**. Depuis d'autres apps : Partager → **daili**, jusqu'à 10 images.
 2. **Dessiner**, après **Lien**, ouvre la zone de dessin. **Modifier le dessin** ne marche que sur le téléphone où le dessin a été fait.
-3. **Voix** enregistre jusqu'à 10 minutes.
+3. **Voix** enregistre jusqu'à 10 minutes. La première fois, daili t'explique pourquoi il a besoin du micro : touche **Continuer**.
 4. Pendant que tu écris, le micro à côté de **B** écrit ce que tu dis, grâce à la reconnaissance vocale de ton téléphone.
 5. daili lit le texte des images sur ton téléphone. Ouvre une image puis touche **Ajouter à la note** ; la recherche y trouve le texte.
 

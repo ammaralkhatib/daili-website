@@ -3,16 +3,16 @@ id: notes-files
 title: Tempat gambar dan rekaman catatan disimpan
 summary: Simpan gambar dan rekaman catatan di ponsel ini secara gratis, atau di Cloud Daili dengan Daili Plus.
 keywords: cloud daili, penyimpanan, cadangan, gambar, foto, rekaman, file, ponsel, unggah, plus
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-20
 ---
 1. Buka **Pengaturan** → **Catatan** → **Gambar dan rekaman**.
 2. Pilih **Di ponsel ini** atau **Cloud Daili**.
 
 ![Gambar dan rekaman, dengan Di ponsel ini dipilih dan Cloud Daili di bawahnya.](notes-files)
 
-**Di ponsel ini** gratis dan menjadi bawaan. File hanya ada di ponsel ini, dan di cadangannya di iPhone. Orang lain melihat chip kecil sebagai gantinya.
+**Di ponsel ini** gratis. File hanya ada di ponsel ini, dan di cadangannya di iPhone. Orang lain melihat chip kecil sebagai gantinya.
 
-**Cloud Daili** termasuk dalam Daili Plus: 5 GB per keluarga. Semua orang yang menerima catatan itu melihat filenya, di setiap perangkat.
+**Cloud Daili** termasuk dalam Daili Plus: 5 GB per keluarga, untuk catatan dan acara. Semua orang yang melihat catatan itu melihat filenya, di setiap perangkat.
 
 Saat membagikan catatan dengan file yang hanya ada di ponsel, Anda ditanya: **Bagikan teks saja** atau **Pindahkan foto ke cloud**. File yang menunggu diunggah menampilkan lencana awan. Ketuk untuk mencoba lagi.
 

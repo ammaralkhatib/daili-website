@@ -3,7 +3,7 @@ id: start-edit-home
 title: Modifier ton écran d'accueil : masquer et réordonner les tuiles
 summary: Mets en haut les tuiles que tu utilises le plus, masque celles dont tu n'as pas besoin, et choisis la taille des tuiles.
 keywords: accueil, tuiles, réordonner, réorganiser, déplacer, masquer, afficher, personnaliser, disposition, taille des tuiles, cycle
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Chaque tuile de l'écran d'accueil peut bouger ou se masquer, **Notes** aussi.
 
@@ -16,9 +16,11 @@ Chaque tuile de l'écran d'accueil peut bouger ou se masquer, **Notes** aussi.
 
 ![La fin de l'écran d'accueil : la tuile Famille, puis la tuile en pointillés Modifier l'accueil, qui est entourée.](start-edit-home-tile)
 
-**Cycle** fonctionne comme les autres tuiles. Avant la configuration, elle n'affiche que son nom ; un toucher ouvre Cycle.
+**Cycle** fonctionne comme les autres tuiles. Avant la configuration, elle n'affiche que son nom.
 
-Tu peux faire la même chose dans les **Paramètres** sous **Écran d'accueil** : choisis la **Taille des tuiles**, active ou désactive les tuiles, et fais-les glisser par la poignée.
+Ton écran d'accueil montre aujourd'hui ? Touche le bouton rond en bas à gauche, puis **Modifier** dans **Toutes les fonctions**.
+
+Tu peux faire la même chose dans **Paramètres** → **Écran d'accueil**.
 
 Les fonctions choisies pour ta première famille règlent ces tuiles. La tuile **Famille** reste la dernière tant que tu ne la déplaces pas.
 

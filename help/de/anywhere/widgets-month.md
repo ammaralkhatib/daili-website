@@ -1,17 +1,19 @@
 ---
 id: anywhere-widgets-month
 title: Das Widget Monat
-summary: Sieh den ganzen Monat auf deinem Home-Bildschirm, wechsle den Monat und öffne einen Tag mit einem Tipp.
-keywords: monats-widget, monat, kalender-widget, home-bildschirm, widget, großes widget, durchsichtig, hintergrund, nächster monat, iphone, ipad, android
-translatedFrom: 2026-12-10
+summary: Sieh einen Monat, eine Woche oder einen Tag auf deinem Home-Bildschirm und öffne einen Tag direkt im Widget.
+keywords: monats-widget, monat, wochen-widget, tages-widget, ansicht, kalender-widget, home-bildschirm, durchsichtig, hintergrund, iphone, ipad, android
+translatedFrom: 2026-12-20
 ---
-Das Widget **Monat** zeigt einen ganzen Monat deines Kalenders.
+Das Widget **Monat** zeigt einen Monat, eine Woche oder einen Tag deines Kalenders.
 
-1. Füg es hinzu wie jedes daili-Widget. Auf dem iPhone wählst du die große Größe (auf dem iPad auch extragroß). Auf Android braucht es 4 × 4; du kannst es bis auf 3 × 3 verkleinern.
-2. Tippe auf die Pfeile oben, um den Monat zu wechseln, vom letzten Monat bis 3 Monate voraus.
-3. Tippe auf **Heute** oder auf den Monatsnamen, um zum aktuellen Monat zurückzukehren.
-4. Tippe auf einen Tag, um ihn im Kalender zu öffnen. **+** fügt einen Termin hinzu.
+1. Füg es hinzu wie jedes daili-Widget. Auf dem iPhone wählst du mittel oder groß (auf dem iPad auch extragroß). Auf Android braucht es 4 × 4; du kannst es bis auf 3 × 3 verkleinern.
+2. Wähle in den Einstellungen des Widgets unter **Ansicht** zwischen **Monat**, **Woche** und **Tag**.
+3. Die Pfeile gehen vom letzten Monat bis 3 Monate voraus. **Heute** oder der Titel bringt dich zurück.
+4. Tippe auf einen Tag, um seine Termine im Widget zu sehen. Der Button oben links geht zurück.
 
-Auf Android haben die Einstellungen des Widgets (beim Hinzufügen oder per langem Drücken und Neu konfigurieren) **Hintergrund**, um es durchsichtig zu machen (100, 75, 50, 25 oder 0 %). Bei einem schmalen Widget zeigen die Tage Punkte, und es gibt kein **+**.
+**+** fügt einen Termin hinzu.
 
-> Note: Auf dem iPhone brauchen die Pfeile iOS 17 oder neuer. Jede Nacht springt das Widget zurück zum aktuellen Monat.
+Auf Android haben die Einstellungen auch **Hintergrund**, um das Widget durchsichtig zu machen (100, 75, 50, 25 oder 0 %). Auf einem schmalen Widget zeigt der Monat Punkte, und es gibt kein **+**.
+
+> Note: Auf dem iPhone brauchen **Ansicht**, die Pfeile, die mittlere Größe und die Tage im Widget iOS 17 oder neuer. Jede Nacht springt das Widget zurück auf heute.

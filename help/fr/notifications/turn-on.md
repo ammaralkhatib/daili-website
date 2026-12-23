@@ -3,7 +3,7 @@ id: notifications-turn-on
 title: Activer les notifications
 summary: Laisse daili envoyer des rappels et des nouvelles de la famille sur ce téléphone.
 keywords: notifications, activer, autoriser, permettre, push, alertes, rappels, autorisation, son, ne sonne pas
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 daili peut te rappeler les événements, les tâches, les anniversaires et les habitudes, et te prévenir quand quelqu'un de ta famille change quelque chose. Pour cela, ton téléphone doit l'autoriser.
 
@@ -16,4 +16,4 @@ daili peut te rappeler les événements, les tâches, les anniversaires et les h
 
 Le message disparaît dès que les notifications sont activées.
 
-> Note: daili te le demande aussi tout seul le premier jour, juste après les étapes d'accueil, et quand tu enregistres quelque chose avec un rappel.
+> Note: daili te le demande aussi tout seul le premier jour, quand tu enregistres quelque chose avec un rappel, ou quand tu lances un minuteur **Concentration**. Une petite fiche explique d'abord pourquoi. Touche **Pas maintenant**, et ton téléphone ne te demande rien.

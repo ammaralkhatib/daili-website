@@ -3,7 +3,7 @@ id: calendar-shift-plan
 title: Planifica tus turnos
 summary: Guarda tus turnos una vez y luego toca los días del mes para planificarlos. Cada día se convierte en un evento familiar.
 keywords: turno, turnos, plan de turnos, cuadrante, horario de trabajo, trabajo por turnos, turno de mañana, turno de tarde, turno de noche, rotación, guardias, enfermera
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
 Cada día que planificas se convierte en un evento familiar.
 
@@ -12,7 +12,7 @@ Cada día que planificas se convierte en un evento familiar.
 3. Elige un turno arriba y luego toca los días. Toca otra vez para quitarlo, o usa **Libre**.
 4. Toca el botón de guardar abajo. Los días cambiados muestran un punto.
 
-El lápiz abre **Mis turnos**. **Nuevo turno** ofrece los turnos listos que aún no tienes. Toca un turno para cambiar su horario, su color o su recordatorio. Los cambios solo se aplican a días nuevos. Si eliminas un turno, sus días se quedan en el calendario, pero ya no salen en el Plan de turnos.
+El lápiz abre **Mis turnos**. Ahí, **+** ofrece los turnos listos que aún no tienes. Toca un turno para cambiar su horario, su color o su recordatorio. Los cambios solo se aplican a días nuevos. Si eliminas un turno, sus días se quedan en el calendario, pero ya no salen en el Plan de turnos.
 
 Abre un día en el calendario para cambiar solo ese día. Quitar un día aquí elimina su evento, aunque alguien lo haya editado.
 

@@ -1,17 +1,19 @@
 ---
 id: anywhere-widgets-month
 title: El widget Mes
-summary: Mira todo el mes en tu pantalla de inicio, cambia de mes y abre un día con un toque.
-keywords: widget mes, mes, widget calendario, pantalla de inicio, widget, widget grande, transparente, fondo, mes siguiente, iphone, ipad, android
-translatedFrom: 2026-12-10
+summary: Mira un mes, una semana o un día en tu pantalla de inicio, y abre un día dentro del propio widget.
+keywords: widget mes, mes, widget semana, widget día, vista, widget calendario, pantalla de inicio, transparente, fondo, iphone, ipad, android
+translatedFrom: 2026-12-20
 ---
-El widget **Mes** muestra un mes entero de tu calendario.
+El widget **Mes** muestra un mes, una semana o un día de tu calendario.
 
-1. Añádelo como cualquier widget de daili. En el iPhone, elige el tamaño grande (en el iPad también el extragrande). En Android ocupa 4×4; puedes hacerlo más pequeño, hasta 3×3.
-2. Toca las flechas de arriba para cambiar de mes, desde el mes pasado hasta 3 meses después.
-3. Toca **Hoy** o el nombre del mes para volver a este mes.
-4. Toca un día para abrirlo en el calendario. **+** añade un evento.
+1. Añádelo como cualquier widget de daili. En el iPhone, elige el tamaño mediano o grande (en el iPad también el extragrande). En Android ocupa 4×4; puedes reducirlo a 3×3.
+2. En sus ajustes, elige **Mes**, **Semana** o **Día** en **Vista**.
+3. Las flechas van desde el mes pasado hasta 3 meses después. **Hoy** o el título te llevan de vuelta a hoy.
+4. Toca un día para ver sus eventos dentro del widget. El botón de arriba a la izquierda vuelve atrás.
 
-En Android, los ajustes del widget (al añadirlo, o al mantenerlo pulsado y tocar Reconfigurar) tienen **Fondo** para hacerlo transparente (100, 75, 50, 25 o 0 %). En un widget estrecho, los días muestran puntos y no hay **+**.
+**+** añade un evento.
 
-> Note: En el iPhone, las flechas necesitan iOS 17 o posterior. Cada noche, el widget vuelve a este mes.
+En Android, los ajustes también tienen **Fondo** para hacerlo transparente (100, 75, 50, 25 o 0 %). En un widget estrecho, el mes muestra puntos y no hay **+**.
+
+> Note: En el iPhone, **Vista**, las flechas, el tamaño mediano y los días dentro del widget necesitan iOS 17 o posterior. Cada noche, el widget vuelve a hoy.

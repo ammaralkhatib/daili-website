@@ -5,11 +5,11 @@ summary: Crée un budget pour le mois ou pour un voyage, choisis qui le voit et 
 keywords: budget, argent, dépenses, frais, foyer, plafond, catégories, par jour, changer de budget, hors ligne, finances
 tipTitle: Vois où va l'argent de la famille
 tipBody: Crée un budget, fixe un plafond et ajoute tes dépenses. Gratuit pour tout le monde.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Budget est gratuit.
 
-1. Sur l'écran d'accueil, touche **Budget**. Si un budget s'ouvre, touche son nom en haut. Touche ensuite **Nouveau budget**.
+1. Sur l'écran d'accueil, touche **Budget**, puis **Nouveau budget**. Si un budget s'ouvre, touche d'abord son nom. Si une liste s'ouvre, touche le **+** rond.
 2. Choisis **Foyer**, **Vacances**, **Fête** ou **Partir de zéro**.
 3. Choisis l'icône, la période et, si tu veux, un **Plafond**. Pour **Commence le**, tu peux choisir **Dernier jour du mois**.
 4. Si d'autres personnes sont dans ta famille, choisis sous **Qui peut le voir** : **Toute la famille**, **Choisir des personnes** ou **Moi uniquement**. Touche **Créer le budget**.

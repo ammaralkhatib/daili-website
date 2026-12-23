@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Osareseptit: riisiä, kastike tai salaatti ruoan kanssa
 summary: Liitä muita reseptejä pääruokaan. Ne näkyvät sen sivulla, skaalautuvat sen annosmäärän mukaan ja menevät sen mukana ostoslistalle.
 keywords: osaresepti, lisuke, kastike, riisi, salaatti, pääruoka, liitä reseptit, osat, annokset, ostoslista
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Osaresepti on resepti, jonka valmistat toisen kanssa, kuten riisi tai kastike.
 
-1. Avaa pääresepti, napauta **⋮** ja sitten **Muokkaa**.
+1. Avaa pääresepti, napauta **⋯** ja sitten **Muokkaa**.
 2. Napauta lopussa, kohdan **Osareseptit** alla, **Lisää osaresepti**.
 3. Valitse reseptit ja napauta painiketta, esimerkiksi **Lisää 2**.
 4. Napauta **Tallenna**.

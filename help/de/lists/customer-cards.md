@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Kundenkarten: an der Kasse zeigen
 summary: Speichere die Kundenkarten deiner Geschäfte in Daili und zeig den Strichcode an der Kasse, auch ohne Internet.
 keywords: kundenkarte, treuekarte, bonuskarte, mitgliedskarte, strichcode, barcode, qr-code, scannen, kasse, payback, wallet, geldbörse
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Speichere die Kundenkarten deiner Familie in Daili.
 
@@ -11,7 +11,7 @@ Speichere die Kundenkarten deiner Familie in Daili.
 2. Tippe auf **Scannen**, **Foto** oder **Nummer eingeben**. Daili liest den Code aus einem Foto und behält das Foto bei der Karte.
 3. Füll **Name des Geschäfts** aus und tippe auf **Speichern**.
 
-Auch das Geldbörsen-Symbol oben in jeder Einkaufs- und Vorratsliste öffnet deine Karten.
+Auch der Karten-Button oben in jeder Einkaufs- und Vorratsliste öffnet sie.
 
 Tippe an der Kasse auf eine Karte. Sie öffnet sich groß mit Strichcode und Nummer, und der Bildschirm wird hell. Das klappt auch ohne Internet. Hinzufügen, Ändern und Löschen brauchen eine Verbindung.
 

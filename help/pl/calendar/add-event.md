@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Dodaj wydarzenie
 summary: Wpisz wizytę, wyjazd albo mecz do rodzinnego kalendarza, żeby wszyscy go widzieli.
 keywords: dodaj wydarzenie, nowe wydarzenie, utwórz wydarzenie, wizyta, termin, zaplanuj, data, wpis w kalendarzu, cały dzień, więcej dni, kilka dni
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Każdy w rodzinie od razu widzi nowe wydarzenie.
 
@@ -19,6 +19,6 @@ To samo wydarzenie w inne dni, np. zmiany w pracy? Dotknij **Więcej dni** (też
 
 W sekcji **Dla** wybierz, dla kogo jest wydarzenie, także dzieci. Gdy nikogo nie wybierzesz, znaczy to **Wszyscy**. Przypomnienia i powiadomienia dostają tylko wybrane osoby z własnym logowaniem.
 
-**Załącz** dodaje zadanie, rzecz do kupienia, dokument albo zdjęcie. Po zapisaniu wydarzenie się otworzy. Gdy je zamkniesz, podświetli się tam, gdzie trafiło.
+**Załącz** dodaje zadanie, rzecz do kupienia, dokument albo zdjęcie. Po zapisaniu wydarzenie się otworzy.
 
-> Note: Wydarzenie możesz też dodać z ekranu głównego: okrągły **+** albo **+** na karcie tygodnia.
+> Note: Możesz też dotknąć **+** na ekranie głównym albo na ekranie **Dziś**. Brak internetu? I tak zapisz: daili wyśle to później.

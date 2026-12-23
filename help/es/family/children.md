@@ -5,7 +5,7 @@ summary: Añade a los niños que no tienen teléfono, para darles tareas y verlo
 keywords: niño, niña, niños, hijo, hija, bebé, sin teléfono, sin cuenta, gestionado, añadir niño
 tipTitle: Añade a tus hijos, aunque no tengan teléfono
 tipBody: Añade un niño a tu familia y luego dale tareas. No necesita acceso.
-translatedFrom: 2026-09-24
+translatedFrom: 2026-12-20
 ---
 Los niños pequeños no necesitan su propia cuenta. Los añades tú y aparecen en **Niños**.
 
@@ -17,6 +17,6 @@ Los niños pequeños no necesitan su propia cuenta. Los añades tú y aparecen e
 
 Ahora puedes elegirlo cuando le das una tarea a alguien.
 
-Cuando tu hijo tenga su propio teléfono, un admin toca **⋮** junto a su nombre, luego **Convertir en cuenta…**, y escribe el correo del niño. Recibe una invitación y conserva su sitio en la familia.
+Cuando tu hijo tenga su propio teléfono, un admin toca **⋯** junto a su nombre, luego **Convertir en cuenta…**, y escribe el correo del niño. Recibe una invitación y conserva su sitio en la familia.
 
-> Note: Solo los admins pueden cambiar o eliminar a un niño. Toca **⋮** junto al nombre del niño para **Editar** y **Eliminar**.
+> Note: Solo los admins pueden cambiar o eliminar a un niño. Toca **⋯** junto al nombre del niño para **Editar** y **Eliminar**.

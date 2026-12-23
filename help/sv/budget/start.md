@@ -5,11 +5,11 @@ summary: Gör en budget för månaden eller för en resa, välj vem som ser den 
 keywords: budget, pengar, utgifter, hushåll, hushållsbudget, gräns, kategorier, per dag, byta budget, offline, ekonomi
 tipTitle: Se vart familjens pengar tar vägen
 tipBody: Gör en budget, sätt en gräns och lägg till det du spenderar. Gratis för alla.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Hushållsbudget är gratis.
 
-1. Tryck på **Hushållsbudget** på startskärmen. Öppnas en budget trycker du på dess namn högst upp. Tryck sedan på **Ny budget**.
+1. Tryck på **Hushållsbudget** på startskärmen och sedan på **Ny budget**. Öppnas en budget trycker du först på dess namn. Öppnas en lista trycker du på den runda **+**.
 2. Välj **Hushåll**, **Semester**, **Fest** eller **Börja tomt**.
 3. Välj ikon, period och, om du vill, en **Gräns**. Under **Börjar** kan du också välja **Sista dagen i månaden**.
 4. Finns det fler i familjen väljer du under **Vem kan se den**: **Alla i familjen**, **Välj personer** eller **Bara jag**. Tryck på **Skapa budget**.

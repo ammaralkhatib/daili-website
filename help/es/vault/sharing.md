@@ -3,9 +3,9 @@ id: vault-sharing
 title: Comparte carpetas y álbumes con tu familia
 summary: Comparte una carpeta de Documentos o un álbum de Fotos con una familia. Los archivos siguen protegidos y llegan a cada teléfono de la familia.
 keywords: compartir, carpeta familiar, carpeta compartida, álbum compartido, cifrado, de extremo a extremo, protegido, ipad, eliminados recientemente, recuperar, dejar de compartir, esperando
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
-1. Toca **⋮** en una carpeta o un álbum (o dentro de él) y luego **Compartir con …**. O activa **Compartir con la familia** en **Editar**.
+1. Toca **⋯** en una carpeta o un álbum (o dentro de él) y luego **Compartir con …**. O activa **Compartir con la familia** en **Editar**.
 2. Revisa quién lo recibe y toca **Compartir con la familia**.
 
 Todos los que tienen cuenta lo reciben en todos sus teléfonos; los niños sin cuenta, no.

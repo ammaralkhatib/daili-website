@@ -3,7 +3,7 @@ id: anywhere-wall
 title: daili på en väggskärm eller en gammal surfplatta
 summary: Gör en surfplatta i köket eller hallen till en familjeskärm som alla kan läsa.
 keywords: vägg, surfplatta, ipad, kök, familjeskärm, väggskärm, väggdisplay, kopplingskod, qr, kylskåp, installationsguide
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 En gammal surfplatta blir en familjeskärm: **Hem**, **Kalender** (Dag, Vecka, Månad), **Måltider**, **Uppgifter**, **Inköp**, **Vanor** och **Fokus & Träning**, med vädret. Under tysta timmar för föräldern som anslöt den dämpas den och visar **Natt**.
 
@@ -15,10 +15,10 @@ En gammal surfplatta blir en familjeskärm: **Hem**, **Kalender** (Dag, Vecka, M
 
 **Installationsguide** har tips för varje surfplatta. På en dator: **Väggskärm** i menyn till vänster.
 
-Tryck på en händelse för detaljer, eller på ett ansikte för en persons planer. Ett recepts **Laga mat** fyller hela skärmen, delrecepten med.
+Tryck på en händelse för detaljer, eller på ett ansikte för en persons planer. Ett recepts **Laga mat** fyller hela skärmen.
 
 > Note: Den visar aldrig något privat (inte ens ditt), och inte heller Anteckningar, Hushållsbudget, Menscykel eller Dokument.
 
-På surfplattan har **Inställningar** (längst ned till vänster) **Ljud**, **Språk** (**Automatiskt**: språket hos föräldern som anslöt den) och **Lämna familjetavlan**: håll in **Håll in för att lämna** och tryck sedan på **Sluta använda**.
+På surfplattan har **Inställningar** (längst ned till vänster) **Ljud**, **Språk**, **Startskärm** (vilka kort som visas) och **Lämna familjetavlan**: håll in **Håll in för att lämna** och tryck sedan på **Sluta använda**.
 
 Eller i appen: **Väggskärm** → **Väggskärmar** → **Ta bort**.

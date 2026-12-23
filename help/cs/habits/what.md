@@ -5,13 +5,13 @@ summary: Budujte malé návyky jako rodina. Prohlížejte návyky vždy jednoho 
 keywords: návyky, sledování návyků, rutina, rodinné cíle, společně, děti, dobré návyky, každý z nás, změnit osobu, seznam, roční mřížka, hvězdy
 tipTitle: Budujte návyky společně
 tipBody: Odškrtávejte malé návyky jako rodina. Splněné návyky a domácí práce dávají hvězdy na odměny.
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Návyk je malá věc, kterou chceš dělat často, třeba čtení. Najdeš je na domovské obrazovce pod **Návyky**. V části **Kdo to dělá?** vyber jeden ze tří druhů.
+Návyk je malá věc, kterou děláš často, třeba čtení. Najdeš je na domovské obrazovce pod **Návyky**. V části **Kdo to dělá?** vyber jeden druh.
 
 1. **Jen já**: návyk jen pro tebe.
-2. **Každý z nás**: každý odškrtává sám za sebe a má vlastní sérii.
-3. **Společně**: jedno odškrtnutí za celou rodinu, a může ho udělat kdokoli. Vytvářet ho můžou jen rodiče.
+2. **Každý z nás**: každý odškrtává sám za sebe, střídáte se, nebo platí, kdo dřív přijde.
+3. **Společně**: jedno odškrtnutí za celou rodinu nebo vybrané lidi. Vytvářet ho můžou jen rodiče.
 
 ![Obrazovka Návyky: Tvoje návyky, čip s hvězdami, zajíček u části Dnes s „Hotovo 1 z 4“, karty návyků s mřížkami a část Domácí práce. Zakroužkované je tlačítko + vpravo dole.](habits-what)
 
@@ -19,6 +19,6 @@ Návyk je malá věc, kterou chceš dělat často, třeba čtení. Najdeš je na
 
 Každá karta návyku má mřížku svých dní; otevři ji a uvidíš celý rok. Tlačítka nahoře přepínají zobrazení **Karty**, **Seznam** a **Kompaktní**. Podrž kartu a přetáhni ji, a změníš pořadí pro všechny.
 
-Návyk přidáš přes **+** (správci tam přidávají i domácí práce). Splněné návyky a domácí práce dávají hvězdy do části **Odměny**.
+Návyk přidáš přes **+** (správci tam přidávají i domácí práce). Dávají hvězdy do části **Odměny** (dárek dole).
 
 > Note: Archivované návyky čekají na konci, v části **Archivované**.

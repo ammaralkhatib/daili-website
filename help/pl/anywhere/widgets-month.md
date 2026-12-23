@@ -1,17 +1,19 @@
 ---
 id: anywhere-widgets-month
 title: Widżet Miesiąc
-summary: Zobacz cały miesiąc na ekranie głównym, przełączaj miesiące i otwieraj dzień jednym dotknięciem.
-keywords: widżet miesiąc, miesiąc, widżet kalendarza, ekran główny, widżet, duży widżet, przezroczysty, tło, następny miesiąc, iphone, ipad, android
-translatedFrom: 2026-12-10
+summary: Zobacz miesiąc, tydzień albo dzień na ekranie głównym i otwórz dzień od razu w widżecie.
+keywords: widżet miesiąc, miesiąc, widżet tydzień, widżet dzień, widok, widżet kalendarza, ekran główny, przezroczysty, tło, iphone, ipad, android
+translatedFrom: 2026-12-20
 ---
-Widżet **Miesiąc** pokazuje cały miesiąc twojego kalendarza.
+Widżet **Miesiąc** pokazuje miesiąc, tydzień albo dzień twojego kalendarza.
 
-1. Dodaj go jak każdy widżet daili. Na iPhonie wybierz duży rozmiar (na iPadzie także bardzo duży). Na Androidzie zajmuje 4×4; możesz go zmniejszyć do 3×3.
-2. Dotknij strzałek na górze, żeby zmienić miesiąc, od poprzedniego do 3 miesięcy naprzód.
-3. Dotknij **Dziś** albo nazwy miesiąca, żeby wrócić do bieżącego miesiąca.
-4. Dotknij dnia, żeby otworzyć go w kalendarzu. **+** dodaje wydarzenie.
+1. Dodaj go jak każdy widżet daili. Na iPhonie wybierz średni lub duży rozmiar (na iPadzie także bardzo duży). Na Androidzie zajmuje 4×4; można go zmniejszyć do 3×3.
+2. W jego ustawieniach wybierz **Miesiąc**, **Tydzień** albo **Dzień** w polu **Widok**.
+3. Strzałki prowadzą od zeszłego miesiąca do 3 miesięcy naprzód. **Dziś** albo tytuł przenosi cię z powrotem.
+4. Dotknij dnia, żeby zobaczyć jego wydarzenia w widżecie. Przycisk w lewym górnym rogu wraca do poprzedniego widoku.
 
-Na Androidzie ustawienia widżetu (przy dodawaniu albo po przytrzymaniu i wybraniu opcji ponownej konfiguracji) mają **Tło**, żeby zrobić go przezroczystym (100, 75, 50, 25 lub 0%). Na wąskim widżecie dni mają kropki i nie ma **+**.
+**+** dodaje wydarzenie.
 
-> Note: Na iPhonie strzałki wymagają iOS 17 lub nowszego. Co noc widżet wraca do bieżącego miesiąca.
+Na Androidzie ustawienia mają też **Tło**, żeby zrobić widżet przezroczystym (100, 75, 50, 25 lub 0%). Na wąskim widżecie miesiąc pokazuje kropki i nie ma **+**.
+
+> Note: Na iPhonie **Widok**, strzałki, średni rozmiar i dni w widżecie wymagają iOS 17 lub nowszego. Co noc widżet wraca do dzisiejszego dnia.

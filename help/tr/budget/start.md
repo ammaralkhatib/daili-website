@@ -5,11 +5,11 @@ summary: Ay için ya da tek bir gezi için bütçe yap, kimlerin göreceğini se
 keywords: bütçe, para, harcama, giderler, ev, limit, kategoriler, günlük, bütçe değiştir, çevrimdışı, finans
 tipTitle: Ailenin parası nereye gidiyor, gör
 tipBody: Bir bütçe yap, limit koy ve harcamalarını ekle. Herkes için ücretsiz.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Bütçe ücretsiz.
 
-1. Ana ekranda **Bütçe** kutucuğuna dokun. Bir bütçe açılırsa en üstteki adına dokun. Ardından **Yeni bütçe** seçeneğine dokun.
+1. Ana ekranda **Bütçe** kutucuğuna, sonra **Yeni bütçe** seçeneğine dokun. Bir bütçe açılırsa önce adına dokun. Bir liste açılırsa yuvarlak **+** düğmesine dokun.
 2. **Ev**, **Tatil**, **Parti** ya da **Boş başla** seçeneğini seç.
 3. Simgeyi, dönemi ve istersen bir **Limit** seç. **Başlangıç** için **Ayın son günü** da seçilebilir.
 4. Ailede başkaları da varsa **Kimler görebilir** altında seç: **Ailedeki herkes**, **Kişileri seç** ya da **Yalnızca ben**. **Bütçe oluştur** düğmesine dokun.

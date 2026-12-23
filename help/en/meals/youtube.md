@@ -7,7 +7,7 @@ keywords: youtube, video, recipe video, cooking video, import video, link, ai, s
 routes: /recipes
 tryIt: /recipes
 since: 1.7.0
-updated: 2026-11-30
+updated: 2026-12-20
 media: meals-youtube
 order: 4
 related: meals-instagram, meals-import-link, meals-share-sheet, meals-paste, meals-add-recipe, account-plus
@@ -21,7 +21,7 @@ Saw a dish on YouTube? daili writes the recipe.
 ![The Recipes screen with the + menu open. From YouTube, Instagram or TikTok is circled.](meals-youtube)
 
 1. In the YouTube app, tap Share → Copy link.
-2. On Home, tap **Recipes**, then **+**, then **From YouTube, Instagram or TikTok**.
+2. On Home, tap **Recipes**, then **+**, then **From a YouTube video**.
 3. Paste the link under **YouTube, Instagram or TikTok link**, or tap **Paste**. Then tap **Read**.
 4. Check what daili found, then tap **Save**.
 

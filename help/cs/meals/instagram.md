@@ -3,14 +3,14 @@ id: meals-instagram
 title: Uložit recept z Instagramu
 summary: Sdílej nebo vlož veřejný příspěvek z Instagramu a daili přečte recept z textu příspěvku, i s jeho obrázkem.
 keywords: instagram, reel, příspěvek, popisek, recept, sdílet, uložit recept, ai, import, snímky obrazovky
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
-Našel jsi recept na Instagramu? daili ti ho uloží, na iPhonu i na Androidu.
+Zaujal tě recept na Instagramu? daili ti ho uloží, na iPhonu i na Androidu.
 
 ![Obrazovka Recepty s otevřenou nabídkou +. Zakroužkovaná je volba Z YouTube, Instagramu nebo TikToku.](meals-instagram)
 
 1. V Instagramu klepni u příspěvku na Sdílet, pak na **daili** a pak na **Pokračovat**. Na iPhonu je daili poprvé pod **Další**.
-2. Nebo zkopíruj odkaz na příspěvek. Na domovské obrazovce klepni na **Recepty**, pak na **+** a pak na **Z YouTube, Instagramu nebo TikToku**. Vlož odkaz a klepni na **Přečíst**.
+2. Nebo zkopíruj odkaz na příspěvek. Na domovské obrazovce klepni na **Recepty**, pak na **+** a pak na **Z videa na YouTube** (i pro Instagram). Vlož odkaz a klepni na **Přečíst**.
 3. Zkontroluj recept a obrázek z příspěvku a pak klepni na **Vytvořit**.
 
 daili čte jen text příspěvku, ne jeho obrázky ani video. Recept v něm není napsaný, nebo vidíš **Příspěvek se nepodařilo přečíst** (třeba bez internetu)? Klepni na **Vybrat snímky obrazovky** nebo **Vložit text**.

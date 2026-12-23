@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Kartu pelanggan: tunjukkan di kasir
 summary: Simpan kartu pelanggan toko-toko Anda di Daili dan tunjukkan barcode-nya di kasir, bahkan tanpa internet.
 keywords: kartu pelanggan, kartu member, kartu loyalitas, kartu anggota, barcode, kode qr, pindai, kasir, payback, dompet
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Simpan kartu pelanggan keluarga Anda di Daili.
 
@@ -11,7 +11,7 @@ Simpan kartu pelanggan keluarga Anda di Daili.
 2. Ketuk **Pindai**, **Foto**, atau **Ketik nomor**. Daili membaca kode dari foto dan menyimpan foto itu bersama kartu.
 3. Ketik **Nama toko**, lalu ketuk **Simpan**.
 
-Ikon dompet di bagian atas setiap daftar belanja dan daftar stok juga membuka kartu Anda.
+Tombol kartu di bagian atas setiap daftar belanja dan daftar stok juga membukanya.
 
 Di kasir, ketuk sebuah kartu. Kartu terbuka besar dengan barcode dan nomornya, dan layar menjadi terang. Ini berfungsi tanpa internet. Menambah, mengubah, dan menghapus perlu koneksi.
 

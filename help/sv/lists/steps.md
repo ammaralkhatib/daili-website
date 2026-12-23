@@ -1,21 +1,24 @@
 ---
 id: lists-steps
 title: Steg i en uppgift
-summary: Dela upp en stor uppgift i små steg och bocka av dem ett i taget.
-keywords: steg, deluppgifter, underuppgifter, checklista, dela upp uppgift, små steg, framsteg, bocka av, packlista, delsteg
-translatedFrom: 2026-11-30
+summary: Dela upp en stor uppgift i små steg, ge ett steg en egen dag och bocka av dem ett i taget.
+keywords: steg, deluppgifter, underuppgifter, checklista, dela upp uppgift, små steg, framsteg, steg med datum, nästa steg, klistra in, delsteg
+translatedFrom: 2026-12-20
 ---
-Dela upp en stor uppgift, som ”Packa för resan”, i små steg. Bocka av dem ett i taget.
+Dela upp en stor uppgift, som ”Packa för resan”, i små steg.
 
 1. Öppna en uppgiftslista och tryck på en uppgift.
 2. Tryck på **Lägg till ett steg** under **Namn**.
-3. Skriv ett steg, som ”Pass”, och tryck på Enter. En ny rad öppnas för nästa steg.
-4. Steg sparas direkt. I en ny uppgift (den lilla pilen, **Lägg till med detaljer**) sparas de med **Spara**.
+3. Skriv ett steg och tryck på Enter. Eller klistra in flera rader: varje rad blir ett steg.
+4. För att ge ett steg en dag trycker du på den lilla kalendern bredvid.
+5. Steg sparas direkt; i en ny uppgift med **Spara**.
 
-I listan visar raden hur långt du har kommit, till exempel 2/5. Tryck på den runda pilen för att se och bocka av stegen där.
+Dagen visas under steget, i rött när den har passerat. Från den dagen visar I dag uppgiften med ”Nästa steg: …”. Ingen påminnelse skickas.
 
-> Note: Bockar du av det sista steget bockas uppgiften av. Bockar du av uppgiften bockas alla dess steg av. En återkommande uppgift börjar varje ny omgång med alla steg öppna.
+Listan visar hur långt du har kommit, till exempel 2/5. Tryck på den runda pilen där för att bocka av steg.
 
-> Note: Bara uppgiftslistor har steg, upp till 50 per uppgift. I appen går det att bocka av utan internet, utom på återkommande uppgifter. Andra ändringar av steg kräver internet.
+> Note: Den sista bocken bockar också av uppgiften; bockar du av uppgiften bockas alla steg av. I återkommande uppgifter öppnas stegen igen och deras dagar flyttas med.
 
-På app.daili.app kan du lägga till steg i uppgifter som du redan har.
+> Note: Upp till 50 steg per uppgift. Offline kan du bara bocka av, och inte i återkommande uppgifter.
+
+app.daili.app har steg, men inga dagar för stegen.

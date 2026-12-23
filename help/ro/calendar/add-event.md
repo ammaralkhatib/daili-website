@@ -3,7 +3,7 @@ id: calendar-add-event
 title: Adaugă un eveniment
 summary: Pune o programare, o excursie sau un meci în calendarul familiei, ca să-l vadă toată lumea.
 keywords: adaugă eveniment, eveniment nou, creează eveniment, programare, întâlnire, plan, dată, intrare în calendar, toată ziua, mai multe zile, câteva zile
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
 Toată lumea din familia ta vede imediat un eveniment nou.
 
@@ -19,6 +19,6 @@ Același eveniment și în alte zile, cum ar fi turele? Apasă pe **Mai multe zi
 
 La **Pentru**, alege pentru cine e evenimentul, inclusiv copii. Dacă nu alegi pe nimeni, înseamnă **Toată lumea**. Doar persoanele alese care au cont primesc mementourile și notificările lui.
 
-**Atașează** adaugă o sarcină, un articol de cumpărat, un document sau o poză. După salvare, evenimentul se deschide. Când îl închizi, se evidențiază în calendar acolo unde a ajuns.
+**Atașează** adaugă o sarcină, un articol de cumpărat, un document sau o poză. După salvare, evenimentul se deschide.
 
-> Note: Poți adăuga un eveniment și de pe ecranul principal: butonul rotund **+** sau **+** de pe cardul săptămânii.
+> Note: Poți apăsa și pe **+** de pe ecranul principal sau din **Azi**. Fără internet? Salvează oricum: daili îl trimite mai târziu.

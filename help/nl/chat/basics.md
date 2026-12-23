@@ -3,7 +3,7 @@ id: chat-basics
 title: Chatten met je gezin
 summary: Schrijf naar je gezin, of naar een paar van jullie in een groep. Alleen de mensen in een chat kunnen hem lezen.
 keywords: chat, bericht, groepschat, gezinschat, schrijven, praten, dempen, groep verlaten, privé, vergrendeld, nieuwe telefoon, wees aardig
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Je gezin heeft al een chat die **Gezin** heet. Iedereen met een eigen login zit erin.
 
@@ -12,13 +12,13 @@ Je gezin heeft al een chat die **Gezin** heet. Iedereen met een eigen login zit 
 
 Voor je eerste bericht zie je **Wees aardig**. Tik op **Oké, doe ik**.
 
-Alleen de mensen in een chat kunnen hem lezen. daili niet. Onder de naam van de chat zie je wie er typt.
+Alleen de mensen in een chat kunnen hem lezen. daili niet.
 
 Niet verstuurd? Tik op **Opnieuw proberen**, of houd het bericht ingedrukt en tik op **Verwijderen**.
 
-Voor een paar mensen tik je op **Nieuwe groep**, kies je mensen uit je gezin en tik je op **Groep maken**. Om weg te gaan open je **Groepsinfo** en tik je op **Groep verlaten**.
+Voor een paar mensen tik je op de ronde **+**, kies je mensen uit je gezin en tik je op **Groep maken**.
 
-Wil je rust, open dan de info van de chat en tik op **Dempen**.
+Wil je weg of even rust, tik dan op de naam van de chat en op **Groep verlaten** of **Dempen**. De maker van de groep en beheerders kunnen daar op de groepsfoto tikken, dan op **Foto** en **Opslaan**. De gezinschat toont de foto van je gezin.
 
 Nieuwe telefoon? Open daili op je andere telefoon en tik op **Ja, van mij**. Tot die tijd blijven de chats vergrendeld.
 

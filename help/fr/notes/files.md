@@ -3,16 +3,16 @@ id: notes-files
 title: Où sont gardées les images et les enregistrements des notes
 summary: Garde les images et enregistrements des notes sur ce téléphone gratuitement, ou dans le Cloud Daili avec Daili Plus.
 keywords: cloud daili, stockage, sauvegarde, images, photos, enregistrements, fichiers, téléphone, envoi, plus
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-20
 ---
 1. Ouvre **Paramètres** → **Notes** → **Images et enregistrements**.
 2. Choisis **Sur ce téléphone** ou **Cloud Daili**.
 
 ![Images et enregistrements, avec Sur ce téléphone choisi et Cloud Daili en dessous.](notes-files)
 
-**Sur ce téléphone** est gratuit et choisi par défaut. Les fichiers sont seulement sur ce téléphone, et dans sa sauvegarde sur iPhone. Les autres voient une petite pastille à la place.
+**Sur ce téléphone** est gratuit. Les fichiers sont seulement sur ce téléphone, et dans sa sauvegarde sur iPhone. Les autres voient une petite pastille à la place.
 
-**Cloud Daili** fait partie de Daili Plus : 5 Go par famille. Toutes les personnes avec qui la note est partagée voient les fichiers, sur tous leurs appareils.
+**Cloud Daili** fait partie de Daili Plus : 5 Go par famille, pour les notes et les événements. Toutes les personnes qui voient la note voient les fichiers, sur tous leurs appareils.
 
 Si tu partages une note dont les fichiers sont seulement sur le téléphone, daili demande : **Partager le texte seulement** ou **Déplacer les photos dans le cloud**. Un fichier en attente d’envoi affiche un badge nuage. Touche-le pour réessayer.
 

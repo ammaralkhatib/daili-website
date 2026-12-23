@@ -3,7 +3,7 @@ id: vault-where
 title: Hvor dine dokumenter og billeder bliver gemt
 summary: Dokumenter og Billeder bliver på denne telefon. daili uploader aldrig en mappe eller et album, du ikke deler; telefonens egen sikkerhedskopi kan gemme dem.
 keywords: backup, sikkerhedskopi, sky, synkronisering, privat, sikker, ny telefon, mistet telefon, dokumenter, billeder, del, hvor
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Dokumenter og Billeder er din private skuffe, gemt på denne telefon.
 
@@ -16,6 +16,6 @@ Dokumenter og Billeder er din private skuffe, gemt på denne telefon.
 
 Delte filer sendes end-to-end-krypteret: daili kan ikke åbne dem; de venter højst 30 dage på vores server. Se **Del mapper og album med din familie**.
 
-daili gemmer sin egen kopi: sletter du en fil her, bliver originalen aldrig slettet. Gem også vigtige originaler et andet sted.
+daili gemmer sin egen kopi: sletter du en fil her, bliver originalen aldrig slettet. Gem originaler et andet sted.
 
-> Note: En fil, du knytter til en begivenhed, siger **Kun på denne enhed**. Familien ser begivenheden, ikke filen.
+> Note: Med Daili Plus ser familien de filer, du vedhæfter en delt begivenhed. Uden Plus bliver de **Kun på denne enhed**.

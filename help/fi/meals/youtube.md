@@ -5,14 +5,14 @@ summary: Liitä ruokavideon linkki, niin daili kirjoittaa ainesosat ja vaiheet p
 keywords: youtube, video, reseptivideo, ruokavideo, tuo video, linkki, tekoäly, tallenna resepti, shorts
 tipTitle: Tee YouTube-videosta resepti
 tipBody: Liitä ruokavideon linkki, niin daili kirjoittaa ainesosat ja vaiheet puolestasi.
-translatedFrom: 2026-11-30
+translatedFrom: 2026-12-20
 ---
 Näitkö herkullisen ruoan YouTubessa? daili kirjoittaa reseptin.
 
 ![Reseptit-näkymä, jossa +-valikko on auki. YouTubesta, Instagramista tai TikTokista on ympyröity.](meals-youtube)
 
 1. Napauta YouTube-sovelluksessa Jaa → Kopioi linkki.
-2. Napauta aloitusnäytöllä **Reseptit**, sitten **+** ja sitten **YouTubesta, Instagramista tai TikTokista**.
+2. Napauta aloitusnäytöllä **Reseptit**, sitten **+** ja sitten **YouTube-videosta**.
 3. Liitä linkki kohtaan **YouTube-, Instagram- tai TikTok-linkki** tai napauta **Liitä**. Napauta sitten **Lue**.
 4. Tarkista, mitä daili löysi, ja napauta sitten **Tallenna**.
 

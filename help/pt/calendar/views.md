@@ -3,15 +3,15 @@ id: calendar-views
 title: Visualizações do calendário: mês, semana, dia, lista, pessoas e ano
 summary: Alterne entre mês, semana, 3 dias, dia, lista, pessoas e ano, e filtre por pessoa, categoria ou calendário.
 keywords: visualização, mês, semana, lista, filtro, pessoas, ano, esconder calendário, todos os eventos, listras, número da semana, chip de aniversário
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 ![O calendário na visualização Mês. O botão Visualização, na barra de baixo, está circulado.](calendar-views)
 
-1. Na tela inicial, toque no cartão da semana e depois em **Visualização**, embaixo.
+1. Na tela inicial, toque nos dias do cartão da semana (se a semana estiver fixada: no ícone de calendário dela). Embaixo (no tablet: em cima), toque no ícone **Visualização**.
 2. Escolha **Mês**, **Semana**, **3 dias**, **Dia**, **Lista**, **Pessoas** ou **Ano**. **Escala de turnos** planeja seus turnos.
-3. Para ver só algumas pessoas ou categorias, toque em **Filtro**.
+3. Só algumas pessoas ou categorias? Toque no ícone **Filtro**.
 
-As listras coloridas mostram para quem um evento é (até três pessoas), senão quem o criou.
+As listras coloridas mostram para quem um evento é (até três pessoas), senão quem o criou. A janela de um dia mostra rostos no lugar delas.
 
 ![A janela do dia de hoje. Jantar em família tem três listras coloridas e três rostos. O cartão está circulado.](calendar-stripes)
 
@@ -27,6 +27,6 @@ Em **Calendários**, no **Filtro**, esconda o **Calendário da família** ou um 
 
 ![Filtrar o calendário. A seção Calendários com Calendário da família, Escola e Trabalho está circulada.](calendar-filter-calendars)
 
-A engrenagem → **Mostrar no calendário** adiciona aniversários, refeições, tarefas e mais, e **Números da semana**. **Refeições no horário** mostra as refeições na hora delas. Em **Mês**, comemorações como aniversários são chips coloridos com emoji e nome. Um evento longo mantém sua linha em um feriado.
+A engrenagem → **Mostrar no calendário** adiciona aniversários, refeições, tarefas, **Números da semana** e mais. **Refeições no horário** mostra as refeições na hora delas.
 
 No app.daili.app, calendários e categorias escondidos e **Todos os eventos** ficam salvos em cada navegador.

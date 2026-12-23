@@ -3,9 +3,9 @@ id: notifications-choose
 title: Elegir qué notificaciones recibes, y las horas de silencio
 summary: Activa o desactiva cada tipo de notificación, y mantén tranquilas tus tardes y noches.
 keywords: horas de silencio, demasiadas notificaciones, desactivar, silenciar, noche, dormir, hacer la compra, cambios en la familia, recordatorios, deseos de comida, resumen diario, facturas
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Tú eliges de qué te avisa daili.
+Elige de qué te avisa daili.
 
 ![Ajustes de notificaciones. El interruptor Alguien va a hacer la compra, en Cambios en la familia (lo que hacen los miembros), está marcado con un círculo.](notifications-choose)
 
@@ -18,8 +18,8 @@ Tú eliges de qué te avisa daili.
 
 En iPhone, **Próximo evento en la pantalla bloqueada y la Dynamic Island** muestra ahí los recordatorios de hasta 1 hora antes de un evento, no como avisos.
 
-Durante las horas de silencio, los cambios de la familia esperan, menos **Alguien va a hacer la compra**. Las notificaciones de hábitos también se retienen. Los recordatorios de eventos, tareas y cumpleaños siguen llegando.
+Durante las horas de silencio, los cambios de la familia esperan, menos **Alguien va a hacer la compra**. Las notificaciones de hábitos también se retienen. Las alertas de ubicación y los recordatorios de eventos, tareas y cumpleaños siguen llegando.
 
-Tu resumen diario está en **Ajustes del calendario** → **Resumen diario**.
+El **Resumen diario** está en **Ajustes del calendario**.
 
-> Note: Estos interruptores son de tu cuenta. Cada persona de la familia elige los suyos.
+> Note: Estos interruptores son de tu cuenta. Cada persona elige los suyos.

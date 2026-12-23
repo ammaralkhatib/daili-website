@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Carduri de client: arată-le la casă
 summary: Păstrează cardurile de client ale magazinelor tale în Daili și arată codul de bare la casă, chiar și fără internet.
 keywords: card de client, card de fidelitate, card de magazin, card de membru, cod de bare, cod qr, scanare, casă de marcat, payback, portofel
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Păstrează cardurile de client ale familiei tale în Daili.
 
@@ -11,7 +11,7 @@ Păstrează cardurile de client ale familiei tale în Daili.
 2. Apasă pe **Scanează**, **Poză** sau **Introdu numărul**. Daili citește codul dintr-o poză și păstrează poza împreună cu cardul.
 3. Scrie **Numele magazinului** și apasă pe **Salvează**.
 
-Pictograma cu portofelul din partea de sus a fiecărei liste de cumpărături și de stoc îți deschide și ea cardurile.
+Le deschide și butonul cu un card din partea de sus a fiecărei liste de cumpărături și de stoc.
 
 La casă, apasă pe un card. Se deschide mare, cu codul de bare și numărul, iar ecranul devine luminos. Merge și fără internet. Ca să adaugi, să modifici și să ștergi, ai nevoie de conexiune.
 

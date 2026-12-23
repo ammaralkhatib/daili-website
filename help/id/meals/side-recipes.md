@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Resep pelengkap: nasi, saus, atau salad untuk masakan Anda
 summary: Tautkan resep lain ke masakan utama. Resep itu tampil di halamannya, ikut menyesuaikan porsinya, dan masuk ke daftar belanja bersamanya.
 keywords: resep pelengkap, lauk pendamping, saus, nasi, salad, masakan utama, tautkan resep, bagian, bagian dari, porsi, daftar belanja
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Resep pelengkap adalah resep yang Anda masak bersama resep lain, seperti nasi atau saus.
 
-1. Buka resep utama, ketuk **⋮**, lalu **Ubah**.
+1. Buka resep utama, ketuk **⋯**, lalu **Ubah**.
 2. Di bagian akhir, di bawah **Resep pelengkap**, ketuk **Tambah resep pelengkap**.
 3. Centang resepnya, lalu ketuk tombolnya, seperti **Tambah 2**.
 4. Ketuk **Simpan**.

@@ -3,9 +3,9 @@ id: notifications-choose
 title: Valitse ilmoitukset ja hiljaiset tunnit
 summary: Laita kukin ilmoitustyyppi päälle tai pois, ja pidä illat ja yöt hiljaisina.
 keywords: hiljaiset tunnit, liikaa ilmoituksia, poista käytöstä, mykistä, yö, uni, kauppaan lähtö, perheen muutokset, muistutukset, ruokatoiveet, päivän kooste, laskut
-translatedFrom: 2026-11-29
+translatedFrom: 2026-12-20
 ---
-Sinä päätät, mistä daili kertoo.
+Valitse, mistä daili kertoo sinulle.
 
 ![Ilmoitusasetukset. Kytkin Joku lähtee kauppaan kohdan Perheen muutokset (mitä jäsenet tekevät) alla on ympyröity.](notifications-choose)
 
@@ -18,8 +18,8 @@ Sinä päätät, mistä daili kertoo.
 
 iPhonessa **Seuraava tapahtuma lukitulla näytöllä ja Dynamic Islandissa** näyttää muistutukset enintään 1 tunti ennen tapahtumaa siellä, ei bannereina.
 
-Hiljaisten tuntien aikana perheen muutokset odottavat, paitsi **Joku lähtee kauppaan**. Myös tapojen ilmoitukset pidätetään. Tapahtumien, tehtävien ja syntymäpäivien muistutukset tulevat silti perille.
+Hiljaisten tuntien aikana perheen muutokset odottavat, paitsi **Joku lähtee kauppaan**. Myös tapojen ilmoitukset pidätetään. Sijainti-ilmoitukset sekä tapahtumien, tehtävien ja syntymäpäivien muistutukset tulevat silti perille.
 
-Päivän koosteesi on kohdassa **Kalenterin asetukset** → **Päivän kooste**.
+**Päivän kooste** on kohdassa **Kalenterin asetukset**.
 
-> Note: Nämä kytkimet kuuluvat tilillesi. Jokainen perheenjäsen valitsee omansa.
+> Note: Nämä kytkimet kuuluvat tilillesi. Jokainen valitsee omansa.

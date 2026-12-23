@@ -1,11 +1,11 @@
 ---
 id: cycle-start
 title: Behalte deine Periode mit Zyklus im Blick
-summary: Trag deine Periode ein und sieh, wann die nächste kommen könnte. Privat: Niemand in deiner Familie sieht es.
+summary: Trag deine Periode ein und sieh, wann die nächste kommen könnte. Privat: Niemand in deiner Familie sieht es, außer du teilst es.
 keywords: zyklus, periode, menstruation, regel, eintragen, vorhersage, nächste periode, blutung, privat, ausblenden, kachel, nichts für mich
-translatedFrom: 2026-11-26
+translatedFrom: 2026-12-20
 ---
-Zyklus ist aus, bis du ihn einschaltest, und kostenlos. Niemand in deiner Familie sieht deinen Zyklus oder dass du ihn nutzt.
+Zyklus ist aus, bis du ihn einschaltest, und kostenlos. Niemand in deiner Familie sieht deinen Zyklus, außer du teilst ihn mit deinem Partner oder deiner Partnerin.
 
 1. Tippe auf dem Startbildschirm oder in den **Einstellungen** auf **Zyklus** und dann auf **Los geht's**.
 2. Wähle den Tag, an dem deine letzte Periode begann, und deine üblichen Längen.
@@ -19,4 +19,4 @@ Bis du auf **Sie ist vorbei** tippst, rechnet Zyklus mit deiner üblichen Period
 
 Nichts für dich? Tippe unter **Los geht's** auf **Nichts für mich – Zyklus ausblenden**. Unter **Einstellungen** → **Startbildschirm** holst du die Kachel zurück.
 
-> Note: Nur Schätzungen. Zyklus ist kein Medizinprodukt und nicht zur Verhütung geeignet. Mehr in den Nutzungsbedingungen auf daili.app.
+> Note: Nur Schätzungen. Zyklus ist kein Medizinprodukt und nicht zur Verhütung geeignet. Mehr in den Bedingungen auf daili.app.

@@ -3,7 +3,7 @@ id: anywhere-wall
 title: Daj daili na nástenný displej alebo starý tablet
 summary: Premeň tablet v kuchyni alebo na chodbe na rodinný displej, ktorý si prečíta každý.
 keywords: nástenný displej, tablet, ipad, kuchyňa, rodinná nástenka, displej, starý tablet, párovací kód, qr, chladnička, návod na nastavenie
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Zo starého tabletu sa stane rodinný displej: **Domov**, **Kalendár** (Deň, Týždeň, Mesiac), **Jedlá**, **Úlohy**, **Nákupy**, **Návyky** a **Sústredenie & Cvičenie**, s počasím. Počas tichých hodín rodiča, ktorý ho pripojil, stmavne a prepne sa na **Noc**.
 
@@ -15,10 +15,10 @@ Zo starého tabletu sa stane rodinný displej: **Domov**, **Kalendár** (Deň, T
 
 **Návod na nastavenie** má tipy pre každý tablet. Na počítači: **Nástenný displej** v ľavej ponuke.
 
-Ťukni na udalosť a uvidíš podrobnosti, alebo na tvár a uvidíš plány jednej osoby. **Variť** pri recepte ho roztiahne na celú obrazovku, aj s čiastkovými receptami.
+Ťukni na udalosť a uvidíš podrobnosti, alebo na tvár a uvidíš plány jednej osoby. **Variť** pri recepte ho roztiahne na celú obrazovku.
 
 > Note: Nikdy neukáže súkromné veci (ani tvoje), ani Poznámky, Rozpočet, Cyklus či Dokumenty.
 
-Na tablete sú v **Nastavenia** (vľavo dole) položky **Zvuk**, **Jazyk** (**Automaticky**: jazyk rodiča, ktorý ho pripojil) a **Opustiť rodinnú nástenku**: podrž **Podrž na odchod** a potom ťukni na **Prestať používať**.
+Na tablete sú v **Nastavenia** (vľavo dole) položky **Zvuk**, **Jazyk**, **Domovská obrazovka** (ktoré karty vidno) a **Opustiť rodinnú nástenku**: podrž **Podrž na odchod** a potom ťukni na **Prestať používať**.
 
 Alebo v aplikácii: **Nástenný displej** → **Nástenné displeje** → **Odstrániť**.

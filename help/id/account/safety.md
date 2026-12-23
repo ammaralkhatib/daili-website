@@ -3,20 +3,22 @@ id: account-safety
 title: Cara daili menjaga keamanan data keluarga Anda
 summary: Apa yang kami lakukan untuk melindungi data Anda, apa yang tetap di ponsel Anda, dan bagaimana Anda tetap memegang kendali.
 keywords: aman, keamanan, apakah aman, privasi, perlindungan data, gdpr, enkripsi, kata sandi, tepercaya, diretas, siapa yang bisa melihat
-translatedFrom: 2026-11-08
+translatedFrom: 2026-12-20
 ---
-**Hanya keluarga.** Data Anda hanya terlihat oleh keluarga Anda, dan melalui tautan, layar, atau aplikasi yang Anda tambahkan. Item pribadi (**Hanya saya**, **Acara pribadi**) tetap tersembunyi dari keluarga.
+**Hanya keluarga.** Data Anda hanya terlihat oleh keluarga Anda, serta oleh tautan, layar, atau aplikasi yang Anda tambahkan. Item pribadi (**Hanya saya**, **Acara pribadi**) tetap tersembunyi.
 
-**Terlindungi.** Aplikasi, aplikasi web, dan situs web hanya memakai HTTPS. Kata sandi disimpan sebagai hash satu arah yang tidak bisa dibaca siapa pun.
+**Terlindungi.** Hanya HTTPS. Kata sandi disimpan sebagai hash. Server kami ada di Uni Eropa (GDPR), di Host Europe.
 
-**Di Uni Eropa.** Server kami ada di Host Europe dan tunduk pada GDPR.
+**Di ponsel Anda.** **Siklus**, **Dokumen**, **Foto**, dan kalender ponsel hanya sampai ke kami jika Anda menyalin atau membagikan sesuatu.
 
-**Di ponsel Anda.** **Siklus**, **Dokumen**, **Foto**, dan kalender ponsel hanya sampai ke kami jika Anda menyalin sesuatu ke daili.
+**Terkunci.** Chat, folder bersama, bagian siklus yang dibagikan, dan posisi Anda di peta dienkripsi end-to-end.
 
-**Tanpa iklan, tanpa pelacakan, tanpa penjualan data.** AI bawaan (khusus dewasa) mengirim data ke Google (Gemini) hanya saat Anda memulainya, dan data itu tidak pernah dipakai untuk pelatihan.
+**Dijelaskan dulu.** daili memberi tahu alasannya sebelum ponsel meminta izin notifikasi, lokasi, mikrofon, kalender, atau kontak.
 
-**Kendali Anda.** **Unduh data saya** dan **Hapus akun** ada di profil Anda. Kami rutin meninjau keamanan dan segera memperbaiki masalah.
+**Tanpa iklan, tanpa pelacakan, tanpa penjualan data.** AI bawaan (khusus dewasa) mengirim data ke Google (Gemini) hanya saat Anda memulainya, bukan untuk pelatihan.
 
-> Note: daili tidak memakai enkripsi end-to-end. Server kami membaca item Anda untuk pengingat dan sinkronisasi. Hanya pengembang daili yang punya akses admin.
+**Kendali Anda.** **Unduh data saya** dan **Hapus akun** ada di profil Anda.
 
-Menemukan masalah keamanan? Kirim email ke support@daili.app dengan kata "Keamanan" di subjek.
+> Note: Selebihnya tidak dienkripsi end-to-end: server kami membacanya untuk pengingat dan sinkronisasi. Hanya pengembang daili yang punya akses admin.
+
+Menemukan masalah keamanan? Kirim email ke support@daili.app.

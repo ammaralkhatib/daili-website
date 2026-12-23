@@ -2,13 +2,13 @@
 id: meals-plan-week
 title: Planlæg ugens mad
 summary: Sæt familiens måltider på ugen med et eller to tryk, fra seneste måltider, dine opskrifter eller et nyt navn.
-keywords: madplan, madplanlægning, ugemenu, aftensmad, hvad skal vi spise, travl aften, hvem laver mad, portioner, byt, flyt, lav dobbelt
-translatedFrom: 2026-11-30
+keywords: madplan, madplanlægning, ugemenu, aftensmad, hvad skal vi spise, travl aften, hvem laver mad, portioner, byt, flyt, gem som opskrift
+translatedFrom: 2026-12-20
 ---
 ![Fanen Plan med ét kort pr. dag med planlagte måltider, en række med Fodboldtræning om fredagen og bjælken forneden med I dag, AI-plan, Ønsker, Handl og Kopiér uge. Knappen + ved mandag er markeret med en cirkel.](meals-plan-week)
 
-1. Tryk på **Madplan** på startskærmen. **Måltider** åbner på **Plan**, ved siden af **Opskrifter**.
-2. Tryk på **+** på en dag.
+1. Tryk på **Madplan** på startskærmen.
+2. Tryk på **+** på en dag. Eller tryk på den runde **+** nederst: den vælger den næste ledige dag; tryk på en anden, hvis du vil.
 3. Tryk på et af de seneste måltider eller en opskrift, så er det planlagt. Eller skriv et nyt navn. **Fortryd** tager det tilbage.
 4. Tryk på et planlagt måltid for at sætte **Portioner**, **Hvem laver mad**, **Hvem spiser med** eller en note, eller for at vælge **Flyt/byt**.
 
@@ -16,12 +16,10 @@ translatedFrom: 2026-11-30
 
 ![Måltidsarket for Mormors lasagne med en lille Opskrift-etiket, portioner, Hvem laver mad, Hvem spiser med, en notelinje og knapperne til ændrede planer. Lav dobbelt er markeret med en cirkel.](meals-meal-sheet)
 
-Under **Hvem spiser med** trykker du på dem, der ikke spiser med. Et link i noten bliver til en knap.
+**Skift ret** ændrer retten, og dagen, hvis du vil. Et måltid, du selv har skrevet, har **Gem som opskrift**: udfyld formularen, og tryk på **Opret**.
 
-Hver dag viser sine måltider efter tidspunkt. I et måltid viser **Tidspunkt** enten **Sædvanligt tidspunkt** eller **Eget tidspunkt**.
+Stryg et måltid til venstre for at fjerne det, eller hold fingeren på det for at trække det til en anden dag.
 
-Stryg et måltid til venstre for at fjerne det, eller hold fingeren på det for at trække det til en anden dag. Rester kan ikke komme før det måltid, de stammer fra, så **Flyt/byt** gør de dage grå.
+Bjælken forneden har ikoner for **I dag**, **AI-plan**, **Ønsker**, **Handl** og **Kopiér uge**. Tryk på et gråt ikon for at se hvorfor. På en tablet er de øverst.
 
-En række med et ur viser en begivenhed omkring aftensmaden. Den dag sætter arket til at tilføje hurtige retter først.
-
-Ikonet med skydeknapper øverst åbner **Indstillinger for måltider**.
+Tandhjulet øverst åbner **Indstillinger for måltider**.

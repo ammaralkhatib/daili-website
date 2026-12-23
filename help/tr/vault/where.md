@@ -3,7 +3,7 @@ id: vault-where
 title: Belgelerin ve fotoğrafların nerede saklanır
 summary: Belgeler ve Fotoğraflar bu telefonda kalır. daili paylaşmadığın bir klasörü ya da albümü asla yüklemez; telefonunun kendi yedeği onları saklayabilir.
 keywords: yedek, yedekleme, bulut, eşitleme, özel, güvenli, yeni telefon, kayıp telefon, belgeler, fotoğraflar, paylaş, nerede
-translatedFrom: 2026-12-07
+translatedFrom: 2026-12-20
 ---
 Belgeler ve Fotoğraflar, bu telefonda saklanan özel çekmecendir.
 
@@ -16,6 +16,6 @@ Belgeler ve Fotoğraflar, bu telefonda saklanan özel çekmecendir.
 
 Paylaşılan dosyalar uçtan uca şifreli gider: daili onları açamaz; sunucumuzda en fazla 30 gün bekler. **Klasörleri ve albümleri ailenle paylaş** yazısına bak.
 
-daili kendi kopyasını tutar: burada bir dosyayı silmek aslını asla silmez. Önemli dosyaların aslını başka bir yerde de sakla.
+daili kendi kopyasını tutar: burada bir dosyayı silmek aslını asla silmez. Asıl dosyaları başka bir yerde sakla.
 
-> Note: Bir etkinliğe eklediğin dosyada **Yalnızca bu cihazda** yazar. Ailen etkinliği görür ama dosyayı görmez.
+> Note: Daili Plus ile ailen ortak bir etkinliğe eklediğin dosyaları görür. Plus olmadan bunlar **Yalnızca bu cihazda** kalır.

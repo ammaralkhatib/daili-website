@@ -3,7 +3,7 @@ id: lists-customer-cards
 title: Tarjetas de cliente: muéstralas en caja
 summary: Guarda las tarjetas de cliente de tus tiendas en Daili y muestra el código de barras en caja, incluso sin internet.
 keywords: tarjeta de cliente, tarjeta de fidelización, tarjeta de puntos, tarjeta de socio, código de barras, código qr, escanear, caja, payback, cartera, wallet
-translatedFrom: 2026-12-09
+translatedFrom: 2026-12-20
 ---
 Guarda las tarjetas de cliente de tu familia en Daili.
 
@@ -11,7 +11,7 @@ Guarda las tarjetas de cliente de tu familia en Daili.
 2. Toca **Escanear**, **Foto** o **Escribir número**. Daili lee el código de una foto y guarda la foto con la tarjeta.
 3. Escribe el **Nombre de la tienda** y toca **Guardar**.
 
-El icono de la cartera, arriba en cada lista de la compra y de despensa, también abre tus tarjetas.
+El botón de la tarjeta, arriba en cada lista de la compra y de despensa, también las abre.
 
 En caja, toca una tarjeta. Se abre en grande con el código de barras y el número, y la pantalla se pone más brillante. Funciona sin internet. Añadir, cambiar y eliminar necesita conexión.
 

@@ -3,11 +3,11 @@ id: meals-side-recipes
 title: Sub-receitas: arroz, um molho ou uma salada com o seu prato
 summary: Ligue outras receitas a um prato principal. Elas aparecem na página dele, acompanham as porções dele e vão com ele para a lista de compras.
 keywords: sub-receita, acompanhamento, molho, arroz, salada, prato principal, ligar receitas, partes, faz parte de, porções, lista de compras
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 Uma sub-receita é uma receita que você prepara junto com outra, como arroz ou um molho.
 
-1. Abra a receita principal, toque em **⋮** e depois em **Editar**.
+1. Abra a receita principal, toque em **⋯** e depois em **Editar**.
 2. No fim, em **Sub-receitas**, toque em **Adicionar uma sub-receita**.
 3. Marque as receitas e toque no botão, como **Adicionar 2**.
 4. Toque em **Salvar**.

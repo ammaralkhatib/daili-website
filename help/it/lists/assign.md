@@ -1,11 +1,11 @@
 ---
 id: lists-assign
-title: Assegnare un'attività a una o più persone
-summary: Metti un nome su un'attività, o dividila tra due persone, come una coppia o un genitore e un bambino.
-keywords: assegnare, assegnatario, dare un'attività, faccende, bambino, partner, chi, persona, condividere, responsabile
-translatedFrom: 2026-09-30
+title: Assegnare un'attività a qualcuno, o prenderla tu
+summary: Metti un nome su un'attività, dividila tra più persone, o prendine una che nessuno ha ancora con un tocco.
+keywords: assegnare, assegnatario, dare un'attività, faccende, bambino, partner, persona, condividere, ci penso io, prendere un'attività, restituire
+translatedFrom: 2026-12-20
 ---
-Un'attività con un nome sopra viene fatta. Puoi assegnarla a una persona o a più persone.
+Un'attività con un nome sopra viene fatta. Assegnala a una o più persone, o prendila tu.
 
 ![Il pannello di modifica di un'attività. Il campo Chi se ne occupa, impostato su Lena, è cerchiato.](lists-assign)
 
@@ -16,6 +16,8 @@ Un'attività con un nome sopra viene fatta. Puoi assegnarla a una persona o a pi
 
 Ora l'attività mostra le loro foto e conta per ciascuno di loro.
 
-Nello stesso pannello, **Attività privata** vuol dire che solo tu vedi l'attività. Allora può essere assegnata solo a te, o a bambini senza accesso: attivarla toglie quindi le altre persone.
+Non ce l'ha ancora nessuno? Tocca il piccolo cerchio tratteggiato con un più sulla sua riga, ed è tua. Chi l'ha aggiunta riceve una notifica. Per restituirla, tocca la tua foto, poi **Non più io**. Per entrambe le cose serve internet.
+
+Nel pannello dell'attività, **Attività privata** vuol dire che solo tu puoi vederla. Può essere solo tua o di bambini senza accesso.
 
 > Note: Un promemoria arriva solo a chi ha un accesso. Un'attività assegnata solo a un bambino avvisa tutti.

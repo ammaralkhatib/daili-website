@@ -3,7 +3,7 @@ id: contacts-from-phone
 title: Hämta kontakter från telefonen
 summary: Välj personer i telefonens egen kontaktlista. daili får bara de personer du väljer.
 keywords: importera, från telefonen, telefonkontakter, adressbok, välja, lägg till flera, kopiera, iphone, android, redan sparad
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-20
 ---
 1. Tryck på **Kontakter** på startskärmen, sedan på **+** och på **Från telefonen**.
 2. Telefonens egen kontaktlista öppnas. Välj de personer du vill ha.
@@ -11,7 +11,7 @@ translatedFrom: 2026-12-10
 4. Bara för dig? Slå på **Bara jag**. Det gäller för alla.
 5. Tryck på knappen för att spara längst ned. Den visar hur många det är.
 
-På iPhone och Android 17 eller nyare väljer du flera på en gång. På Android 16 och äldre frågar Android först en gång om åtkomst till dina kontakter. Sedan väljer du en person och trycker på **En till** för nästa. Sa du nej? Tryck på **Försök igen** eller **Öppna inställningar**, eller på **Skriv in själv**.
+På iPhone och Android 17 eller nyare väljer du flera på en gång. På Android 16 och äldre säger daili varför: tryck på **Fortsätt** och tillåt det sedan. Sedan väljer du en person och trycker på **En till** för nästa. Sa du nej? Tryck på **Försök igen** eller **Öppna inställningar**, eller på **Skriv in själv**.
 
 Den som redan finns i din lista, med samma namn och nummer, visar **Redan sparad**.
 

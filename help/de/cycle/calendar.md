@@ -2,20 +2,20 @@
 id: cycle-calendar
 title: Zyklus-Kalender, einen Tag eintragen und Verlauf
 summary: Lies den Monat, trag jeden Tag ein, korrigiere deine Periodentage und schau auf vergangene Zyklen zurück.
-keywords: zykluskalender, tag eintragen, symptome, stimmung, schmierblutung, periodentage bearbeiten, verlauf, muster, durchschnitt, monat
-translatedFrom: 2026-11-13
+keywords: zykluskalender, tag eintragen, symptome, stimmung, energie, libido, schmierblutung, periodentage bearbeiten, zyklustag, verlauf, muster, monat
+translatedFrom: 2026-12-20
 ---
-Der Monat unter der Karte zeigt deine Periode als Band: kräftig für eingetragene Tage, hell für wahrscheinliche Tage, gestreift für erwartete Tage. Heute hat einen dunklen Ring. ⓘ unten erklärt die anderen Markierungen.
+Eingetragene Periodentage sind voll gefärbt, wahrscheinliche Tage blass, vorhergesagte Tage gestreift. Heute hat einen dunklen Rahmen. Die kleine Zahl ist dein Zyklustag, bei kommenden Tagen eine Schätzung. Ausblenden kannst du sie in den **Zyklus-Einstellungen**: **Zyklustag an jedem Tag zeigen**.
 
 ![Der Monat in Zyklus an Periodentag 2: ein Band am 12.–13. Nov., helle Tage danach und Heute mit Ring. Der Stift oben im Monat ist eingekreist.](cycle-calendar)
 
-1. Tippe auf einen Tag. Schalte **Periode heute** ein und wähle, wenn du magst, **Leicht**, **Mittel** oder **Stark**. **Schmierblutung** erscheint, solange **Periode heute** aus ist.
-2. Tippe auf ein Gesicht für deine Stimmung und füge Symptome hinzu, etwa **Übelkeit** oder **Wenig Energie**. Tippe auf **Fertig**.
-3. Mit ‹ › gehst du zum Tag davor oder danach. Der Papierkorb neben **Fertig** leert einen Tag, mit **Rückgängig**.
-4. Um viele Tage auf einmal zu korrigieren, tippe oben im Monat auf den Stift. Tippe auf die Tage und dann unten auf **Fertig**.
+1. Tippe auf einen Tag. Schalte **Periode heute** ein und wähle **Leicht**, **Mittel** oder **Stark**. **Schmierblutung** erscheint, solange es aus ist.
+2. Tippe auf Gesichter für deine Stimmung. Füge **Energie** hinzu, Anzeichen wie **Übelkeit** oder **Lust auf Süßes**, und **Aktivität**. Tippe auf **Fertig**.
+3. Mit ‹ › wechselst du den Tag. Der Papierkorb leert einen Tag, mit **Rückgängig**.
+4. Um viele Tage zu korrigieren, tippe auf den Stift über dem Monat. Tippe auf die Tage und dann auf **Fertig**.
 
 ![Das Fenster für Freitag, 13. November: Periode heute ist an und Stark ist gewählt. Der Schalter ist eingekreist.](cycle-day)
 
-**Verlauf** auf dem Bildschirm Zyklus zeigt einen Balken für jeden Zyklus, deinen kürzesten und längsten Zyklus und **Muster** aus deinen Einträgen.
+**Verlauf** zeigt einen Balken für jeden Zyklus, deinen kürzesten und längsten und **Muster** aus deinen Einträgen.
 
-> Note: Kommende Tage kannst du nicht eintragen.
+> Note: Kommende Tage kannst du nicht eintragen. **Hohe Libido** und **Niedrige Libido** sehen nur Familien-Admins und Personen, die daili gesagt haben, dass sie 18 oder älter sind.

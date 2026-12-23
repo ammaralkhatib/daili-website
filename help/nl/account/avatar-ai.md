@@ -3,11 +3,11 @@ id: account-avatar-ai
 title: Je avatar maken met AI
 summary: Maak van een selfie een avatar in daili-stijl, of kies je look. Elke poging tekent 3 versies om uit te kiezen.
 keywords: avatar, ai-avatar, selfie, cartoon, profielfoto, teken mij, avatar maken, kies je look
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-20
 ---
 ![Het venster Afbeelding wijzigen. Avatar maken met AI is omcirkeld. Onder Kies een avatar staan bij Je AI-avatars drie versies.](account-avatar-ai)
 
-1. Tik in je profiel op **Afbeelding wijzigen** en dan op **Avatar maken met AI**. Voor een kind gebruikt een beheerder ⋮ in **Gezin** → **Afbeelding wijzigen**.
+1. Tik in je profiel op **Afbeelding wijzigen** en dan op **Avatar maken met AI**. Voor een kind gebruikt een beheerder ⋯ in **Gezin** → **Afbeelding wijzigen**.
 2. **Van een selfie**: tik op **Selfie maken** of **Foto kiezen**. Alleen jij, recht in de camera, met goed licht.
 3. **Kies je look**: kies leeftijd, huidskleur, haar en meer, en tik dan op **Avatar maken**. Kinderen krijgen alleen deze optie: hun foto gebruiken we nooit.
 4. Je krijgt 3 versies. Tik op je favoriet en dan op **Deze avatar gebruiken**.

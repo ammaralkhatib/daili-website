@@ -5,11 +5,11 @@ summary: Buat anggaran untuk satu bulan atau satu perjalanan, pilih siapa yang b
 keywords: anggaran, uang, pengeluaran, belanja, rumah tangga, batas, kategori, per hari, ganti anggaran, offline, keuangan
 tipTitle: Lihat ke mana uang keluarga pergi
 tipBody: Buat anggaran, tetapkan batas, lalu catat pengeluaran. Gratis untuk semua.
-translatedFrom: 2026-10-16
+translatedFrom: 2026-12-20
 ---
 Anggaran gratis.
 
-1. Di Beranda, ketuk **Anggaran**. Jika sebuah anggaran terbuka, ketuk namanya di bagian atas. Lalu ketuk **Anggaran baru**.
+1. Di Beranda, ketuk **Anggaran**, lalu **Anggaran baru**. Jika sebuah anggaran terbuka, ketuk namanya dulu. Jika sebuah daftar terbuka, ketuk **+** yang bulat.
 2. Pilih **Rumah tangga**, **Liburan**, **Pesta**, atau **Mulai dari kosong**.
 3. Pilih ikon, periode, dan jika mau, **Batas**. **Mulai pada** bisa diatur ke **Hari terakhir bulan ini**.
 4. Jika ada anggota keluarga lain, pilih di bawah **Siapa yang bisa melihat**: **Semua anggota keluarga**, **Pilih orang**, atau **Hanya saya**. Ketuk **Buat anggaran**.
