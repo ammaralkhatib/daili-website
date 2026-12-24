@@ -1943,7 +1943,7 @@ function buildDetector() {
   // page, redirects could bounce.
   return `<script>/* DAILI-LANG-DETECTOR */
 (function(){var S=${supported},D=${dirs};
-function go(c){if(c==="${DEFAULT_LOCALE}")return true;var d=D[c];if(!d)return false;location.replace(d+location.hash);return true}
+function go(c){if(c==="${DEFAULT_LOCALE}")return true;var d=D[c];if(!d)return false;var p=new URLSearchParams(location.search);p.delete("hl");p=p.toString();location.replace(d+(p?"?"+p:"")+location.hash);return true}
 function save(c){try{localStorage.setItem("daili.lang",c)}catch(e){}}
 function res(t){t=String(t).toLowerCase();var ps=t.split("-"),b=ps[0],sc=null,rg=null,i;
 for(i=1;i<ps.length;i++){if(ps[i].length===4)sc=ps[i];else if(ps[i].length===2)rg=ps[i]}

@@ -125,6 +125,19 @@ check('?hl=en overrides German',        { languages: ['de-DE'], search: '?hl=en'
   } else pass++;
 }
 
+// ---- ?ref= / utm tags must survive too, or store clicks lose where they came from
+if (LOCALES.includes('de')) {
+  for (const [search, want] of [
+    ['?ref=welcome', '/de/?ref=welcome#pricing'],
+    ['?hl=de&ref=settings', '/de/?ref=settings#pricing'],
+    ['?hl=de', '/de/#pricing'],
+  ]) {
+    const r = run({ languages: ['de-DE'], search, hash: '#pricing' });
+    if (r.to !== want) failures.push(`query ${search}: got ${r.to} want ${want}`);
+    else pass++;
+  }
+}
+
 if (failures.length) {
   console.error(`\ndetector: ${failures.length} failure(s), ${pass} passed:\n`);
   console.error(failures.join('\n'));

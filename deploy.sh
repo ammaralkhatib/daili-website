@@ -198,6 +198,14 @@ if [ -n "$css" ]; then
   fi
 fi
 
+# A real page load is a GET, and nginx can answer that one itself while HEAD
+# (curl -I, above) still reaches Apache with every header. Only a warning: the
+# pages work, and the fix is a Plesk setting, not a roll back.
+if ! curl -s -o /dev/null -D - --max-time 30 --retry 3 --retry-delay 2 --retry-all-errors https://daili.app/ | grep -qi '^content-security-policy'; then
+  echo "  WARN the security headers (.htaccess) are missing on a normal page load:"
+  echo "       nginx serves the pages directly. Plesk > daili.app > Apache & nginx Settings."
+fi
+
 if [ "$fail" != 0 ]; then
   echo "SMOKE FAILED — roll back with:"
   echo "  ssh $HOST \"rm -rf $DOC && cp -a $DOC.prev $DOC\""
