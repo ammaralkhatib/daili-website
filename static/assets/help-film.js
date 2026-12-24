@@ -83,9 +83,9 @@
   full.type = "button";
   full.setAttribute("aria-label", fig.getAttribute("data-full"));
   full.appendChild(link.querySelector(".help-zoom svg"));
-  // The film of another language says so (build.mjs: data-note).
-  var note = fig.getAttribute("data-note") && el("p", "help-film-note", stage);
-  if (note) note.textContent = fig.getAttribute("data-note");
+  // The film of another language says so (build.mjs); in full screen it hides.
+  var note = fig.querySelector(".help-film-note");
+  if (note) stage.appendChild(note);
   var say = el("p", "help-film-say");
   say.setAttribute("aria-hidden", "true"); // the same words stand in the steps
   say.setAttribute("data-n", 1);
@@ -303,7 +303,6 @@
     }).catch(function () {
       // A picture is missing: the page's own picture stays, without a film.
       glass.remove(); bar.remove(); say.remove();
-      if (note) note.remove();
       steps.forEach(function (s) { s.b.disabled = true; });
     });
   }

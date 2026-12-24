@@ -1453,8 +1453,8 @@ function helpFilmFigure(h, a) {
   const { ui } = h;
   const figure = helpPictureFigure({ src: url(film.scenes[0].file), alt: a.title, w: film.w, h: film.h, ui, cls: 'help-stage help-film', lazy: false });
   return figure
-    .replace('<figure ', () => `<figure data-play="${escapeHtml(ui.filmPlay)}" data-pause="${escapeHtml(ui.filmPause)}" data-again="${escapeHtml(ui.filmAgain)}" data-full="${escapeHtml(ui.enlarge)}" data-close="${escapeHtml(ui.close)}"${from ? ` data-note="${escapeHtml(ui.filmEnglish)}"` : ''} `)
-    .replace('</figure>', () => `  <script type="application/json" class="help-film-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>\n  </figure>`);
+    .replace('<figure ', () => `<figure data-play="${escapeHtml(ui.filmPlay)}" data-pause="${escapeHtml(ui.filmPause)}" data-again="${escapeHtml(ui.filmAgain)}" data-full="${escapeHtml(ui.enlarge)}" data-close="${escapeHtml(ui.close)}" `)
+    .replace('</figure>', () => `${from ? `  <p class="help-film-note">${escapeHtml(ui.filmEnglish)}</p>\n  ` : ''}  <script type="application/json" class="help-film-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>\n  </figure>`);
 }
 
 /**

@@ -1190,7 +1190,7 @@ for (const loc of LOCALES) {
       if (!player || !data) { fail(out, 'has a film in help/films, but not its data and its player'); continue; }
       // The English film in another language says so under it, and only there.
       const borrowed = films.get(a.id).from === 'en';
-      if (/<figure [^>]*data-note="[^"]+"/.test(html) !== borrowed) fail(out, borrowed ? 'shows the English film without saying so' : 'says that its own film is in English');
+      if (/<p class="help-film-note">[^<]+<\/p>/.test(html) !== borrowed) fail(out, borrowed ? 'shows the English film without saying so' : 'says that its own film is in English');
       if (!fs.existsSync(path.join(DIST, player))) fail(out, `names ${player}, which is not there`);
       for (const { file } of JSON.parse(data).scenes) {
         if (file && !fs.existsSync(path.join(DIST, file.split('?')[0]))) fail(out, `its film names ${file}, which is not there`);
