@@ -1,0 +1,24 @@
+{
+  "w": 640,
+  "h": 1391,
+  "scenes": [
+    {"step": 1, "act": "start", "file": "00.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 1, "act": "scroll", "hold": 0.3, "file": "01.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 1, "act": "tap", "at": [0.6015, 0.6783], "hold": 0.5, "file": "02.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 2, "act": "scroll", "hold": 0.4, "file": "03.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 2, "act": "tap", "at": [0.2985, 0.5617], "hold": 0.8, "file": "04.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 3, "act": "tap", "at": [0.5, 0.4937], "file": "05.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.6172},
+    {"step": 3, "act": "tap", "at": [0.5, 0.7301], "file": "06.webp", "box": [22, 966, 596, 95], "enter": "fade"},
+    {"step": 3, "act": "type", "file": "07.webp", "box": [52, 992, 566, 334], "enter": "fade"},
+    {"step": 3, "act": "type", "file": "08.webp", "box": [82, 992, 476, 92], "enter": "fade"},
+    {"step": 3, "act": "type", "hold": 0.3, "file": "09.webp", "box": [100, 992, 457, 92], "enter": "fade"},
+    {"step": 3, "act": "tap", "at": [0.0864, 0.841], "hold": 0.6, "file": "10.webp", "box": [0, 0, 540, 1201], "enter": "fade"},
+    {"step": 3, "act": "tap", "at": [0.8091, 0.9205], "hold": 1.0, "file": "11.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 4, "act": "tap", "at": [0.2057, 0.4728], "hold": 1.0, "file": "12.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.6172},
+    {"step": 4, "act": "tap", "at": [0.8091, 0.9205], "hold": 0.4, "file": "13.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 4, "act": "tap", "at": [0.7818, 0.4728], "hold": 1.0, "file": "14.webp", "box": [226, 14, 337, 798], "enter": "fade"},
+    {"step": 4, "act": "point", "at": [0.6841, 0.5209], "hold": 0.8},
+    {"step": 5, "act": "cut", "file": "16.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 5, "act": "drag", "at": [0.8818, 0.4728], "to": [0.8818, 0.2728], "hold": 1.2, "file": "17.webp", "box": [40, 348, 193, 334], "enter": "fade"}
+  ]
+}

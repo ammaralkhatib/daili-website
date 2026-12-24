@@ -9,9 +9,9 @@ translatedFrom: 2026-11-23
 ---
 Das Rezept steht auf Papier oder in einem Screenshot? daili tippt es für dich ab.
 
-![Der Bildschirm Rezepte mit dem geöffneten Menü +. Aus einem Foto ist eingekreist.](meals-photo)
+![Der Bildschirm Rezepte mit dem geöffneten Menü +. Von einem Foto ist eingekreist.](meals-photo)
 
-1. Tippe auf dem Startbildschirm auf **Rezepte**, dann auf **+** und auf **Aus einem Foto**.
+1. Tippe auf dem Startbildschirm auf **Rezepte**, dann auf **+** und auf **Von einem Foto**.
 2. Tippe auf **Foto aufnehmen** oder **Aus der Mediathek wählen**. Aus der Mediathek wählst du bis zu 5 Bilder von einem Rezept.
 3. Prüf die Bilder aus der Mediathek und tippe dann auf **Dieses Foto lesen** oder **3 Bilder lesen**.
 4. Das Formular **Neues Rezept** öffnet sich schon ausgefüllt. Prüf die Mengen und tippe dann auf **Erstellen**.

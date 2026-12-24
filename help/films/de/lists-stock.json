@@ -1,0 +1,23 @@
+{
+  "w": 640,
+  "h": 1391,
+  "scenes": [
+    {"step": 1, "act": "start", "file": "00.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 1, "act": "tap", "at": [0.1478, 0.3771], "file": "01.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 1, "act": "tap", "at": [0.8977, 0.9174], "hold": 0.5, "file": "02.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.6213},
+    {"step": 1, "act": "tap", "at": [0.5, 0.8217], "hold": 0.5, "file": "03.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 1, "act": "point", "at": [0.5, 0.3755], "hold": 0.8, "file": "04.webp", "box": [182, 326, 17, 50], "enter": "fade"},
+    {"step": 1, "act": "tap", "at": [0.8393, 0.9205], "hold": 0.8, "file": "05.webp", "box": [0, 0, 640, 1391], "enter": "pop"},
+    {"step": 2, "act": "tap", "at": [0.1204, 0.5915], "hold": 0.2, "file": "06.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 2, "act": "hold", "hold": 0.1, "file": "07.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 2, "act": "tap", "at": [0.3818, 0.9289], "file": "08.webp", "box": [0, 944, 640, 447], "enter": "fade"},
+    {"step": 2, "act": "type", "file": "09.webp", "box": [0, 0, 388, 1317], "enter": "fade"},
+    {"step": 2, "act": "type", "file": "10.webp", "box": [112, 1268, 24, 49], "enter": "fade"},
+    {"step": 2, "act": "type", "file": "11.webp", "box": [0, 0, 388, 1317], "enter": "fade"},
+    {"step": 2, "act": "tap", "at": [0.9011, 0.9289], "hold": 0.8, "file": "12.webp", "box": [0, 498, 640, 819], "enter": "fade"},
+    {"step": 3, "act": "tap", "at": [0.1874, 0.4226], "hold": 1.4, "file": "13.webp", "box": [2, 498, 637, 818], "enter": "fade"},
+    {"step": 4, "act": "cut", "hold": 0.6, "file": "14.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 4, "act": "tap", "at": [0.1136, 0.431], "hold": 1.0, "file": "15.webp", "box": [0, 194, 640, 1040], "enter": "fade"},
+    {"step": 4, "act": "cut", "hold": 1.4, "file": "16.webp", "box": [0, 0, 640, 1391], "enter": "cut"}
+  ]
+}
