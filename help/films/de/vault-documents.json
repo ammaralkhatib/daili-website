@@ -1,0 +1,23 @@
+{
+  "w": 640,
+  "h": 1391,
+  "scenes": [
+    {"step": 1, "act": "start", "file": "00.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 1, "act": "scroll", "hold": 0.3, "file": "01.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 1, "act": "tap", "at": [0.1635, 0.5324], "hold": 0.6, "file": "02.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 1, "act": "tap", "at": [0.1891, 0.3235], "hold": 0.8, "file": "03.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 2, "act": "cut", "file": "04.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 2, "act": "tap", "at": [0.8977, 0.9174], "hold": 0.6, "file": "05.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.5146},
+    {"step": 2, "act": "tap", "at": [0.5, 0.6276], "file": "06.webp", "box": [0, 0, 388, 42], "enter": "fade"},
+    {"step": 2, "act": "type", "file": "07.webp", "box": [0, 0, 557, 941], "enter": "fade"},
+    {"step": 2, "act": "type", "hold": 0.4, "file": "08.webp", "box": [122, 850, 435, 91], "enter": "fade"},
+    {"step": 2, "act": "tap", "at": [0.8091, 0.9205], "hold": 1.2, "file": "09.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 3, "act": "tap", "at": [0.6709, 0.3235], "hold": 0.8, "file": "10.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 3, "act": "tap", "at": [0.8977, 0.9174], "hold": 0.8, "file": "11.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.6611},
+    {"step": 3, "act": "tap", "at": [0.2897, 0.8222], "hold": 1.4, "file": "12.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 4, "act": "tap", "at": [0.9091, 0.1778], "hold": 0.8, "file": "13.webp", "box": [178, 258, 462, 370], "enter": "fade"},
+    {"step": 4, "act": "tap", "at": [0.6841, 0.2259], "hold": 1.2, "file": "14.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.704},
+    {"step": 5, "act": "cut", "file": "15.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 5, "act": "tap", "at": [0.4295, 0.1747], "hold": 1.6, "file": "16.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.7113}
+  ]
+}
