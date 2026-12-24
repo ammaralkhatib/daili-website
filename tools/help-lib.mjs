@@ -718,7 +718,9 @@ export function mediaFor(help, id) {
  * A scene with `since` belongs to a step the article only has from that app
  * version on (help-next/); until then it is left out, so one film fits both
  * texts. Such scenes come last. A film with `since` on EVERY scene shows screens
- * only that version has: the page keeps the plain picture until then.
+ * only that version has: the page keeps the plain picture until then. A film
+ * with `"until": "x.y.z"` beside its scenes shows screens that version no longer
+ * has: from then on the page is back to the plain picture, until it is made new.
  * Returns a Map: article id -> { w, h, scenes }.
  */
 export function loadFilms({ root, locale, articles, errors, liveVersion }) {
@@ -741,8 +743,10 @@ export function loadFilms({ root, locale, articles, errors, liveVersion }) {
     if (all.some((s, i) => i && all[i - 1].since !== undefined && s.since === undefined)) at('scenes with "since" must come last');
     const scenes = all.filter((s) => !later(s)).map(({ since, ...s }) => s);
     const waits = all.length > 0 && scenes.length === 0;
+    if (film.until !== undefined && !/^\d+\.\d+\.\d+$/.test(film.until)) at('"until" must be a version like 1.21.0');
+    const over = film.until !== undefined && !!liveVersion && compareVersions(film.until, liveVersion) <= 0;
     const told = [...new Set(scenes.map((s) => s.step))];
-    if (!waits && told.join() !== Array.from({ length: steps }, (_, i) => i + 1).join()) {
+    if (!waits && !over && told.join() !== Array.from({ length: steps }, (_, i) => i + 1).join()) {
       at(`tells step ${told.join(', ')}, but the article has ${steps} step(s) — a film shows every step, in order`);
     }
     if (!Number.isInteger(film.w) || !Number.isInteger(film.h)) at('needs integer "w" and "h"');
@@ -753,7 +757,8 @@ export function loadFilms({ root, locale, articles, errors, liveVersion }) {
     for (const f of used) if (!there.includes(f)) at(`names ${f}, which is not in static/help/media/${locale}/films/${id}/`);
     for (const f of there) if (!used.has(f)) at(`does not use static/help/media/${locale}/films/${id}/${f}`);
     known.add(id);
-    if (!waits) films.set(id, { ...film, scenes });
+    const { until, ...rest } = film;
+    if (!waits && !over) films.set(id, { ...rest, scenes });
   }
   for (const id of fs.existsSync(mediaDir) ? fs.readdirSync(mediaDir) : []) {
     if (!id.startsWith('.') && !known.has(id)) errors.push(`static/help/media/${locale}/films/${id}/:1  has no help/films/${locale}/${id}.json`);

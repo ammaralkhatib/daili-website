@@ -1,6 +1,7 @@
 {
   "w": 640,
   "h": 1391,
+  "until": "1.21.0",
   "scenes": [
     {"step": 1, "act": "start", "file": "00.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
     {"step": 1, "act": "tap", "at": [0.5, 0.6067], "file": "01.webp", "box": [0, 0, 640, 1391], "enter": "push"},
