@@ -108,6 +108,8 @@ writes `help/en.json`, which the app downloads for its Help screen and tips.
   list into buttons; `static/assets/help-film.js` plays it. A film must show
   every step of that list, so a changed step count needs a new film
   (`check-help` says so). A locale without a film keeps the plain picture.
+  The app plays the same film: `help/<locale>.json` carries it as `film` of the
+  article. Its player and `help-film.js` must keep the same times.
 - Every article needs a `media` picture. The one exception is
   `mediaPending: <reason>` (≤ 80 chars, never together with `media`), for a
   picture the help-shots tool can't take (the phone's home screen, a

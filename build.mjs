@@ -1608,9 +1608,18 @@ function helpTurn(a, loc) {
  * what is newer than itself. Image blocks become absolute URLs with their size
  * (the locale's own picture if it has one, else the English one), so the app
  * can lay a picture out before it has loaded. Tip and checklist titles are the
- * locale's words; everything else comes from English.
+ * locale's words; everything else comes from English. An article with a film in
+ * this locale carries it as `film` ({ w, h, base, scenes }, the picture names
+ * relative to `base`); an app that does not know the field shows the picture.
  */
 function buildHelpJson(h) {
+  const film = (id) => {
+    const film = helpFilmOf(h, id);
+    if (!film) return {};
+    const dir = `/help/media/${h.locale}/films/${id}/`;
+    const name = (f) => helpMediaUrl(`films/${id}/${f}`, h.locale).slice(dir.length);
+    return { film: { w: film.w, h: film.h, base: `${BASE_URL}${dir}`, scenes: film.scenes.map((s) => (s.file ? { ...s, file: name(s.file) } : s)) } };
+  };
   const src = (id, key = 'file') => {
     const { m, locale } = mediaFor(h, id);
     return `${BASE_URL}${helpMediaUrl(m[key], locale)}`;
@@ -1635,7 +1644,7 @@ function buildHelpJson(h) {
     articles: arts.map((a) => ({
       id: a.id, topic: a.topic, title: a.title, summary: a.summary, keywords: a.keywords,
       routes: a.routes, tryIt: a.tryIt, since: a.since, updated: a.updated,
-      blocks: a.blocks.map(block), related: a.related,
+      blocks: a.blocks.map(block), related: a.related, ...film(a.id),
     })),
     tips: arts.filter((a) => a.tip).map((a) => ({
       id: a.id, article: a.id, title: a.tip.title, body: a.tip.body, skipIf: a.tip.skipIf,

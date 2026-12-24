@@ -1274,6 +1274,19 @@ for (const loc of LOCALES) {
           fail(jsonRel, `${a.id}: image src "${b.src}" is not an absolute help media URL (en or ${loc}) with ?v=`);
         }
       }
+      // Its film, for the app: the locale's own, every picture there with ?v=,
+      // and never one the page does not have.
+      const films = helpAll.byLocale.get(loc).films;
+      if (Boolean(a.film) !== films.has(a.id)) fail(jsonRel, `${a.id}: ${a.film ? 'has a film that help/films does not have' : 'its film is missing'}`);
+      if (!a.film) continue;
+      const base = `https://daili.app/help/media/${loc}/films/${a.id}/`;
+      if (a.film.base !== base) fail(jsonRel, `${a.id}: film base is "${a.film.base}", expected ${base}`);
+      if (a.film.scenes.length !== films.get(a.id).scenes.length) fail(jsonRel, `${a.id}: its film lost scenes`);
+      for (const { file } of a.film.scenes) {
+        if (file && (!/^[^/?]+\?v=[0-9a-f]{8}$/.test(file) || !fs.existsSync(path.join(DIST, base.slice('https://daili.app'.length), file.split('?')[0])))) {
+          fail(jsonRel, `${a.id}: film picture "${file}" is not there, or has no ?v=`);
+        }
+      }
     }
     // Every locale carries the same articles, tips and checklist rows as English.
     const shape = (x) => JSON.stringify([(x.articles || []).map((a) => a.id), (x.tips || []).map((t) => t.id), (x.checklist || []).map((c) => c.article)]);
