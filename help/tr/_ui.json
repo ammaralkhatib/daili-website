@@ -33,6 +33,7 @@
   "filmPlay": "Filmi oynat",
   "filmPause": "Filmi duraklat",
   "filmAgain": "Yeniden oynat",
+  "filmEnglish": "Film İngilizce",
   "topics": {
     "start": { "title": "Başlarken", "summary": "daili'deki ilk dakikaların: ana ekran ve temel bilgiler." },
     "family": { "title": "Aile ve gruplar", "summary": "İnsanları davet et, telefonu olmayan çocukları ekle ve gruplar arasında geçiş yap." },

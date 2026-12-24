@@ -1170,6 +1170,8 @@ for (const loc of LOCALES) {
   // every picture it names is there; no other help page loads the player.
   for (const loc of HELP_LOCALES) {
     const films = helpAll.byLocale.get(loc).films;
+    // A film in English is a film everywhere: the locale's own or the English one.
+    for (const id of helpAll.en.films.keys()) if (!films.has(id)) fail(`help/films/${loc}`, `${id}: has a film in English, but none here`);
     for (const out of helpOutsFor(loc)) {
       const html = read(path.join(DIST, out));
       const player = (html.match(/<script src="(\/assets\/help-film\.[0-9a-f]{8}\.js)" defer><\/script>/) || [])[1];
@@ -1186,6 +1188,9 @@ for (const loc of LOCALES) {
         if (!(i === 0 && m.h / m.w > 1.8) && !html.includes(`/${m.file}`)) fail(out, `lost its picture ${b.media} to the film`);
       }
       if (!player || !data) { fail(out, 'has a film in help/films, but not its data and its player'); continue; }
+      // The English film in another language says so under it, and only there.
+      const borrowed = films.get(a.id).from === 'en';
+      if (/<figure [^>]*data-note="[^"]+"/.test(html) !== borrowed) fail(out, borrowed ? 'shows the English film without saying so' : 'says that its own film is in English');
       if (!fs.existsSync(path.join(DIST, player))) fail(out, `names ${player}, which is not there`);
       for (const { file } of JSON.parse(data).scenes) {
         if (file && !fs.existsSync(path.join(DIST, file.split('?')[0]))) fail(out, `its film names ${file}, which is not there`);
@@ -1274,12 +1279,14 @@ for (const loc of LOCALES) {
           fail(jsonRel, `${a.id}: image src "${b.src}" is not an absolute help media URL (en or ${loc}) with ?v=`);
         }
       }
-      // Its film, for the app: the locale's own, every picture there with ?v=,
+      // Its film, for the app: the locale's own or the English one, every picture there with ?v=,
       // and never one the page does not have.
       const films = helpAll.byLocale.get(loc).films;
       if (Boolean(a.film) !== films.has(a.id)) fail(jsonRel, `${a.id}: ${a.film ? 'has a film that help/films does not have' : 'its film is missing'}`);
       if (!a.film) continue;
-      const base = `https://daili.app/help/media/${loc}/films/${a.id}/`;
+      const lang = films.get(a.id).from || loc;
+      if (a.film.lang !== lang) fail(jsonRel, `${a.id}: its film says it is in "${a.film.lang}", expected "${lang}"`);
+      const base = `https://daili.app/help/media/${lang}/films/${a.id}/`;
       if (a.film.base !== base) fail(jsonRel, `${a.id}: film base is "${a.film.base}", expected ${base}`);
       if (a.film.scenes.length !== films.get(a.id).scenes.length) fail(jsonRel, `${a.id}: its film lost scenes`);
       for (const { file } of a.film.scenes) {

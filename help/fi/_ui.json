@@ -33,6 +33,7 @@
   "filmPlay": "Toista filmi",
   "filmPause": "Keskeytä filmi",
   "filmAgain": "Toista uudelleen",
+  "filmEnglish": "Video on englanniksi",
   "topics": {
     "start": { "title": "Aloittaminen", "summary": "Ensimmäiset minuuttisi dailissa: aloitusnäyttö ja perusasiat." },
     "family": { "title": "Perhe ja ryhmät", "summary": "Kutsu ihmisiä, lisää lapset ilman puhelinta ja vaihda ryhmästä toiseen." },

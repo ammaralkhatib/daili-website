@@ -33,6 +33,7 @@
   "filmPlay": "Filmpje afspelen",
   "filmPause": "Filmpje pauzeren",
   "filmAgain": "Opnieuw afspelen",
+  "filmEnglish": "Film in het Engels",
   "topics": {
     "start": { "title": "Aan de slag", "summary": "Je eerste minuten in daili: het startscherm en de basis." },
     "family": { "title": "Gezin & groepen", "summary": "Mensen uitnodigen, kinderen zonder telefoon toevoegen en wisselen tussen groepen." },

@@ -1437,7 +1437,8 @@ const isPhoneScreen = (m) => m.h / m.w > 1.8;
 let helpFilmHref = '';
 
 /** The film of an article in this locale (help/films/<locale>/<id>.json, made
- *  by the app repo's tool/help-shots.sh --films), or undefined. */
+ *  by the app repo's tool/help-shots.sh --films), the English one with
+ *  `from: 'en'` when the locale has none, or undefined. */
 const helpFilmOf = (h, id) => h.films?.get(id);
 
 /**
@@ -1446,13 +1447,13 @@ const helpFilmOf = (h, id) => h.films?.get(id);
  * script that picture stays.
  */
 function helpFilmFigure(h, a) {
-  const film = helpFilmOf(h, a.id);
-  const url = (f) => helpMediaUrl(`films/${a.id}/${f}`, h.locale);
+  const { from, ...film } = helpFilmOf(h, a.id);
+  const url = (f) => helpMediaUrl(`films/${a.id}/${f}`, from || h.locale);
   const data = { ...film, scenes: film.scenes.map((s) => (s.file ? { ...s, file: url(s.file) } : s)) };
   const { ui } = h;
   const figure = helpPictureFigure({ src: url(film.scenes[0].file), alt: a.title, w: film.w, h: film.h, ui, cls: 'help-stage help-film', lazy: false });
   return figure
-    .replace('<figure ', () => `<figure data-play="${escapeHtml(ui.filmPlay)}" data-pause="${escapeHtml(ui.filmPause)}" data-again="${escapeHtml(ui.filmAgain)}" data-full="${escapeHtml(ui.enlarge)}" data-close="${escapeHtml(ui.close)}" `)
+    .replace('<figure ', () => `<figure data-play="${escapeHtml(ui.filmPlay)}" data-pause="${escapeHtml(ui.filmPause)}" data-again="${escapeHtml(ui.filmAgain)}" data-full="${escapeHtml(ui.enlarge)}" data-close="${escapeHtml(ui.close)}"${from ? ` data-note="${escapeHtml(ui.filmEnglish)}"` : ''} `)
     .replace('</figure>', () => `  <script type="application/json" class="help-film-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>\n  </figure>`);
 }
 
@@ -1608,17 +1609,18 @@ function helpTurn(a, loc) {
  * what is newer than itself. Image blocks become absolute URLs with their size
  * (the locale's own picture if it has one, else the English one), so the app
  * can lay a picture out before it has loaded. Tip and checklist titles are the
- * locale's words; everything else comes from English. An article with a film in
- * this locale carries it as `film` ({ w, h, base, scenes }, the picture names
- * relative to `base`); an app that does not know the field shows the picture.
+ * locale's words; everything else comes from English. An article with a film
+ * carries it as `film` ({ w, h, lang, base, scenes }, the picture names relative
+ * to `base`; `lang` is "en" where the locale has no film of its own); an app that does not know the field shows the picture.
  */
 function buildHelpJson(h) {
   const film = (id) => {
     const film = helpFilmOf(h, id);
     if (!film) return {};
-    const dir = `/help/media/${h.locale}/films/${id}/`;
-    const name = (f) => helpMediaUrl(`films/${id}/${f}`, h.locale).slice(dir.length);
-    return { film: { w: film.w, h: film.h, base: `${BASE_URL}${dir}`, scenes: film.scenes.map((s) => (s.file ? { ...s, file: name(s.file) } : s)) } };
+    const lang = film.from || h.locale;
+    const dir = `/help/media/${lang}/films/${id}/`;
+    const name = (f) => helpMediaUrl(`films/${id}/${f}`, lang).slice(dir.length);
+    return { film: { w: film.w, h: film.h, lang, base: `${BASE_URL}${dir}`, scenes: film.scenes.map((s) => (s.file ? { ...s, file: name(s.file) } : s)) } };
   };
   const src = (id, key = 'file') => {
     const { m, locale } = mediaFor(h, id);

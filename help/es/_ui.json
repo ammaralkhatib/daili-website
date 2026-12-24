@@ -34,6 +34,7 @@
   "filmPlay": "Reproducir el vídeo",
   "filmPause": "Pausar el vídeo",
   "filmAgain": "Reproducir otra vez",
+  "filmEnglish": "Vídeo en inglés",
   "topics": {
     "start": { "title": "Primeros pasos", "summary": "Tus primeros minutos en daili: la pantalla de inicio y lo básico." },
     "family": { "title": "Familia y grupos", "summary": "Invita a gente, añade niños sin teléfono y cambia entre grupos." },

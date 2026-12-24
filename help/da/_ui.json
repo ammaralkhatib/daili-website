@@ -33,6 +33,7 @@
   "filmPlay": "Afspil filmen",
   "filmPause": "Sæt filmen på pause",
   "filmAgain": "Afspil igen",
+  "filmEnglish": "Film på engelsk",
   "topics": {
     "start": { "title": "Kom i gang", "summary": "Dine første minutter i daili: startskærmen og det grundlæggende." },
     "family": { "title": "Familie & grupper", "summary": "Inviter folk, tilføj børn uden telefon, og skift mellem grupper." },

@@ -107,7 +107,8 @@ writes `help/en.json`, which the app downloads for its Help screen and tips.
   one shows the film in place of its first picture and turns its first numbered
   list into buttons; `static/assets/help-film.js` plays it. A film must show
   every step of that list, so a changed step count needs a new film
-  (`check-help` says so). A locale without a film keeps the plain picture.
+  (`check-help` says so). A locale without its own film shows the
+  English one with "Film in English" under it (`filmEnglish` in `_ui.json`).
   The app plays the same film: `help/<locale>.json` carries it as `film` of the
   article. Its player and `help-film.js` must keep the same times.
 - Every article needs a `media` picture. The one exception is

@@ -34,6 +34,7 @@
   "filmPlay": "Riproduci il filmato",
   "filmPause": "Metti in pausa il filmato",
   "filmAgain": "Riproduci di nuovo",
+  "filmEnglish": "Film in inglese",
   "topics": {
     "start": { "title": "Primi passi", "summary": "I tuoi primi minuti in daili: la schermata iniziale e le basi." },
     "family": { "title": "Famiglia e gruppi", "summary": "Invita persone, aggiungi bambini senza telefono e passa da un gruppo all’altro." },

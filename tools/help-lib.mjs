@@ -761,6 +761,23 @@ export function loadFilms({ root, locale, articles, errors, liveVersion }) {
   return films;
 }
 
+/** How many steps the film of this article has to tell. */
+const stepCount = (a) => a.blocks.find((b) => b.type === 'steps')?.items.length || 0;
+
+/**
+ * A language shows the English film where it has none of its own (Ammar
+ * 2026-12-24), with `from: 'en'` in it: the page says "Film in English" under
+ * it. The steps beside it are the language's own, so their number must match.
+ */
+function borrowFilms(h, en) {
+  for (const [id, film] of en.films) {
+    if (h.films.has(id)) continue;
+    const mine = h.articles.find((a) => a.id === id);
+    const theirs = en.articles.find((a) => a.id === id);
+    if (mine && stepCount(mine) === stepCount(theirs)) h.films.set(id, { ...film, from: 'en' });
+  }
+}
+
 /**
  * `liveVersion` picks the waiting texts that are due (see nextVersions); without
  * it only help/ is read.
@@ -809,6 +826,7 @@ export function loadAllHelp({ root, topics, icons, helpLocales = ['en'], locales
     byLocale.set(code, t);
   }
   for (const [code, h] of byLocale) h.films = loadFilms({ root, locale: code, articles: h.articles, errors, liveVersion });
+  for (const [code, h] of byLocale) if (code !== 'en') borrowFilms(h, en);
   const built = helpLocales.filter((c) => byLocale.has(c)).map((c) => byLocale.get(c));
   return { en, byLocale, built, errors, warnings, notes };
 }

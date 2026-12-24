@@ -758,6 +758,8 @@ html.help-center{--page-max:1240px;--help-top:92px;scroll-padding-top:var(--help
 .help-film-dots{flex:1;display:flex;gap:5px}
 .help-film-dots i{flex:1;height:5px;border-radius:9px;background:var(--mint-strong);overflow:hidden}
 .help-film-dots u{display:block;height:100%;background:var(--forest);border-radius:9px;transform:scaleX(0);transform-origin:left}
+.help-article .help-film-note{margin:0;padding-top:8px;text-align:center;color:var(--muted);font-size:.88rem;line-height:1.4}
+.help-film-full .help-film-note{display:none}
 /* the step that plays, in words: above the phone when the steps stand under
    the film, and always in full screen */
 .help-film-say{display:none}

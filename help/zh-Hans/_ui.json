@@ -32,6 +32,7 @@
   "filmPlay": "播放影片",
   "filmPause": "暂停影片",
   "filmAgain": "重新播放",
+  "filmEnglish": "视频为英文",
   "topics": {
     "start": { "title": "入门", "summary": "刚开始用 daili 的几分钟：主页和基本操作。" },
     "family": { "title": "家庭和群组", "summary": "邀请家人，添加没有手机的孩子，在群组之间切换。" },
