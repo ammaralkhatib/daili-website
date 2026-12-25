@@ -1569,8 +1569,9 @@ export const WEB_APP_URL = 'https://app.daili.app';
  * The home page's member count, in the members headline (home.members.h2a,
  * {count}), formatted per locale with Intl.NumberFormat.
  * Real, current user count — Ammar updates it by hand. Never round up.
+ * (2026-12-25: 4,417 accounts on the dashi page "Growth".)
  */
-export const MEMBERS_COUNT = 2000;
+export const MEMBERS_COUNT = 4400;
 
 /**
  * Real app-store reviews for the home page. The reviews section renders only
@@ -1711,12 +1712,17 @@ export const HERO_SCENES = [
 ];
 
 /**
- * The rating row under the hero buttons (home.hero.rating, {rating}).
- * Copy the real number from the store by hand. Never round up, never show a
- * number the store doesn't show. Set to null to hide the row.
- * (2026-10-22: Google Play shows 4.9; the App Store has no ratings yet.)
+ * The rating row under the hero buttons, one entry per store. `key` is the line
+ * in home.hero ({rating}); its screen-reader label is `<key>Alt`.
+ * Copy the real numbers from the stores by hand. Never round up. An empty list
+ * hides the row.
+ * (2026-12-25: Google Play shows 4.8, 52 ratings. The App Store shows one number
+ * per country; all 66 ratings together are 4.86.)
  */
-export const RATING = { value: 4.9, source: 'Google Play', url: 'https://play.google.com/store/apps/details?id=app.daili' };
+export const RATINGS = [
+  { key: 'ratingApple', value: 4.8, url: 'https://apps.apple.com/app/id6800427546' },
+  { key: 'rating', value: 4.8, url: 'https://play.google.com/store/apps/details?id=app.daili' },
+];
 
 /**
  * "Start the day together": every feature, one card each, in ONE horizontal

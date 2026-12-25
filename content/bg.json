@@ -65,6 +65,8 @@
       "lead": "Едно спокойно място за седмицата на семейството ти: календар, списъци, задачи, навици и бележки, които всички виждат. На всеки телефон, на китката и в браузъра.",
       "rating": "{rating} в Google Play",
       "ratingAlt": "Оценка {rating} от 5 в Google Play",
+      "ratingApple": "{rating} в App Store",
+      "ratingAppleAlt": "Оценка {rating} от 5 в App Store",
       "scenes": [
         {
           "id": "calendar",

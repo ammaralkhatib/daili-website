@@ -65,6 +65,8 @@
       "lead": "Un posto tranquillo per la settimana della tua famiglia: calendario, liste, attività, abitudini e note che vedono tutti. Su ogni telefono, al polso e nel browser.",
       "rating": "{rating} su Google Play",
       "ratingAlt": "Valutata {rating} su 5 su Google Play",
+      "ratingApple": "{rating} su App Store",
+      "ratingAppleAlt": "Valutata {rating} su 5 su App Store",
       "scenes": [
         {
           "id": "calendar",

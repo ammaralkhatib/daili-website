@@ -65,6 +65,8 @@
       "lead": "مكان هادئ واحد لأسبوع عائلتك: تقويم وقوائم ومهام وعادات وملاحظات يراها الجميع. على كل هاتف، وعلى معصمك، وفي المتصفح.",
       "rating": "{rating} على Google Play",
       "ratingAlt": "تقييم {rating} من 5 على Google Play",
+      "ratingApple": "{rating} على App Store",
+      "ratingAppleAlt": "تقييم {rating} من 5 على App Store",
       "scenes": [
         {
           "id": "calendar",

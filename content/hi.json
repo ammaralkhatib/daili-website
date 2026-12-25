@@ -65,6 +65,8 @@
       "lead": "आपके परिवार के हफ़्ते के लिए एक शांत जगह: कैलेंडर, लिस्ट, काम, आदतें और नोट्स, जो सबको दिखते हैं। हर फ़ोन पर, आपकी कलाई पर और ब्राउज़र में।",
       "rating": "Google Play पर {rating}",
       "ratingAlt": "Google Play पर 5 में से {rating} रेटिंग",
+      "ratingApple": "App Store पर {rating}",
+      "ratingAppleAlt": "App Store पर 5 में से {rating} रेटिंग",
       "scenes": [
         {
           "id": "calendar",

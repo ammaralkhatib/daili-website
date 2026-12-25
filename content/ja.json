@@ -65,6 +65,8 @@
       "lead": "家族の一週間を、ひとつの落ち着いた場所に。カレンダー、リスト、やること、習慣、メモをみんなで共有。どのスマホでも、手首でも、ブラウザーでも。",
       "rating": "Google Play で {rating}",
       "ratingAlt": "Google Play で5点中{rating}点の評価",
+      "ratingApple": "App Store で {rating}",
+      "ratingAppleAlt": "App Store で5点中{rating}点の評価",
       "scenes": [
         {
           "id": "calendar",

@@ -17,9 +17,6 @@
   <section class="hero" id="hero">
     <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i><i class="a4"></i><i class="a5"></i><div class="band"></div><div class="fade"></div></div>
     <div class="hero-copy wrap">
-      <div class="pills" data-hi>
-{{# hero.notes }}        <span class="pill">{{{ page.home.checkIcon }}}{{ . }}</span>
-{{/}}      </div>
       <h1>{{{ page.home.h1 }}}</h1>
       <p class="lead" data-hi>{{ home.hero.lead }}</p>
       <div class="hero-cta ctas badges" data-hi>
@@ -81,13 +78,13 @@
   </section>
 
   <section class="flow" id="workflows">
+    <div class="wrap flow-head">
+      <h2 class="h2" data-r>{{ home.flow.h2 }}</h2>
+      <p class="sub" data-r>{{ home.flow.sub }}</p>
+    </div>
     <div class="wrap flow-grid">
-      <div>
-        <h2 class="h2" data-r>{{ home.flow.h2 }}</h2>
-        <p class="sub" data-r>{{ home.flow.sub }}</p>
-        <div class="fl-list">
+      <div class="fl-list">
 {{{ page.home.flowList }}}
-        </div>
       </div>
       <div class="flow-vis">
 {{{ page.home.flowVis }}}
@@ -124,6 +121,9 @@
     <div class="wrap care-head"><h2 class="h2" data-r>{{ home.care.h2a }}<br>{{ home.care.h2b }}</h2><p class="sub" data-r>{{ home.care.sub }}</p></div>
   </section>
 {{{ page.home.reviews }}}
+  <div class="wrap pills" data-r>
+{{# hero.notes }}    <span class="pill">{{{ page.home.checkIcon }}}{{ . }}</span>
+{{/}}  </div>
   <section class="final" id="get">
     <div class="wrap">
       <h2 class="h2" data-r>{{ home.final.h2 }}</h2>

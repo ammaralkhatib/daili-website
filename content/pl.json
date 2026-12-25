@@ -65,6 +65,8 @@
       "lead": "Jedno spokojne miejsce na tydzień waszej rodziny: kalendarz, listy, zadania, nawyki i notatki, które widzą wszyscy. Na każdym telefonie, na nadgarstku i w przeglądarce.",
       "rating": "{rating} w Google Play",
       "ratingAlt": "Ocena {rating} na 5 w Google Play",
+      "ratingApple": "{rating} w App Store",
+      "ratingAppleAlt": "Ocena {rating} na 5 w App Store",
       "scenes": [
         {
           "id": "calendar",

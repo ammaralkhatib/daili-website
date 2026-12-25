@@ -263,7 +263,8 @@ a new one there and in the app's `tool/site-shots.json`. `--only shot-<name>`
 converts one screen.
 
 Apple's watch frame comes from Apple's design resources and may only be used
-with our screen in it, as it is: no tilt, no shadow, nothing over it. The empty
+with our screen in it, as it is: no tilt, no shadow, nothing over it (one
+exception on Ammar's word, 2026-12-25: the hero's leans 8°, `.hwatch`). The empty
 frame is not in this repo (`make-site-shots.py` says where it reads it).
 
 ## Adding a language

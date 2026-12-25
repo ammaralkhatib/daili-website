@@ -65,6 +65,8 @@
       "lead": "Ένας ήρεμος τόπος για την εβδομάδα της οικογένειας: ημερολόγιο, λίστες, εργασίες, συνήθειες και σημειώσεις για όλους. Σε κάθε κινητό, στον καρπό σου και στον browser.",
       "rating": "{rating} στο Google Play",
       "ratingAlt": "Βαθμολογία {rating} στα 5 στο Google Play",
+      "ratingApple": "{rating} στο App Store",
+      "ratingAppleAlt": "Βαθμολογία {rating} στα 5 στο App Store",
       "scenes": [
         {
           "id": "calendar",

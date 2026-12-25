@@ -65,6 +65,8 @@
       "lead": "把一家人的这一周放进一个安心的地方：日历、清单、待办、习惯和笔记，人人都看得到。每部手机上、手腕上、浏览器里都能用。",
       "rating": "Google Play 评分 {rating}",
       "ratingAlt": "Google Play 评分 {rating}（满分 5 分）",
+      "ratingApple": "App Store 评分 {rating}",
+      "ratingAppleAlt": "App Store 评分 {rating}（满分 5 分）",
       "scenes": [
         {
           "id": "calendar",

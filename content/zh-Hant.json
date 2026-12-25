@@ -65,6 +65,8 @@
       "lead": "把一家人的這一週放進一個安心的地方：行事曆、清單、待辦、習慣和筆記，人人都看得到。每支手機上、手腕上、瀏覽器裡都能用。",
       "rating": "Google Play 評分 {rating}",
       "ratingAlt": "Google Play 評分 {rating}（滿分 5 分）",
+      "ratingApple": "App Store 評分 {rating}",
+      "ratingAppleAlt": "App Store 評分 {rating}（滿分 5 分）",
       "scenes": [
         {
           "id": "calendar",

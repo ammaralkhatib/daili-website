@@ -65,6 +65,8 @@
       "lead": "Одно спокойное место для недели вашей семьи: календарь, списки, задачи, привычки и заметки, которые видят все. На каждом телефоне, на запястье и в браузере.",
       "rating": "{rating} в Google Play",
       "ratingAlt": "Оценка {rating} из 5 в Google Play",
+      "ratingApple": "{rating} в App Store",
+      "ratingAppleAlt": "Оценка {rating} из 5 в App Store",
       "scenes": [
         {
           "id": "calendar",

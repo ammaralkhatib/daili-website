@@ -65,6 +65,8 @@
       "lead": "Un loc liniștit pentru săptămâna familiei: calendar, liste, sarcini, obiceiuri și notițe pe care le vede toată lumea. Pe orice telefon, la încheietură și în browser.",
       "rating": "{rating} pe Google Play",
       "ratingAlt": "Evaluat cu {rating} din 5 pe Google Play",
+      "ratingApple": "{rating} în App Store",
+      "ratingAppleAlt": "Evaluat cu {rating} din 5 în App Store",
       "scenes": [
         {
           "id": "calendar",

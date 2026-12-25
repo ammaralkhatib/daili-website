@@ -65,6 +65,8 @@
       "lead": "Ett rolig sted for familiens uke: kalender, lister, oppgaver, vaner og notater som alle ser. På hver mobil, på håndleddet og i nettleseren.",
       "rating": "{rating} på Google Play",
       "ratingAlt": "Vurdert til {rating} av 5 på Google Play",
+      "ratingApple": "{rating} i App Store",
+      "ratingAppleAlt": "Vurdert til {rating} av 5 i App Store",
       "scenes": [
         {
           "id": "calendar",

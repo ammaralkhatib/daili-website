@@ -65,6 +65,8 @@
       "lead": "Satu tempat yang tenang untuk sepekan keluargamu: kalender, daftar, tugas, kebiasaan, dan catatan untuk semua. Di setiap ponsel, di pergelangan tangan, dan di browser.",
       "rating": "{rating} di Google Play",
       "ratingAlt": "Dinilai {rating} dari 5 di Google Play",
+      "ratingApple": "{rating} di App Store",
+      "ratingAppleAlt": "Dinilai {rating} dari 5 di App Store",
       "scenes": [
         {
           "id": "calendar",

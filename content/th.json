@@ -65,6 +65,8 @@
       "lead": "ที่เดียวที่สบายใจสำหรับทั้งสัปดาห์ของครอบครัว: ปฏิทิน รายการ สิ่งที่ต้องทำ นิสัย และโน้ต ที่ทุกคนเห็นด้วยกัน บนทุกมือถือ บนข้อมือ และในเบราว์เซอร์",
       "rating": "{rating} บน Google Play",
       "ratingAlt": "ได้คะแนน {rating} จาก 5 บน Google Play",
+      "ratingApple": "{rating} บน App Store",
+      "ratingAppleAlt": "ได้คะแนน {rating} จาก 5 บน App Store",
       "scenes": [
         {
           "id": "calendar",

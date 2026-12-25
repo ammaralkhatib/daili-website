@@ -65,6 +65,8 @@
       "lead": "Jedno klidné místo pro týden vaší rodiny: kalendář, seznamy, úkoly, návyky a poznámky, které vidí všichni. Na každém telefonu, na zápěstí i v prohlížeči.",
       "rating": "{rating} na Google Play",
       "ratingAlt": "Hodnocení {rating} z 5 na Google Play",
+      "ratingApple": "{rating} v App Store",
+      "ratingAppleAlt": "Hodnocení {rating} z 5 v App Store",
       "scenes": [
         {
           "id": "calendar",

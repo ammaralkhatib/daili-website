@@ -65,6 +65,8 @@
       "lead": "Yksi rauhallinen paikka perheen viikolle: kalenteri, listat, tehtävät, tavat ja muistiinpanot, jotka kaikki näkevät. Jokaisessa puhelimessa, ranteessa ja selaimessa.",
       "rating": "{rating} Google Playssa",
       "ratingAlt": "Arvio {rating}/5 Google Playssa",
+      "ratingApple": "{rating} App Storessa",
+      "ratingAppleAlt": "Arvio {rating}/5 App Storessa",
       "scenes": [
         {
           "id": "calendar",

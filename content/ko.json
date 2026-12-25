@@ -65,6 +65,8 @@
       "lead": "가족의 한 주를 담는 차분한 공간 하나. 캘린더, 목록, 할 일, 습관, 메모를 모두가 함께 봅니다. 모든 휴대폰에서, 손목에서, 브라우저에서.",
       "rating": "Google Play 평점 {rating}",
       "ratingAlt": "Google Play 평점 5점 만점에 {rating}점",
+      "ratingApple": "App Store 평점 {rating}",
+      "ratingAppleAlt": "App Store 평점 5점 만점에 {rating}점",
       "scenes": [
         {
           "id": "calendar",

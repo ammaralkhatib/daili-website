@@ -64,7 +64,7 @@ html.landing{--page-max:1240px;--page-gutter:24px}
 .home .phone .scr img{width:100%;height:100%;object-fit:cover}
 /* The Apple Watch: Apple's own picture, the real watch app already in it
    (tools/make-site-shots.py --watch). Apple's rules: as it is, upright, whole,
-   nothing over it, no shadow. 168 px beside a 300 px phone is its true size. */
+   nothing over it, no shadow; only the hero's is turned (.hwatch). 168 px beside a 300 px phone is its true size. */
 .home .watch{position:absolute;width:168px;aspect-ratio:336/528}
 .home .watch .ws{position:absolute;inset:0;display:block;width:100%;height:100%}
 /* The later screens: home.js fades them in (the bento's on its own timer, the hero's with the hero phone). */
@@ -87,17 +87,18 @@ html.landing{--page-max:1240px;--page-gutter:24px}
 .home .hero h1{font-size:clamp(46px,6.2vw,88px);font-weight:700;letter-spacing:-.045em;line-height:.96}
 .home .hero h1 .w{display:inline-block}
 .home .hero .lead{font-size:clamp(17px,1.55vw,21px);line-height:1.5;color:var(--ink2);max-width:40ch;margin:22px auto 0}
-/* The three notes sit above the headline again (round 4). */
-.home .pills{display:flex;justify-content:center;gap:8px;margin-bottom:26px;flex-wrap:wrap}
-.home .pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--ink2);padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid var(--line)}
+/* The three notes stand under the reviews (Ammar 2026-12-25). */
+.home .pills{display:flex;justify-content:center;gap:10px;padding:0 0 40px;flex-wrap:wrap}
+.home .pill{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:600;color:var(--ink2);padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid var(--line)}
 .home .pill svg{width:14px;height:14px;color:var(--leaf)}
 /* The three buttons, one height: the badges set it, the web button follows. */
 .home .hero-cta{display:flex;align-items:stretch;justify-content:center;gap:12px;margin-top:26px;flex-wrap:wrap}
 .home .hero-cta .web-btn{background:transparent}
 .home .hero-cta .web-btn:hover{background:rgba(255,255,255,.55)}
 .home .hero-cta .store-soon{text-align:center}
-/* The rating row: five stars, the last filled by the fraction, then the line. */
-.home .rating{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:14.5px;font-weight:600;color:var(--ink2)}
+/* The rating row, one per store: five stars, the last filled by the fraction, then the line. */
+.home .ratings{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;margin-top:22px}
+.home .rating{display:inline-flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;color:var(--ink2)}
 .home .rating:hover .rt{color:var(--ink)}
 .home .stars{display:inline-flex;gap:2px}
 .home .star{position:relative;width:18px;height:18px;color:#D5DBD3}
@@ -106,12 +107,14 @@ html.landing{--page-max:1240px;--page-gutter:24px}
 
 /* The stage holds the phone and the watch whole, at every width, so the
    "Works with" row always starts below them. */
-.home .stage{position:relative;z-index:3;height:656px;width:min(1180px,100%);margin:40px auto 0}
+.home .stage{position:relative;z-index:3;height:680px;width:min(1180px,100%);margin:40px auto 0}
 .home .stage .phone{position:absolute;left:50%;top:0;margin-left:-150px}
 .home .hphone .scr .hs{position:absolute;inset:0}
 .home .hphone .scr .hs:not([data-scene="0"]){visibility:hidden}
-/* beside the phone, below the inline-end card */
-.home .hwatch{inset-inline-start:calc(50% + 176px);top:340px;z-index:1}
+/* In front of the phone's bottom inline-end corner, turned a little outwards
+   (Ammar 2026-12-25). `rotate`, not transform: home.js moves it in with x. */
+.home .hwatch{inset-inline-start:calc(50% + 74px);top:392px;z-index:4;rotate:8deg}
+[dir="rtl"] .home .hwatch{rotate:-8deg}
 
 /* the floating Daili card */
 .home .fc{position:absolute;z-index:5;will-change:transform}
@@ -313,11 +316,16 @@ html.landing{--page-max:1240px;--page-gutter:24px}
 
 /* ---------- workflows ---------- */
 .home .flow{padding:150px 0 40px}
-.home .flow-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+/* Title, steps and phone fit on one screen under the header: the phone's
+   height is what the window leaves (--fh), its width follows (300 : 626), and
+   the six steps share exactly that height, so both columns start and end on
+   one line. */
+.home .flow{--fh:clamp(380px,calc(100svh - 268px),626px)}
+.home .flow-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:32px}
 .home .flow .h2{text-align:start}
-.home .flow .sub{text-align:start;margin-inline-start:0}
-.home .fl-list{display:flex;flex-direction:column;gap:12px;margin-top:40px;max-width:520px}
-.home .fl{display:block;width:100%;text-align:start;border:0;border-radius:22px;padding:18px 20px;background:#F1F3EE;font:inherit;color:inherit;cursor:pointer;transition:background .35s,box-shadow .35s}
+.home .flow .sub{text-align:start;margin-inline-start:0;margin-top:12px;max-width:none}
+.home .fl-list{display:flex;flex-direction:column;gap:clamp(6px,1.1svh,12px);min-height:var(--fh);max-width:520px}
+.home .fl{display:flex;flex-direction:column;justify-content:center;flex:1 1 auto;width:100%;text-align:start;border:0;border-radius:22px;padding:clamp(6px,1.2svh,14px) 20px;background:#F1F3EE;font:inherit;color:inherit;cursor:pointer;transition:background .35s,box-shadow .35s}
 .home .fl .tp{display:flex;align-items:center;gap:14px}
 .home .fl .ico{width:40px;height:40px}
 .home .fl b{flex:1;font-size:18px;font-weight:600;letter-spacing:-.015em}
@@ -332,11 +340,11 @@ html.landing{--page-max:1240px;--page-gutter:24px}
 .home .fl.on .desc span{padding-top:8px}
 .home .fl.on .prog .fg{animation:ring 6s linear forwards}
 @keyframes ring{to{stroke-dashoffset:0}}
-.home .flow-vis{position:relative;height:720px}
-/* The tint is 70 % of the phone's height, centred on it: the phone (top 40,
-   652 tall) sticks out above and below. */
-.home .flow-vis .bgc{position:absolute;inset-inline:0;top:138px;height:456px;border-radius:40px;transition:background .6s}
-.home .flow-vis .phone{position:absolute;left:50%;top:40px;width:300px;margin-left:-150px}
+.home .flow-vis{position:relative;height:var(--fh);align-self:center}
+/* The tint is 70 % of the phone's height, centred on it: the phone sticks out
+   above and below. */
+.home .flow-vis .bgc{position:absolute;inset-inline:0;top:15%;height:70%;border-radius:40px;transition:background .6s}
+.home .flow-vis .phone{--fw:calc(var(--fh)*300/626);position:absolute;left:50%;top:0;width:var(--fw);margin-left:calc(var(--fw)/-2)}
 .home .flow-vis .scr .sx{position:absolute;inset:0;opacity:0;transition:opacity .6s}
 .home .flow-vis .scr .sx.on{opacity:1}
 /* A clip fills the screen like a screenshot (590 × 1278, their shape; its status bar rows are blanked). */
@@ -345,7 +353,7 @@ html.landing{--page-max:1240px;--page-gutter:24px}
    runs for the clip's own length; the toast comes the moment the clip ends. */
 .home .fl.on.wait .prog .fg{animation-play-state:paused}
 .home .toast.go.now{animation-delay:0s}
-.home .toast{position:absolute;z-index:8;left:50%;top:560px;opacity:0;transform:translate(-10%,30px)}
+.home .toast{position:absolute;z-index:8;left:50%;top:83%;opacity:0;transform:translate(-10%,30px)}
 .home .toast.go{animation:toast .7s 2.1s cubic-bezier(.2,1.2,.4,1) forwards}
 @keyframes toast{to{opacity:1;transform:translate(-10%,0)}}
 
@@ -539,9 +547,9 @@ html.landing footer{margin-top:40px}
 @media (max-width:860px){
   .qr{display:none}
   .home .hero{padding-top:44px}
-  .home .stage{height:504px;margin-top:30px}
+  .home .stage{height:524px;margin-top:30px}
   .home .stage .phone{width:230px;margin-left:-115px}
-  .home .hwatch{width:129px;inset-inline-start:calc(50% + 131px);top:270px}
+  .home .hwatch{width:129px;inset-inline-start:calc(50% + 56px);top:304px}
   .home .fc-in{min-width:0;padding:8px;padding-inline-end:10px;gap:8px}
   .home .fc-tx b{font-size:12.5px}.home .fc-tx span{font-size:11px}
   .home .ico{width:28px;height:28px;border-radius:9px}.home .ico svg{width:15px;height:15px}
@@ -577,12 +585,10 @@ html.landing footer{margin-top:40px}
   .home .icard{margin-bottom:18px}
   .home .avs{height:180px}
   /* One column: title, film, then the steps, so a tapped step's film is in view. */
-  .home .flow-grid{grid-template-columns:1fr;gap:0}
-  .home .flow-grid>div:first-child{display:contents}
-  .home .flow-vis{order:1;height:612px;scroll-margin-top:56px}
-  .home .flow-vis .phone{width:256px;margin-left:-128px;top:36px}
-  .home .flow-vis .bgc{top:100px;height:380px}
-  .home .fl-list{order:2;gap:8px;margin-top:0;max-width:none}
+  .home .flow{--fh:534px}
+  .home .flow-grid{grid-template-columns:1fr;gap:42px;margin-top:36px}
+  .home .flow-vis{order:1;align-self:auto;scroll-margin-top:92px}
+  .home .fl-list{order:2;gap:8px;min-height:0;max-width:none}
   .home .fl{padding:12px 16px}
   .home .bento{grid-template-columns:1fr}
   .home .bx.span2{grid-column:auto}
@@ -601,8 +607,14 @@ html.landing footer{margin-top:40px}
   .home .day{padding-bottom:72px}
   .home .intel{padding-bottom:72px}
 }
-/* No room beside the phone: the watch has its own card further down. */
-@media (max-width:560px){.home .hwatch{display:none}}
+/* A low window (a small laptop): smaller steps, so all six still fit beside the phone. */
+@media (min-width:861px) and (max-height:720px){
+  .home .fl .ico{width:32px;height:32px}
+  .home .fl b{font-size:16px}
+  .home .fl .desc span{font-size:14px;line-height:1.4;padding-inline-start:46px}
+  .home .fl.on .desc span{padding-top:2px}
+}
+@media (max-width:560px){.home .hwatch{width:108px;inset-inline-start:calc(50% + 62px);top:330px}}
 @media (prefers-reduced-motion:reduce){
   .home .marq-track,.home .aurora i,.home .aurora .band,.home .orbit,.home .orbit .tile{animation:none}
   /* style.css stops every animation here, so the step on show in "See it in

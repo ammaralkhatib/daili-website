@@ -16,7 +16,7 @@ import { fileURLToPath } from 'node:url';
 import {
   BASE_URL, LOCALES, DEFAULT_LOCALE, dirFor, endonyms, RTL, stores, contact,
   PAGES, imageSize, SHOT_LOCALE, WATCH_SHOT_SOURCES, WEB_APP_URL,
-  MEMBERS_COUNT, REVIEWS, HOME_ICONS, HERO_SCENES, RATING, WORKS_ICONS, MEMBER_BADGES, MEMBER_CARDS,
+  MEMBERS_COUNT, REVIEWS, HOME_ICONS, HERO_SCENES, RATINGS, WORKS_ICONS, MEMBER_BADGES, MEMBER_CARDS,
   MEMBER_TILES_AFTER, HOME_FAMILY, HOME_FEATURES, BUDGET_PER_DAY, BUDGET_CURRENCY, EURO_RATES,
   HOME_WIDGETS, CALENDAR_ART, CALENDAR_CARDS, ORBIT_RINGS, ORBIT_TILES,
   FLOW_STEPS, FLOW_VIDEO_SIZE, PRIVACY_ICONS, MOSAIC, FLAT_OBJECTS,
@@ -973,7 +973,8 @@ function renderHome(loc) {
   // The first has a src, the others data-src only: they cost nothing until
   // home.js loads them. The bento's turn on their own timer (`cycle`), the
   // hero's follow the hero phone (HERO_SCENES). Without JS or with reduced
-  // motion the first stays. Apple's rules: never tilt, cover, crop or shadow it.
+  // motion the first stays. Apple's rules: never tilt, cover, crop or shadow it
+  // (the hero's is turned a little on Ammar's word, home.css .hwatch).
   const watchKey = (name) => name.slice('shot-watch-'.length);
   const watchShots = Object.values(WATCH_SHOT_SOURCES);
   const heroWatchShots = [watchShots[0]];
@@ -1009,17 +1010,17 @@ function renderHome(loc) {
   }).join('\n');
   const works = list('home.works.items', WORKS_ICONS.length)
     .map((t, i) => `      <span class="wk">${homeIcon(WORKS_ICONS[i])}${e(t)}</span>`).join('\n');
-  // The rating row: RATING's number as the store shows it, in this page's
-  // number format. The last star is filled by the fraction (4.9 -> 90 %).
-  let rating = '';
-  if (RATING) {
-    const r = num(RATING.value, 1);
+  // The rating row: each store's number as the store shows it, in this page's
+  // number format. The last star is filled by the fraction (4.8 -> 80 %).
+  const storeRating = ({ key, value, url }) => {
+    const r = num(value, 1);
     const stars = [0, 1, 2, 3, 4].map((i) => {
-      const f = Math.max(0, Math.min(1, RATING.value - i));
+      const f = Math.max(0, Math.min(1, value - i));
       return `<span class="star">${homeIcon('star')}<span class="sf" style="width:${Math.round(f * 100)}%">${homeIcon('star')}</span></span>`;
     }).join('');
-    rating = `      <a class="rating" href="${e(RATING.url)}" target="_blank" rel="noopener" data-hi data-rating="${RATING.value}"><span class="stars" role="img" aria-label="${e(fill('home.hero.ratingAlt', { rating: r }))}">${stars}</span><span class="rt">${e(fill('home.hero.rating', { rating: r }))}</span></a>`;
-  }
+    return `<a class="rating" href="${e(url)}" target="_blank" rel="noopener" data-rating="${value}"><span class="stars" role="img" aria-label="${e(fill(`home.hero.${key}Alt`, { rating: r }))}">${stars}</span><span class="rt">${e(fill(`home.hero.${key}`, { rating: r }))}</span></a>`;
+  };
+  const rating = RATINGS.length ? `      <div class="ratings" data-hi>${RATINGS.map(storeRating).join('')}</div>` : '';
 
   // ---- members ----
   const badges = list('home.members.badges', MEMBER_BADGES.length).map((b, i) =>

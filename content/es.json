@@ -65,6 +65,8 @@
       "lead": "Un lugar tranquilo para la semana de tu familia: calendario, listas, tareas, hábitos y notas que todos ven. En cada móvil, en tu muñeca y en el navegador.",
       "rating": "{rating} en Google Play",
       "ratingAlt": "Valorada con {rating} de 5 en Google Play",
+      "ratingApple": "{rating} en el App Store",
+      "ratingAppleAlt": "Valorada con {rating} de 5 en el App Store",
       "scenes": [
         {
           "id": "calendar",

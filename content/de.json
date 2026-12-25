@@ -65,6 +65,8 @@
       "lead": "Ein ruhiger Ort für die Woche eurer Familie: Kalender, Listen, Aufgaben, Gewohnheiten und Notizen, die alle sehen. Auf jedem Handy, am Handgelenk und im Browser.",
       "rating": "{rating} bei Google Play",
       "ratingAlt": "Mit {rating} von 5 bei Google Play bewertet",
+      "ratingApple": "{rating} im App Store",
+      "ratingAppleAlt": "Mit {rating} von 5 im App Store bewertet",
       "scenes": [
         {
           "id": "calendar",

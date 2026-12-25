@@ -65,6 +65,8 @@
       "lead": "Un endroit calme pour la semaine de votre famille : agenda, listes, tâches, habitudes et notes, visibles par tous. Sur chaque téléphone, au poignet et dans le navigateur.",
       "rating": "{rating} sur Google Play",
       "ratingAlt": "Noté {rating} sur 5 sur Google Play",
+      "ratingApple": "{rating} sur l’App Store",
+      "ratingAppleAlt": "Noté {rating} sur 5 sur l’App Store",
       "scenes": [
         {
           "id": "calendar",

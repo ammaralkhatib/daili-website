@@ -533,7 +533,7 @@
   function heroWatch() {
     var ws = $$(".hwatch .ws"), z = 1, cur = ws[0];
     return {
-      load: function () { if (cur && cur.offsetParent) wsLoad(ws); }, // not on a narrow phone, where CSS hides it
+      load: function () { if (cur) wsLoad(ws); },
       show: function (tl, key, d) {
         if (!cur || !key || cur.dataset.ws === key) return;
         var b = ws.filter(function (im) { return im.dataset.ws === key; })[0], a = cur;

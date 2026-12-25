@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { BASE_URL, LOCALES, DEFAULT_LOCALE, PAGES, RTL, dirFor, stores, MEMBERS_COUNT, REVIEWS, RATING, HERO_SCENES, HOME_FEATURES, FLOW_STEPS, FILM_LOCALES, BLOG_POSTS, BLOG_LOCALES, SHOT_LOCALE, APP_SHOTS, WATCH_SHOT_SOURCES, WEB_APP_URL, HELP_PUBLIC, LIVE_APP_VERSION, HELP_TOPICS, HELP_ICONS, HELP_LOCALES, WALL_GUIDE_PUBLIC } from '../site.config.mjs';
+import { BASE_URL, LOCALES, DEFAULT_LOCALE, PAGES, RTL, dirFor, stores, MEMBERS_COUNT, REVIEWS, RATINGS, HERO_SCENES, HOME_FEATURES, FLOW_STEPS, FILM_LOCALES, BLOG_POSTS, BLOG_LOCALES, SHOT_LOCALE, APP_SHOTS, WATCH_SHOT_SOURCES, WEB_APP_URL, HELP_PUBLIC, LIVE_APP_VERSION, HELP_TOPICS, HELP_ICONS, HELP_LOCALES, WALL_GUIDE_PUBLIC } from '../site.config.mjs';
 import { loadAllHelp, visibleHelp, CHAR_LOCALES } from './help-lib.mjs';
 import { loadBlogUi, loadBlogTranslations, judgeTranslations, englishLeftovers } from './blog-i18n.mjs';
 
@@ -827,8 +827,8 @@ for (const loc of LOCALES) {
 //     5 Daili Plus cards, one workflow button / film / toast per FLOW_STEPS entry, 6 boxes in
 //     "On every screen" (the AI-apps one linking to its help article) and
 //     no TRMNL box among them;
-//   - the rating row shows RATING.value (formatted for the page's locale),
-//     and there is no rating row at all when RATING is null;
+//   - one rating row per RATINGS entry, with its number (formatted for the
+//     page's locale) and its store's link;
 //   - no shutter bars (.shut / .shut-rows) anywhere — removed in round 2;
 //   - the member number, formatted for the page's locale, and no {count}
 //     anywhere in dist/;
@@ -912,18 +912,15 @@ for (const loc of LOCALES) {
     }
     const heroCards = count(hero, 'class="fc hcard');
     if (heroCards !== nScenes * 3) fail(out, `the hero has ${heroCards} scene cards, expected ${nScenes} × 3`);
-    const ratingRows = count(hero, '<a class="rating"');
-    if (!RATING) {
-      if (ratingRows) fail(out, 'shows a rating row but RATING is null — set to null means no row');
-    } else if (ratingRows !== 1) {
-      fail(out, `has ${ratingRows} rating rows, expected 1 (RATING is set)`);
-    } else {
-      const shown = (hero.match(/<a class="rating"[^>]*data-rating="([^"]*)"[\s\S]*?<span class="rt">([^<]*)<\/span>/) || []);
-      const num = new Intl.NumberFormat(loc, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(RATING.value);
-      if (shown[1] !== String(RATING.value) || !(shown[2] || '').includes(num)) {
-        fail(out, `the rating row shows ${shown[1] ?? 'nothing'} / "${shown[2] ?? ''}", expected RATING.value ${RATING.value} (${num} in ${loc}) — never a number the store does not show`);
+    const rows = [...hero.matchAll(/<a class="rating" href="([^"]*)"[^>]*data-rating="([^"]*)"[\s\S]*?<span class="rt">([^<]*)<\/span>/g)];
+    if (rows.length !== RATINGS.length) fail(out, `has ${rows.length} rating rows, expected ${RATINGS.length} (RATINGS)`);
+    RATINGS.forEach(({ key, value, url }, i) => {
+      const [, href, shownValue, line] = rows[i] || [];
+      const num = new Intl.NumberFormat(loc, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(value);
+      if (href !== url || shownValue !== String(value) || !(line || '').includes(num)) {
+        fail(out, `the ${key} row shows ${shownValue ?? 'nothing'} / "${line ?? ''}" -> ${href ?? 'nowhere'}, expected ${value} (${num} in ${loc}) -> ${url}`);
       }
-    }
+    });
     if (/class="[^"]*\bshut(?:-rows)?\b/.test(html)) fail(out, 'has a shutter bar (.shut / .shut-rows) — removed in round 2');
     const daySec = sectionAt(html, '<section class="day"');
     const dayCards = daySec.split(/<(?:article|a) class="fcard /).length - 1;
@@ -1046,10 +1043,11 @@ for (const loc of LOCALES) {
       }
     }
 
-    // round 4: the note pills back on top, above the headline (the lead and
-    // the buttons follow in that order).
-    const iPills = hero.indexOf('<div class="pills"'), iH1 = hero.indexOf('<h1'), iLead = hero.indexOf('<p class="lead"'), iCta = hero.indexOf('<div class="hero-cta');
-    if (!(iPills !== -1 && iPills < iH1 && iH1 < iLead && iLead < iCta)) fail(out, 'the hero\'s note pills are not above the headline, followed by the lead and the buttons (round 4)');
+    // The headline, the lead, the buttons in that order; the note pills stand
+    // under the reviews, before the last section (2026-12-25).
+    const iPills = html.indexOf('<div class="wrap pills"'), iRevs = html.indexOf('id="reviews"'), iGet = html.indexOf('id="get"'), iH1 = hero.indexOf('<h1'), iLead = hero.indexOf('<p class="lead"'), iCta = hero.indexOf('<div class="hero-cta');
+    if (!(iH1 !== -1 && iH1 < iLead && iLead < iCta)) fail(out, 'the hero is not headline, lead, buttons in this order');
+    if (!(iPills !== -1 && iRevs < iPills && iPills < iGet)) fail(out, 'the three note pills are not between the reviews and the last section');
 
     // round 3: the real clips in "See it in action".
     const videos = [...flow.matchAll(/<video\b[^>]*>/g)].map((m) => m[0]);

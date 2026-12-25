@@ -65,6 +65,8 @@
       "lead": "Eén rustige plek voor de week van je gezin: agenda, lijsten, taken, gewoontes en notities die iedereen ziet. Op elke telefoon, om je pols en in de browser.",
       "rating": "{rating} op Google Play",
       "ratingAlt": "Beoordeeld met {rating} van 5 op Google Play",
+      "ratingApple": "{rating} in de App Store",
+      "ratingAppleAlt": "Beoordeeld met {rating} van 5 in de App Store",
       "scenes": [
         {
           "id": "calendar",

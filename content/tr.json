@@ -65,6 +65,8 @@
       "lead": "Ailenizin haftası için sakin bir yer: takvim, listeler, görevler, alışkanlıklar ve notlar, herkesin gözü önünde. Her telefonda, bileğinizde ve tarayıcıda.",
       "rating": "Google Play'de {rating}",
       "ratingAlt": "Google Play'de 5 üzerinden {rating} puan",
+      "ratingApple": "App Store'da {rating}",
+      "ratingAppleAlt": "App Store'da 5 üzerinden {rating} puan",
       "scenes": [
         {
           "id": "calendar",

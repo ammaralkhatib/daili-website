@@ -65,6 +65,8 @@
       "lead": "En lugn plats för familjens vecka: kalender, listor, uppgifter, vanor och anteckningar som alla ser. I varje mobil, på handleden och i webbläsaren.",
       "rating": "{rating} på Google Play",
       "ratingAlt": "Betyg {rating} av 5 på Google Play",
+      "ratingApple": "{rating} i App Store",
+      "ratingAppleAlt": "Betyg {rating} av 5 i App Store",
       "scenes": [
         {
           "id": "calendar",
