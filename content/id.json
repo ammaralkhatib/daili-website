@@ -161,41 +161,41 @@
         { "slug": "calendar", "h3": "Kalender", "p": "Satu kalender bersama untuk seluruh keluarga, setiap orang dengan warnanya sendiri.", "t": "Les piano", "s": "Hari ini, 16.30 · Putri" },
         { "slug": "lists", "h3": "Daftar", "p": "Tambahkan apel di dapur, centang di toko. Semua langsung melihatnya.", "t": "Roti", "s": "Dicentang Andi · baru saja" },
         { "slug": "todos", "h3": "Tugas", "p": "Pekerjaan rumah dan urusan lain, masing-masing dengan nama penanggung jawabnya, jadi tak ada yang terlewat.", "t": "Buang sampah", "s": "Bayu · Besok, 08.00" },
-        { "slug": "budget", "h3": "Anggaran", "p": "Lihat sisa uang bulan ini, ke mana uangnya pergi, dan siapa berutang kepada siapa.", "t": "Sisa {amount} per hari", "s": "Belanja dapur · 9 hari lagi" },
-        { "slug": "cycle", "h3": "Siklus", "p": "Pelacak haid pribadi yang tetap ada di ponselmu.", "t": "Haid berikutnya dalam 8–14 hari", "s": "Hanya kamu yang bisa melihat ini" },
-        { "slug": "habits", "h3": "Kebiasaan", "p": "Lihat kebiasaan per orang, lengkap dengan setahun hari yang selesai. Setiap hari yang tuntas memberi satu bintang.", "t": "Nonton di bioskop · 34 / 40", "s": "6 bintang lagi, lalu rencanakan" },
-        { "slug": "notes", "h3": "Catatan", "p": "Ide singkat, kata sandi Wi-Fi, siapa yang menjemput Nenek. Simpan catatan untuk diri sendiri atau bagikan ke keluarga.", "t": "Nenek datang Sabtu pukul 15.00", "s": "Dibagikan ke keluarga" },
-        { "slug": "recipes", "h3": "Resep", "p": "Simpan resep favorit keluarga, atau impor dari video atau foto. Kirim bahannya ke daftar belanja dengan sekali ketuk.", "t": "Tahu asam manis lengket", "s": "13 bahan · Tambah ke Belanja" },
+        { "slug": "chat", "h3": "Chat", "p": "Kirim pesan ke seluruh keluarga atau beberapa orang saja. Foto, pesan suara, dan berkas juga bisa, dan hanya anggota chat yang bisa membacanya.", "t": "Aku lagi di jalan pulang", "s": "Andi · Keluarga" },
+        { "slug": "family-map", "h3": "Peta keluarga", "p": "Lihat di satu peta siapa yang sudah di rumah dan siapa yang masih di jalan. Tiap orang menentukan sendiri apa yang bisa dilihat yang lain.", "t": "Putri sudah sampai di sekolah", "s": "Baru saja" },
         { "slug": "meal-plan", "h3": "Rencana makan", "p": "Rencanakan sarapan, makan siang, dan makan malam untuk sepekan, jadi tak ada lagi yang bertanya jam enam sore mau makan apa.", "t": "Kari sayur", "s": "Makan malam · Senin" },
+        { "slug": "recipes", "h3": "Resep", "p": "Simpan resep favorit keluarga, atau impor dari video atau foto. Kirim bahannya ke daftar belanja dengan sekali ketuk.", "t": "Tahu asam manis lengket", "s": "13 bahan · Tambah ke Belanja" },
+        { "slug": "habits", "h3": "Kebiasaan", "p": "Lihat kebiasaan per orang, lengkap dengan setahun hari yang selesai. Setiap hari yang tuntas memberi satu bintang.", "t": "Nonton di bioskop · 34 / 40", "s": "6 bintang lagi, lalu rencanakan" },
+        { "slug": "voice", "h3": "Cukup ucapkan", "p": "Tangan lagi penuh? Ketuk mikrofon dan bilang apa yang kamu perlukan. Daili menaruhnya di tempat yang tepat.", "t": "Jadwal dokter diubah", "s": "Jumat, 15.00" },
+        { "slug": "notes", "h3": "Catatan", "p": "Ide singkat, kata sandi Wi-Fi, siapa yang menjemput Nenek. Simpan catatan untuk diri sendiri atau bagikan ke keluarga.", "t": "Nenek datang Sabtu pukul 15.00", "s": "Dibagikan ke keluarga" },
+        { "slug": "budget", "h3": "Anggaran", "p": "Lihat sisa uang bulan ini, ke mana uangnya pergi, dan siapa berutang kepada siapa.", "t": "Sisa {amount} per hari", "s": "Belanja dapur · 9 hari lagi" },
         { "slug": "birthdays", "h3": "Ulang tahun", "p": "Hitung mundur untuk setiap ulang tahun di keluarga, plus pengingat agar kado siap tepat waktu.", "t": "Putri genap 12 tahun", "s": "3 hari 12 jam lagi" },
+        { "slug": "shift-plan", "h3": "Jadwal shift", "p": "Simpan shiftmu sekali, lalu ketuk harinya. Seluruh keluarga tahu kapan kamu bekerja.", "t": "Shift pagi", "s": "Besok, 06.00–14.00" },
+        { "slug": "exercise", "h3": "Latihan", "p": "Latihan singkat tanpa alat, dengan video contoh dan musik. Sendiri atau bareng anak-anak.", "t": "Target minggu ini: 3 hari", "s": "2 selesai, 1 lagi" },
+        { "slug": "focus", "h3": "Fokus", "p": "Kerja atau PR dalam beberapa ronde, dengan jeda di antaranya. Temanmu setia menemani.", "t": "Ronde 1 dari 2", "s": "12 menit lagi" },
+        { "slug": "contacts", "h3": "Kontak", "p": "Dokter, sekolah, pengasuh: simpan nomornya sekali, dan seluruh keluarga punya.", "t": "Clara", "s": "Pengasuh · Telepon atau kirim pesan" },
+        { "slug": "cycle", "h3": "Siklus", "p": "Pelacak haid pribadi yang tetap ada di ponselmu.", "t": "Haid berikutnya dalam 8–14 hari", "s": "Hanya kamu yang bisa melihat ini" },
         { "slug": "weather", "h3": "Cuaca", "p": "Cuaca hari ini di layar Utama, jadi kamu tahu apakah anak-anak perlu jaket.", "t": "Hujan mulai 15.00", "s": "Maks 16° · Min 7°" },
-        { "slug": "documents", "h3": "Dokumen & Foto", "p": "Brankas pribadi untuk paspor dan dokumen penting, hanya di ponselmu.", "t": "Paspor Sari.pdf", "s": "Tetap di ponsel ini" },
+        { "slug": "documents", "h3": "Dokumen & Foto", "p": "Brankas pribadi untuk paspor dan dokumen penting. Semuanya tetap di ponselmu sampai kamu memutuskan membagikan sebuah folder.", "t": "Paspor Sari.pdf", "s": "Tetap di ponsel ini" },
         { "slug": "family", "h3": "Keluarga", "p": "Undang semua orang dengan kode, tautan, atau kode QR, dan tambahkan anak-anak yang belum punya ponsel.", "t": "Putri masuk Keluarga Wijaya", "s": "Baru saja" }
       ]
     },
     "calendars": {
       "h3": "Kalendermu, jadi satu",
-      "p": "Hubungkan Google, Outlook, atau Apple (iCloud) dan ubah acaranya di Daili — dua arah. Kalender ponsel dan hari libur nasional juga tampil.",
-      "t": "Kalender di ponsel ini",
-      "s": "Di samping rencana keluarga",
-      "apple": {
-        "t": "Kalender Apple",
-        "s": "Tersinkron dua arah"
-      }
+      "p": "Hubungkan Google, Outlook, atau Apple (iCloud) dan ubah acaranya di Daili, dua arah. Kalender di ponselmu, tautan dari sekolah atau klub, berkas kalender, dan hari libur nasional juga tampil.",
+      "cards": [
+        { "t": "Google Calendar", "s": "Tersinkron dua arah" },
+        { "t": "Kalender Outlook", "s": "Tersinkron dua arah" },
+        { "t": "Apple Calendar (iCloud)", "s": "Tersinkron dua arah" }
+      ]
     },
     "plus": {
       "eyebrow": "Daili Plus",
       "h2a": "Lebih jauh dengan",
       "h2b": "Daili Intelligence",
-      "sub": "Asisten pintar yang mengubah video, foto, dan ide jadi rencana, supaya kamu bisa kembali fokus ke keluarga.",
-      "video": {
-        "h3": "Resep dari video apa pun",
-        "p": "Tempel tautan YouTube. Daili mencatat bahan dan langkah-langkahnya untukmu.",
-        "hd": "Diimpor dari video",
-        "title": "Kari kacang arab renyah",
-        "t": "12 bahan · 6 langkah",
-        "s": "Tersimpan di kumpulan resep"
-      },
+      "sub": "Asisten pintar yang mengubah satu kalimat, foto, atau video jadi rencana, supaya kamu bisa kembali ke keluarga.",
+      "voice": { "h3": "Cukup ucapkan", "p": "“Pindahkan dokter gigi ke Jumat jam 15.” Ucapkan, dan Daili mengerjakannya. Sebelum mengubah atau menghapus apa pun, ia bertanya dulu.", "hd": "Kamu bilang", "title": "“Dokter gigi ke Jumat jam 15”", "t": "Ubah acara ini?", "s": "Daili bertanya dulu" },
+      "video": { "h3": "Resep dari video apa pun", "p": "Tempel tautan YouTube. Daili mencatat bahan dan langkah-langkahnya untukmu.", "hd": "Diimpor dari video", "title": "Kari kacang arab renyah", "t": "12 bahan · 6 langkah", "s": "Tersimpan di kumpulan resep" },
       "letter": {
         "h3": "Foto suratnya, tanggalnya beres",
         "p": "Foto surat dari sekolah. Daili menemukan tanggal-tanggalnya dan menambahkannya ke kalendermu.",
@@ -207,59 +207,31 @@
         ],
         "add": "Tambah ketiganya"
       },
-      "ideas": {
-        "h3": "Ide makan malam sepekan",
-        "p": "Kehabisan ide? Dapatkan saran makan malam untuk sepekan penuh, lalu tambahkan yang kamu suka ke rencana makan.",
-        "hd": "Saran untuk Kamis",
-        "title": "Kari sayur",
-        "t": "45 mnt · favorit keluarga",
-        "s": "Ketuk untuk hari Kamis",
-        "add": "Tambah ke rencana makan"
-      },
-      "fine": "Fitur Daili Plus memakai Google Gemini, dan hanya saat kamu menggunakannya. Setiap keluarga mendapat 3 aksi AI per bulan secara gratis; Daili Plus memberi 50, ditambah 5 GB Cloud Daili, seharga €9.99 per tahun."
+      "cook": { "h3": "Masak dengan yang ada", "p": "Sebutkan isi kulkas, ketik, atau foto. Daili menunjukkan resepmu yang cocok, dan punya ide baru juga.", "hd": "Dari yang ada di rumah", "title": "Tumis kacang arab dan bayam", "t": "Kacang arab, bayam, nasi", "s": "Tidak ada yang kurang", "add": "Masak hari ini" },
+      "ideas": { "h3": "Ide makan malam sepekan", "p": "Kehabisan ide? Dapatkan saran makan malam untuk sepekan penuh, lalu tambahkan yang kamu suka ke rencana makan.", "hd": "Saran untuk Kamis", "title": "Kari sayur", "t": "45 mnt · favorit keluarga", "s": "Ketuk untuk hari Kamis", "add": "Tambah ke rencana makan" },
+      "fine": "Daili Intelligence memakai Google Gemini, dan hanya saat kamu menggunakannya. Setiap keluarga mendapat 3 aksi AI per bulan secara gratis; Daili Plus memberi 50, ditambah 5 GB Cloud Daili, seharga €9.99 per tahun. Perintah suara dihitung terpisah: 5 per hari gratis, 50 per hari dengan Daili Plus."
     },
     "flow": {
       "h2": "Lihat cara kerjanya",
-      "sub": "Empat momen sehari-hari, dari awal sampai akhir.",
+      "sub": "Enam momen sehari-hari, dari awal sampai akhir.",
       "items": [
-        { "t": "Rencanakan sepekan", "d": "Tambahkan renang untuk Noah hari Selasa. Langsung muncul di semua ponsel keluarga, dengan warnanya." },
-        { "t": "Berbagi belanjaan", "d": "Marco sedang di toko dan mencentang apel. Di rumah kamu langsung melihatnya, tidak ada yang beli dobel." },
-        { "t": "Centang tugas", "d": "Noah selesai mencuci baju dan mencentangnya. Seluruh keluarga melihat apa yang masih tersisa." },
+        { "t": "Rencanakan sepekan", "d": "Tambahkan dokter gigi untuk Noah. Muncul di semua ponsel keluarga, dengan warnanya." },
+        { "t": "Cukup ucapkan", "d": "Dokter gigi menelepon dan jamnya berubah? Ucapkan saja. Daili mencari acaranya, bertanya dulu, lalu memindahkannya." },
+        { "t": "Berbagi belanjaan", "d": "Catat apelnya, centang rotinya. Semua langsung melihatnya, jadi tak ada yang beli dobel." },
+        { "t": "Dari makan malam ke daftar", "d": "Malam ini sup lentil? Kirim semua bahannya ke daftar belanja sekaligus." },
+        { "t": "Bagi-bagi tugas", "d": "Noah membantu Marco buang sampah, dan cucian sudah beres. Seluruh keluarga melihat apa yang masih tersisa." },
         { "t": "Jaga kebiasaan", "d": "Peregangan lima menit, centang, dan harimu selesai: satu bintang lagi untuk hadiah keluarga." }
       ],
       "toasts": [
-        { "t": "Les renang ditambahkan", "s": "Noah · Selasa 16.30" },
-        { "t": "Marco sudah beli apel", "s": "Belanja · 2 dari 7" },
-        { "t": "Noah selesai mencuci", "s": "Rumah · sisa 1 hari ini" },
+        { "t": "Acara baru untuk Noah", "s": "Dokter gigi · Besok, 10.00" },
+        { "t": "Jadwal dokter diubah", "s": "Jumat, 15.00" },
+        { "t": "Roti sudah dibeli", "s": "Semua melihatnya" },
+        { "t": "Sup lentil", "s": "Sudah di daftar belanja" },
+        { "t": "Cucian selesai", "s": "Rumah · sisa 4" },
         { "t": "Peregangan selesai", "s": "+1 bintang" }
-      ],
-      "pill": "Renang 16.30"
+      ]
     },
-    "alt": {
-      "p_kitchen": "Ibu dan anak perempuan menyiapkan kotak bekal di dapur",
-      "p_market": "Pasangan bersepeda di pasar",
-      "p_teen": "Remaja tersenyum ke ponselnya di samping kucing yang tidur",
-      "p_cake": "Nenek dan cucu menghias kue ulang tahun",
-      "p_football": "Orang tua membawa irisan jeruk saat latihan sepak bola anak-anak",
-      "p_super": "Ayah dan balitanya membeli sayur",
-      "p_desk": "Remaja putri di meja belajar dengan ponsel dan PR",
-      "p_balcony": "Ayah dan anak perempuan menyiram tanaman di balkon",
-      "shot-home": "Layar beranda aplikasi Daili",
-      "shot-calendar": "Kalender keluarga bersama di aplikasi Daili",
-      "shot-shopping": "Daftar belanja bersama di aplikasi Daili",
-      "shot-habits": "Setahun hari yang selesai di setiap kebiasaan di aplikasi Daili",
-      "shot-notes": "Catatan keluarga di aplikasi Daili",
-      "shot-recipes": "Resep tersimpan di aplikasi Daili",
-      "shot-mealplan": "Rencana makan minggu ini di aplikasi Daili",
-      "shot-birthdays": "Ulang tahun mendatang di aplikasi Daili",
-      "shot-todos": "Daftar tugas bersama di aplikasi Daili",
-      "shot-budget": "Anggaran keluarga di aplikasi Daili",
-      "shot-cycle": "Pelacak siklus pribadi di aplikasi Daili",
-      "shot-weather": "Prakiraan cuaca di aplikasi Daili",
-      "shot-documents": "Brankas dokumen pribadi di aplikasi Daili",
-      "shot-family": "Layar anggota keluarga di aplikasi Daili",
-      "shot-budget-split": "Bagi biaya di aplikasi Daili: siapa berutang ke siapa, dan Tandai sudah dibayar"
-    },
+    "alt": { "p_kitchen": "Ibu dan anak perempuan menyiapkan kotak bekal di dapur", "p_market": "Pasangan bersepeda di pasar", "p_teen": "Remaja tersenyum ke ponselnya di samping kucing yang tidur", "p_cake": "Nenek dan cucu menghias kue ulang tahun", "p_football": "Orang tua membawa irisan jeruk saat latihan sepak bola anak-anak", "p_super": "Ayah dan balitanya membeli sayur", "p_desk": "Remaja putri di meja belajar dengan ponsel dan PR", "p_balcony": "Ayah dan anak perempuan menyiram tanaman di balkon", "shot-home": "Layar beranda aplikasi Daili", "shot-calendar": "Kalender keluarga bersama di aplikasi Daili", "shot-shopping": "Daftar belanja bersama di aplikasi Daili", "shot-habits": "Setahun hari yang selesai di setiap kebiasaan di aplikasi Daili", "shot-notes": "Catatan keluarga di aplikasi Daili", "shot-recipes": "Resep tersimpan di aplikasi Daili", "shot-mealplan": "Rencana makan minggu ini di aplikasi Daili", "shot-birthdays": "Ulang tahun mendatang di aplikasi Daili", "shot-todos": "Daftar tugas bersama di aplikasi Daili", "shot-budget": "Anggaran keluarga di aplikasi Daili", "shot-cycle": "Pelacak siklus pribadi di aplikasi Daili", "shot-weather": "Prakiraan cuaca di aplikasi Daili", "shot-documents": "Brankas dokumen pribadi di aplikasi Daili", "shot-family": "Layar anggota keluarga di aplikasi Daili", "shot-budget-split": "Bagi biaya di aplikasi Daili: siapa berutang ke siapa, dan Tandai sudah dibayar", "shot-chat": "Chat keluarga di aplikasi Daili", "shot-map": "Peta keluarga di aplikasi Daili", "shot-voice": "Perintah suara di aplikasi Daili", "shot-shifts": "Jadwal shift di aplikasi Daili", "shot-exercise": "Rangkaian latihan di aplikasi Daili", "shot-focus": "Timer fokus di aplikasi Daili", "shot-contacts": "Kontak bersama keluarga di aplikasi Daili", "shot-cookwith": "Masak dengan yang ada di aplikasi Daili" },
     "screens": {
       "h2": "Di setiap layar di rumahmu",
       "sub": "Lirik pergelangan tanganmu, layar utama, atau dinding dapur. Rencana keluarga yang sama, di mana saja.",
@@ -325,66 +297,26 @@
     "eyebrow": "Tanya jawab",
     "h2": "Pertanyaan dan jawaban",
     "items": [
-      {
-        "q": "Berapa harga Daili?",
-        "a": "Daili gratis dipakai — kalender, daftar, tugas, kebiasaan, catatan, resep, dan lainnya, tanpa iklan dan tanpa penjualan data. Daili Plus bersifat opsional: satu harga tahunan untuk seluruh keluarga (€9.99 di kawasan euro; aplikasi menampilkan harga dalam mata uangmu) memberi 50 aksi AI per bulan dan 5 GB Cloud Daili untuk gambar dan rekaman di catatan. Setiap keluarga mendapat 3 aksi AI per bulan secara gratis."
-      },
-      {
-        "q": "Apakah ada versi web?",
-        "a": "Ada. Buka <a href=\"https://app.daili.app\">app.daili.app</a> di peramban mana pun di komputer dan masuk dengan akun yang sama. Kalender, daftar, menu makan, ulang tahun, dan keluarga semuanya ada; foto dan dokumen tetap di ponsel. Aplikasi web juga tersedia dalam 25 bahasa."
-      },
-      {
-        "q": "Aplikasinya berbahasa apa saja?",
-        "a": "Dua puluh lima bahasa, sepenuhnya — termasuk pengingat yang dikirimnya: Inggris, Jerman, Prancis, Spanyol, Italia, Belanda, Portugis, Polandia, Ceko, Slovakia, Swedia, Denmark, Norwegia, Finlandia, Turki, Rumania, Bulgaria, Yunani, Ukraina, Indonesia, Thai, Jepang, Korea, dan Tionghoa (Sederhana dan Tradisional)."
-      },
-      {
-        "q": "Jalan di ponsel apa saja?",
-        "a": "Di iPhone dan Android, dari satu akun keluarga yang sama. Semuanya tersinkron di antara keduanya — dan dengan aplikasi web. Ada widget layar utama di keduanya, dan juga aplikasi Apple Watch."
-      },
-      {
-        "q": "Apakah ada aplikasi Apple Watch?",
-        "a": "Ada. Lihat apa berikutnya, makan malam nanti, dan ulang tahun berikutnya; centang belanja, tugas, dan kebiasaan; dan tambahkan item belanja atau catatan cepat dengan suara. Jamnya perlu dipasangkan dengan iPhone yang sudah terpasang Daili. <a {help:anywhere-watch}>Selengkapnya di Bantuan</a>"
-      },
-      {
-        "q": "Anak-anakku boleh memakainya?",
-        "a": "Boleh — justru itu intinya. Anak dan remaja punya akun sendiri dan melihat tugas serta jadwalnya sendiri. Si kecil yang belum punya alamat email dapat profil yang dikelola orang tua, dan nanti bisa dijadikan akun sungguhan. Orang tua adalah admin dan bisa menghapus sebuah profil beserta datanya kapan saja."
-      },
-      {
-        "q": "Bagaimana cara mengundang keluargaku?",
-        "a": "Buka Keluarga dan ketuk Undang anggota. Bagikan kode 6 digit, kode QR, atau tautannya — setiap kode bisa dipakai satu orang untuk bergabung ke keluargamu. Anak yang belum punya ponsel tidak perlu bergabung: tambahkan saja lewat Tambah anak. <a {help:family-invite}>Selengkapnya di Bantuan</a>"
-      },
-      {
-        "q": "Bisakah aku ada di lebih dari satu keluarga?",
-        "a": "Bisa. Satu akun bisa ada di hingga 5 keluarga atau grup — rumahmu, kakek-nenek, klub olahraga, atau kelas sekolah. Masing-masing punya kalender dan daftar sendiri, dan kamu bisa berpindah dengan sekali ketuk. <a {help:family-groups}>Selengkapnya di Bantuan</a>"
-      },
-      {
-        "q": "Bisakah sesuatu kujadikan pribadi?",
-        "a": "Bisa. Nyalakan Acara pribadi untuk acara, Hanya saya untuk daftar, atau Tugas pribadi untuk tugas, dan hanya kamu yang bisa melihatnya. Item pribadi tidak pernah muncul bagi anggota keluarga lain — tidak di kalender, di daftar, maupun di umpan aktivitas. <a {help:calendar-private}>Selengkapnya di Bantuan</a>"
-      },
-      {
-        "q": "Bisa dipakai tanpa internet?",
-        "a": "Kalender, daftar, dan tugas bisa kamu baca tanpa koneksi, dan perubahannya tersinkron begitu kamu online lagi. Foto dan dokumen di brankas selalu offline — semuanya ada di ponselmu."
-      },
-      {
-        "q": "Bisa membawa kalender yang sudah kupakai?",
-        "a": "Bisa. Kalender di ponselmu tampil di samping kalender keluarga, hanya di perangkatmu. Hubungkan Google, Outlook, atau Apple Calendar (iCloud), dan kalender itu tampil di semua perangkatmu dan di web — kamu yang memilih siapa di keluarga yang bisa melihat masing-masing. Atur salah satunya ke Dua arah, dan apa yang kamu tambahkan, ubah, atau hapus di Daili juga tersimpan di sana, begitu pula sebaliknya. Kamu juga bisa menambahkan hari libur nasional negaramu. <a {help:calendar-phone-calendars}>Selengkapnya di Bantuan</a>"
-      },
-      {
-        "q": "Apakah ada anggaran keluarga dan pelacak siklus?",
-        "a": "Ada, dan keduanya gratis. Anggaran mencatat pengeluaran dan tagihan bersama serta membagi biaya dengan adil — tanpa perlu menghubungkan bank. Siklus hanya untukmu: datanya tetap di ponselmu dan cadangannya, tidak pernah di server kami, dan tak seorang pun di keluarga bisa melihatnya. <a {help:budget-start}>Selengkapnya di Bantuan</a>"
-      },
-      {
-        "q": "Apakah Daili bisa dipakai dengan aplikasi AI seperti ChatGPT dan Claude?",
-        "a": "Bisa. Temukan Daili di Plugins ChatGPT, atau hubungkan di Claude atau aplikasi AI lain yang mendukung MCP, lalu tanyakan ada apa hari ini atau minta ia menambahkan, mengubah, atau menghapus sesuatu. Ia hanya melihat keluarga atau grup yang kamu pilih — tidak pernah Anggaran, Siklus, atau item pribadi orang lain. <a {help:anywhere-ai-apps}>Cara menghubungkan</a>"
-      },
-      {
-        "q": "Di mana datanya disimpan?",
-        "a": "Kalender, daftar, dan data keluargamu ada di server kami di Jerman (Uni Eropa). Foto dan dokumen di brankas tetap di ponselmu, kecuali kamu membagikan folder atau album dengan keluargamu — lalu semuanya dikirim dengan enkripsi end-to-end dan menunggu di server kami paling lama 30 hari. Gambar dan rekaman di catatan juga tetap di ponselmu, kecuali kamu memilih Cloud Daili (bagian dari Daili Plus), yang juga menyimpannya di Jerman. Rinciannya ada di <a href=\"/privacy.html\">kebijakan privasi</a>."
-      },
-      {
-        "q": "Bagaimana cara menghapus akunku?",
-        "a": "Di aplikasi, buka Pengaturan, ketuk namamu, lalu Hapus akun. Di web, klik namamu, lalu Hapus akun di bawah Akun. Kamu punya 30 hari untuk berubah pikiran: masuk dan ketuk Pulihkan akun saya. Setelah itu, akun dan datamu dihapus untuk selamanya. Ingin salinannya dulu? Ketuk Unduh data saya sebelum mulai. <a {help:account-delete}>Selengkapnya di Bantuan</a>"
-      }
+      { "q": "Berapa harga Daili?", "a": "Daili gratis dipakai — kalender, daftar, tugas, kebiasaan, catatan, resep, dan lainnya, tanpa iklan dan tanpa penjualan data. Daili Plus bersifat opsional: satu harga tahunan untuk seluruh keluarga (€9.99 di kawasan euro; aplikasi menampilkan harga dalam mata uangmu) memberi 50 aksi AI per bulan dan 5 GB Cloud Daili untuk gambar dan rekaman di catatan. Setiap keluarga mendapat 3 aksi AI per bulan secara gratis." },
+      { "q": "Apakah ada versi web?", "a": "Ada. Buka <a href=\"https://app.daili.app\">app.daili.app</a> di peramban mana pun di komputer dan masuk dengan akun yang sama. Kalender, daftar, menu makan, ulang tahun, dan keluarga semuanya ada; foto dan dokumen tetap di ponsel. Aplikasi web juga tersedia dalam 25 bahasa." },
+      { "q": "Aplikasinya berbahasa apa saja?", "a": "Dua puluh lima bahasa, sepenuhnya — termasuk pengingat yang dikirimnya: Inggris, Jerman, Prancis, Spanyol, Italia, Belanda, Portugis, Polandia, Ceko, Slovakia, Swedia, Denmark, Norwegia, Finlandia, Turki, Rumania, Bulgaria, Yunani, Ukraina, Indonesia, Thai, Jepang, Korea, dan Tionghoa (Sederhana dan Tradisional)." },
+      { "q": "Jalan di ponsel apa saja?", "a": "Di iPhone dan Android, dari satu akun keluarga yang sama. Semuanya tersinkron di antara keduanya — dan dengan aplikasi web. Ada widget layar utama di keduanya, dan juga aplikasi Apple Watch." },
+      { "q": "Apakah ada aplikasi Apple Watch?", "a": "Ada. Lihat apa berikutnya, makan malam nanti, dan ulang tahun berikutnya; centang belanja, tugas, dan kebiasaan; dan tambahkan item belanja atau catatan cepat dengan suara. Jamnya perlu dipasangkan dengan iPhone yang sudah terpasang Daili. <a {help:anywhere-watch}>Selengkapnya di Bantuan</a>" },
+      { "q": "Anak-anakku boleh memakainya?", "a": "Boleh — justru itu intinya. Anak dan remaja punya akun sendiri dan melihat tugas serta jadwalnya sendiri. Si kecil yang belum punya alamat email dapat profil yang dikelola orang tua, dan nanti bisa dijadikan akun sungguhan. Orang tua adalah admin dan bisa menghapus sebuah profil beserta datanya kapan saja." },
+      { "q": "Bagaimana cara mengundang keluargaku?", "a": "Buka Keluarga dan ketuk Undang anggota. Bagikan kode 6 digit, kode QR, atau tautannya — setiap kode bisa dipakai satu orang untuk bergabung ke keluargamu. Anak yang belum punya ponsel tidak perlu bergabung: tambahkan saja lewat Tambah anak. <a {help:family-invite}>Selengkapnya di Bantuan</a>" },
+      { "q": "Bisakah aku ada di lebih dari satu keluarga?", "a": "Bisa. Satu akun bisa ada di hingga 5 keluarga atau grup — rumahmu, kakek-nenek, klub olahraga, atau kelas sekolah. Masing-masing punya kalender dan daftar sendiri, dan kamu bisa berpindah dengan sekali ketuk. <a {help:family-groups}>Selengkapnya di Bantuan</a>" },
+      { "q": "Bisakah sesuatu kujadikan pribadi?", "a": "Bisa. Nyalakan Acara pribadi untuk acara, Hanya saya untuk daftar, atau Tugas pribadi untuk tugas, dan hanya kamu yang bisa melihatnya. Item pribadi tidak pernah muncul bagi anggota keluarga lain — tidak di kalender, di daftar, maupun di umpan aktivitas. <a {help:calendar-private}>Selengkapnya di Bantuan</a>" },
+      { "q": "Siapa yang bisa membaca chat keluarga?", "a": "Hanya anggota chat itu. Pesan, foto, dan berkas dienkripsi end-to-end, jadi kami pun tidak bisa membacanya. Orang tua hanya melihat chat yang mereka ikuti, dan bisa mematikan chat untuk seorang anak. <a {help:chat-basics}>Selengkapnya di Bantuan</a>" },
+      { "q": "Apakah semua orang bisa melihat posisiku?", "a": "Hanya kalau kamu mau. Peta keluarga mati sampai kamu menyalakannya, dan hanya yang membagikan lokasinya sendiri yang bisa saling melihat. Kamu memilih posisi persis atau hanya kotanya, dan bisa menjeda atau berhenti kapan saja. Tak seorang pun bisa menyalakannya untukmu, dan Daili tidak bisa membaca posisimu. <a {help:family-location}>Selengkapnya di Bantuan</a>" },
+      { "q": "Bisa dipakai tanpa internet?", "a": "Kalender, daftar, dan tugas bisa kamu baca tanpa koneksi, dan perubahannya tersinkron begitu kamu online lagi. Foto dan dokumen di brankas selalu offline — semuanya ada di ponselmu." },
+      { "q": "Bisa membawa kalender yang sudah kupakai?", "a": "Bisa. Kalender di ponselmu tampil di samping kalender keluarga, hanya di perangkatmu. Hubungkan Google, Outlook, atau Apple Calendar (iCloud), dan kalender itu tampil di semua perangkatmu dan di web — kamu yang memilih siapa di keluarga yang bisa melihat masing-masing. Atur salah satunya ke Dua arah, dan apa yang kamu tambahkan, ubah, atau hapus di Daili juga tersimpan di sana, begitu pula sebaliknya. Kamu juga bisa menambahkan hari libur nasional negaramu. <a {help:calendar-phone-calendars}>Selengkapnya di Bantuan</a>" },
+      { "q": "Apakah ada anggaran keluarga dan pelacak siklus?", "a": "Ada, dan keduanya gratis. Anggaran mencatat pengeluaran dan tagihan bersama serta membagi biaya dengan adil — tanpa perlu menghubungkan bank. Siklus hanya untukmu: datanya tetap di ponselmu dan cadangannya, tidak pernah di server kami, dan tak seorang pun di keluarga bisa melihatnya. <a {help:budget-start}>Selengkapnya di Bantuan</a>" },
+      { "q": "Aku kerja sistem shift. Bisa dibantu Daili?", "a": "Bisa. Buka kalender, ketuk “Tampilan”, lalu “Jadwal shift”. Simpan shift pagi, sore, atau malammu sekali, lalu ketuk harinya. Setiap shift menjadi acara yang bisa dilihat seluruh keluarga. <a {help:calendar-shift-plan}>Selengkapnya di Bantuan</a>" },
+      { "q": "Bisakah aku menambahkan lewat suara?", "a": "Bisa. Ketuk mikrofon di Beranda dan ucapkan, misalnya “Apel dan roti ke daftar belanja” atau “Pindahkan dokter gigi ke Jumat jam 15”. Daili bertanya dulu sebelum mengubah atau menghapus apa pun. Orang dewasa bisa melakukannya 5 kali sehari secara gratis, dan 50 kali sehari dengan Daili Plus. <a {help:start-voice-commands}>Selengkapnya di Bantuan</a>" },
+      { "q": "Apakah aku harus memakai AI?", "a": "Tidak. Kalender, daftar, dan semua yang lain jalan tanpanya. AI hanya bekerja saat kamu mengetuk tombol AI atau mengucapkan perintah suara, dan hanya yang dibutuhkan untuk itu yang dikirim ke Google Gemini." },
+      { "q": "Apakah Daili bisa dipakai dengan aplikasi AI seperti ChatGPT dan Claude?", "a": "Bisa. Temukan Daili di Plugins ChatGPT, atau hubungkan di Claude atau aplikasi AI lain yang mendukung MCP, lalu tanyakan ada apa hari ini atau minta ia menambahkan, mengubah, atau menghapus sesuatu. Ia hanya melihat keluarga atau grup yang kamu pilih — tidak pernah Anggaran, Siklus, atau item pribadi orang lain. <a {help:anywhere-ai-apps}>Cara menghubungkan</a>" },
+      { "q": "Di mana datanya disimpan?", "a": "Kalender, daftar, dan data keluargamu ada di server kami di Jerman (Uni Eropa). Foto dan dokumen di brankas tetap di ponselmu, kecuali kamu membagikan folder atau album dengan keluargamu — lalu semuanya dikirim dengan enkripsi end-to-end dan menunggu di server kami paling lama 30 hari. Gambar dan rekaman di catatan juga tetap di ponselmu, kecuali kamu memilih Cloud Daili (bagian dari Daili Plus), yang juga menyimpannya di Jerman. Rinciannya ada di <a href=\"/privacy.html\">kebijakan privasi</a>." },
+      { "q": "Bagaimana cara menghapus akunku?", "a": "Di aplikasi, buka Pengaturan, ketuk namamu, lalu Hapus akun. Di web, klik namamu, lalu Hapus akun di bawah Akun. Kamu punya 30 hari untuk berubah pikiran: masuk dan ketuk Pulihkan akun saya. Setelah itu, akun dan datamu dihapus untuk selamanya. Ingin salinannya dulu? Ketuk Unduh data saya sebelum mulai. <a {help:account-delete}>Selengkapnya di Bantuan</a>" }
     ]
   },
 
@@ -419,255 +351,196 @@
     "close": "Tutup",
     "questions": "Pertanyaan",
     "pages": {
-      "budget": {
-        "lead": "Anggaran keluarga yang tetap sederhana. Tetapkan batas, catat pengeluaran dengan beberapa ketukan, dan selalu tahu sisanya.",
-        "benefits": [
-          {
-            "t": "Sisanya, langsung terlihat",
-            "p": "Per hari dan per kategori, serta perbandingan bulan ini dengan bulan lalu."
-          },
-          {
-            "t": "Semua yang berulang, dalam satu layar",
-            "p": "Sewa, langganan, gaji. Hentikan salah satunya dengan sekali ketuk."
-          },
-          {
-            "t": "Bagi biaya bersama",
-            "p": "Daili menghitung siapa berutang ke siapa, dan kamu melunasinya di aplikasi."
-          },
-          {
-            "t": "Kamu yang memilih siapa yang melihatnya",
-            "p": "Seluruh keluarga, beberapa orang, atau hanya kamu."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Apakah saya perlu menghubungkan bank?",
-            "a": "Tidak. Kamu mencatat pengeluaranmu sendiri, dan Daili tidak pernah meminta data bankmu."
-          },
-          {
-            "q": "Bisakah dipakai tanpa internet?",
-            "a": "Bisa, anggaranmu tetap terlihat saat offline. Pengeluaran yang belum terkirim tetap tersimpan di ponselmu, siap dikirim saat kamu online lagi."
-          }
-        ]
-      },
-      "cycle": {
-        "lead": "Catat siklusmu tanpa membagikannya ke siapa pun. Tak ada anggota keluarga yang bisa melihatnya, atau tahu kamu memakainya.",
-        "benefits": [
-          {
-            "t": "Tetap di ponselmu",
-            "p": "Data siklusmu tidak pernah dikirim ke server Daili."
-          },
-          {
-            "t": "Perkiraan yang jujur",
-            "p": "Daili menampilkan rentang hari, bukan satu tanggal pasti."
-          },
-          {
-            "t": "Pengingat yang tidak mencolok",
-            "p": "Layar kunci hanya menyebut bahwa kamu punya pengingat, kecuali kamu memilih lain."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Apakah ini aplikasi medis?",
-            "a": "Bukan. Aplikasi ini membantumu mencatat, tetapi tidak memberi saran medis atau saran kontrasepsi."
-          }
-        ]
-      },
-      "habits": {
-        "lead": "Kebiasaan per orang, dengan setahun hari yang selesai di setiap kebiasaan. Setiap hari yang tuntas memberi bintang menuju hadiah keluarga.",
-        "benefits": [
-          {
-            "t": "Satu orang, satu tampilan",
-            "p": "Ganti anggota keluarga dan lihat kebiasaan setiap orang."
-          },
-          {
-            "t": "Setahun hari yang selesai",
-            "p": "Setiap kebiasaan menampilkan setahun penuh, satu kotak untuk setiap hari."
-          },
-          {
-            "t": "Hadiah keluarga",
-            "p": "Tetapkan hadiah seperti nonton di bioskop. Saat bintangnya penuh, rencanakan di kalender."
-          }
-        ],
-        "faq": []
-      },
       "calendar": {
         "lead": "Semua orang melihat apa yang akan datang, dan semua bisa menambahkan. Acara berulang, pengingat, serta kalender Google, Outlook, atau Apple milikmu, tepat di samping rencana keluarga, tersinkron dua arah.",
         "benefits": [
-          {
-            "t": "Berulang seperti hidup sehari-hari",
-            "p": "Piano setiap minggu, renang setiap dua minggu sekali di hari Jumat, pemeriksaan kesehatan setahun sekali."
-          },
-          {
-            "t": "Pengingat untuk orang yang tepat",
-            "p": "Tambahkan nama ke acara, dan pengingatnya sampai ke mereka."
-          },
-          {
-            "t": "Kalendermu yang lain juga",
-            "p": "Hubungkan Google, Outlook, atau Apple dan ubah acaranya di Daili, dua arah. Kalender ponselmu juga tampil."
-          }
+          { "t": "Berulang seperti hidup sehari-hari", "p": "Piano setiap minggu, renang setiap dua minggu sekali di hari Jumat, pemeriksaan kesehatan setahun sekali." },
+          { "t": "Pengingat untuk orang yang tepat", "p": "Tambahkan nama ke acara, dan pengingatnya sampai ke mereka." },
+          { "t": "Kalendermu yang lain juga", "p": "Hubungkan Google, Outlook, atau Apple dan ubah acaranya di Daili, dua arah. Kalender ponselmu juga tampil." }
         ],
         "faq": []
       },
       "lists": {
         "lead": "Daftar belanja yang diisi seluruh keluarga, tersusun per kategori, dengan saran barang yang pernah kamu beli saat mengetik.",
         "benefits": [
-          {
-            "t": "Tersusun seperti di toko",
-            "p": "Barang masuk ke kategorinya, jadi kamu cukup sekali keliling toko."
-          },
-          {
-            "t": "Daftar pribadi juga",
-            "p": "Simpan daftar khusus untukmu sendiri, di aplikasi yang sama."
-          },
-          {
-            "t": "Langsung dari resep",
-            "p": "Kirim bahan-bahan resep ke daftar sekaligus."
-          }
+          { "t": "Tersusun seperti di toko", "p": "Barang masuk ke kategorinya, jadi kamu cukup sekali keliling toko." },
+          { "t": "Daftar pribadi juga", "p": "Simpan daftar khusus untukmu sendiri, di aplikasi yang sama." },
+          { "t": "Langsung dari resep", "p": "Kirim bahan-bahan resep ke daftar sekaligus." }
         ],
         "faq": []
       },
       "todos": {
         "lead": "Berikan tugas ke satu orang atau beberapa, tambahkan pengingat, dan lihat apa yang sudah selesai.",
         "benefits": [
-          {
-            "t": "Untuk siapa saja",
-            "p": "Satu orang, beberapa orang, atau anak yang belum punya ponsel sendiri."
-          },
-          {
-            "t": "Pengingat di saat yang tepat",
-            "p": "Pada harinya, atau sebelumnya."
-          },
-          {
-            "t": "Tugas pribadi",
-            "p": "Beberapa tugas hanya kamu yang bisa melihatnya."
-          }
+          { "t": "Untuk siapa saja", "p": "Satu orang, beberapa orang, atau anak yang belum punya ponsel sendiri." },
+          { "t": "Pengingat di saat yang tepat", "p": "Pada harinya, atau sebelumnya." },
+          { "t": "Tugas pribadi", "p": "Beberapa tugas hanya kamu yang bisa melihatnya." }
         ],
         "faq": []
       },
-      "notes": {
-        "lead": "Tulis dalam dua detik, lalu simpan untuk dirimu sendiri atau bagikan ke keluarga.",
+      "chat": {
+        "lead": "Chat khusus keluargamu, tepat di samping kalender dan daftar.",
         "benefits": [
-          {
-            "t": "Cepat ditulis",
-            "p": "Judul dan catatan, tanpa ada yang menghalangi."
-          },
-          {
-            "t": "Pribadi atau dibagikan",
-            "p": "Kamu yang menentukan untuk setiap catatan."
-          },
-          {
-            "t": "Mudah ditemukan lagi",
-            "p": "Sematkan yang penting dan saring berdasarkan tag."
-          }
+          { "t": "Sekeluarga atau beberapa saja", "p": "Chat keluarga sudah tersedia. Buat grup untuk orang tua, atau untuk pesta kejutan." },
+          { "t": "Foto, pesan suara, berkas", "p": "Bicara sampai lima menit, atau kirim surat dari sekolah sebagai berkas." },
+          { "t": "Hanya kalian yang bisa membaca", "p": "Pesan dienkripsi end-to-end. Daili pun tidak bisa membacanya." }
+        ],
+        "faq": [
+          { "q": "Bolehkah anakku memakai chat?", "a": "Boleh, dengan akunnya sendiri. Orang tua bisa mematikan chat untuk seorang anak kapan saja." },
+          { "q": "Apakah chat ada di web juga?", "a": "Tidak. Chat hanya ada di aplikasi ponsel dan tablet." }
+        ]
+      },
+      "family-map": {
+        "lead": "Satu peta untuk keluarga. Mati sampai kamu menyalakannya, dan bisa dijeda atau dihentikan kapan saja.",
+        "benefits": [
+          { "t": "Kamu yang menentukan", "p": "Posisi persismu, atau hanya kotanya." },
+          { "t": "Tahu saat mereka sampai", "p": "Simpan rumah, sekolah, atau tempat latihan dan dapat notifikasi saat seseorang datang atau pergi." },
+          { "t": "Daili tidak bisa mengintip", "p": "Posisimu dienkripsi. Hanya anggota keluarga yang juga membagikan posisinya yang bisa melihatnya." }
+        ],
+        "faq": [
+          { "q": "Bisakah kunyalakan untuk anakku?", "a": "Tidak. Kamu meminta, dan anakmu menyetujuinya di ponselnya sendiri. Ia selalu tahu bahwa keluarga bisa melihatnya." }
+        ]
+      },
+      "meal-plan": {
+        "lead": "Sarapan, makan siang, dan makan malam untuk sepekan, diambil dari resepmu atau cukup diketik.",
+        "benefits": [
+          { "t": "Sepekan penuh", "p": "Lihat setiap menu makan sekilas." },
+          { "t": "Dari resepmu", "p": "Pilih resep tersimpan untuk hari apa pun." },
+          { "t": "Belanja beres", "p": "Kirim bahan dari resep minggu ini ke daftar belanjamu." }
         ],
         "faq": []
       },
       "recipes": {
         "lead": "Semua resep keluarga di satu tempat, siap untuk rencana makan dan daftar belanja.",
         "benefits": [
-          {
-            "t": "Impor resep",
-            "p": "Dari halaman web, video YouTube, atau foto halaman buku masak."
-          },
-          {
-            "t": "Bahan ke daftar belanja",
-            "p": "Kirim ke daftar belanjamu sekaligus."
-          },
-          {
-            "t": "Tag milik keluargamu",
-            "p": "Kelompokkan resep dengan label keluargamu sendiri, seperti Pesta atau Bebas gluten."
-          }
+          { "t": "Impor resep", "p": "Dari halaman web, video YouTube, atau foto halaman buku masak." },
+          { "t": "Bahan ke daftar belanja", "p": "Kirim ke daftar belanjamu sekaligus." },
+          { "t": "Tag milik keluargamu", "p": "Kelompokkan resep dengan label keluargamu sendiri, seperti Pesta atau Bebas gluten." }
         ],
         "faq": []
       },
-      "meal-plan": {
-        "lead": "Sarapan, makan siang, dan makan malam untuk sepekan, diambil dari resepmu atau cukup diketik.",
+      "habits": {
+        "lead": "Kebiasaan per orang, dengan setahun hari yang selesai di setiap kebiasaan. Setiap hari yang tuntas memberi bintang menuju hadiah keluarga.",
         "benefits": [
-          {
-            "t": "Sepekan penuh",
-            "p": "Lihat setiap menu makan sekilas."
-          },
-          {
-            "t": "Dari resepmu",
-            "p": "Pilih resep tersimpan untuk hari apa pun."
-          },
-          {
-            "t": "Belanja beres",
-            "p": "Kirim bahan dari resep minggu ini ke daftar belanjamu."
-          }
+          { "t": "Satu orang, satu tampilan", "p": "Ganti anggota keluarga dan lihat kebiasaan setiap orang." },
+          { "t": "Setahun hari yang selesai", "p": "Setiap kebiasaan menampilkan setahun penuh, satu kotak untuk setiap hari." },
+          { "t": "Hadiah keluarga", "p": "Tetapkan hadiah seperti nonton di bioskop. Saat bintangnya penuh, rencanakan di kalender." }
         ],
         "faq": []
+      },
+      "voice": {
+        "lead": "Ucapkan saat tanganmu sibuk. Daili menambahkannya untukmu, dan bertanya dulu sebelum mengubah atau menghapus.",
+        "benefits": [
+          { "t": "Tambah dengan satu kalimat", "p": "Acara, tugas, belanja, catatan, dan menu makan." },
+          { "t": "Ubah juga bisa", "p": "“Pindahkan dokter gigi ke Jumat jam 15.” Daili menunjukkan perubahannya, kamu tinggal bilang ya." },
+          { "t": "Hanya kata-katanya dikirim", "p": "Teksnya dikirim ke Google Gemini, rekaman suaramu tidak pernah." }
+        ],
+        "faq": [
+          { "q": "Seberapa sering bisa dipakai?", "a": "5 kali sehari gratis, 50 kali sehari dengan Daili Plus. Perintah suara untuk orang dewasa dan butuh internet." }
+        ]
+      },
+      "notes": {
+        "lead": "Tulis dalam dua detik, lalu simpan untuk dirimu sendiri atau bagikan ke keluarga.",
+        "benefits": [
+          { "t": "Cepat ditulis", "p": "Judul dan catatan, tanpa ada yang menghalangi." },
+          { "t": "Pribadi atau dibagikan", "p": "Kamu yang menentukan untuk setiap catatan." },
+          { "t": "Mudah ditemukan lagi", "p": "Sematkan yang penting dan saring berdasarkan tag." }
+        ],
+        "faq": []
+      },
+      "budget": {
+        "lead": "Anggaran keluarga yang tetap sederhana. Tetapkan batas, catat pengeluaran dengan beberapa ketukan, dan selalu tahu sisanya.",
+        "benefits": [
+          { "t": "Sisanya, langsung terlihat", "p": "Per hari dan per kategori, serta perbandingan bulan ini dengan bulan lalu." },
+          { "t": "Semua yang berulang, dalam satu layar", "p": "Sewa, langganan, gaji. Hentikan salah satunya dengan sekali ketuk." },
+          { "t": "Bagi biaya bersama", "p": "Daili menghitung siapa berutang ke siapa, dan kamu melunasinya di aplikasi." },
+          { "t": "Kamu yang memilih siapa yang melihatnya", "p": "Seluruh keluarga, beberapa orang, atau hanya kamu." }
+        ],
+        "faq": [
+          { "q": "Apakah saya perlu menghubungkan bank?", "a": "Tidak. Kamu mencatat pengeluaranmu sendiri, dan Daili tidak pernah meminta data bankmu." },
+          { "q": "Bisakah dipakai tanpa internet?", "a": "Bisa, anggaranmu tetap terlihat saat offline. Pengeluaran yang belum terkirim tetap tersimpan di ponselmu, siap dikirim saat kamu online lagi." }
+        ]
       },
       "birthdays": {
         "lead": "Tak ada lagi ulang tahun yang terlewat. Daili menghitung mundur dan mengingatkanmu cukup awal untuk bersiap.",
         "benefits": [
-          {
-            "t": "Semua ulang tahun di satu tempat",
-            "p": "Keluarga, teman, kakek nenek, dan hari jadi juga."
-          },
-          {
-            "t": "Pengingat tepat waktu",
-            "p": "Cukup awal untuk menyiapkan kado."
-          },
-          {
-            "t": "Impor dari kontak",
-            "p": "Tambahkan ulang tahun yang sudah tersimpan di ponselmu."
-          }
+          { "t": "Semua ulang tahun di satu tempat", "p": "Keluarga, teman, kakek nenek, dan hari jadi juga." },
+          { "t": "Pengingat tepat waktu", "p": "Cukup awal untuk menyiapkan kado." },
+          { "t": "Impor dari kontak", "p": "Tambahkan ulang tahun yang sudah tersimpan di ponselmu." }
         ],
         "faq": []
+      },
+      "shift-plan": {
+        "lead": "Untuk semua yang kerja shift. Susun jadwal sebulan dengan mengetuk harinya, dan keluarga melihatnya di kalender.",
+        "benefits": [
+          { "t": "Shift cukup disimpan sekali", "p": "Pagi, sore, malam: masing-masing dengan jam, warna, dan pengingatnya." },
+          { "t": "Keluarga juga melihatnya", "p": "Setiap shift menjadi acara di kalender keluarga." },
+          { "t": "Di komputer juga", "p": "Susun jadwal sebulan di app.daili.app kalau kamu suka layar besar." }
+        ],
+        "faq": []
+      },
+      "exercise": {
+        "lead": "Latihan singkat di rumah, tanpa alat. Pilih satu, ketuk Mulai, dan ikuti.",
+        "benefits": [
+          { "t": "Kamu lihat caranya", "p": "Video contoh singkat, dibuat dengan AI, memperagakan tiap gerakan. Musik bisa diputar kalau mau." },
+          { "t": "Mudah, sedang, atau sulit", "p": "Daili menanyakan rasanya dan bisa menyarankan tingkat lain." },
+          { "t": "Target mingguan", "p": "Lihat menit, hari, dan minggu berturut-turutmu." }
+        ],
+        "faq": []
+      },
+      "focus": {
+        "lead": "Timer untuk kerja atau PR, dengan jeda di antaranya dan teman yang setia menemani.",
+        "benefits": [
+          { "t": "Ronde yang pas untukmu", "p": "Pendek, klasik, panjang, atau menit pilihanmu sendiri." },
+          { "t": "Istirahat sungguhan", "p": "Ada bunyi saat waktunya habis. Ronde berikutnya menunggu sampai kamu siap." },
+          { "t": "Di layar kunci", "p": "Di iPhone, sisa waktu terlihat tanpa membuka aplikasi." }
+        ],
+        "faq": []
+      },
+      "contacts": {
+        "lead": "Nomor penting keluargamu di satu tempat, di setiap ponsel.",
+        "benefits": [
+          { "t": "Disimpan sekali, ada di semua", "p": "Dokter, sekolah, tetangga yang pegang kunci cadangan." },
+          { "t": "Sekali ketuk untuk menelepon", "p": "Atau kirim pesan, atau lihat rutenya." },
+          { "t": "Favorit di paling atas", "p": "Beri bintang pada nomor yang paling sering kamu perlukan." }
+        ],
+        "faq": []
+      },
+      "cycle": {
+        "lead": "Catat siklusmu tanpa membagikannya ke siapa pun. Tak ada anggota keluarga yang bisa melihatnya, atau tahu kamu memakainya.",
+        "benefits": [
+          { "t": "Tetap di ponselmu", "p": "Data siklusmu tidak pernah dikirim ke server Daili." },
+          { "t": "Perkiraan yang jujur", "p": "Daili menampilkan rentang hari, bukan satu tanggal pasti." },
+          { "t": "Pengingat yang tidak mencolok", "p": "Layar kunci hanya menyebut bahwa kamu punya pengingat, kecuali kamu memilih lain." }
+        ],
+        "faq": [
+          { "q": "Apakah ini aplikasi medis?", "a": "Bukan. Aplikasi ini membantumu mencatat, tetapi tidak memberi saran medis atau saran kontrasepsi." }
+        ]
       },
       "weather": {
         "lead": "Cuaca hari ini tepat di tempat kamu merencanakan hari, dalam °C atau °F.",
         "benefits": [
-          {
-            "t": "Langsung di layar Utama",
-            "p": "Tak perlu membuka aplikasi lain."
-          },
-          {
-            "t": "Tahu kapan hujan datang",
-            "p": "Kartu Cuaca memberi tahu kapan hujan mulai, dan prakiraannya mencakup 10 hari ke depan."
-          },
-          {
-            "t": "Cuaca untuk acaramu",
-            "p": "Acara hari ini menampilkan cuaca yang akan menyertainya."
-          }
+          { "t": "Langsung di layar Utama", "p": "Tak perlu membuka aplikasi lain." },
+          { "t": "Tahu kapan hujan datang", "p": "Kartu Cuaca memberi tahu kapan hujan mulai, dan prakiraannya mencakup 10 hari ke depan." },
+          { "t": "Cuaca untuk acaramu", "p": "Acara hari ini menampilkan cuaca yang akan menyertainya." }
         ],
         "faq": []
       },
       "documents": {
-        "lead": "Simpan dokumen dan foto penting tetap dekat, tanpa mengunggahnya ke mana pun.",
+        "lead": "Simpan dokumen dan foto penting di dekatmu. Semuanya tetap di ponsel sampai kamu membagikannya.",
         "benefits": [
-          {
-            "t": "Hanya di ponselmu",
-            "p": "File tidak pernah dikirim ke server Daili, dan keluargamu tidak bisa melihatnya."
-          },
-          {
-            "t": "Tersusun dalam folder",
-            "p": "Temukan kartu asuransi dalam hitungan detik."
-          },
-          {
-            "t": "Ikut cadangan ponselmu",
-            "p": "Cadangan bawaan ponselmu bisa memulihkannya di ponsel baru."
-          }
+          { "t": "Di ponselmu", "p": "Orang lain tidak melihat berkasmu. Kalau kamu membagikan folder dengan keluarga, pengirimannya dienkripsi end-to-end." },
+          { "t": "Tersusun dalam folder", "p": "Temukan kartu asuransi dalam hitungan detik." },
+          { "t": "Ikut cadangan ponselmu", "p": "Cadangan bawaan ponselmu bisa memulihkannya di ponsel baru." }
         ],
         "faq": []
       },
       "family": {
         "lead": "Ajak seluruh keluarga, beri setiap orang warna, dan tambahkan anak-anak yang belum punya ponsel.",
         "benefits": [
-          {
-            "t": "Undang dalam hitungan detik",
-            "p": "Kode enam digit, tautan, atau kode QR."
-          },
-          {
-            "t": "Satu warna untuk setiap orang",
-            "p": "Lihat sekilas acara milik siapa."
-          },
-          {
-            "t": "Lebih dari satu grup",
-            "p": "Keluargamu, kakek nenek, tim sepak bola: hingga lima dengan satu akun."
-          }
+          { "t": "Undang dalam hitungan detik", "p": "Kode enam digit, tautan, atau kode QR." },
+          { "t": "Satu warna untuk setiap orang", "p": "Lihat sekilas acara milik siapa." },
+          { "t": "Lebih dari satu grup", "p": "Keluargamu, kakek nenek, tim sepak bola: hingga lima dengan satu akun." }
         ],
         "faq": []
       }

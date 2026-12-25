@@ -1679,6 +1679,12 @@ export const HOME_ICONS = {
   repeat: '<path d="M17 3l3 3-3 3"/><path d="M20 6H8a4 4 0 0 0-4 4v1M7 21l-3-3 3-3"/><path d="M4 18h12a4 4 0 0 0 4-4v-1"/>',
   lock: '<rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
   bell: '<path d="M18 9.5a6 6 0 0 0-12 0c0 6.5-2.5 8-2.5 8h17s-2.5-1.5-2.5-8"/><path d="M13.7 20.5a2 2 0 0 1-3.4 0"/>',
+  pin: '<path d="M12 21.5c4.4-4.6 6.8-8 6.8-11.3a6.8 6.8 0 0 0-13.6 0c0 3.300 2.400 6.700 6.800 11.300z"/><circle cx="12" cy="10" r="2.600"/>',
+  mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/>',
+  timer: '<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.500 1.800M9.500 2.800h5"/>',
+  shift: '<circle cx="8.500" cy="9" r="3"/><path d="M8.500 2.500v1.200M8.500 14.300v1.200M2 9h1.200M3.900 4.400l.9.900M3.900 13.600l.9-.9M13.100 4.400l-.9.900"/><path d="M21 16.200a5.200 5.200 0 1 1-6.300-6.700 4.300 4.300 0 0 0 6.300 6.700z"/>',
+  move: '<path d="M6.500 8v8M17.500 8v8M3.500 10v4M20.500 10v4M6.500 12h11"/>',
+  card: '<rect x="4.500" y="3.500" width="15" height="17" rx="3"/><circle cx="12" cy="10" r="2.500"/><path d="M8 16.500c.6-1.900 2.100-3 4-3s3.400 1.100 4 3M2.800 8h1.700M2.800 12h1.700M2.800 16h1.700"/>',
   star: '<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.8z" fill="currentColor" stroke="none"/>',
 };
 
@@ -1696,13 +1702,13 @@ export const HOME_ICONS = {
  * the next birthday and tonight's dinner too, so birthdays and meals keep it.
  */
 export const HERO_SCENES = [
-  { id: 'calendar', shot: 'shot-calendar', watch: 'upnext', cards: [['cal', 'lake'], ['cal', 'berry'], ['people', 'honey']] },
+  { id: 'calendar', shot: 'shot-calendar', watch: 'todos', cards: [['cal', 'lake'], ['cal', 'berry'], ['people', 'honey']] },
   { id: 'todos', shot: 'shot-todos', watch: 'todos', cards: [['todo', 'leaf'], ['todo', 'lake'], ['todo', 'berry']] },
   { id: 'shopping', shot: 'shot-shopping', watch: 'shopping', cards: [['cart', 'leaf'], ['cart', 'honey'], ['cart', 'clay']] },
-  { id: 'habits', shot: 'shot-habits', watch: null, cards: [['flame', 'honey'], ['flame', 'lake'], ['star', 'leaf']] },
+  { id: 'habits', shot: 'shot-habits', watch: 'habits', cards: [['flame', 'honey'], ['flame', 'lake'], ['star', 'leaf']] },
   { id: 'notes', shot: 'shot-notes', watch: 'note', cards: [['note', 'berry'], ['note', 'lake'], ['note', 'honey']] },
-  { id: 'birthdays', shot: 'shot-birthdays', watch: 'upnext', cards: [['cake', 'honey'], ['todo', 'leaf'], ['cake', 'berry']] },
-  { id: 'meals', shot: 'shot-mealplan', watch: 'upnext', cards: [['meal', 'honey'], ['meal', 'leaf'], ['meal', 'clay']] },
+  { id: 'birthdays', shot: 'shot-birthdays', watch: 'todos', cards: [['cake', 'honey'], ['todo', 'leaf'], ['cake', 'berry']] },
+  { id: 'meals', shot: 'shot-mealplan', watch: 'shopping', cards: [['meal', 'honey'], ['meal', 'leaf'], ['meal', 'clay']] },
 ];
 
 /**
@@ -1739,16 +1745,23 @@ export const HOME_FEATURES = [
   { slug: 'calendar', shot: 'shot-calendar', tint: 'lake', icon: 'cal', tone: 'lake', page: true, benefits: ['repeat', 'bell', 'cal'] },
   { slug: 'lists', shot: 'shot-shopping', tint: 'leaf', icon: 'cart', tone: 'leaf', done: true, page: true, benefits: ['cart', 'lock', 'meal'] },
   { slug: 'todos', shot: 'shot-todos', tint: 'honey', icon: 'todo', tone: 'leaf', page: true, benefits: ['people', 'bell', 'lock'] },
-  { slug: 'budget', shot: 'shot-budget', tint: 'clay', icon: 'wallet', tone: 'clay', amount: true, newUntil: '2026-12-31', page: true, shot2: 'shot-budget-split', benefits: ['eye', 'repeat', 'people', 'lock'] },
-  { slug: 'cycle', shot: 'shot-cycle', tint: 'berry', icon: 'drop', tone: 'berry', newUntil: '2026-12-31', page: true, benefits: ['phone', 'cal', 'bell'] },
+  { slug: 'chat', shot: 'shot-chat', tint: 'berry', icon: 'chat', tone: 'berry', newUntil: '2027-02-28', page: true, benefits: ['people', 'photo', 'lock'] },
+  { slug: 'family-map', shot: 'shot-map', tint: 'lake', icon: 'pin', tone: 'leaf', newUntil: '2027-02-28', page: true, benefits: ['eye', 'bell', 'lock'] },
+  { slug: 'meal-plan', shot: 'shot-mealplan', tint: 'clay', icon: 'meal', tone: 'lake', page: true, benefits: ['cal', 'meal', 'cart'] },
+  { slug: 'recipes', shot: 'shot-recipes', tint: 'leaf', icon: 'meal', tone: 'clay', page: true, benefits: ['play', 'cart', 'star'] },
   { slug: 'habits', shot: 'shot-habits', tint: 'honey', icon: 'star', tone: 'honey', page: true, benefits: ['people', 'cal', 'star'] },
-  { slug: 'notes', shot: 'shot-notes', tint: 'berry', icon: 'note', tone: 'berry', page: true, benefits: ['note', 'lock', 'star'] },
-  { slug: 'recipes', shot: 'shot-recipes', tint: 'clay', icon: 'meal', tone: 'clay', page: true, benefits: ['play', 'cart', 'star'] },
-  { slug: 'meal-plan', shot: 'shot-mealplan', tint: 'lake', icon: 'meal', tone: 'lake', page: true, benefits: ['cal', 'meal', 'cart'] },
+  { slug: 'voice', shot: 'shot-voice', tint: 'berry', icon: 'mic', tone: 'berry', newUntil: '2027-02-28', page: true, benefits: ['mic', 'check', 'lock'] },
+  { slug: 'notes', shot: 'shot-notes', tint: 'lake', icon: 'note', tone: 'berry', page: true, benefits: ['note', 'lock', 'star'] },
+  { slug: 'budget', shot: 'shot-budget', tint: 'clay', icon: 'wallet', tone: 'clay', amount: true, page: true, shot2: 'shot-budget-split', benefits: ['eye', 'repeat', 'people', 'lock'] },
   { slug: 'birthdays', shot: 'shot-birthdays', tint: 'leaf', icon: 'cake', tone: 'honey', page: true, benefits: ['cake', 'bell', 'phone'] },
+  { slug: 'shift-plan', shot: 'shot-shifts', tint: 'lake', icon: 'shift', tone: 'lake', page: true, benefits: ['shift', 'people', 'globe'] },
+  { slug: 'exercise', shot: 'shot-exercise', tint: 'honey', icon: 'move', tone: 'honey', page: true, benefits: ['play', 'move', 'star'] },
+  { slug: 'focus', shot: 'shot-focus', tint: 'berry', icon: 'timer', tone: 'berry', page: true, benefits: ['timer', 'bell', 'phone'] },
+  { slug: 'contacts', shot: 'shot-contacts', tint: 'leaf', icon: 'card', tone: 'leaf', newUntil: '2027-02-28', page: true, benefits: ['people', 'phone', 'star'] },
+  { slug: 'cycle', shot: 'shot-cycle', tint: 'berry', icon: 'drop', tone: 'berry', page: true, benefits: ['phone', 'cal', 'bell'] },
   { slug: 'weather', shot: 'shot-weather', tint: 'lake', icon: 'rain', tone: 'lake', page: true, benefits: ['widgets', 'rain', 'cal'] },
   { slug: 'documents', shot: 'shot-documents', tint: 'honey', icon: 'folder', tone: 'honey', page: true, benefits: ['phone', 'folder', 'repeat'] },
-  { slug: 'family', shot: 'shot-family', tint: 'berry', icon: 'people', tone: 'berry', page: true, benefits: ['plus', 'eye', 'people'] },
+  { slug: 'family', shot: 'shot-family', tint: 'clay', icon: 'people', tone: 'berry', page: true, benefits: ['plus', 'eye', 'people'] },
 ];
 
 /**
@@ -1829,47 +1842,65 @@ export const HOME_FAMILY = [
 ];
 
 /**
- * The calendar orbit: three rings at equal steps (radius in px) and the twelve
- * app tiles on them — glyph, colour, ring (0 = inner), angle on the ring
- * (degrees, 0 = top, clockwise) and the tile's own tilt. The whole orbit turns
- * once in ~90 s (home.css); the tiles turn back so they stay upright.
+ * The calendars Daili can connect, each with the picture the app itself uses
+ * (its calendar_source_tile.dart): Google's and Microsoft's own marks as they
+ * are, never recoloured, and our own drawings for the rest. iCloud is a plain
+ * cloud: Apple's logo may not be used.
+ */
+export const CALENDAR_ART = {
+  google: { img: 'google.png' },
+  outlook: { img: 'outlook.svg' },
+  icloud: { svg: '<path fill="#3F87BD" d="M6.500 19.500a5.500 5.500 0 0 1-.6-10.960 6.900 6.900 0 0 1 13.100 1.560A4.800 4.800 0 0 1 18.300 19.500z"/>' },
+  phone: { svg: '<rect x="5.500" y="1.500" width="13" height="21" rx="3.200" fill="#18865A"/><rect x="7.700" y="4.300" width="8.600" height="13.400" rx="1" fill="#CFEFC6"/><circle cx="12" cy="20.100" r="1.100" fill="#fff"/>' },
+  link: { svg: '<g fill="none" stroke="#2F9A96" stroke-width="2.800" stroke-linecap="round"><path d="M9.300 7H7a5 5 0 0 0 0 10h2.300M14.700 7H17a5 5 0 0 1 0 10h-2.300M8.500 12h7"/></g>' },
+  file: { svg: '<path fill="#D0913A" d="M6 1.500h7.800L19.500 7.200V20.300a2.200 2.200 0 0 1-2.200 2.200H6a2.200 2.200 0 0 1-2.200-2.200V3.700A2.200 2.200 0 0 1 6 1.500z"/><path d="M11.700 18.700v-7.200M8.500 14.500l3.200-3.200 3.200 3.200" fill="none" stroke="#fff" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round"/>' },
+};
+
+/** The calendars card's three floating cards, in home.calendars.cards order. */
+export const CALENDAR_CARDS = ['google', 'outlook', 'icloud'];
+
+/**
+ * The calendar orbit: three rings at equal steps (radius in px) and the tiles
+ * on them: a CALENDAR_ART picture or a glyph with its colour, ring (0 = inner),
+ * angle on the ring (degrees, 0 = top, clockwise) and the tile's own tilt. The
+ * inner ring has the three accounts, the middle one the other ways in (phone,
+ * link, file), the outer one what Daili adds by itself (holidays, birthdays,
+ * shifts, meals). The whole orbit turns once in ~90 s (home.css); the tiles
+ * turn back so they stay upright.
  */
 export const ORBIT_RINGS = [190, 330, 470];
 export const ORBIT_TILES = [
-  { icon: 'people', color: '#18A06A', ring: 0, a: 20, r: 6 },
-  { icon: 'todo', color: '#18A06A', ring: 0, a: 140, r: -8 },
-  { icon: 'photo', color: '#A9628F', ring: 0, a: 260, r: 10 },
-  { icon: 'cal', color: '#4F86B0', ring: 1, a: 0, r: -8 },
-  { icon: 'outlook', color: '#2E6DB4', ring: 1, a: 90, r: 9 },
-  { icon: 'cake', color: '#E0A032', ring: 1, a: 180, r: -9 },
-  { icon: 'flag', color: '#D9714A', ring: 1, a: 270, r: -7 },
-  { icon: 'watch', color: '#15271F', ring: 2, a: 36, r: -6 },
-  { icon: 'globe', color: '#18A06A', ring: 2, a: 108, r: 12 },
-  { icon: 'eink', color: '#15271F', ring: 2, a: 180, r: -10 },
-  { icon: 'phone', color: '#A9628F', ring: 2, a: 252, r: 6 },
-  { icon: 'widgets', color: '#4F86B0', ring: 2, a: 324, r: 8 },
+  { art: 'google', ring: 0, a: 30 },
+  { art: 'outlook', ring: 0, a: 150 },
+  { art: 'icloud', ring: 0, a: 270 },
+  { art: 'phone', ring: 1, a: 90 },
+  { art: 'link', ring: 1, a: 210 },
+  { art: 'file', ring: 1, a: 330 },
+  { icon: 'flag', color: '#D9714A', ring: 2, a: 45 },
+  { icon: 'cake', color: '#E0A032', ring: 2, a: 135 },
+  { icon: 'shift', color: '#4F86B0', ring: 2, a: 225 },
+  { icon: 'meal', color: '#18A06A', ring: 2, a: 315 },
 ];
 
 /**
- * "See it in action": per step, the button's glyph and tone, the screenshot
- * the phone shows, the ground tint behind it and the toast's glyph and tone.
- * Words are home.flow.items[i] and home.flow.toasts[i].
+ * "See it in action": per step the button's glyph and tone, the ground tint
+ * behind the phone, the toast's glyph and tone, and the film. Words are
+ * home.flow.items[i] and home.flow.toasts[i].
  *
- * `video` (round 3): a real app clip, static/assets/video/<video>.mp4 with its
- * first frame as <video>.webp, 590 × 1278 (FLOW_VIDEO_SIZE: the screenshots'
- * shape; the status bar rows are smeared over with the first app row, so no
- * clock or recording pill shows). A step with a
- * clip plays it instead of the screenshot and its drawn tap/pill; the step
- * advances 1 s after the clip ends. A step without keeps the screenshot and
- * the drawing, 6 s. The clips show the English app in every locale for now.
- * Calendar and shopping (round 4) are the first takes, trimmed, with the junk
- * test text covered by flat patches in the surrounding colour.
+ * `video`: the real app with the demo family, recorded by familyplanner-app's
+ * `tool/site-shots.sh films` (tool/site-films.json) and drawn by
+ * `python3 tools/make-site-films.py`: static/assets/video/<loc>/<video>.mp4 and
+ * its first picture as .webp, FLOW_VIDEO_SIZE. A locale without its own film
+ * shows the English one. home.js plays a film on screen only; its toast comes
+ * at the end and the next step 1 s later.
  */
 export const FLOW_STEPS = [
-  { icon: 'cal', tone: 'lake', shot: 'shot-calendar', tint: '#E4EEF6', toast: 'cal', toastTone: 'lake', video: 'flow-calendar' },
-  { icon: 'cart', tone: 'leaf', shot: 'shot-shopping', tint: '#E8F6E2', toast: 'cart', toastTone: 'leaf', video: 'flow-shopping' },
-  { icon: 'todo', tone: 'leaf', shot: 'shot-todos', tint: '#EEF3E6', toast: 'todo', toastTone: 'leaf', video: 'flow-todos' },
-  { icon: 'flame', tone: 'honey', shot: 'shot-habits', tint: '#FAEFD6', toast: 'star', toastTone: 'honey' },
+  { icon: 'cal', tone: 'lake', tint: '#E4EEF6', toast: 'cal', toastTone: 'lake', video: 'flow-calendar' },
+  { icon: 'mic', tone: 'berry', tint: '#F4E8F0', toast: 'cal', toastTone: 'lake', video: 'flow-voice' },
+  { icon: 'cart', tone: 'leaf', tint: '#E8F6E2', toast: 'cart', toastTone: 'leaf', video: 'flow-shopping' },
+  { icon: 'meal', tone: 'clay', tint: '#FBEAE1', toast: 'cart', toastTone: 'leaf', video: 'flow-dinner' },
+  { icon: 'todo', tone: 'leaf', tint: '#EEF3E6', toast: 'todo', toastTone: 'leaf', video: 'flow-todos' },
+  { icon: 'star', tone: 'honey', tint: '#FAEFD6', toast: 'star', toastTone: 'honey', video: 'flow-habits' },
 ];
 export const FLOW_VIDEO_SIZE = { width: 590, height: 1278 };
 
@@ -1939,52 +1970,32 @@ export const SHOT_LOCALE = {
 };
 
 /**
- * The raw store-screenshot file names and the site names they become. Also read
- * by tools/make-site-shots.py, which is the only thing that writes shots/.
- *
- * shot-photos and shot-documents are missing from this map on purpose: the
- * demo family has no capture of those two screens yet, so their files live in
- * shots/en/ only and every locale falls back to them. (shot-recipes joined on
- * 2026-09-28, from the store pipeline's 10-recipes captures.)
+ * The app screens the site shows, one file per name in shots/<loc>/. Made from
+ * the real app with the demo family by familyplanner-app's
+ * `tool/site-shots.sh shots <dir> all` (tool/site-shots.json, the same names)
+ * and converted by `python3 tools/make-site-shots.py --app <dir>`, which reads
+ * this list and is the only thing that writes shots/. Every locale in
+ * SHOT_LOCALE has all of them; ru, hi and ar show the English ones.
  */
-export const SHOT_SOURCES = {
-  '01-dashboard': 'shot-home',
-  '02-calendar': 'shot-calendar',
-  '03-shopping': 'shot-shopping',
-  '04-todos': 'shot-todos',
-  '05-mealplan': 'shot-mealplan',
-  '06-birthdays': 'shot-birthdays',
-  '07-family': 'shot-family',
-  '09-notes': 'shot-notes',
-  '10-recipes': 'shot-recipes',
-};
+export const APP_SHOTS = [
+  'shot-home', 'shot-calendar', 'shot-shopping', 'shot-todos', 'shot-mealplan',
+  'shot-birthdays', 'shot-family', 'shot-notes', 'shot-recipes', 'shot-budget',
+  'shot-budget-split', 'shot-cycle', 'shot-habits', 'shot-weather',
+  'shot-documents', 'shot-chat', 'shot-map', 'shot-contacts', 'shot-exercise',
+  'shot-focus', 'shot-shifts', 'shot-voice', 'shot-cookwith',
+];
 
 /**
- * Screens the store pipeline has no capture of, taken from the Help center's
- * pictures instead (static/help/media/<loc>/<id>.webp, made by the app's
- * tool/help-shots.sh): help picture id → site name. Converted by
- * `python3 tools/make-site-shots.py --from-help`; a locale with no help
- * picture falls back to shots/en/. The help pictures carry the Help center's
- * orange ring round one button.
- */
-export const HELP_SHOT_SOURCES = {
-  'budget-start': 'shot-budget',
-  'budget-split': 'shot-budget-split',
-  'cycle-start': 'shot-cycle',
-  'start-weather': 'shot-weather',
-  'habits-what': 'shot-habits',
-};
-
-/**
- * The Apple Watch screens on the home page (2026-10-22/005): raw file in
+ * The Apple Watch on the home page: raw file in
  * ../store-listings/watch-shots/<store-locale>/ → site name. Converted by
- * `python3 tools/make-site-shots.py --watch` to 320 px wide (the watch is
- * 158 px on the page). The order is the order the bento watch shows them.
+ * `python3 tools/make-site-shots.py --watch <dir>`, which lays each screen into
+ * Apple's own watch picture. The order is the order the bento watch shows them;
+ * the first is on the hero's watch when the page opens.
  */
 export const WATCH_SHOT_SOURCES = {
-  '1-up-next': 'shot-watch-upnext',
-  '2-shopping': 'shot-watch-shopping',
   '3-todos': 'shot-watch-todos',
+  '2-shopping': 'shot-watch-shopping',
+  '4-habits': 'shot-watch-habits',
   '5-quick-note': 'shot-watch-note',
 };
 
@@ -1992,8 +2003,8 @@ export const WATCH_SHOT_SOURCES = {
  *  page stops shifting layout on every load. */
 export const IMAGE_SIZES = {
   'shot-': { width: 640, height: 1391 },
-  // The watch screens, 416 × 496 raw (WATCH_SHOT_SOURCES).
-  'shot-watch-': { width: 320, height: 382 },
+  // The whole watch, screen and band (WATCH_SHOT_SOURCES), 2× its 168 px.
+  'shot-watch-': { width: 336, height: 528 },
   'ill-': { width: 840, height: 688 },
   // The web app in a browser window: static/assets/img/web-calendar.webp.
   // 16:10, the aspect the browser frame in the hero and in the "also on your

@@ -161,41 +161,41 @@
         { "slug": "calendar", "h3": "Takvim", "p": "Tüm aile için tek bir ortak takvim; herkesin kendi rengi var.", "t": "Piyano dersi", "s": "Bugün, 16.30 · Emma" },
         { "slug": "lists", "h3": "Listeler", "p": "Elmayı mutfakta ekleyin, markette işaretleyin. Herkes anında görür.", "t": "Ekmek", "s": "Marco işaretledi · az önce" },
         { "slug": "todos", "h3": "Görevler", "p": "Ev işleri ve ayak işleri üzerinde bir isimle; böylece hiçbir şey arada kalmaz.", "t": "Çöpü çıkar", "s": "Noah · Yarın, 08.00" },
-        { "slug": "budget", "h3": "Bütçe", "p": "Bu ay ne kaldığını, paranın nereye gittiğini ve kimin kime borçlu olduğunu görün.", "t": "Günde {amount} kaldı", "s": "Market · 9 gün kaldı" },
-        { "slug": "cycle", "h3": "Döngü", "p": "Telefonunuzda kalan, size özel bir regl takibi.", "t": "Sonraki regl 8–14 gün içinde", "s": "Bunu yalnızca siz görürsünüz" },
-        { "slug": "habits", "h3": "Alışkanlıklar", "p": "Herkesin alışkanlıkları ayrı; her alışkanlıkta bir yılın tamamlanan günleri görünür. Biten her gün bir yıldız kazandırır.", "t": "Sinemaya gitmek · 34 / 40", "s": "6 yıldız daha, sonra planlayın" },
-        { "slug": "notes", "h3": "Notlar", "p": "Aklınıza gelenler, Wi-Fi şifresi, babaanneyi kimin alacağı. Notu kendinize saklayın ya da aileyle paylaşın.", "t": "Babaanne Cmt. 15.00'te geliyor", "s": "Aileyle paylaşıldı" },
-        { "slug": "recipes", "h3": "Tarifler", "p": "Ailenin sevdiği tarifleri saklayın ya da bir videodan veya fotoğraftan içe aktarın. Malzemeleri tek dokunuşla listenize gönderin.", "t": "Tatlı ekşi soslu tofu", "s": "13 malzeme · Alışverişe ekle" },
+        { "slug": "chat", "h3": "Sohbet", "p": "Tüm aileye ya da yalnızca birkaç kişiye yazın. Fotoğraf, sesli mesaj ve dosya da gönderin; onları yalnızca sohbettekiler okuyabilir.", "t": "Eve geliyorum", "s": "Marco · Aile" },
+        { "slug": "family-map", "h3": "Aile haritası", "p": "Kimin evde, kimin hâlâ yolda olduğunu tek haritada görün. Başkalarının ne göreceğine herkes kendisi karar verir.", "t": "Emma okula vardı", "s": "Az önce" },
         { "slug": "meal-plan", "h3": "Yemek planı", "p": "Haftanın kahvaltısını, öğle ve akşam yemeğini planlayın; saat altıda kimse akşama ne yiyeceğimizi sormasın.", "t": "Sebzeli köri", "s": "Akşam yemeği · Pazartesi" },
+        { "slug": "recipes", "h3": "Tarifler", "p": "Ailenin sevdiği tarifleri saklayın ya da bir videodan veya fotoğraftan içe aktarın. Malzemeleri tek dokunuşla listenize gönderin.", "t": "Tatlı ekşi soslu tofu", "s": "13 malzeme · Alışverişe ekle" },
+        { "slug": "habits", "h3": "Alışkanlıklar", "p": "Herkesin alışkanlıkları ayrı; her alışkanlıkta bir yılın tamamlanan günleri görünür. Biten her gün bir yıldız kazandırır.", "t": "Sinemaya gitmek · 34 / 40", "s": "6 yıldız daha, sonra planlayın" },
+        { "slug": "voice", "h3": "Söylemen yeter", "p": "Elleriniz dolu mu? Mikrofona dokunun ve ne gerektiğini söyleyin. Daili onu doğru yere koyar.", "t": "Randevu saati değişti", "s": "Cuma, 15.00" },
+        { "slug": "notes", "h3": "Notlar", "p": "Aklınıza gelenler, Wi-Fi şifresi, babaanneyi kimin alacağı. Notu kendinize saklayın ya da aileyle paylaşın.", "t": "Babaanne Cmt. 15.00'te geliyor", "s": "Aileyle paylaşıldı" },
+        { "slug": "budget", "h3": "Bütçe", "p": "Bu ay ne kaldığını, paranın nereye gittiğini ve kimin kime borçlu olduğunu görün.", "t": "Günde {amount} kaldı", "s": "Market · 9 gün kaldı" },
         { "slug": "birthdays", "h3": "Doğum günleri", "p": "Ailedeki her doğum günü için geri sayım ve hediyeyi zamanında almanız için bir hatırlatma.", "t": "Emma 12 yaşına giriyor", "s": "3 gün 12 saat sonra" },
+        { "slug": "shift-plan", "h3": "Vardiya planı", "p": "Vardiyalarınızı bir kez kaydedin, sonra günlere dokunun. Ne zaman işte olduğunuzu tüm aile görür.", "t": "Sabah vardiyası", "s": "Yarın, 06.00–14.00" },
+        { "slug": "exercise", "h3": "Egzersiz", "p": "Aletsiz kısa rutinler, örnek videolar ve müzikle. Tek başınıza ya da çocuklarla birlikte.", "t": "Haftalık hedef: 3 gün", "s": "2 tamam, 1 kaldı" },
+        { "slug": "focus", "h3": "Odak", "p": "İş ya da ödev, aralarda mola vererek turlar halinde. Arkadaşınız size eşlik eder.", "t": "Tur 1 / 2", "s": "12 dakika kaldı" },
+        { "slug": "contacts", "h3": "Kişiler", "p": "Doktor, okul, bakıcı: numarayı bir kez kaydedin, tüm ailede olsun.", "t": "Clara", "s": "Bakıcı · Ara ya da mesaj at" },
+        { "slug": "cycle", "h3": "Döngü", "p": "Telefonunuzda kalan, size özel bir regl takibi.", "t": "Sonraki regl 8–14 gün içinde", "s": "Bunu yalnızca siz görürsünüz" },
         { "slug": "weather", "h3": "Hava durumu", "p": "Bugünün havası Ana Ekranınızda; çocukların cekete ihtiyacı olup olmadığını hemen bilirsiniz.", "t": "15.00 itibarıyla yağmur", "s": "En yüksek 16° · En düşük 7°" },
-        { "slug": "documents", "h3": "Belgeler ve fotoğraflar", "p": "Pasaportlar ve önemli evraklar için yalnızca telefonunuzda duran özel bir kasa.", "t": "Pasaport Lena.pdf", "s": "Bu telefonda kalır" },
+        { "slug": "documents", "h3": "Belgeler ve fotoğraflar", "p": "Pasaportlar ve önemli evraklar için özel bir kasa. Siz bir klasörü paylaşmaya karar verene kadar telefonunuzda kalır.", "t": "Pasaport Lena.pdf", "s": "Bu telefonda kalır" },
         { "slug": "family", "h3": "Aile", "p": "Herkesi bir kod, bağlantı ya da QR kodla davet edin; henüz telefonu olmayan çocukları da ekleyin.", "t": "Emma, Berger ailesine katıldı", "s": "Az önce" }
       ]
     },
     "calendars": {
       "h3": "Takvimleriniz bir arada",
-      "p": "Google, Outlook veya Apple (iCloud) takviminizi bağlayın ve etkinliklerini Daili'de değiştirin — çift yönlü. Telefon takvimleri ve resmî tatiller de görünür.",
-      "t": "Bu telefondaki takvimler",
-      "s": "Aile planının yanında görünür",
-      "apple": {
-        "t": "Apple Takvim",
-        "s": "Çift yönlü senkronizasyon"
-      }
+      "p": "Google, Outlook ya da Apple (iCloud) takviminizi bağlayın ve etkinliklerini Daili'de değiştirin, iki yönlü. Telefonunuzdaki takvimler, okuldan ya da kulüpten gelen bir bağlantı, takvim dosyası ve resmî tatiller de görünür.",
+      "cards": [
+        { "t": "Google Calendar", "s": "Çift yönlü senkronizasyon" },
+        { "t": "Outlook Takvim", "s": "Çift yönlü senkronizasyon" },
+        { "t": "Apple Takvim (iCloud)", "s": "Çift yönlü senkronizasyon" }
+      ]
     },
     "plus": {
       "eyebrow": "Daili Plus",
       "h2a": "Bir adım öteye:",
       "h2b": "Daili Intelligence",
-      "sub": "Videoları, fotoğrafları ve fikirleri plana dönüştüren akıllı yardımcılar. Siz de ailenize vakit ayırın.",
-      "video": {
-        "h3": "Her videodan tarif",
-        "p": "Bir YouTube bağlantısı yapıştırın. Daili malzemeleri ve adımları sizin için yazar.",
-        "hd": "Videodan aktarıldı",
-        "title": "Çıtır nohut körisi",
-        "t": "12 malzeme · 6 adım",
-        "s": "Tarif defterine kaydedildi"
-      },
+      "sub": "Bir cümleyi, bir fotoğrafı ya da bir videoyu plana dönüştüren akıllı yardımcılar. Siz de ailenize dönün.",
+      "voice": { "h3": "Söylemen yeter", "p": "“Diş hekimini cuma saat 15'e al.” Söyleyin, Daili yapsın. Bir şeyi değiştirmeden ya da silmeden önce size sorar.", "hd": "Siz söyleyin", "title": "“Diş hekimini cuma 15'e al”", "t": "Bu etkinlik değiştirilsin mi?", "s": "Daili önce size sorar" },
+      "video": { "h3": "Her videodan tarif", "p": "Bir YouTube bağlantısı yapıştırın. Daili malzemeleri ve adımları sizin için yazar.", "hd": "Videodan aktarıldı", "title": "Çıtır nohut körisi", "t": "12 malzeme · 6 adım", "s": "Tarif defterine kaydedildi" },
       "letter": {
         "h3": "Duyuruyu çekin, tarihler takvimde",
         "p": "Okuldan gelen duyurunun fotoğrafını çekin. Daili tarihleri bulur ve takviminize ekler.",
@@ -207,59 +207,31 @@
         ],
         "add": "3'ünü de ekle"
       },
-      "ideas": {
-        "h3": "Haftanız için akşam yemeği fikirleri",
-        "p": "Fikir mi kalmadı? Bütün hafta için akşam yemeği önerileri alın, beğendiklerinizi yemek planınıza ekleyin.",
-        "hd": "Perşembe için öneri",
-        "title": "Mercimekli köri",
-        "t": "45 dk · ailenin favorisi",
-        "s": "Dokun, perşembeye ekle",
-        "add": "Yemek planına ekle"
-      },
-      "fine": "Daili Plus özellikleri Google Gemini kullanır; o da yalnızca siz kullandığınızda. Her aile ayda 3 yapay zekâ işlemini ücretsiz kullanır; Daili Plus yılda €9.99 karşılığında 50 işlem ve 5 GB Daili bulutu verir."
+      "cook": { "h3": "Elinizdekilerle pişirin", "p": "Buzdolabında ne olduğunu söyleyin, yazın ya da fotoğrafını çekin. Daili hangi tariflerinizin uyduğunu gösterir, yeni fikirler de verir.", "hd": "Elinizdekilerle", "title": "Nohutlu ıspanak tavası", "t": "Nohut, ıspanak, pirinç", "s": "Eksik yok", "add": "Bugün pişir" },
+      "ideas": { "h3": "Haftanız için akşam yemeği fikirleri", "p": "Fikir mi kalmadı? Bütün hafta için akşam yemeği önerileri alın, beğendiklerinizi yemek planınıza ekleyin.", "hd": "Perşembe için öneri", "title": "Mercimekli köri", "t": "45 dk · ailenin favorisi", "s": "Dokun, perşembeye ekle", "add": "Yemek planına ekle" },
+      "fine": "Daili Intelligence, Google Gemini kullanır; o da yalnızca siz kullandığınızda. Her aile ayda 3 yapay zekâ işlemini ücretsiz alır; Daili Plus yılda €9.99 karşılığında 50 işlem ve 5 GB Daili bulutu verir. Sesli komutlar ayrı sayılır: ücretsiz günde 5, Daili Plus ile günde 50."
     },
     "flow": {
       "h2": "Nasıl çalıştığını görün",
-      "sub": "Dört gündelik an, baştan sona.",
+      "sub": "Altı gündelik an, baştan sona.",
       "items": [
-        { "t": "Haftayı planlayın", "d": "Salı günü Noah için yüzmeyi ekleyin. Ailedeki her telefonda, onun renginde görünür." },
-        { "t": "Alışverişi paylaşın", "d": "Marco markette, elmayı işaretliyor. Evde hemen görürsünüz; kimse iki kez elma almaz." },
-        { "t": "Görevleri işaretleyin", "d": "Noah çamaşırları bitirip işaretliyor. Bütün aile neyin kaldığını görüyor." },
+        { "t": "Haftayı planlayın", "d": "Noah için diş hekimini ekleyin. Ailedeki her telefonda, onun renginde görünür." },
+        { "t": "Söylemen yeter", "d": "Diş hekimi aradı, saat mi değişti? Söyleyin. Daili etkinliği bulur, size sorar ve taşır." },
+        { "t": "Alışverişi paylaşın", "d": "Elmayı yazın, ekmeği işaretleyin. Herkes anında görür; kimse iki kez almaz." },
+        { "t": "Akşam yemeğinden listeye", "d": "Bu akşam mercimek çorbası mı? Malzemelerin hepsini tek seferde alışveriş listenize gönderin." },
+        { "t": "Görevleri paylaşın", "d": "Noah çöpte Marco'ya yardım ediyor, çamaşır da bitti. Bütün aile neyin kaldığını görüyor." },
         { "t": "Alışkanlığı sürdürün", "d": "Beş dakika esneyin, işaretleyin ve gün tamam: aile ödülüne bir yıldız daha." }
       ],
       "toasts": [
-        { "t": "Yüzme kursu eklendi", "s": "Noah · Salı 16.30" },
-        { "t": "Marco elmayı aldı", "s": "Alışveriş · 7'de 2" },
-        { "t": "Noah çamaşırı bitirdi", "s": "Ev işleri · bugün 1 kaldı" },
+        { "t": "Noah'a yeni etkinlik", "s": "Diş hekimi · Yarın, 10.00" },
+        { "t": "Randevu saati değişti", "s": "Cuma, 15.00" },
+        { "t": "Ekmek alındı", "s": "Herkes görüyor" },
+        { "t": "Mercimek çorbası", "s": "Artık alışveriş listenizde" },
+        { "t": "Çamaşır tamam", "s": "Ev işleri · 4 kaldı" },
         { "t": "Esneme tamam", "s": "+1 yıldız" }
-      ],
-      "pill": "Yüzme 16.30"
+      ]
     },
-    "alt": {
-      "p_kitchen": "Mutfakta beslenme kutusu hazırlayan anne ve kızı",
-      "p_market": "Pazarda bisikletleriyle bir çift",
-      "p_teen": "Uyuyan bir kedinin yanında telefona gülümseyen bir genç",
-      "p_cake": "Doğum günü pastasını süsleyen büyükanne ve torunu",
-      "p_football": "Çocukların futbol antrenmanında portakal dilimleriyle bir ebeveyn",
-      "p_super": "Sebze alışverişi yapan baba ve küçük çocuğu",
-      "p_desk": "Masasında telefonu ve ödevleriyle bir genç kız",
-      "p_balcony": "Balkonda çiçek sulayan baba ve kızı",
-      "shot-home": "Daili uygulamasının ana ekranı",
-      "shot-calendar": "Daili uygulamasında ortak aile takvimi",
-      "shot-shopping": "Daili uygulamasında ortak alışveriş listesi",
-      "shot-habits": "Daili uygulamasında her alışkanlıkta bir yılın tamamlanan günleri",
-      "shot-notes": "Daili uygulamasında ailenin notları",
-      "shot-recipes": "Daili uygulamasında kayıtlı tarifler",
-      "shot-mealplan": "Daili uygulamasında haftanın yemek planı",
-      "shot-birthdays": "Daili uygulamasında yaklaşan doğum günleri",
-      "shot-todos": "Daili uygulamasında ortak görev listesi",
-      "shot-budget": "Daili uygulamasında aile bütçesi",
-      "shot-cycle": "Daili uygulamasında özel döngü takibi",
-      "shot-weather": "Daili uygulamasında hava durumu tahmini",
-      "shot-documents": "Daili uygulamasında özel belge kasası",
-      "shot-family": "Daili uygulamasında aile üyeleri ekranı",
-      "shot-budget-split": "Daili uygulamasında Masrafları paylaş ekranı: kim kime borçlu ve Ödendi olarak işaretle"
-    },
+    "alt": { "p_kitchen": "Mutfakta beslenme kutusu hazırlayan anne ve kızı", "p_market": "Pazarda bisikletleriyle bir çift", "p_teen": "Uyuyan bir kedinin yanında telefona gülümseyen bir genç", "p_cake": "Doğum günü pastasını süsleyen büyükanne ve torunu", "p_football": "Çocukların futbol antrenmanında portakal dilimleriyle bir ebeveyn", "p_super": "Sebze alışverişi yapan baba ve küçük çocuğu", "p_desk": "Masasında telefonu ve ödevleriyle bir genç kız", "p_balcony": "Balkonda çiçek sulayan baba ve kızı", "shot-home": "Daili uygulamasının ana ekranı", "shot-calendar": "Daili uygulamasında ortak aile takvimi", "shot-shopping": "Daili uygulamasında ortak alışveriş listesi", "shot-habits": "Daili uygulamasında her alışkanlıkta bir yılın tamamlanan günleri", "shot-notes": "Daili uygulamasında ailenin notları", "shot-recipes": "Daili uygulamasında kayıtlı tarifler", "shot-mealplan": "Daili uygulamasında haftanın yemek planı", "shot-birthdays": "Daili uygulamasında yaklaşan doğum günleri", "shot-todos": "Daili uygulamasında ortak görev listesi", "shot-budget": "Daili uygulamasında aile bütçesi", "shot-cycle": "Daili uygulamasında özel döngü takibi", "shot-weather": "Daili uygulamasında hava durumu tahmini", "shot-documents": "Daili uygulamasında özel belge kasası", "shot-family": "Daili uygulamasında aile üyeleri ekranı", "shot-budget-split": "Daili uygulamasında Masrafları paylaş ekranı: kim kime borçlu ve Ödendi olarak işaretle", "shot-chat": "Daili uygulamasında aile sohbeti", "shot-map": "Daili uygulamasında aile haritası", "shot-voice": "Daili uygulamasında bir sesli komut", "shot-shifts": "Daili uygulamasında vardiya planı", "shot-exercise": "Daili uygulamasında egzersiz rutinleri", "shot-focus": "Daili uygulamasında odak zamanlayıcısı", "shot-contacts": "Daili uygulamasında ailenin ortak kişileri", "shot-cookwith": "Daili uygulamasında Elimizdekilerle pişir" },
     "screens": {
       "h2": "Evinizdeki her ekranda",
       "sub": "Bileğinize, ana ekranınıza ya da mutfak duvarına bir bakın. Aynı aile planı, her yerde.",
@@ -325,66 +297,26 @@
     "eyebrow": "SSS",
     "h2": "Sorular ve yanıtlar",
     "items": [
-      {
-        "q": "Daili ne kadar?",
-        "a": "Daili'yi kullanmak ücretsiz — takvim, listeler, görevler, alışkanlıklar, notlar, tarifler ve daha fazlası; reklamsız ve veri satışı olmadan. Daili Plus isteğe bağlıdır: tüm aile için tek bir yıllık fiyatla (euro bölgesinde €9.99; uygulama fiyatı kendi para biriminizde gösterir) ayda 50 yapay zekâ işlemi ve notlardaki resimler ve kayıtlar için 5 GB Daili bulutu alırsınız. Her aile ayda 3 yapay zekâ işlemini ücretsiz kullanır."
-      },
-      {
-        "q": "Web sürümü var mı?",
-        "a": "Var. Bilgisayarınızda herhangi bir tarayıcıda <a href=\"https://app.daili.app\">app.daili.app</a> adresini açın ve aynı hesapla girin. Takvim, listeler, yemekler, doğum günleri ve aile hepsi orada; fotoğraflar ve belgeler telefonunuzda kalır. Web uygulaması da 25 dilde."
-      },
-      {
-        "q": "Uygulama hangi dilleri konuşuyor?",
-        "a": "Uygulama 25 dili eksiksiz konuşuyor — gönderdiği hatırlatmalar dahil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Felemenkçe, Portekizce, Lehçe, Çekçe, Slovakça, İsveççe, Danca, Norveççe, Fince, Romence, Bulgarca, Yunanca, Ukraynaca, Endonezce, Tayca, Japonca, Korece ve Çince (Basitleştirilmiş ve Geleneksel)."
-      },
-      {
-        "q": "Hangi telefonlarda çalışıyor?",
-        "a": "iPhone ve Android'de, tek bir ortak aile hesabından. Her şey ikisi arasında eşitlenir — web uygulamasıyla da. İkisinde de ana ekran widget'ları var, bir de Apple Watch uygulaması."
-      },
-      {
-        "q": "Apple Watch uygulaması var mı?",
-        "a": "Evet. Sıradaki etkinliği, bu akşamın yemeğini ve yaklaşan doğum gününü görün; alışverişi, görevleri ve alışkanlıkları işaretleyin, sesle bir alışveriş öğesi ya da hızlı bir not ekleyin. Saatin, Daili yüklü ve eşlenmiş bir iPhone'a ihtiyacı var. <a {help:anywhere-watch}>Yardımda daha fazlası</a>"
-      },
-      {
-        "q": "Çocuklarım kullanabilir mi?",
-        "a": "Evet — zaten olay bu. Çocuklar ve gençler kendi girişini alır, kendi görevlerini ve planlarını görür. E-posta adresi olmayan küçükler bir ebeveynin yönettiği, sonradan gerçek bir girişe dönüşebilen yönetilen bir profil edinir. Anne babalar yöneticidir ve bir profili verileriyle birlikte istedikleri zaman silebilir."
-      },
-      {
-        "q": "Ailemi nasıl davet ederim?",
-        "a": "Aile'yi açın ve Üye davet et'e dokunun. 6 haneli kodu, QR kodunu ya da bağlantıyı paylaşın — her kodla bir kişi ailenize katılabilir. Telefonu olmayan çocukların katılması gerekmez: onları Çocuk ekle ile ekleyin. <a {help:family-invite}>Yardımda daha fazlası</a>"
-      },
-      {
-        "q": "Birden fazla ailede olabilir miyim?",
-        "a": "Evet. Bir hesap en fazla 5 aile veya grupta olabilir — eviniz, büyükanne ve büyükbabalar, spor kulübü ya da okul sınıfı. Her birinin kendi takvimi ve listeleri var; aralarında tek dokunuşla geçiş yaparsınız. <a {help:family-groups}>Yardımda daha fazlası</a>"
-      },
-      {
-        "q": "Bazı şeyleri gizli tutabilir miyim?",
-        "a": "Evet. Bir etkinlikte Özel etkinlik, bir listede Yalnızca ben, bir görevde Özel görev seçeneğini açın; onu yalnızca siz görürsünüz. Özel öğeler ailenin geri kalanına asla görünmez — ne takvimde, ne listelerde, ne de etkinlik akışında. <a {help:calendar-private}>Yardımda daha fazlası</a>"
-      },
-      {
-        "q": "İnternetsiz çalışıyor mu?",
-        "a": "Takviminizi, listelerinizi ve görevlerinizi bağlantı olmadan okuyabilirsiniz; değişiklikler yeniden çevrimiçi olur olmaz eşitlenir. Kasadaki fotoğraflar ve belgeler her zaman çevrimdışıdır — telefonunuzda dururlar."
-      },
-      {
-        "q": "Şu anki takvimimi getirebilir miyim?",
-        "a": "Evet. Telefonunuzdaki takvimler aile takviminin yanında, yalnızca cihazınızda görünür. Google, Outlook veya Apple Takvim (iCloud) bağladığınızda takvimler tüm cihazlarınızda ve web'de görünür — ailede her birini kimin göreceğini siz seçersiniz. Birini Çift yönlü olarak ayarlarsanız Daili'de eklediğiniz, değiştirdiğiniz veya sildiğiniz her şey orada da kaydedilir, tersi de geçerlidir. Ülkenizin resmî tatillerini de ekleyebilirsiniz. <a {help:calendar-phone-calendars}>Yardımda daha fazlası</a>"
-      },
-      {
-        "q": "Aile bütçesi ve döngü takibi var mı?",
-        "a": "Evet, ikisi de ücretsiz. Bütçe ortak harcamaları ve faturaları takip eder, masrafları adilce böler — banka bağlantısı gerekmez. Döngü yalnızca sizin içindir: telefonunuzda ve onun yedeğinde kalır, asla sunucularımızda değil; ailede başka kimse onu göremez. <a {help:budget-start}>Yardımda daha fazlası</a>"
-      },
-      {
-        "q": "Daili, ChatGPT ve Claude gibi yapay zekâ uygulamalarıyla çalışır mı?",
-        "a": "Evet. Daili'yi ChatGPT'nin Plugins bölümünde bulun ya da Claude'da veya MCP destekleyen başka bir yapay zekâ uygulamasında bağlayın, sonra bugün ne olduğunu sorun ya da neyi eklemesi, değiştirmesi veya silmesi gerektiğini söyleyin. Yalnızca seçtiğiniz aileyi veya grubu görür — Bütçe, Döngü ya da başkalarının özel öğeleri ona asla ulaşmaz. <a {help:anywhere-ai-apps}>Nasıl bağlanır</a>"
-      },
-      {
-        "q": "Verilerim nerede tutuluyor?",
-        "a": "Takviminiz, listeleriniz ve ailenizin verileri Almanya'daki (AB) sunucularımızda. Kasadaki fotoğraflar ve belgeler, ailenizle bir klasör veya albüm paylaşmadığınız sürece telefonunuzda kalır — paylaşırsanız uçtan uca şifreli olarak gönderilir ve sunucumuzda en fazla 30 gün bekler. Notlardaki resimler ve kayıtlar da telefonunuzda kalır; Daili bulutunu (Daili Plus'ın bir parçası) seçerseniz onlar da Almanya'da saklanır. Ayrıntılar <a href=\"/privacy.html\">gizlilik politikasında</a>."
-      },
-      {
-        "q": "Hesabımı nasıl silerim?",
-        "a": "Uygulamada Ayarlar'ı açın, adınıza ve ardından Hesabı sil'e dokunun. Web'de adınıza, ardından Hesap altında Hesabı sil'e tıklayın. Fikrinizi değiştirmek için 30 gününüz var: giriş yapın ve Hesabımı geri al'a dokunun. Bu sürenin sonunda hesabınız ve verileriniz kalıcı olarak silinir. Önce bir kopyasını mı istiyorsunuz? Başlamadan önce Verilerimi indir'e dokunun. <a {help:account-delete}>Yardımda daha fazlası</a>"
-      }
+      { "q": "Daili ne kadar?", "a": "Daili'yi kullanmak ücretsiz — takvim, listeler, görevler, alışkanlıklar, notlar, tarifler ve daha fazlası; reklamsız ve veri satışı olmadan. Daili Plus isteğe bağlıdır: tüm aile için tek bir yıllık fiyatla (euro bölgesinde €9.99; uygulama fiyatı kendi para biriminizde gösterir) ayda 50 yapay zekâ işlemi ve notlardaki resimler ve kayıtlar için 5 GB Daili bulutu alırsınız. Her aile ayda 3 yapay zekâ işlemini ücretsiz kullanır." },
+      { "q": "Web sürümü var mı?", "a": "Var. Bilgisayarınızda herhangi bir tarayıcıda <a href=\"https://app.daili.app\">app.daili.app</a> adresini açın ve aynı hesapla girin. Takvim, listeler, yemekler, doğum günleri ve aile hepsi orada; fotoğraflar ve belgeler telefonunuzda kalır. Web uygulaması da 25 dilde." },
+      { "q": "Uygulama hangi dilleri konuşuyor?", "a": "Uygulama 25 dili eksiksiz konuşuyor — gönderdiği hatırlatmalar dahil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Felemenkçe, Portekizce, Lehçe, Çekçe, Slovakça, İsveççe, Danca, Norveççe, Fince, Romence, Bulgarca, Yunanca, Ukraynaca, Endonezce, Tayca, Japonca, Korece ve Çince (Basitleştirilmiş ve Geleneksel)." },
+      { "q": "Hangi telefonlarda çalışıyor?", "a": "iPhone ve Android'de, tek bir ortak aile hesabından. Her şey ikisi arasında eşitlenir — web uygulamasıyla da. İkisinde de ana ekran widget'ları var, bir de Apple Watch uygulaması." },
+      { "q": "Apple Watch uygulaması var mı?", "a": "Evet. Sıradaki etkinliği, bu akşamın yemeğini ve yaklaşan doğum gününü görün; alışverişi, görevleri ve alışkanlıkları işaretleyin, sesle bir alışveriş öğesi ya da hızlı bir not ekleyin. Saatin, Daili yüklü ve eşlenmiş bir iPhone'a ihtiyacı var. <a {help:anywhere-watch}>Yardımda daha fazlası</a>" },
+      { "q": "Çocuklarım kullanabilir mi?", "a": "Evet — zaten olay bu. Çocuklar ve gençler kendi girişini alır, kendi görevlerini ve planlarını görür. E-posta adresi olmayan küçükler bir ebeveynin yönettiği, sonradan gerçek bir girişe dönüşebilen yönetilen bir profil edinir. Anne babalar yöneticidir ve bir profili verileriyle birlikte istedikleri zaman silebilir." },
+      { "q": "Ailemi nasıl davet ederim?", "a": "Aile'yi açın ve Üye davet et'e dokunun. 6 haneli kodu, QR kodunu ya da bağlantıyı paylaşın — her kodla bir kişi ailenize katılabilir. Telefonu olmayan çocukların katılması gerekmez: onları Çocuk ekle ile ekleyin. <a {help:family-invite}>Yardımda daha fazlası</a>" },
+      { "q": "Birden fazla ailede olabilir miyim?", "a": "Evet. Bir hesap en fazla 5 aile veya grupta olabilir — eviniz, büyükanne ve büyükbabalar, spor kulübü ya da okul sınıfı. Her birinin kendi takvimi ve listeleri var; aralarında tek dokunuşla geçiş yaparsınız. <a {help:family-groups}>Yardımda daha fazlası</a>" },
+      { "q": "Bazı şeyleri gizli tutabilir miyim?", "a": "Evet. Bir etkinlikte Özel etkinlik, bir listede Yalnızca ben, bir görevde Özel görev seçeneğini açın; onu yalnızca siz görürsünüz. Özel öğeler ailenin geri kalanına asla görünmez — ne takvimde, ne listelerde, ne de etkinlik akışında. <a {help:calendar-private}>Yardımda daha fazlası</a>" },
+      { "q": "Aile sohbetini kimler okuyabilir?", "a": "Yalnızca sohbettekiler. Mesajlar, fotoğraflar ve dosyalar uçtan uca şifrelidir; onları biz bile okuyamayız. Anne babalar yalnızca kendilerinin olduğu sohbetleri görür ve bir çocuk için sohbeti kapatabilir. <a {help:chat-basics}>Yardımda daha fazlası</a>" },
+      { "q": "Herkes nerede olduğumu görebilir mi?", "a": "Yalnızca siz isterseniz. Aile haritası siz açana kadar kapalıdır ve yalnızca kendi konumunu paylaşanlar birbirini görür. Tam yerinizi ya da yalnızca şehri seçersiniz, istediğiniz zaman duraklatabilir ya da durdurabilirsiniz. Kimse haritayı sizin yerinize açamaz, Daili de konumunuzu okuyamaz. <a {help:family-location}>Yardımda daha fazlası</a>" },
+      { "q": "İnternetsiz çalışıyor mu?", "a": "Takviminizi, listelerinizi ve görevlerinizi bağlantı olmadan okuyabilirsiniz; değişiklikler yeniden çevrimiçi olur olmaz eşitlenir. Kasadaki fotoğraflar ve belgeler her zaman çevrimdışıdır — telefonunuzda dururlar." },
+      { "q": "Şu anki takvimimi getirebilir miyim?", "a": "Evet. Telefonunuzdaki takvimler aile takviminin yanında, yalnızca cihazınızda görünür. Google, Outlook veya Apple Takvim (iCloud) bağladığınızda takvimler tüm cihazlarınızda ve web'de görünür — ailede her birini kimin göreceğini siz seçersiniz. Birini Çift yönlü olarak ayarlarsanız Daili'de eklediğiniz, değiştirdiğiniz veya sildiğiniz her şey orada da kaydedilir, tersi de geçerlidir. Ülkenizin resmî tatillerini de ekleyebilirsiniz. <a {help:calendar-phone-calendars}>Yardımda daha fazlası</a>" },
+      { "q": "Aile bütçesi ve döngü takibi var mı?", "a": "Evet, ikisi de ücretsiz. Bütçe ortak harcamaları ve faturaları takip eder, masrafları adilce böler — banka bağlantısı gerekmez. Döngü yalnızca sizin içindir: telefonunuzda ve onun yedeğinde kalır, asla sunucularımızda değil; ailede başka kimse onu göremez. <a {help:budget-start}>Yardımda daha fazlası</a>" },
+      { "q": "Vardiyalı çalışıyorum. Daili yardımcı olur mu?", "a": "Evet. Takvimi açın, “Görünüm”e, ardından “Vardiya planı”na dokunun. Sabah, akşam ya da gece vardiyanızı bir kez kaydedin, sonra günlere dokunun. Her vardiya, tüm ailenin görebildiği bir etkinlik olur. <a {help:calendar-shift-plan}>Yardımda daha fazlası</a>" },
+      { "q": "Sesle bir şeyler ekleyebilir miyim?", "a": "Evet. Ana sayfada mikrofona dokunun ve söyleyin; örneğin “Alışveriş listesine elma ve ekmek” ya da “Diş hekimini cuma saat 15'e al”. Daili bir şeyi değiştirmeden ya da silmeden önce sorar. Yetişkinler bunu ücretsiz günde 5 kez, Daili Plus ile günde 50 kez yapabilir. <a {help:start-voice-commands}>Yardımda daha fazlası</a>" },
+      { "q": "Yapay zekâ kullanmak zorunda mıyım?", "a": "Hayır. Takvim, listeler ve diğer her şey onsuz da çalışır. Yapay zekâ yalnızca bir yapay zekâ düğmesine dokunduğunuzda ya da sesli komut verdiğinizde çalışır ve o zaman da Google Gemini'ye yalnızca bunun için gerekenler gider." },
+      { "q": "Daili, ChatGPT ve Claude gibi yapay zekâ uygulamalarıyla çalışır mı?", "a": "Evet. Daili'yi ChatGPT'nin Plugins bölümünde bulun ya da Claude'da veya MCP destekleyen başka bir yapay zekâ uygulamasında bağlayın, sonra bugün ne olduğunu sorun ya da neyi eklemesi, değiştirmesi veya silmesi gerektiğini söyleyin. Yalnızca seçtiğiniz aileyi veya grubu görür — Bütçe, Döngü ya da başkalarının özel öğeleri ona asla ulaşmaz. <a {help:anywhere-ai-apps}>Nasıl bağlanır</a>" },
+      { "q": "Verilerim nerede tutuluyor?", "a": "Takviminiz, listeleriniz ve ailenizin verileri Almanya'daki (AB) sunucularımızda. Kasadaki fotoğraflar ve belgeler, ailenizle bir klasör veya albüm paylaşmadığınız sürece telefonunuzda kalır — paylaşırsanız uçtan uca şifreli olarak gönderilir ve sunucumuzda en fazla 30 gün bekler. Notlardaki resimler ve kayıtlar da telefonunuzda kalır; Daili bulutunu (Daili Plus'ın bir parçası) seçerseniz onlar da Almanya'da saklanır. Ayrıntılar <a href=\"/privacy.html\">gizlilik politikasında</a>." },
+      { "q": "Hesabımı nasıl silerim?", "a": "Uygulamada Ayarlar'ı açın, adınıza ve ardından Hesabı sil'e dokunun. Web'de adınıza, ardından Hesap altında Hesabı sil'e tıklayın. Fikrinizi değiştirmek için 30 gününüz var: giriş yapın ve Hesabımı geri al'a dokunun. Bu sürenin sonunda hesabınız ve verileriniz kalıcı olarak silinir. Önce bir kopyasını mı istiyorsunuz? Başlamadan önce Verilerimi indir'e dokunun. <a {help:account-delete}>Yardımda daha fazlası</a>" }
     ]
   },
 
@@ -419,255 +351,196 @@
     "close": "Kapat",
     "questions": "Sorular",
     "pages": {
-      "budget": {
-        "lead": "Sade kalan bir aile bütçesi. Bir limit belirleyin, harcamayı birkaç dokunuşla ekleyin ve ne kaldığını her zaman bilin.",
-        "benefits": [
-          {
-            "t": "Ne kaldığı, bir bakışta",
-            "p": "Gün ve kategori bazında; ayrıca bu ayın geçen ayla karşılaştırması."
-          },
-          {
-            "t": "Tekrarlanan her şey tek ekranda",
-            "p": "Kira, abonelikler, maaş. Yinelemeyi tek dokunuşla bitirin."
-          },
-          {
-            "t": "Ortak masrafları paylaşın",
-            "p": "Kimin kime borçlu olduğunu Daili hesaplar, siz de uygulamada hesaplaşırsınız."
-          },
-          {
-            "t": "Kimin göreceğini siz seçin",
-            "p": "Tüm aile, birkaç kişi ya da yalnızca siz."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Bankamı bağlamam gerekiyor mu?",
-            "a": "Hayır. Harcamalarınızı kendiniz eklersiniz; Daili banka bilgilerinizi asla istemez."
-          },
-          {
-            "q": "İnternet olmadan kullanabilir miyim?",
-            "a": "Evet, bütçenizi çevrimdışı da görebilirsiniz. Gönderilemeyen bir harcama telefonunuzda kalır ve yeniden bağlandığınızda gönderilmeye hazırdır."
-          }
-        ]
-      },
-      "cycle": {
-        "lead": "Döngünüzü kimseyle paylaşmadan takip edin. Ailede kimse onu ya da onu kullandığınızı göremez.",
-        "benefits": [
-          {
-            "t": "Telefonunuzda kalır",
-            "p": "Döngü verileriniz asla Daili sunucularına gönderilmez."
-          },
-          {
-            "t": "Dürüst tahminler",
-            "p": "Daili tek bir kesin tarih değil, bir gün aralığı gösterir."
-          },
-          {
-            "t": "Gizli hatırlatmalar",
-            "p": "Siz aksini seçmedikçe kilit ekranında yalnızca bir hatırlatmanız olduğu yazar."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Bu bir sağlık uygulaması mı?",
-            "a": "Hayır. Takip etmenize yardımcı olur. Tıbbi ya da doğum kontrolüyle ilgili tavsiye vermez."
-          }
-        ]
-      },
-      "habits": {
-        "lead": "Herkesin alışkanlıkları ayrı ayrı, her alışkanlıkta bir yılın tamamlanan günleriyle. Biten her gün, aile ödülü için bir yıldız kazandırır.",
-        "benefits": [
-          {
-            "t": "Her seferinde bir kişi",
-            "p": "Aile üyeleri arasında geçiş yapın ve herkesin alışkanlıklarını görün."
-          },
-          {
-            "t": "Bir yıllık tamamlanan günler",
-            "p": "Her alışkanlık tüm yılını gösterir; her gün için bir kare."
-          },
-          {
-            "t": "Aile ödülleri",
-            "p": "Sinemaya gitmek gibi bir ödül belirleyin. Yıldızlar onu doldurunca takvimde planlayın."
-          }
-        ],
-        "faq": []
-      },
       "calendar": {
         "lead": "Herkes yaklaşanları görür, herkes ekleyebilir. Tekrarlanan etkinlikler, hatırlatmalar ve çift yönlü senkronize edilen Google, Outlook ya da Apple takviminiz, aile planının hemen yanında.",
         "benefits": [
-          {
-            "t": "Hayat nasıl tekrarlıyorsa öyle",
-            "p": "Her hafta piyano, iki haftada bir cuma yüzme, yılda bir kontrol."
-          },
-          {
-            "t": "Doğru kişilere hatırlatma",
-            "p": "Etkinliğe isimleri ekleyin, hatırlatma onlara gitsin."
-          },
-          {
-            "t": "Diğer takvimleriniz de",
-            "p": "Google, Outlook veya Apple takviminizi bağlayın ve etkinliklerini Daili'de değiştirin; senkronizasyon çift yönlüdür. Telefon takvimleriniz de görünür."
-          }
+          { "t": "Hayat nasıl tekrarlıyorsa öyle", "p": "Her hafta piyano, iki haftada bir cuma yüzme, yılda bir kontrol." },
+          { "t": "Doğru kişilere hatırlatma", "p": "Etkinliğe isimleri ekleyin, hatırlatma onlara gitsin." },
+          { "t": "Diğer takvimleriniz de", "p": "Google, Outlook veya Apple takviminizi bağlayın ve etkinliklerini Daili'de değiştirin; senkronizasyon çift yönlüdür. Telefon takvimleriniz de görünür." }
         ],
         "faq": []
       },
       "lists": {
         "lead": "Tüm ailenin doldurduğu, kategorilere ayrılmış alışveriş listeleri. Daha önce aldıklarınız yazarken önerilir.",
         "benefits": [
-          {
-            "t": "Market düzeninde",
-            "p": "Ürünler kategorilere ayrılır, marketi bir kez dolaşırsınız."
-          },
-          {
-            "t": "Özel listeler de",
-            "p": "Aynı uygulamada yalnızca kendinize ait bir liste tutun."
-          },
-          {
-            "t": "Doğrudan tariften",
-            "p": "Bir tarifin malzemelerini tek seferde listeye gönderin."
-          }
+          { "t": "Market düzeninde", "p": "Ürünler kategorilere ayrılır, marketi bir kez dolaşırsınız." },
+          { "t": "Özel listeler de", "p": "Aynı uygulamada yalnızca kendinize ait bir liste tutun." },
+          { "t": "Doğrudan tariften", "p": "Bir tarifin malzemelerini tek seferde listeye gönderin." }
         ],
         "faq": []
       },
       "todos": {
         "lead": "Bir görevi bir ya da birkaç kişiye verin, hatırlatma ekleyin ve nelerin bittiğini görün.",
         "benefits": [
-          {
-            "t": "İstediğiniz kişiye verin",
-            "p": "Bir kişiye, birkaç kişiye ya da kendi telefonu olmayan bir çocuğa."
-          },
-          {
-            "t": "Doğru zamanda bir hatırlatma",
-            "p": "O gün ya da daha önce."
-          },
-          {
-            "t": "Özel görevler",
-            "p": "Bazı görevleri yalnızca siz görürsünüz."
-          }
+          { "t": "İstediğiniz kişiye verin", "p": "Bir kişiye, birkaç kişiye ya da kendi telefonu olmayan bir çocuğa." },
+          { "t": "Doğru zamanda bir hatırlatma", "p": "O gün ya da daha önce." },
+          { "t": "Özel görevler", "p": "Bazı görevleri yalnızca siz görürsünüz." }
         ],
         "faq": []
       },
-      "notes": {
-        "lead": "İki saniyede yazın, sonra kendinize saklayın ya da aileyle paylaşın.",
+      "chat": {
+        "lead": "Yalnızca ailenize özel bir sohbet, takvimin ve listelerin hemen yanında.",
         "benefits": [
-          {
-            "t": "Hızlı yazılır",
-            "p": "Bir başlık ve bir not, başka hiçbir şey yok."
-          },
-          {
-            "t": "Özel ya da paylaşılan",
-            "p": "Her not için siz karar verirsiniz."
-          },
-          {
-            "t": "Kolayca yeniden bulun",
-            "p": "Önemli olanları sabitleyin, etiketle filtreleyin."
-          }
+          { "t": "Tüm aile ya da birkaç kişi", "p": "Aile sohbeti hazır bekliyor. Anne babalar için ya da sürpriz bir parti için grup kurun." },
+          { "t": "Fotoğraf, sesli mesaj, dosya", "p": "Beş dakikaya kadar konuşun ya da okuldan gelen yazıyı dosya olarak gönderin." },
+          { "t": "Yalnızca siz okuyabilirsiniz", "p": "Mesajlar uçtan uca şifrelidir. Daili bile onları okuyamaz." }
+        ],
+        "faq": [
+          { "q": "Çocuğum sohbeti kullanabilir mi?", "a": "Evet, kendi girişiyle. Bir ebeveyn bir çocuk için sohbeti istediği zaman kapatabilir." },
+          { "q": "Sohbet web'de de var mı?", "a": "Hayır. Sohbet, telefon ve tabletlerdeki uygulamada çalışır." }
+        ]
+      },
+      "family-map": {
+        "lead": "Aile için tek bir harita. Siz açana kadar kapalıdır; istediğiniz zaman duraklatabilir ya da durdurabilirsiniz.",
+        "benefits": [
+          { "t": "Ne görüneceğine siz karar verin", "p": "Tam yeriniz ya da yalnızca şehir." },
+          { "t": "Vardıklarını bilin", "p": "Evi, okulu ya da antrenmanı kaydedin; biri varınca ya da ayrılınca bildirim alın." },
+          { "t": "Daili bakamaz", "p": "Konumunuz şifrelidir. Onu yalnızca ailenizde kendi konumunu da paylaşanlar görebilir." }
+        ],
+        "faq": [
+          { "q": "Çocuğum için ben açabilir miyim?", "a": "Hayır. Siz istersiniz, çocuğunuz kendi telefonunda evet der. Ailenin onu görebildiğini her zaman görür." }
+        ]
+      },
+      "meal-plan": {
+        "lead": "Haftanın kahvaltısı, öğle ve akşam yemeği; tariflerinizden seçilmiş ya da elle yazılmış.",
+        "benefits": [
+          { "t": "Bütün hafta", "p": "Her öğünü bir bakışta görün." },
+          { "t": "Tariflerinizden", "p": "Herhangi bir gün için kayıtlı bir tarif seçin." },
+          { "t": "Alışveriş hazır", "p": "Haftanın tariflerindeki malzemeleri alışveriş listenize gönderin." }
         ],
         "faq": []
       },
       "recipes": {
         "lead": "Ailenizin tüm tarifleri tek yerde, yemek planına ve alışveriş listesine hazır.",
         "benefits": [
-          {
-            "t": "Tarif içe aktarın",
-            "p": "Bir web sayfasından, bir YouTube videosundan ya da bir yemek kitabı sayfasının fotoğrafından."
-          },
-          {
-            "t": "Malzemeler listeye",
-            "p": "Tek seferde alışveriş listenize gönderin."
-          },
-          {
-            "t": "Kendi etiketleriniz",
-            "p": "Tarifleri ailenizin kendi etiketleriyle düzenleyin; Parti ya da Glütensiz gibi."
-          }
+          { "t": "Tarif içe aktarın", "p": "Bir web sayfasından, bir YouTube videosundan ya da bir yemek kitabı sayfasının fotoğrafından." },
+          { "t": "Malzemeler listeye", "p": "Tek seferde alışveriş listenize gönderin." },
+          { "t": "Kendi etiketleriniz", "p": "Tarifleri ailenizin kendi etiketleriyle düzenleyin; Parti ya da Glütensiz gibi." }
         ],
         "faq": []
       },
-      "meal-plan": {
-        "lead": "Haftanın kahvaltısı, öğle ve akşam yemeği; tariflerinizden seçilmiş ya da elle yazılmış.",
+      "habits": {
+        "lead": "Herkesin alışkanlıkları ayrı ayrı, her alışkanlıkta bir yılın tamamlanan günleriyle. Biten her gün, aile ödülü için bir yıldız kazandırır.",
         "benefits": [
-          {
-            "t": "Bütün hafta",
-            "p": "Her öğünü bir bakışta görün."
-          },
-          {
-            "t": "Tariflerinizden",
-            "p": "Herhangi bir gün için kayıtlı bir tarif seçin."
-          },
-          {
-            "t": "Alışveriş hazır",
-            "p": "Haftanın tariflerindeki malzemeleri alışveriş listenize gönderin."
-          }
+          { "t": "Her seferinde bir kişi", "p": "Aile üyeleri arasında geçiş yapın ve herkesin alışkanlıklarını görün." },
+          { "t": "Bir yıllık tamamlanan günler", "p": "Her alışkanlık tüm yılını gösterir; her gün için bir kare." },
+          { "t": "Aile ödülleri", "p": "Sinemaya gitmek gibi bir ödül belirleyin. Yıldızlar onu doldurunca takvimde planlayın." }
         ],
         "faq": []
+      },
+      "voice": {
+        "lead": "Elleriniz doluyken söyleyin. Daili sizin için ekler; değiştirmeden ya da silmeden önce sorar.",
+        "benefits": [
+          { "t": "Tek cümleyle ekleyin", "p": "Etkinlikler, görevler, alışveriş, notlar ve yemekler." },
+          { "t": "Değiştirin de", "p": "“Diş hekimini cuma saat 15'e al.” Daili değişikliği gösterir, siz evet dersiniz." },
+          { "t": "Yalnızca sözler gönderilir", "p": "Google Gemini'ye metin gider, ses kaydınız asla gitmez." }
+        ],
+        "faq": [
+          { "q": "Ne sıklıkta kullanabilirim?", "a": "Ücretsiz günde 5 kez, Daili Plus ile günde 50 kez. Sesli komutlar yetişkinler içindir ve internet gerektirir." }
+        ]
+      },
+      "notes": {
+        "lead": "İki saniyede yazın, sonra kendinize saklayın ya da aileyle paylaşın.",
+        "benefits": [
+          { "t": "Hızlı yazılır", "p": "Bir başlık ve bir not, başka hiçbir şey yok." },
+          { "t": "Özel ya da paylaşılan", "p": "Her not için siz karar verirsiniz." },
+          { "t": "Kolayca yeniden bulun", "p": "Önemli olanları sabitleyin, etiketle filtreleyin." }
+        ],
+        "faq": []
+      },
+      "budget": {
+        "lead": "Sade kalan bir aile bütçesi. Bir limit belirleyin, harcamayı birkaç dokunuşla ekleyin ve ne kaldığını her zaman bilin.",
+        "benefits": [
+          { "t": "Ne kaldığı, bir bakışta", "p": "Gün ve kategori bazında; ayrıca bu ayın geçen ayla karşılaştırması." },
+          { "t": "Tekrarlanan her şey tek ekranda", "p": "Kira, abonelikler, maaş. Yinelemeyi tek dokunuşla bitirin." },
+          { "t": "Ortak masrafları paylaşın", "p": "Kimin kime borçlu olduğunu Daili hesaplar, siz de uygulamada hesaplaşırsınız." },
+          { "t": "Kimin göreceğini siz seçin", "p": "Tüm aile, birkaç kişi ya da yalnızca siz." }
+        ],
+        "faq": [
+          { "q": "Bankamı bağlamam gerekiyor mu?", "a": "Hayır. Harcamalarınızı kendiniz eklersiniz; Daili banka bilgilerinizi asla istemez." },
+          { "q": "İnternet olmadan kullanabilir miyim?", "a": "Evet, bütçenizi çevrimdışı da görebilirsiniz. Gönderilemeyen bir harcama telefonunuzda kalır ve yeniden bağlandığınızda gönderilmeye hazırdır." }
+        ]
       },
       "birthdays": {
         "lead": "Bir daha hiçbir doğum gününü kaçırmayın. Daili geri sayar ve plan yapmanıza yetecek kadar erken hatırlatır.",
         "benefits": [
-          {
-            "t": "Tüm doğum günleri tek yerde",
-            "p": "Aile, arkadaşlar, büyükanne ve büyükbabalar, yıldönümleri de."
-          },
-          {
-            "t": "Zamanında bir hatırlatma",
-            "p": "Hediyeyi almaya yetecek kadar erken."
-          },
-          {
-            "t": "Kişilerden içe aktarın",
-            "p": "Telefonunuzun zaten bildiği doğum günlerini ekleyin."
-          }
+          { "t": "Tüm doğum günleri tek yerde", "p": "Aile, arkadaşlar, büyükanne ve büyükbabalar, yıldönümleri de." },
+          { "t": "Zamanında bir hatırlatma", "p": "Hediyeyi almaya yetecek kadar erken." },
+          { "t": "Kişilerden içe aktarın", "p": "Telefonunuzun zaten bildiği doğum günlerini ekleyin." }
         ],
         "faq": []
+      },
+      "shift-plan": {
+        "lead": "Vardiyalı çalışan herkes için. Günlere dokunarak ayı planlayın, aile de takvimde görsün.",
+        "benefits": [
+          { "t": "Vardiyalar bir kez kaydedilir", "p": "Sabah, akşam, gece: her birinin kendi saati, rengi ve hatırlatması var." },
+          { "t": "Aile de görür", "p": "Her vardiya aile takviminde bir etkinlik olur." },
+          { "t": "Bilgisayarda da", "p": "Büyük ekran severseniz ayı app.daili.app üzerinde planlayın." }
+        ],
+        "faq": []
+      },
+      "exercise": {
+        "lead": "Evde yapılacak aletsiz kısa rutinler. Birini seçin, Başla'ya dokunun ve eşlik edin.",
+        "benefits": [
+          { "t": "Nasıl yapılacağını görün", "p": "Yapay zekâyla üretilmiş kısa bir örnek video her hareketi gösterir. İsterseniz müzik de çalar." },
+          { "t": "Kolay, orta ya da zor", "p": "Daili nasıl geçtiğini sorar ve başka bir seviye önerebilir." },
+          { "t": "Haftalık bir hedef", "p": "Dakikalarınızı, günlerinizi ve üst üste haftalarınızı görün." }
+        ],
+        "faq": []
+      },
+      "focus": {
+        "lead": "İş ya da ödev için, aralarda mola veren ve yanınızdan ayrılmayan bir arkadaşı olan zamanlayıcı.",
+        "benefits": [
+          { "t": "Size uyan turlar", "p": "Kısa, klasik, uzun ya da kendi dakikalarınız." },
+          { "t": "Gerçek molalar", "p": "Süre dolunca bir ses haber verir. Sonraki tur siz hazır olana kadar bekler." },
+          { "t": "Kilit ekranınızda", "p": "iPhone'da kalan süreyi uygulamayı açmadan görürsünüz." }
+        ],
+        "faq": []
+      },
+      "contacts": {
+        "lead": "Ailenizin önemli numaraları tek bir yerde, her telefonda.",
+        "benefits": [
+          { "t": "Bir kez kaydedilir, herkeste olur", "p": "Doktor, okul, yedek anahtarı olan komşu." },
+          { "t": "Tek dokunuşla arayın", "p": "Ya da mesaj gönderin veya yol tarifi alın." },
+          { "t": "Favoriler en üstte", "p": "En çok gereken numaralara yıldız verin." }
+        ],
+        "faq": []
+      },
+      "cycle": {
+        "lead": "Döngünüzü kimseyle paylaşmadan takip edin. Ailede kimse onu ya da onu kullandığınızı göremez.",
+        "benefits": [
+          { "t": "Telefonunuzda kalır", "p": "Döngü verileriniz asla Daili sunucularına gönderilmez." },
+          { "t": "Dürüst tahminler", "p": "Daili tek bir kesin tarih değil, bir gün aralığı gösterir." },
+          { "t": "Gizli hatırlatmalar", "p": "Siz aksini seçmedikçe kilit ekranında yalnızca bir hatırlatmanız olduğu yazar." }
+        ],
+        "faq": [
+          { "q": "Bu bir sağlık uygulaması mı?", "a": "Hayır. Takip etmenize yardımcı olur. Tıbbi ya da doğum kontrolüyle ilgili tavsiye vermez." }
+        ]
       },
       "weather": {
         "lead": "Günün havası, günü planladığınız yerde; °C ya da °F olarak.",
         "benefits": [
-          {
-            "t": "Doğrudan Ana Ekranda",
-            "p": "İkinci bir uygulama açmanıza gerek yok."
-          },
-          {
-            "t": "Yağmurun ne zaman geleceğini bilin",
-            "p": "Hava durumu kutucuğu yağmurun ne zaman başlayacağını söyler, tahmin 10 gün ileriye bakar."
-          },
-          {
-            "t": "Etkinlikleriniz için hava",
-            "p": "Bugünün etkinlikleri, onları nasıl bir havanın beklediğini gösterir."
-          }
+          { "t": "Doğrudan Ana Ekranda", "p": "İkinci bir uygulama açmanıza gerek yok." },
+          { "t": "Yağmurun ne zaman geleceğini bilin", "p": "Hava durumu kutucuğu yağmurun ne zaman başlayacağını söyler, tahmin 10 gün ileriye bakar." },
+          { "t": "Etkinlikleriniz için hava", "p": "Bugünün etkinlikleri, onları nasıl bir havanın beklediğini gösterir." }
         ],
         "faq": []
       },
       "documents": {
-        "lead": "Önemli evrakları ve fotoğrafları hiçbir yere yüklemeden yakınınızda tutun.",
+        "lead": "Önemli evrak ve fotoğraflar elinizin altında. Siz paylaşana kadar telefonunuzda kalırlar.",
         "benefits": [
-          {
-            "t": "Yalnızca telefonunuzda",
-            "p": "Dosyalar asla Daili sunucularına gitmez ve aileniz onları göremez."
-          },
-          {
-            "t": "Klasörlerde düzenli",
-            "p": "Sigorta kartını saniyeler içinde bulun."
-          },
-          {
-            "t": "Telefonunuzun yedeğinde",
-            "p": "Telefonunuzun kendi yedeği onları yeni bir telefona geri getirebilir."
-          }
+          { "t": "Telefonunuzda", "p": "Dosyalarınızı başka kimse görmez. Bir klasörü ailenizle paylaşırsanız uçtan uca şifreli gider." },
+          { "t": "Klasörlerde düzenli", "p": "Sigorta kartını saniyeler içinde bulun." },
+          { "t": "Telefonunuzun yedeğinde", "p": "Telefonunuzun kendi yedeği onları yeni bir telefona geri getirebilir." }
         ],
         "faq": []
       },
       "family": {
         "lead": "Tüm aileyi katın, herkese bir renk verin ve henüz telefonu olmayan çocukları da ekleyin.",
         "benefits": [
-          {
-            "t": "Saniyeler içinde davet",
-            "p": "Altı haneli bir kod, bir bağlantı ya da bir QR kod."
-          },
-          {
-            "t": "Herkese bir renk",
-            "p": "Etkinliğin kime ait olduğunu bir bakışta görün."
-          },
-          {
-            "t": "Birden fazla grup",
-            "p": "Aileniz, büyükanne ve büyükbabalar, futbol takımı: tek hesapla en fazla beş."
-          }
+          { "t": "Saniyeler içinde davet", "p": "Altı haneli bir kod, bir bağlantı ya da bir QR kod." },
+          { "t": "Herkese bir renk", "p": "Etkinliğin kime ait olduğunu bir bakışta görün." },
+          { "t": "Birden fazla grup", "p": "Aileniz, büyükanne ve büyükbabalar, futbol takımı: tek hesapla en fazla beş." }
         ],
         "faq": []
       }

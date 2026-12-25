@@ -15,11 +15,10 @@
  *   - /ar/ mirrors: screenshots slide in from the other side and the cards
  *     drift and fly the other way (the marquee's direction is CSS);
  *   - the member count counts up in the page's own number format;
- *   - the hero's Apple Watch follows the hero phone: it turns to the watch
- *     screen of the phone's feature at the same moment and with the same
- *     slide, and stays put when there is none (heroScenes, 2026-10-22/008);
- *     the bento card's turns through the watch app's five screens like a
- *     crown scroll on its own timer (watchCycle, 2026-10-22/005 and 007);
+ *   - the hero's Apple Watch follows the hero phone: it fades to the watch
+ *     screen of the phone's feature at the same moment, and stays put when
+ *     there is none (heroScenes); the bento card's goes through the watch
+ *     app's screens on its own timer (watchCycle);
  *   - "Start the day together" is one row of every feature, pinned and moved
  *     sideways by the page scroll on a computer, a swipe row elsewhere
  *     (featureRow, 2026-10-16/005);
@@ -27,7 +26,7 @@
  *     2026-10-16/006). It needs no GSAP: it runs even if the vendor scripts
  *     do not.
  * Reduced motion: no Lenis, no reveals, no scene loop, step 1 shown still,
- * the watches on Up next,
+ * the watches on their first screen,
  * the feature row a plain swipe row with working arrows, the sheet without
  * its slide.
  */
@@ -74,7 +73,7 @@
   g.from($$(".hero h1 .w"), { yPercent: 70, opacity: 0, duration: 1.1, ease: "expo.out", stagger: 0.06 });
   g.from($$("[data-hi]"), { y: 26, opacity: 0, duration: 1, ease: "expo.out", stagger: 0.09, delay: 0.35 });
   g.from(".hphone", { y: 200, opacity: 0, duration: 1.5, ease: "expo.out", delay: 0.4 });
-  g.from(".hwatch", { x: 140 * D, y: 140, rotation: 14 * D, opacity: 0, duration: 1.5, ease: "expo.out", delay: 0.6 });
+  g.from(".hwatch", { x: 60 * D, opacity: 0, duration: 1.5, ease: "expo.out", delay: 0.6 });
   heroScenes();
   watchCycle();
 
@@ -123,7 +122,7 @@
       }
     });
   }
-  // The three cards scroll by normally (bevel.health). On a wide screen the
+  // The cards scroll by normally (bevel.health). On a wide screen the
   // phone in each is fixed mid-screen and clipped by its own card (home.css
   // .fx), so it looks still while the cards pass; its floating card rises
   // slowly as its card goes by. On a phone each card simply holds its phone.
@@ -173,9 +172,9 @@
   // One row of cards, one per feature. On a computer with a mouse or
   // trackpad (and no reduced motion) it is PINNED: when the row's block
   // reaches the middle of the screen it stays there and scrolling down moves
-  // the track sideways, by its overflow, over 0.6 × that distance of page
+  // the track sideways, by its overflow, over 0.42 × that distance of page
   // scroll; after the last card the page scrolls on. Everywhere else it is the
-  // markup's native swipe row with snap. The counter ("3 of 13") and the
+  // markup's native swipe row with snap. The counter ("3 of 20") and the
   // arrows follow either one. In the pinned row the phones and
   // their floating cards stay still (no vertical parallax inside a pin, so no
   // jitter); in the native row they keep their per-card vertical parallax.
@@ -272,7 +271,7 @@
           // In the middle of the screen; on a screen too short for that, just
           // under the floating header.
           start: function () { var free = window.innerHeight - row.offsetHeight; return "top " + Math.max(free / 2, Math.min(80, free)) + "px"; },
-          end: function () { return "+=" + Math.round(0.6 * overflow()); },
+          end: function () { return "+=" + Math.round(0.42 * overflow()); },
           pin: true,
           scrub: 0.6,
           invalidateOnRefresh: true,
@@ -459,12 +458,12 @@
   // phone, drift slowly away, get ticked one after the other and fly off.
   // The hero watch is part of the same timeline (2026-10-22/008): at a
   // scene's start, if the scene's watch screen (data-watch) differs from the
-  // one showing and has loaded, it slides up in with the phone's slide, same
-  // start, length and ease; not loaded yet or failed, the watch stays and
+  // one showing and has loaded, it fades in with the phone's slide, same
+  // start and length; not loaded yet or failed, the watch stays and
   // catches up at the next scene whose screen is ready, never late.
   // Paused while the hero is off screen or the tab is hidden, resumed where it
   // was. Scene 1 is already on screen (the no-JS state), so it skips the
-  // slide, and the watch already shows its Up next.
+  // slide, and the watch already shows its first screen.
   function heroScenes() {
     var hero = $(".hero"), shots = $$(".hphone .hs"), cards = $$(".hcard");
     if (!hero || !shots.length) return;
@@ -519,9 +518,9 @@
   }
 
   // ---------- the Apple Watches ----------
-  // Screens 2–5 of both are data-src only (build.mjs). A screen turns like
-  // the crown: the next slides up into the face while the last slides out at
-  // the top.
+  // The later screens of both are data-src only (build.mjs). Each picture is
+  // the whole watch, so the next one fades in over the last: only the screen
+  // seems to change.
   function wsReady(im) { return im.complete && im.naturalWidth > 0 && !im.dataset.src; }
   function wsLoad(ws) {
     ws.forEach(function (im) { if (im.dataset.src) { im.src = im.dataset.src; im.removeAttribute("data-src"); } });
@@ -534,23 +533,21 @@
   function heroWatch() {
     var ws = $$(".hwatch .ws"), z = 1, cur = ws[0];
     return {
-      load: function () { wsLoad(ws); },
+      load: function () { if (cur && cur.offsetParent) wsLoad(ws); }, // not on a narrow phone, where CSS hides it
       show: function (tl, key, d) {
         if (!cur || !key || cur.dataset.ws === key) return;
         var b = ws.filter(function (im) { return im.dataset.ws === key; })[0], a = cur;
         if (!b || !wsReady(b)) return;
         cur = b;
         tl.set(b, { zIndex: ++z, visibility: "visible" }, 0);
-        tl.fromTo(b, { yPercent: 100 }, { yPercent: 0, duration: d, ease: "power3.inOut" }, 0);
-        tl.fromTo(a, { yPercent: 0 }, { yPercent: -100, duration: d, ease: "power3.inOut" }, 0);
-        tl.set(a, { visibility: "hidden", yPercent: 0 }, d);
+        tl.fromTo(b, { opacity: 0 }, { opacity: 1, duration: d, ease: "power1.inOut" }, 0);
+        tl.set(a, { visibility: "hidden" }, d);
       }
     };
   }
 
-  // The bento card's: Up next, Shopping, To-dos, Habits, Quick note, HOLD s
-  // each, forever, short and easing out (2026-10-22/007). Every
-  // [data-watch-cycle] face (only the bento's) has its own state, timer and
+  // The bento card's: every screen for HOLD s, forever. Every
+  // [data-watch-cycle] watch (only the bento's) has its own state, timer and
   // observer; it loads its screens when the card is two screens away and
   // runs only while the card is on screen and the tab visible. A screen
   // that has not loaded yet is waited for, one that failed is skipped.
@@ -560,7 +557,7 @@
   function cycleWatch(face) {
     var ws = $$(".ws", face), card = face.closest(".bx") || face;
     if (ws.length < 2) return;
-    var HOLD = 2.5, SLIDE = 0.45;
+    var HOLD = 2.5, FADE = 0.45;
     var cur = 0, z = 1, timer = null, onScreen = !("IntersectionObserver" in window), shown = !document.hidden;
     ST.create({ trigger: card, start: "top 300%", once: true, onEnter: function () { wsLoad(ws); } });
     var failed = function (im) { return im.complete && !im.naturalWidth && !im.dataset.src && im.currentSrc !== ""; };
@@ -573,9 +570,8 @@
       var a = ws[cur], b = ws[nx];
       b.style.zIndex = ++z;
       g.set(b, { visibility: "visible" });
-      g.fromTo(b, { yPercent: 100 }, { yPercent: 0, duration: SLIDE, ease: "power2.out", overwrite: true });
-      g.fromTo(a, { yPercent: 0 }, { yPercent: -100, duration: SLIDE, ease: "power2.out", overwrite: true,
-        onComplete: function () { g.set(a, { visibility: "hidden", yPercent: 0 }); } });
+      g.fromTo(b, { opacity: 0 }, { opacity: 1, duration: FADE, ease: "power1.inOut", overwrite: true,
+        onComplete: function () { g.set(a, { visibility: "hidden" }); } });
       cur = nx;
       sync();
     };
@@ -599,7 +595,7 @@
   function flows(still) {
     var items = $$(".fl");
     var shots = $$("[data-sx]");
-    var overlays = $$("[data-ov],[data-to]");
+    var overlays = $$("[data-to]");
     var bgc = $("[data-bgc]");
     var cur = 0, live = false, timer = null, shown = !document.hidden;
     if (!items.length) return;
@@ -609,7 +605,7 @@
     var ring = function (i) { return items[i].querySelector(".prog .fg"); };
     var restart = function (el, on) { el.classList.remove("go", "now"); void el.offsetWidth; if (on) el.classList.add("go"); };
     var next = function (ms) { clearTimeout(timer); timer = setTimeout(function () { show((cur + 1) % items.length); }, ms); };
-    var mine = function (el, i) { return el.dataset.ov == i || el.dataset.to == i; };
+    var mine = function (el, i) { return el.dataset.to == i; };
     var stopClip = function (v) { if (v && !v.paused) v.pause(); };
     var show = function (i) {
       stopClip(vid(cur));

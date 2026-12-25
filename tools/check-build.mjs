@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { BASE_URL, LOCALES, DEFAULT_LOCALE, PAGES, RTL, dirFor, stores, MEMBERS_COUNT, REVIEWS, RATING, HERO_SCENES, HOME_FEATURES, FLOW_STEPS, BLOG_POSTS, BLOG_LOCALES, SHOT_LOCALE, SHOT_SOURCES, HELP_SHOT_SOURCES, WATCH_SHOT_SOURCES, WEB_APP_URL, HELP_PUBLIC, LIVE_APP_VERSION, HELP_TOPICS, HELP_ICONS, HELP_LOCALES, WALL_GUIDE_PUBLIC } from '../site.config.mjs';
+import { BASE_URL, LOCALES, DEFAULT_LOCALE, PAGES, RTL, dirFor, stores, MEMBERS_COUNT, REVIEWS, RATING, HERO_SCENES, HOME_FEATURES, FLOW_STEPS, BLOG_POSTS, BLOG_LOCALES, SHOT_LOCALE, APP_SHOTS, WATCH_SHOT_SOURCES, WEB_APP_URL, HELP_PUBLIC, LIVE_APP_VERSION, HELP_TOPICS, HELP_ICONS, HELP_LOCALES, WALL_GUIDE_PUBLIC } from '../site.config.mjs';
 import { loadAllHelp, visibleHelp, CHAR_LOCALES } from './help-lib.mjs';
 import { loadBlogUi, loadBlogTranslations, judgeTranslations, englishLeftovers } from './blog-i18n.mjs';
 
@@ -780,15 +780,10 @@ for (const f of htmlFiles) {
 // does not must show English and nothing else. Without the second half, a typo
 // in SHOT_LOCALE that points ja at a folder of German screenshots would ship.
 //
-// shot-photos and shot-documents are English everywhere (no demo capture
-// exists yet; shot-recipes got its own on 2026-09-28). Every SHOT_SOURCES screen the page shows must come from
-// the locale's own folder — one missing file would otherwise fall back to
-// English without a word. (Since the 2026-09-28 home page not every one of the
-// nine is on the page: shot-family is not.)
-// The help-picture screens (HELP_SHOT_SOURCES, 2026-10-16/005) count as own
-// screenshots too: every mapped locale has its help picture. So do the watch
-// screens (WATCH_SHOT_SOURCES, 2026-10-22/005; data-src counts as shown).
-const OWN_SHOTS = [...Object.values(SHOT_SOURCES), ...Object.values(HELP_SHOT_SOURCES), ...Object.values(WATCH_SHOT_SOURCES)];
+// Every screen the page shows (APP_SHOTS and the watch's, data-src counts as
+// shown) must come from the locale's own folder: one missing file would
+// otherwise fall back to English without a word.
+const OWN_SHOTS = [...APP_SHOTS, ...Object.values(WATCH_SHOT_SOURCES)];
 for (const loc of LOCALES) {
   const file = path.join(DIST, dirFor(loc).slice(1), 'index.html');
   if (!fs.existsSync(file)) continue;            // section 1 already reported it
@@ -828,8 +823,8 @@ for (const loc of LOCALES) {
 //     one "Start the day" card per HOME_FEATURES entry, in its order, each
 //     with its locale's (or the en) screenshot and the "New" badge only
 //     until newUntil, plus the row's counter and arrows and NO progress bar,
-//     2 floating cards on the calendars card,
-//     3 Daili Plus cards, 4 workflow buttons / screens / toasts, 6 boxes in
+//     3 floating cards on the calendars card,
+//     5 Daili Plus cards, one workflow button / film / toast per FLOW_STEPS entry, 6 boxes in
 //     "On every screen" (the AI-apps one linking to its help article) and
 //     no TRMNL box among them;
 //   - the rating row shows RATING.value (formatted for the page's locale),
@@ -960,7 +955,7 @@ for (const loc of LOCALES) {
       fail(out, 'the feature row lacks its counter or its two arrows (or has two), or has a progress bar again (removed 2026-10-22/004)');
     }
     const calCards = count((daySec.split('id="calendars"')[1] || '').split('</article>')[0], '<div class="fc">');
-    if (calCards !== 2) fail(out, `the calendars card has ${calCards} floating cards, expected 2 (Google + Apple)`);
+    if (calCards !== 3) fail(out, `the calendars card has ${calCards} floating cards, expected 3 (Google, Outlook, iCloud)`);
     const screens = sectionAt(html, 'id="screens"');
     const boxes = count(screens, '<article class="bx ');
     if (boxes !== 6) fail(out, `"On every screen" has ${boxes} boxes, expected 6`);
@@ -974,10 +969,10 @@ for (const loc of LOCALES) {
     const flow = sectionAt(html, 'id="workflows"');
     for (const [what, needle] of [['buttons', '<button class="fl'], ['screens', 'data-sx="'], ['toasts', 'class="fc toast']]) {
       const n = count(flow, needle);
-      if (n !== 4) fail(out, `"See it in action" has ${n} ${what}, expected 4`);
+      if (n !== FLOW_STEPS.length) fail(out, `"See it in action" has ${n} ${what}, expected ${FLOW_STEPS.length}`);
     }
     const icards = count(sectionAt(html, 'id="plus"'), 'class="icard ');
-    if (icards !== 3) fail(out, `the Daili Plus block has ${icards} cards, expected 3`);
+    if (icards !== 5) fail(out, `the Daili Plus block has ${icards} cards, expected 5`);
 
     const num = new Intl.NumberFormat(loc).format(MEMBERS_COUNT);
     if (!members.includes(`<span data-count="${MEMBERS_COUNT}">${num}</span>`)) {
@@ -1058,18 +1053,21 @@ for (const loc of LOCALES) {
 
     // round 3: the real clips in "See it in action".
     const videos = [...flow.matchAll(/<video\b[^>]*>/g)].map((m) => m[0]);
-    const wantVideos = FLOW_STEPS.map((s, i) => [i, s.video]).filter(([, v]) => v);
-    if (videos.length !== wantVideos.length) fail(out, `"See it in action" has ${videos.length} <video>, expected ${wantVideos.length} (FLOW_STEPS with a video)`);
-    for (const [i, name] of wantVideos) {
+    if (videos.length !== FLOW_STEPS.length) fail(out, `"See it in action" has ${videos.length} <video>, expected ${FLOW_STEPS.length} (FLOW_STEPS)`);
+    FLOW_STEPS.forEach(({ video: name }, i) => {
       const tag = videos.find((t) => t.includes(`data-sx="${i}"`));
-      if (!tag) { fail(out, `step ${i + 1} has a clip (${name}) but no <video data-sx="${i}">`); continue; }
-      for (const need of ['data-flow-video', ' muted', ' playsinline', 'preload="none"', `src="/assets/video/${name}.mp4?v=`, `poster="/assets/video/${name}.webp?v=`]) {
+      if (!tag) { fail(out, `step ${i + 1} has a clip (${name}) but no <video data-sx="${i}">`); return; }
+      for (const need of ['data-flow-video', ' muted', ' playsinline', 'preload="none"']) {
         if (!tag.includes(need)) fail(out, `the step ${i + 1} <video> lacks ${need.trim()}`);
       }
+      const own = fs.existsSync(path.join(ROOT, 'static/assets/video', loc, `${name}.mp4`)) ? loc : DEFAULT_LOCALE;
+      for (const [attr, ext] of [['src', 'mp4'], ['poster', 'webp']]) {
+        const ref = `/assets/video/${own}/${name}.${ext}`;
+        if (!tag.includes(`${attr}="${ref}?v=`)) fail(out, `the step ${i + 1} <video> has not ${attr}="${ref}?v=…"`);
+        videoRefs.add(ref);
+      }
       if (/\sautoplay\b/.test(tag)) fail(out, `the step ${i + 1} <video> has autoplay — home.js plays it only on screen, tab visible, no reduced motion, no Save-Data`);
-      if (flow.includes(`class="tap" data-ov="${i}"`) || flow.includes(`class="pillev go" data-ov="${i}"`)) fail(out, `step ${i + 1} plays a clip but still has its drawn overlay`);
-      videoRefs.add(`/assets/video/${name}.mp4`); videoRefs.add(`/assets/video/${name}.webp`);
-    }
+    });
 
     // round 3: every home picture and screenshot carries ?v=<sha8 of the file>.
     for (const m of html.matchAll(/\/assets\/img\/(?:home|shots)\/[^"'\s?)]+(\?v=([0-9a-f]{8}))?/g)) {

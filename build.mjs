@@ -18,7 +18,7 @@ import {
   PAGES, imageSize, SHOT_LOCALE, WATCH_SHOT_SOURCES, WEB_APP_URL,
   MEMBERS_COUNT, REVIEWS, HOME_ICONS, HERO_SCENES, RATING, WORKS_ICONS, MEMBER_BADGES, MEMBER_CARDS,
   MEMBER_TILES_AFTER, HOME_FAMILY, HOME_FEATURES, BUDGET_PER_DAY, BUDGET_CURRENCY, EURO_RATES,
-  HOME_WIDGETS, ORBIT_RINGS, ORBIT_TILES,
+  HOME_WIDGETS, CALENDAR_ART, CALENDAR_CARDS, ORBIT_RINGS, ORBIT_TILES,
   FLOW_STEPS, FLOW_VIDEO_SIZE, PRIVACY_ICONS, MOSAIC, FLAT_OBJECTS,
   BLOG_POSTS, BLOG_AUTHOR, BLOG_CLUSTERS, BLOG_LOCALES, WHATS_NEW,
   HELP_PUBLIC, LIVE_APP_VERSION, HELP_TOPICS, HELP_ICONS, HELP_LOCALES,
@@ -868,8 +868,8 @@ function renderFooter(loc) {
  * Screenshots are the one asset that is translated: `shots/<loc>/<name>.webp`
  * when the file exists, `shots/en/` when it does not. Two locales fall back for
  * two different reasons and both end up here — a locale with no capture set at
- * all (ja, ar, …: absent from SHOT_LOCALE) and a single screen no locale has
- * yet (shot-recipes, shot-photos, shot-documents: in shots/en/ only). Missing
+ * all (ja, ar, …: absent from SHOT_LOCALE) and a single screen that
+ * is only in shots/en/. Missing
  * in both places throws, because a broken <img> is not something to discover in
  * production.
  *
@@ -967,15 +967,13 @@ function renderHome(loc) {
   // Headline words, one span each, for the intro. A line with no spaces (CJK,
   // Thai) is one word, which is exactly right for those scripts.
   const words = (s) => e(s).split(/\s+/).filter(Boolean).map((w) => `<span class="w">${w}</span>`).join(' ');
-  // The watch shows the real watch app (2026-10-22/005): the store captures
-  // in this page's language (WATCH_SHOT_SOURCES, shots/<loc>/shot-watch-*).
-  // Both the hero's and the bento card's carry all five, each with its key
-  // (data-ws, the part after shot-watch-): Up next with a src, the other four
-  // with data-src only, so they cost nothing until home.js loads them. The
-  // bento's are in WATCH_SHOT_SOURCES order and turn on their own timer
-  // (`cycle`, 2026-10-22/007); the hero's are in HERO_SCENES order and follow
-  // the hero phone (2026-10-22/008). Without JS or with reduced motion, Up
-  // next stays.
+  // The watch: Apple's own picture with the real watch app in it, in this
+  // page's language (WATCH_SHOT_SOURCES, shots/<loc>/shot-watch-*). Every file
+  // is the whole watch, so a screen change is a cross-fade of two pictures.
+  // The first has a src, the others data-src only: they cost nothing until
+  // home.js loads them. The bento's turn on their own timer (`cycle`), the
+  // hero's follow the hero phone (HERO_SCENES). Without JS or with reduced
+  // motion the first stays. Apple's rules: never tilt, cover, crop or shadow it.
   const watchKey = (name) => name.slice('shot-watch-'.length);
   const watchShots = Object.values(WATCH_SHOT_SOURCES);
   const heroWatchShots = [watchShots[0]];
@@ -989,7 +987,7 @@ function renderHome(loc) {
     const { width, height } = imageSize(shotList[0]);
     const img = (name, i) => `<img class="ws" data-ws="${watchKey(name)}" ${i ? 'data-src' : 'src'}="${imgSrc(name, loc)}" alt="" width="${width}" height="${height}"${i || eager ? '' : ' loading="lazy"'} decoding="async">`;
     const shots = shotList.map(img).join('');
-    return `<div class="watch${cls ? ` ${cls}` : ''}" aria-hidden="true"><div class="band t"></div><div class="band b"></div><div class="case"><span class="crown"></span><div class="face"${cycle ? ' data-watch-cycle' : ''}>${shots}</div></div></div>`;
+    return `<div class="watch${cls ? ` ${cls}` : ''}" aria-hidden="true"${cycle ? ' data-watch-cycle' : ''}>${shots}</div>`;
   };
   const num = (n, digits = 0) => new Intl.NumberFormat(loc, { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(n);
 
@@ -1080,6 +1078,11 @@ function renderHome(loc) {
 ${dayCards}
       </div></div>
     </div>`;
+  // A calendar's picture (CALENDAR_ART): a brand's own file or our drawing.
+  const calArt = (name) => {
+    const { img, svg } = CALENDAR_ART[name];
+    return img ? `<img src="/assets/img/brand/${img}" alt="" width="36" height="36" loading="lazy" decoding="async">` : `<svg viewBox="0 0 24 24" aria-hidden="true">${svg}</svg>`;
+  };
   // The orbit: three rings at equal steps, the tiles on them. Its box is the
   // outer ring's diameter; a tile's place is a % of that box.
   const box = ORBIT_RINGS[ORBIT_RINGS.length - 1] * 2;
@@ -1088,13 +1091,12 @@ ${dayCards}
     const R = ORBIT_RINGS[t.ring];
     const x = (50 + (Math.sin(rad) * R * 100) / box).toFixed(2);
     const y = (50 - (Math.cos(rad) * R * 100) / box).toFixed(2);
-    return `<div class="tile" style="left:${x}%;top:${y}%"><div class="tile-in" style="--r:${t.r}deg;color:${t.color}">${homeIcon(t.icon)}</div></div>`;
+    return `<div class="tile" style="left:${x}%;top:${y}%">${t.art ? calArt(t.art) : `<span style="color:${t.color}">${homeIcon(t.icon)}</span>`}</div>`;
   }).join('');
   const rings = ORBIT_RINGS.map((R) => `<div class="ring" style="width:${R * 2}px;height:${R * 2}px;margin:-${R}px 0 0 -${R}px"></div>`).join('');
-  // Apple's calendar icon, drawn: a white tile with a red top and a date. Not
-  // Apple's logo.
-  const appleCal = '<span class="ico ico-acal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="4.5" fill="#fff" stroke="#E3E3E3"/><path d="M2.5 7a4.5 4.5 0 0 1 4.5-4.5h10A4.5 4.5 0 0 1 21.5 7v1.5h-19z" fill="#E8453C"/><rect x="7" y="11" width="10" height="1.8" rx=".9" fill="#1C1C1E"/><rect x="7" y="14.6" width="10" height="1.8" rx=".9" fill="#1C1C1E"/><rect x="7" y="18.2" width="6" height="1.8" rx=".9" fill="#1C1C1E"/></svg></span>';
-  const calendarsVis = `<div class="orbit" aria-hidden="true" style="width:${box}px;height:${box}px;margin:-${box / 2}px 0 0 -${box / 2}px">${rings}${orbit}</div>${phone('shot-calendar', { cls: 'cal-phone' })}<div class="cal-cards" aria-hidden="true"><div class="fc">${fcIn('cal', 'lake', h('home.calendars.t'), h('home.calendars.s'), false)}</div><div class="fc"><div class="fc-in">${appleCal}<span class="fc-tx"><b>${e(h('home.calendars.apple.t'))}</b><span>${e(h('home.calendars.apple.s'))}</span></span></div></div></div>`;
+  const calCards = list('home.calendars.cards', CALENDAR_CARDS.length)
+    .map((c, i) => `<div class="fc"><div class="fc-in"><span class="ico ico-cal">${calArt(CALENDAR_CARDS[i])}</span><span class="fc-tx"><b>${e(c.t)}</b><span>${e(c.s)}</span></span></div></div>`).join('');
+  const calendarsVis = `<div class="orbit" aria-hidden="true" style="width:${box}px;height:${box}px;margin:-${box / 2}px 0 0 -${box / 2}px">${rings}${orbit}</div>${phone('shot-calendar', { cls: 'cal-phone' })}<div class="cal-cards" aria-hidden="true">${calCards}</div>`;
 
   // ---- Daili Plus ----
   const avatars = [0, 1, 2].map(() => HOME_FAMILY.map((m) =>
@@ -1108,10 +1110,14 @@ ${dayCards}
   const icard = (tone, key, shot, pos, inner) => `      <article class="icard i-${tone}"><div class="tx"><h3>${e(h(`home.plus.${key}.h3`))}</h3><p>${e(h(`home.plus.${key}.p`))}</p></div>
         <div class="vis"><div class="ifix">${phone(shot)}<div class="ai-card" style="${pos}" aria-hidden="true">${inner}</div></div></div></article>`;
   const icards = [
+    icard('lake', 'voice', 'shot-voice', 'top:96px',
+      `${aiHead(h('home.plus.voice.hd'))}<div class="ttl">${e(h('home.plus.voice.title'))}</div>${aiRow('cal', 'lake', h('home.plus.voice.t'), h('home.plus.voice.s'))}`),
     icard('berry', 'video', 'shot-recipes', 'top:180px',
       `${aiHead(h('home.plus.video.hd'))}<div class="vid"><span>${homeIcon('play')}</span></div><div class="ttl">${e(h('home.plus.video.title'))}</div>${aiRow('meal', 'clay', h('home.plus.video.t'), h('home.plus.video.s'))}`),
     icard('clay', 'letter', 'shot-calendar', 'top:160px',
       `${aiHead(h('home.plus.letter.hd'))}${aiRow('cal', 'lake', rows[0].t, rows[0].s)}${aiRow('people', 'berry', rows[1].t, rows[1].s)}${aiRow('photo', 'honey', rows[2].t, rows[2].s)}<span class="add">${e(h('home.plus.letter.add'))}</span>`),
+    icard('honey', 'cook', 'shot-cookwith', 'top:350px',
+      `${aiHead(h('home.plus.cook.hd'))}<div class="ttl">${e(h('home.plus.cook.title'))}</div>${aiRow('meal', 'honey', h('home.plus.cook.t'), h('home.plus.cook.s'))}<span class="add">${e(h('home.plus.cook.add'))}</span>`),
     icard('leaf', 'ideas', 'shot-mealplan', 'top:190px',
       `${aiHead(h('home.plus.ideas.hd'))}<div class="ttl">${e(h('home.plus.ideas.title'))}</div>${aiRow('meal', 'leaf', h('home.plus.ideas.t'), h('home.plus.ideas.s'))}<span class="add">${e(h('home.plus.ideas.add'))}</span>`),
   ].join('\n');
@@ -1121,28 +1127,20 @@ ${dayCards}
   const toasts = list('home.flow.toasts', FLOW_STEPS.length);
   const prog = '<svg class="prog" viewBox="0 0 26 26" aria-hidden="true"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>';
   const flowList = items.map((it, i) => `          <button class="fl${i === 0 ? ' on' : ''}" type="button" data-fl="${i}" data-tint="${FLOW_STEPS[i].tint}"><span class="tp">${ico(FLOW_STEPS[i].icon, FLOW_STEPS[i].tone)}<b>${e(it.t)}</b>${prog}</span><span class="desc"><span>${e(it.d)}</span></span></button>`).join('\n');
-  // The overlays sit on the screenshot at the mock's measured places (% of the
-  // screen), physical left on purpose: the screenshot does not mirror in /ar/.
-  // Step 1's overlays carry .go in the markup, so a reader without JavaScript
-  // sees step 1 finished; home.js restarts them per step.
-  // A step with a clip shows it instead of the screenshot and loses its drawn
-  // overlay (round 3). preload="none" and no autoplay: home.js plays it only
-  // on screen, tab visible, no reduced motion, no Save-Data; else the poster.
+  // The film in the page's language, else the English one. preload="none" and
+  // no autoplay: home.js plays it only on screen, tab visible, no reduced
+  // motion, no Save-Data; else its first picture stands there.
+  const film = (name) => {
+    const dir = [loc, DEFAULT_LOCALE].find((l) => ['mp4', 'webp'].every((x) => fs.existsSync(p(`static/assets/video/${l}/${name}.${x}`))));
+    if (!dir) throw new Error(`FLOW_STEPS video '${name}': static/assets/video/${DEFAULT_LOCALE}/${name}.mp4 or .webp does not exist (tools/make-site-films.py)`);
+    return `/assets/video/${dir}/${name}`;
+  };
   const shots = FLOW_STEPS.map((s, i) => {
-    if (s.video) {
-      for (const ext of ['mp4', 'webp']) {
-        if (!fs.existsSync(p(`static/assets/video/${s.video}.${ext}`))) throw new Error(`FLOW_STEPS[${i}].video: static/assets/video/${s.video}.${ext} does not exist`);
-      }
-      const { width, height } = FLOW_VIDEO_SIZE;
-      return `<video class="sx${i === 0 ? ' on' : ''}" data-sx="${i}" data-flow-video src="/assets/video/${s.video}.mp4" poster="/assets/video/${s.video}.webp" width="${width}" height="${height}" muted playsinline preload="none"></video>`;
-    }
-    const { width, height } = imageSize(s.shot);
-    return `<img class="sx${i === 0 ? ' on' : ''}" data-sx="${i}" src="${imgSrc(s.shot, loc)}" alt="${e(h(`home.alt.${s.shot}`))}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
+    const { width, height } = FLOW_VIDEO_SIZE;
+    return `<video class="sx${i === 0 ? ' on' : ''}" data-sx="${i}" data-flow-video src="${film(s.video)}.mp4" poster="${film(s.video)}.webp" width="${width}" height="${height}" muted playsinline preload="none"></video>`;
   }).join('');
-  const tap = (i, style) => (FLOW_STEPS[i].video ? '' : `<span class="tap" data-ov="${i}" style="${style}">${homeIcon('check', 3)}</span>`);
-  const pill = FLOW_STEPS[0].video ? '' : `<span class="pillev go" data-ov="0" style="left:20%;top:75.5%;width:24%">${e(h('home.flow.pill'))}</span>`;
   const flowVis = `        <div class="bgc" data-bgc style="background:${FLOW_STEPS[0].tint}"></div>
-        <div class="phone" aria-hidden="true"><div class="scr">${shots}${pill}${tap(1, 'left:11.5%;top:23.2%')}${tap(2, 'left:11.5%;top:28.5%')}${tap(3, 'left:88.2%;top:23.5%')}</div></div>
+        <div class="phone" aria-hidden="true"><div class="scr">${shots}</div></div>
 ${toasts.map((t, i) => `        <div class="fc toast${i === 0 ? ' go' : ''}" data-to="${i}" aria-hidden="true">${fcIn(FLOW_STEPS[i].toast, FLOW_STEPS[i].toastTone, t.t, t.s, false)}</div>`).join('\n')}`;
 
   // ---- every screen ----

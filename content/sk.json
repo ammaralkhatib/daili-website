@@ -161,41 +161,41 @@
         { "slug": "calendar", "h3": "Kalendár", "p": "Jeden spoločný kalendár pre celú rodinu, každý vo svojej farbe.", "t": "Hodina klavíra", "s": "Dnes, 16:30 · Emma" },
         { "slug": "lists", "h3": "Zoznamy", "p": "Jablká pridáš v kuchyni, odškrtneš v obchode. Všetci to hneď vidia.", "t": "Chlieb", "s": "Odškrtol Marco · práve teraz" },
         { "slug": "todos", "h3": "Úlohy", "p": "Domáce práce a vybavovačky s menom, aby nič nezapadlo medzi dvoch ľudí.", "t": "Vyniesť smeti", "s": "Noah · zajtra, 08:00" },
-        { "slug": "budget", "h3": "Rozpočet", "p": "Pozri, koľko zostáva tento mesiac, kam išli peniaze a kto komu dlží.", "t": "Zostáva {amount} na deň", "s": "Potraviny · ešte 9 dní" },
-        { "slug": "cycle", "h3": "Cyklus", "p": "Súkromný kalendár cyklu, ktorý zostáva v tvojom telefóne.", "t": "Ďalšia menštruácia o 8–14 dní", "s": "Vidíš to len ty" },
-        { "slug": "habits", "h3": "Návyky", "p": "Návyky vždy jedného človeka a pri každom návyku celý rok splnených dní. Každý splnený deň prinesie hviezdu.", "t": "Výlet do kina · 34 / 40", "s": "Ešte 6 hviezd a môžete plánovať" },
-        { "slug": "notes", "h3": "Poznámky", "p": "Rýchle myšlienky, heslo k Wi-Fi, kto vyzdvihne babku. Poznámku si nechaj pre seba alebo ju zdieľaj s rodinou.", "t": "Babka príde v sobotu o 15:00", "s": "Zdieľané s rodinou" },
-        { "slug": "recipes", "h3": "Recepty", "p": "Maj obľúbené rodinné recepty pokope alebo si nejaký naimportuj z videa či fotky. Suroviny pošleš do zoznamu jedným ťuknutím.", "t": "Sladkokyslé glazované tofu", "s": "13 surovín · Pridať do Nákupov" },
+        { "slug": "chat", "h3": "Chat", "p": "Píš celej rodine alebo len niektorým z vás. Aj fotky, hlasové správy a súbory, a prečítať ich môžu len ľudia v chate.", "t": "Už idem domov", "s": "Marco · Rodina" },
+        { "slug": "family-map", "h3": "Rodinná mapa", "p": "Na jednej mape vidíš, kto je doma a kto je ešte na ceste. Každý sám rozhoduje, čo uvidia ostatní.", "t": "Emma dorazila do školy", "s": "Práve teraz" },
         { "slug": "meal-plan", "h3": "Jedálniček", "p": "Naplánuj raňajky, obed aj večeru na celý týždeň, aby sa nikto o šiestej nepýtal, čo bude na večeru.", "t": "Zeleninové karí", "s": "Večera · pondelok" },
+        { "slug": "recipes", "h3": "Recepty", "p": "Maj obľúbené rodinné recepty pokope alebo si nejaký naimportuj z videa či fotky. Suroviny pošleš do zoznamu jedným ťuknutím.", "t": "Sladkokyslé glazované tofu", "s": "13 surovín · Pridať do Nákupov" },
+        { "slug": "habits", "h3": "Návyky", "p": "Návyky vždy jedného človeka a pri každom návyku celý rok splnených dní. Každý splnený deň prinesie hviezdu.", "t": "Výlet do kina · 34 / 40", "s": "Ešte 6 hviezd a môžete plánovať" },
+        { "slug": "voice", "h3": "Stačí to povedať", "p": "Máš plné ruky? Ťukni na mikrofón a povedz, čo potrebuješ. Daili to zaradí na správne miesto.", "t": "Zubár je presunutý", "s": "Piatok, 15:00" },
+        { "slug": "notes", "h3": "Poznámky", "p": "Rýchle myšlienky, heslo k Wi-Fi, kto vyzdvihne babku. Poznámku si nechaj pre seba alebo ju zdieľaj s rodinou.", "t": "Babka príde v sobotu o 15:00", "s": "Zdieľané s rodinou" },
+        { "slug": "budget", "h3": "Rozpočet", "p": "Pozri, koľko zostáva tento mesiac, kam išli peniaze a kto komu dlží.", "t": "Zostáva {amount} na deň", "s": "Potraviny · ešte 9 dní" },
         { "slug": "birthdays", "h3": "Narodeniny", "p": "Odpočet do narodenín každého v rodine a pripomienka včas, aby darček nechýbal.", "t": "Emma bude mať 12", "s": "O 3 dni a 12 hodín" },
+        { "slug": "shift-plan", "h3": "Plán zmien", "p": "Ulož si zmeny raz a potom len ťukaj na dni. Celá rodina vidí, kedy si v práci.", "t": "Ranná zmena", "s": "Zajtra, 06:00–14:00" },
+        { "slug": "exercise", "h3": "Cvičenie", "p": "Krátke zostavy bez pomôcok, s ukážkovými videami a hudbou. Osamote aj spolu s deťmi.", "t": "Týždenný cieľ: 3 dni", "s": "2 hotové, 1 zostáva" },
+        { "slug": "focus", "h3": "Sústredenie", "p": "Práca alebo úlohy do školy po kolách, s prestávkami medzi nimi. Kamarát ti robí spoločnosť.", "t": "Kolo 1 z 2", "s": "Ešte 12 minút" },
+        { "slug": "contacts", "h3": "Kontakty", "p": "Lekár, škola, pani na stráženie: číslo uložíš raz a má ho celá rodina.", "t": "Clara", "s": "Stráženie · Zavolať alebo napísať" },
+        { "slug": "cycle", "h3": "Cyklus", "p": "Súkromný kalendár cyklu, ktorý zostáva v tvojom telefóne.", "t": "Ďalšia menštruácia o 8–14 dní", "s": "Vidíš to len ty" },
         { "slug": "weather", "h3": "Počasie", "p": "Dnešné počasie na úvodnej obrazovke, aby bolo jasné, či deti potrebujú bundu.", "t": "Dážď od 15:00", "s": "Max. 16° · Min. 7°" },
-        { "slug": "documents", "h3": "Dokumenty a fotky", "p": "Súkromný trezor na pasy a dôležité papiere, len v tvojom telefóne.", "t": "Pas Lena.pdf", "s": "Zostáva v tomto telefóne" },
+        { "slug": "documents", "h3": "Dokumenty a fotky", "p": "Súkromný trezor na pasy a dôležité dokumenty. Zostáva v tvojom telefóne, kým sa nerozhodneš niektorý priečinok zdieľať.", "t": "Pas Lena.pdf", "s": "Zostáva v tomto telefóne" },
         { "slug": "family", "h3": "Rodina", "p": "Pozvi všetkých kódom, odkazom alebo QR kódom a pridaj aj deti, ktoré ešte nemajú telefón.", "t": "Emma sa pridala k Bergerovcom", "s": "Práve teraz" }
       ]
     },
     "calendars": {
       "h3": "Tvoje kalendáre pokope",
-      "p": "Pripoj Google, Outlook alebo Apple (iCloud) a meň ich udalosti v Daili — oboma smermi. Uvidíš aj kalendáre z telefónu a štátne sviatky.",
-      "t": "Kalendáre v tomto telefóne",
-      "s": "Vidieť vedľa rodinného plánu",
-      "apple": {
-        "t": "Apple Kalendár",
-        "s": "Synchronizuje obojsmerne"
-      }
+      "p": "Pripoj Google, Outlook alebo Apple (iCloud) a upravuj ich udalosti v Daili, oboma smermi. Zobrazia sa aj kalendáre z telefónu, odkaz zo školy či z krúžku, súbor s kalendárom a štátne sviatky.",
+      "cards": [
+        { "t": "Google Calendar", "s": "Synchronizuje obojsmerne" },
+        { "t": "Kalendár Outlook", "s": "Synchronizuje obojsmerne" },
+        { "t": "Apple Kalendár (iCloud)", "s": "Synchronizuje obojsmerne" }
+      ]
     },
     "plus": {
       "eyebrow": "Daili Plus",
       "h2a": "Viac možností s",
       "h2b": "Daili Intelligence",
-      "sub": "Šikovní pomocníci, ktorí z videí, fotiek a nápadov urobia plány — a ty máš viac času na rodinu.",
-      "video": {
-        "h3": "Recepty z akéhokoľvek videa",
-        "p": "Vlož odkaz na YouTube. Daili za teba spíše suroviny aj postup.",
-        "hd": "Importované z videa",
-        "title": "Chrumkavé cícerové karí",
-        "t": "12 surovín · 6 krokov",
-        "s": "Uložené do receptov"
-      },
+      "sub": "Šikovní pomocníci, ktorí z vety, fotky alebo videa urobia plán, aby ti zostalo viac času na rodinu.",
+      "voice": { "h3": "Stačí to povedať", "p": "„Presuň zubára na piatok na 15.“ Povedz to a Daili to urobí. Skôr než niečo zmení alebo vymaže, opýta sa ťa.", "hd": "Povieš", "title": "„Zubára na piatok na 15“", "t": "Zmeniť túto udalosť?", "s": "Daili sa najprv opýta" },
+      "video": { "h3": "Recepty z akéhokoľvek videa", "p": "Vlož odkaz na YouTube. Daili za teba spíše suroviny aj postup.", "hd": "Importované z videa", "title": "Chrumkavé cícerové karí", "t": "12 surovín · 6 krokov", "s": "Uložené do receptov" },
       "letter": {
         "h3": "Odfoť list, termíny máš",
         "p": "Odfoť list zo školy. Daili nájde termíny a pridá ich do kalendára.",
@@ -207,59 +207,31 @@
         ],
         "add": "Pridať všetky 3"
       },
-      "ideas": {
-        "h3": "Nápady na večere na celý týždeň",
-        "p": "Došli ti nápady? Nechaj si navrhnúť večere na celý týždeň a tie, ktoré sa ti páčia, pridaj do jedálnička.",
-        "hd": "Návrh na štvrtok",
-        "title": "Šošovicové karí",
-        "t": "45 min · rodinná klasika",
-        "s": "Ťukni a pridaj na štvrtok",
-        "add": "Pridať do jedálnička"
-      },
-      "fine": "Funkcie Daili Plus využívajú Google Gemini — a len vtedy, keď ich použiješ. Každá rodina má 3 akcie AI mesačne zadarmo; Daili Plus ich dáva 50 a k tomu 5 GB v cloude Daili, za €9.99 ročne."
+      "cook": { "h3": "Varte z toho, čo máte", "p": "Povedz, čo máš v chladničke, napíš to alebo to odfoť. Daili ukáže, ktoré z tvojich receptov sa hodia, a pridá aj nové nápady.", "hd": "Z toho, čo máte", "title": "Cícer so špenátom na panvici", "t": "Cícer, špenát, ryža", "s": "Nič nechýba", "add": "Uvariť dnes" },
+      "ideas": { "h3": "Nápady na večere na celý týždeň", "p": "Došli ti nápady? Nechaj si navrhnúť večere na celý týždeň a tie, ktoré sa ti páčia, pridaj do jedálnička.", "hd": "Návrh na štvrtok", "title": "Šošovicové karí", "t": "45 min · rodinná klasika", "s": "Ťukni a pridaj na štvrtok", "add": "Pridať do jedálnička" },
+      "fine": "Daili Intelligence využíva Google Gemini, a to len vtedy, keď ju používaš. Každá rodina má 3 akcie AI mesačne zadarmo; Daili Plus ich dáva 50 a k tomu 5 GB v cloude Daili, za €9.99 ročne. Hlasové príkazy sa počítajú zvlášť: 5 denne zadarmo, 50 denne s Daili Plus."
     },
     "flow": {
       "h2": "Pozri sa, ako to funguje",
-      "sub": "Štyri bežné chvíle od začiatku do konca.",
+      "sub": "Šesť všedných chvíľ od začiatku do konca.",
       "items": [
-        { "t": "Naplánuj týždeň", "d": "V utorok má Noah plávanie — pridaj ho. Objaví sa na každom telefóne v rodine, v jeho farbe." },
-        { "t": "Nakupujte spolu", "d": "Marco je v obchode a odškrtne jablká. Doma to hneď vidíš — nič nekúpite dvakrát." },
-        { "t": "Odškrtávaj úlohy", "d": "Noah dokončí prádlo a odškrtne ho. Celá rodina vidí, čo ešte zostáva." },
+        { "t": "Naplánuj týždeň", "d": "Pridaj zubára pre Noaha. Objaví sa na každom telefóne v rodine, v jeho farbe." },
+        { "t": "Stačí to povedať", "d": "Volali od zubára s novým termínom? Povedz to. Daili udalosť nájde, opýta sa ťa a presunie ju." },
+        { "t": "Nakupujte spolu", "d": "Pripíš jablká, odškrtni chlieb. Všetci to hneď vidia, takže nikto nič nekúpi dvakrát." },
+        { "t": "Od večere k zoznamu", "d": "Dnes šošovicová polievka? Pošli suroviny do nákupného zoznamu, všetky naraz." },
+        { "t": "Rozdeľte si úlohy", "d": "Noah pomáha Marcovi so smeťami a bielizeň je vypraná. Celá rodina vidí, čo ešte zostáva." },
         { "t": "Drž sa návyku", "d": "Päť minút strečingu, odškrtnúť — a deň je splnený: ďalšia hviezda pre rodinnú odmenu." }
       ],
       "toasts": [
-        { "t": "Plávanie pridané", "s": "Noah · utorok 16:30" },
-        { "t": "Marco kúpil jablká", "s": "Nákupy · 2 zo 7" },
-        { "t": "Noah poskladal prádlo", "s": "Domácnosť · dnes ešte 1" },
+        { "t": "Nový termín pre Noaha", "s": "Zubár · Zajtra, 10:00" },
+        { "t": "Zubár je presunutý", "s": "Piatok, 15:00" },
+        { "t": "Chlieb je kúpený", "s": "Vidia to všetci" },
+        { "t": "Šošovicová polievka", "s": "Už je v nákupnom zozname" },
+        { "t": "Bielizeň hotová", "s": "Domácnosť · zostávajú 4" },
         { "t": "Strečing hotový", "s": "+1 hviezda" }
-      ],
-      "pill": "Bazén 16:30"
+      ]
     },
-    "alt": {
-      "p_kitchen": "Mama s dcérou chystajú v kuchyni desiatu",
-      "p_market": "Pár s bicyklami na trhu",
-      "p_teen": "Tínedžer sa usmieva na telefón vedľa spiacej mačky",
-      "p_cake": "Babička s vnukom zdobia narodeninovú tortu",
-      "p_football": "Rodič s kúskami pomaranča na futbalovom tréningu detí",
-      "p_super": "Otec s batoľaťom nakupujú zeleninu",
-      "p_desk": "Dospievajúce dievča za stolom s telefónom a úlohami",
-      "p_balcony": "Otec s dcérou polievajú rastliny na balkóne",
-      "shot-home": "Úvodná obrazovka aplikácie Daili",
-      "shot-calendar": "Zdieľaný rodinný kalendár v aplikácii Daili",
-      "shot-shopping": "Zdieľaný nákupný zoznam v aplikácii Daili",
-      "shot-habits": "Celý rok splnených dní pri každom návyku v aplikácii Daili",
-      "shot-notes": "Poznámky rodiny v aplikácii Daili",
-      "shot-recipes": "Uložené recepty v aplikácii Daili",
-      "shot-mealplan": "Jedálniček na týždeň v aplikácii Daili",
-      "shot-birthdays": "Nadchádzajúce narodeniny v aplikácii Daili",
-      "shot-todos": "Zdieľaný zoznam úloh v aplikácii Daili",
-      "shot-budget": "Rodinný rozpočet v aplikácii Daili",
-      "shot-cycle": "Súkromný kalendár cyklu v aplikácii Daili",
-      "shot-weather": "Predpoveď počasia v aplikácii Daili",
-      "shot-documents": "Súkromný trezor dokumentov v aplikácii Daili",
-      "shot-family": "Členovia rodiny v aplikácii Daili",
-      "shot-budget-split": "Delenie výdavkov v aplikácii Daili: kto komu dlží a Označiť ako zaplatené"
-    },
+    "alt": { "p_kitchen": "Mama s dcérou chystajú v kuchyni desiatu", "p_market": "Pár s bicyklami na trhu", "p_teen": "Tínedžer sa usmieva na telefón vedľa spiacej mačky", "p_cake": "Babička s vnukom zdobia narodeninovú tortu", "p_football": "Rodič s kúskami pomaranča na futbalovom tréningu detí", "p_super": "Otec s batoľaťom nakupujú zeleninu", "p_desk": "Dospievajúce dievča za stolom s telefónom a úlohami", "p_balcony": "Otec s dcérou polievajú rastliny na balkóne", "shot-home": "Úvodná obrazovka aplikácie Daili", "shot-calendar": "Zdieľaný rodinný kalendár v aplikácii Daili", "shot-shopping": "Zdieľaný nákupný zoznam v aplikácii Daili", "shot-habits": "Celý rok splnených dní pri každom návyku v aplikácii Daili", "shot-notes": "Poznámky rodiny v aplikácii Daili", "shot-recipes": "Uložené recepty v aplikácii Daili", "shot-mealplan": "Jedálniček na týždeň v aplikácii Daili", "shot-birthdays": "Nadchádzajúce narodeniny v aplikácii Daili", "shot-todos": "Zdieľaný zoznam úloh v aplikácii Daili", "shot-budget": "Rodinný rozpočet v aplikácii Daili", "shot-cycle": "Súkromný kalendár cyklu v aplikácii Daili", "shot-weather": "Predpoveď počasia v aplikácii Daili", "shot-documents": "Súkromný trezor dokumentov v aplikácii Daili", "shot-family": "Členovia rodiny v aplikácii Daili", "shot-budget-split": "Delenie výdavkov v aplikácii Daili: kto komu dlží a Označiť ako zaplatené", "shot-chat": "Rodinný chat v aplikácii Daili", "shot-map": "Rodinná mapa v aplikácii Daili", "shot-voice": "Hlasový príkaz v aplikácii Daili", "shot-shifts": "Plán zmien v aplikácii Daili", "shot-exercise": "Cvičebné zostavy v aplikácii Daili", "shot-focus": "Časovač sústredenia v aplikácii Daili", "shot-contacts": "Zdieľané rodinné kontakty v aplikácii Daili", "shot-cookwith": "Varenie z toho, čo máte, v aplikácii Daili" },
     "screens": {
       "h2": "Na každej obrazovke doma",
       "sub": "Pozri na zápästie, na plochu telefónu alebo na stenu v kuchyni. Rovnaký rodinný plán všade.",
@@ -325,66 +297,26 @@
     "eyebrow": "Otázky",
     "h2": "Otázky a odpovede",
     "items": [
-      {
-        "q": "Koľko stojí Daili?",
-        "a": "Daili môžeš používať zadarmo — kalendár, zoznamy, úlohy, návyky, poznámky, recepty a ďalšie, bez reklám a bez predaja údajov. Daili Plus je voliteľné: jedna ročná cena pre celú rodinu (€9.99 v eurozóne; aplikácia ukáže cenu v tvojej mene) ti dá 50 akcií AI mesačne a 5 GB v cloude Daili na obrázky a nahrávky v poznámkach. Každá rodina má 3 akcie AI mesačne zadarmo."
-      },
-      {
-        "q": "Existuje webová verzia?",
-        "a": "Áno. Otvor <a href=\"https://app.daili.app\">app.daili.app</a> v ľubovoľnom prehliadači na počítači a prihlás sa rovnakým účtom. Kalendár, zoznamy, jedlá, narodeniny aj rodina sú tam; fotky a dokumenty zostanú v telefóne. Webová aplikácia je tiež v 25 jazykoch."
-      },
-      {
-        "q": "Akými jazykmi hovorí?",
-        "a": "Aplikácia hovorí 25 jazykmi, celá — vrátane pripomienok, ktoré posiela: anglicky, nemecky, francúzsky, španielsky, taliansky, holandsky, portugalsky, poľsky, česky, slovensky, švédsky, dánsky, nórsky, fínsky, turecky, rumunsky, bulharsky, grécky, ukrajinsky, indonézsky, thajsky, japonsky, kórejsky a čínsky (zjednodušene aj tradične)."
-      },
-      {
-        "q": "Na akých telefónoch beží?",
-        "a": "Na iPhone aj Androide, z jedného spoločného rodinného účtu. Všetko sa medzi nimi synchronizuje — aj s webovou aplikáciou. Na oboch sú widgety na plochu a k tomu aplikácia pre Apple Watch."
-      },
-      {
-        "q": "Existuje aplikácia pre Apple Watch?",
-        "a": "Áno. Uvidíš, čo príde ďalej, dnešnú večeru a najbližšie narodeniny, odškrtneš nákupy, úlohy a návyky a hlasom pridáš položku do nákupu alebo rýchlu poznámku. Hodinky potrebujú spárovaný iPhone s Daili. <a {help:anywhere-watch}>Viac v Pomocníkovi</a>"
-      },
-      {
-        "q": "Môžu ju používať moje deti?",
-        "a": "Áno — presne na to je. Deti a tínedžeri dostanú vlastné prihlásenie a vidia svoje vlastné úlohy a termíny. Najmenší bez e-mailovej adresy dostanú spravovaný profil, ktorý riadi rodič a ktorý sa dá neskôr zmeniť na skutočné prihlásenie. Rodičia sú správcovia a môžu profil aj s údajmi kedykoľvek zmazať."
-      },
-      {
-        "q": "Ako pozvem rodinu?",
-        "a": "Otvor Rodina a ťukni na Pozvať člena. Zdieľaj 6-miestny kód, QR kód alebo odkaz — každý kód umožní pripojiť sa k tvojej rodine jednému človeku. Deti bez telefónu sa pripájať nemusia: pridaj ich namiesto toho cez Pridať dieťa. <a {help:family-invite}>Viac v Pomocníkovi</a>"
-      },
-      {
-        "q": "Môžem byť vo viacerých rodinách?",
-        "a": "Áno. Jeden účet môže byť až v 5 rodinách alebo skupinách — tvoj domov, starí rodičia, športový klub či školská trieda. Každá má vlastný kalendár a zoznamy a prepínaš medzi nimi jedným ťuknutím. <a {help:family-groups}>Viac v Pomocníkovi</a>"
-      },
-      {
-        "q": "Môžem si niečo nechať len pre seba?",
-        "a": "Áno. Zapni Súkromná udalosť pri udalosti, Len ja pri zozname alebo Súkromná úloha pri úlohe a uvidíš to len ty. Súkromné položky sa zvyšku rodiny nikdy neukážu — ani v kalendári, ani v zoznamoch, ani v zozname aktivít. <a {help:calendar-private}>Viac v Pomocníkovi</a>"
-      },
-      {
-        "q": "Funguje bez internetu?",
-        "a": "Kalendár, zoznamy a úlohy si prečítaš aj bez pripojenia a zmeny sa zosynchronizujú, hneď ako budeš zase online. Fotky a dokumenty v trezore sú vždy offline — žijú v tvojom telefóne."
-      },
-      {
-        "q": "Môžem si preniesť kalendár, ktorý už mám?",
-        "a": "Áno. Kalendáre z tvojho telefónu sa zobrazujú vedľa rodinného kalendára, len v tvojom zariadení. Keď pripojíš Google, Outlook alebo Apple Kalendár (iCloud), uvidíš ich na všetkých svojich zariadeniach aj v prehliadači — a vyberieš si, kto z rodiny uvidí ktorý z nich. Keď niektorý nastavíš na Obojsmerne, to, čo v Daili pridáš, zmeníš alebo zmažeš, sa uloží aj tam, a naopak. Môžeš si pridať aj štátne sviatky svojej krajiny. <a {help:calendar-phone-calendars}>Viac v Pomocníkovi</a>"
-      },
-      {
-        "q": "Je tu rodinný rozpočet a sledovanie cyklu?",
-        "a": "Áno, oboje zadarmo. Rozpočet sleduje spoločné výdavky a účty a spravodlivo delí náklady — bez prepojenia s bankou. Cyklus je len pre teba: zostáva v tvojom telefóne a jeho zálohe, nikdy na našich serveroch, a nikto iný v rodine ho nevidí. <a {help:budget-start}>Viac v Pomocníkovi</a>"
-      },
-      {
-        "q": "Funguje Daili s AI aplikáciami, ako sú ChatGPT a Claude?",
-        "a": "Áno. Nájdi Daili v Plugins v ChatGPT alebo ho prepoj v Claude či inej AI aplikácii, ktorá podporuje MCP, a opýtaj sa, čo je dnes, alebo jej povedz, čo má pridať, zmeniť alebo vymazať. Vidí len rodinu alebo skupinu, ktorú vyberieš — nikdy Rozpočet, Cyklus ani súkromné položky ostatných. <a {help:anywhere-ai-apps}>Ako prepojiť</a>"
-      },
-      {
-        "q": "Kde sú uložené moje údaje?",
-        "a": "Kalendár, zoznamy a rodinné údaje ležia na našich serveroch v Nemecku (EÚ). Fotky a dokumenty v trezore zostávajú v tvojom telefóne, pokiaľ nezdieľaš priečinok alebo album s rodinou — vtedy putujú šifrované end-to-end a čakajú na našom serveri najviac 30 dní. Obrázky a nahrávky v poznámkach zostávajú tiež v telefóne, pokiaľ si nezvolíš cloud Daili (súčasť Daili Plus), ktorý ich ukladá takisto v Nemecku. Podrobnosti v <a href=\"/privacy.html\">zásadách ochrany osobných údajov</a>."
-      },
-      {
-        "q": "Ako vymažem svoj účet?",
-        "a": "V aplikácii otvor Nastavenia, ťukni na svoje meno a potom na Vymazať účet. Na webe klikni na svoje meno a potom v časti Účet na Vymazať účet. Na rozmyslenie máš 30 dní: prihlás sa a ťukni na Obnoviť môj účet. Potom sa tvoj účet aj údaje vymažú natrvalo. Chceš si najprv uložiť kópiu? Skôr než začneš, ťukni na Stiahnuť moje údaje. <a {help:account-delete}>Viac v Pomocníkovi</a>"
-      }
+      { "q": "Koľko stojí Daili?", "a": "Daili môžeš používať zadarmo — kalendár, zoznamy, úlohy, návyky, poznámky, recepty a ďalšie, bez reklám a bez predaja údajov. Daili Plus je voliteľné: jedna ročná cena pre celú rodinu (€9.99 v eurozóne; aplikácia ukáže cenu v tvojej mene) ti dá 50 akcií AI mesačne a 5 GB v cloude Daili na obrázky a nahrávky v poznámkach. Každá rodina má 3 akcie AI mesačne zadarmo." },
+      { "q": "Existuje webová verzia?", "a": "Áno. Otvor <a href=\"https://app.daili.app\">app.daili.app</a> v ľubovoľnom prehliadači na počítači a prihlás sa rovnakým účtom. Kalendár, zoznamy, jedlá, narodeniny aj rodina sú tam; fotky a dokumenty zostanú v telefóne. Webová aplikácia je tiež v 25 jazykoch." },
+      { "q": "Akými jazykmi hovorí?", "a": "Aplikácia hovorí 25 jazykmi, celá — vrátane pripomienok, ktoré posiela: anglicky, nemecky, francúzsky, španielsky, taliansky, holandsky, portugalsky, poľsky, česky, slovensky, švédsky, dánsky, nórsky, fínsky, turecky, rumunsky, bulharsky, grécky, ukrajinsky, indonézsky, thajsky, japonsky, kórejsky a čínsky (zjednodušene aj tradične)." },
+      { "q": "Na akých telefónoch beží?", "a": "Na iPhone aj Androide, z jedného spoločného rodinného účtu. Všetko sa medzi nimi synchronizuje — aj s webovou aplikáciou. Na oboch sú widgety na plochu a k tomu aplikácia pre Apple Watch." },
+      { "q": "Existuje aplikácia pre Apple Watch?", "a": "Áno. Uvidíš, čo príde ďalej, dnešnú večeru a najbližšie narodeniny, odškrtneš nákupy, úlohy a návyky a hlasom pridáš položku do nákupu alebo rýchlu poznámku. Hodinky potrebujú spárovaný iPhone s Daili. <a {help:anywhere-watch}>Viac v Pomocníkovi</a>" },
+      { "q": "Môžu ju používať moje deti?", "a": "Áno — presne na to je. Deti a tínedžeri dostanú vlastné prihlásenie a vidia svoje vlastné úlohy a termíny. Najmenší bez e-mailovej adresy dostanú spravovaný profil, ktorý riadi rodič a ktorý sa dá neskôr zmeniť na skutočné prihlásenie. Rodičia sú správcovia a môžu profil aj s údajmi kedykoľvek zmazať." },
+      { "q": "Ako pozvem rodinu?", "a": "Otvor Rodina a ťukni na Pozvať člena. Zdieľaj 6-miestny kód, QR kód alebo odkaz — každý kód umožní pripojiť sa k tvojej rodine jednému človeku. Deti bez telefónu sa pripájať nemusia: pridaj ich namiesto toho cez Pridať dieťa. <a {help:family-invite}>Viac v Pomocníkovi</a>" },
+      { "q": "Môžem byť vo viacerých rodinách?", "a": "Áno. Jeden účet môže byť až v 5 rodinách alebo skupinách — tvoj domov, starí rodičia, športový klub či školská trieda. Každá má vlastný kalendár a zoznamy a prepínaš medzi nimi jedným ťuknutím. <a {help:family-groups}>Viac v Pomocníkovi</a>" },
+      { "q": "Môžem si niečo nechať len pre seba?", "a": "Áno. Zapni Súkromná udalosť pri udalosti, Len ja pri zozname alebo Súkromná úloha pri úlohe a uvidíš to len ty. Súkromné položky sa zvyšku rodiny nikdy neukážu — ani v kalendári, ani v zoznamoch, ani v zozname aktivít. <a {help:calendar-private}>Viac v Pomocníkovi</a>" },
+      { "q": "Kto môže čítať rodinný chat?", "a": "Len ľudia, ktorí v ňom sú. Správy, fotky a súbory sú šifrované end-to-end, takže ich nedokážeme prečítať ani my. Rodičia vidia len chaty, v ktorých sami sú, a dieťaťu môžu chat vypnúť. <a {help:chat-basics}>Viac v Pomocníkovi</a>" },
+      { "q": "Vidia všetci, kde som?", "a": "Len ak to chceš. Rodinná mapa je vypnutá, kým ju nezapneš, a navzájom sa vidia len ľudia, ktorí sami zdieľajú svoju polohu. Vyberieš si presné miesto alebo len mesto a zdieľanie môžeš kedykoľvek pozastaviť alebo ukončiť. Nikto ho nemôže zapnúť za teba a Daili tvoju polohu prečítať nedokáže. <a {help:family-location}>Viac v Pomocníkovi</a>" },
+      { "q": "Funguje bez internetu?", "a": "Kalendár, zoznamy a úlohy si prečítaš aj bez pripojenia a zmeny sa zosynchronizujú, hneď ako budeš zase online. Fotky a dokumenty v trezore sú vždy offline — žijú v tvojom telefóne." },
+      { "q": "Môžem si preniesť kalendár, ktorý už mám?", "a": "Áno. Kalendáre z tvojho telefónu sa zobrazujú vedľa rodinného kalendára, len v tvojom zariadení. Keď pripojíš Google, Outlook alebo Apple Kalendár (iCloud), uvidíš ich na všetkých svojich zariadeniach aj v prehliadači — a vyberieš si, kto z rodiny uvidí ktorý z nich. Keď niektorý nastavíš na Obojsmerne, to, čo v Daili pridáš, zmeníš alebo zmažeš, sa uloží aj tam, a naopak. Môžeš si pridať aj štátne sviatky svojej krajiny. <a {help:calendar-phone-calendars}>Viac v Pomocníkovi</a>" },
+      { "q": "Je tu rodinný rozpočet a sledovanie cyklu?", "a": "Áno, oboje zadarmo. Rozpočet sleduje spoločné výdavky a účty a spravodlivo delí náklady — bez prepojenia s bankou. Cyklus je len pre teba: zostáva v tvojom telefóne a jeho zálohe, nikdy na našich serveroch, a nikto iný v rodine ho nevidí. <a {help:budget-start}>Viac v Pomocníkovi</a>" },
+      { "q": "Pracujem na zmeny. Pomôže mi Daili?", "a": "Áno. Otvor kalendár, ťukni na „Zobrazenie“ a potom na „Plán zmien“. Raz si ulož rannú, poobednú alebo nočnú zmenu a potom ťukaj na dni. Z každej zmeny je udalosť, ktorú vidí celá rodina. <a {help:calendar-shift-plan}>Viac v Pomocníkovi</a>" },
+      { "q": "Môžem pridávať veci hlasom?", "a": "Áno. Ťukni na mikrofón na úvodnej obrazovke a povedz napríklad „Jablká a chlieb na nákupný zoznam“ alebo „Presuň zubára na piatok na 15“. Skôr než Daili niečo zmení alebo vymaže, opýta sa. Dospelí to môžu robiť 5-krát denne zadarmo a s Daili Plus 50-krát denne. <a {help:start-voice-commands}>Viac v Pomocníkovi</a>" },
+      { "q": "Musím používať AI?", "a": "Nie. Kalendár, zoznamy aj všetko ostatné fungujú bez nej. AI sa spustí len vtedy, keď ťukneš na tlačidlo AI alebo vyslovíš hlasový príkaz, a vtedy ide do Google Gemini len to, čo je na to potrebné." },
+      { "q": "Funguje Daili s AI aplikáciami, ako sú ChatGPT a Claude?", "a": "Áno. Nájdi Daili v Plugins v ChatGPT alebo ho prepoj v Claude či inej AI aplikácii, ktorá podporuje MCP, a opýtaj sa, čo je dnes, alebo jej povedz, čo má pridať, zmeniť alebo vymazať. Vidí len rodinu alebo skupinu, ktorú vyberieš — nikdy Rozpočet, Cyklus ani súkromné položky ostatných. <a {help:anywhere-ai-apps}>Ako prepojiť</a>" },
+      { "q": "Kde sú uložené moje údaje?", "a": "Kalendár, zoznamy a rodinné údaje ležia na našich serveroch v Nemecku (EÚ). Fotky a dokumenty v trezore zostávajú v tvojom telefóne, pokiaľ nezdieľaš priečinok alebo album s rodinou — vtedy putujú šifrované end-to-end a čakajú na našom serveri najviac 30 dní. Obrázky a nahrávky v poznámkach zostávajú tiež v telefóne, pokiaľ si nezvolíš cloud Daili (súčasť Daili Plus), ktorý ich ukladá takisto v Nemecku. Podrobnosti v <a href=\"/privacy.html\">zásadách ochrany osobných údajov</a>." },
+      { "q": "Ako vymažem svoj účet?", "a": "V aplikácii otvor Nastavenia, ťukni na svoje meno a potom na Vymazať účet. Na webe klikni na svoje meno a potom v časti Účet na Vymazať účet. Na rozmyslenie máš 30 dní: prihlás sa a ťukni na Obnoviť môj účet. Potom sa tvoj účet aj údaje vymažú natrvalo. Chceš si najprv uložiť kópiu? Skôr než začneš, ťukni na Stiahnuť moje údaje. <a {help:account-delete}>Viac v Pomocníkovi</a>" }
     ]
   },
 
@@ -419,255 +351,196 @@
     "close": "Zavrieť",
     "questions": "Otázky",
     "pages": {
-      "budget": {
-        "lead": "Rodinný rozpočet, ktorý zostane jednoduchý. Nastav limit, pridaj výdavok pár ťuknutiami a vždy budeš vedieť, koľko zostáva.",
-        "benefits": [
-          {
-            "t": "Koľko zostáva, na prvý pohľad",
-            "p": "Na deň aj podľa kategórie a ako si tento mesiac vedie oproti minulému."
-          },
-          {
-            "t": "Všetko, čo sa opakuje, na jednej obrazovke",
-            "p": "Nájom, predplatné, výplata. Ktorúkoľvek položku ukončíš jedným ťuknutím."
-          },
-          {
-            "t": "Deľte spoločné výdavky",
-            "p": "Daili spočíta, kto komu dlží, a vyrovnáte sa v aplikácii."
-          },
-          {
-            "t": "Ty rozhoduješ, kto to uvidí",
-            "p": "Celá rodina, pár ľudí alebo len ty."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Musím pripojiť banku?",
-            "a": "Nie. Výdavky pridávaš ručne a Daili od teba nikdy nechce bankové údaje."
-          },
-          {
-            "q": "Dá sa používať bez internetu?",
-            "a": "Áno, rozpočet uvidíš aj offline. Výdavok, ktorý sa nepodarilo odoslať, zostane v telefóne a odošle sa, keď budeš znova online."
-          }
-        ]
-      },
-      "cycle": {
-        "lead": "Sleduj svoj cyklus a s nikým ho nezdieľaj. Nikto v rodine ho nevidí, ani to, že ho používaš.",
-        "benefits": [
-          {
-            "t": "Zostáva v tvojom telefóne",
-            "p": "Údaje o tvojom cykle sa nikdy neposielajú na servery Daili."
-          },
-          {
-            "t": "Úprimné odhady",
-            "p": "Daili ukáže rozpätie dní, nie jeden presný dátum."
-          },
-          {
-            "t": "Diskrétne pripomienky",
-            "p": "Na uzamknutej obrazovke je len to, že máš pripomienku, ak si nezvolíš inak."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Je to zdravotnícka aplikácia?",
-            "a": "Nie. Pomáha ti mať prehľad. Nedáva lekárske rady ani rady k antikoncepcii."
-          }
-        ]
-      },
-      "habits": {
-        "lead": "Návyky vždy jedného človeka, pri každom návyku celý rok splnených dní. Každý splnený deň prinesie hviezdu k rodinnej odmene.",
-        "benefits": [
-          {
-            "t": "Vždy jeden človek",
-            "p": "Prepínaj medzi členmi rodiny a pozri si návyky každého z nich."
-          },
-          {
-            "t": "Rok splnených dní",
-            "p": "Každý návyk ukazuje celý rok, jeden štvorček za každý deň."
-          },
-          {
-            "t": "Rodinné odmeny",
-            "p": "Vyberte si odmenu, napríklad výlet do kina. Keď ju hviezdy naplnia, naplánujte ju v kalendári."
-          }
-        ],
-        "faq": []
-      },
       "calendar": {
         "lead": "Všetci vidia, čo ich čaká, a každý môže niečo pridať. Opakované udalosti, pripomienky a tvoj kalendár Google, Outlook alebo Apple hneď vedľa rodinného plánu, synchronizovaný oboma smermi.",
         "benefits": [
-          {
-            "t": "Opakuje sa ako život",
-            "p": "Klavír každý týždeň, plávanie každý druhý piatok, prehliadka u lekára raz za rok."
-          },
-          {
-            "t": "Pripomienky pre tých správnych",
-            "p": "Pridaj k udalosti mená a pripomienka príde práve im."
-          },
-          {
-            "t": "Aj tvoje ďalšie kalendáre",
-            "p": "Pripoj Google, Outlook alebo Apple a meň ich udalosti v Daili, oboma smermi. Uvidíš aj kalendáre z telefónu."
-          }
+          { "t": "Opakuje sa ako život", "p": "Klavír každý týždeň, plávanie každý druhý piatok, prehliadka u lekára raz za rok." },
+          { "t": "Pripomienky pre tých správnych", "p": "Pridaj k udalosti mená a pripomienka príde práve im." },
+          { "t": "Aj tvoje ďalšie kalendáre", "p": "Pripoj Google, Outlook alebo Apple a meň ich udalosti v Daili, oboma smermi. Uvidíš aj kalendáre z telefónu." }
         ],
         "faq": []
       },
       "lists": {
         "lead": "Nákupné zoznamy, do ktorých píše celá rodina, rozdelené do kategórií a s návrhmi vecí, ktoré ste už kupovali.",
         "benefits": [
-          {
-            "t": "Zoradené ako v obchode",
-            "p": "Položky sa zaradia do kategórií, takže obchodom prejdeš len raz."
-          },
-          {
-            "t": "Aj súkromné zoznamy",
-            "p": "Maj zoznam len pre seba, v tej istej aplikácii."
-          },
-          {
-            "t": "Rovno z receptu",
-            "p": "Pošli suroviny z receptu do zoznamu naraz."
-          }
+          { "t": "Zoradené ako v obchode", "p": "Položky sa zaradia do kategórií, takže obchodom prejdeš len raz." },
+          { "t": "Aj súkromné zoznamy", "p": "Maj zoznam len pre seba, v tej istej aplikácii." },
+          { "t": "Rovno z receptu", "p": "Pošli suroviny z receptu do zoznamu naraz." }
         ],
         "faq": []
       },
       "todos": {
         "lead": "Daj úlohu jednému človeku alebo viacerým, pridaj pripomienku a uvidíš, čo je hotové.",
         "benefits": [
-          {
-            "t": "Pre kohokoľvek",
-            "p": "Jeden človek, pár ľudí alebo dieťa bez vlastného telefónu."
-          },
-          {
-            "t": "Pripomienka v správnej chvíli",
-            "p": "V deň úlohy alebo ešte predtým."
-          },
-          {
-            "t": "Súkromné úlohy",
-            "p": "Niektoré úlohy vidíš len ty."
-          }
+          { "t": "Pre kohokoľvek", "p": "Jeden človek, pár ľudí alebo dieťa bez vlastného telefónu." },
+          { "t": "Pripomienka v správnej chvíli", "p": "V deň úlohy alebo ešte predtým." },
+          { "t": "Súkromné úlohy", "p": "Niektoré úlohy vidíš len ty." }
         ],
         "faq": []
       },
-      "notes": {
-        "lead": "Zapíš si to za dve sekundy a potom si to nechaj pre seba alebo to zdieľaj s rodinou.",
+      "chat": {
+        "lead": "Chat len pre tvoju rodinu, hneď vedľa kalendára a zoznamov.",
         "benefits": [
-          {
-            "t": "Rýchlo zapísané",
-            "p": "Nadpis a poznámka, nič viac neprekáža."
-          },
-          {
-            "t": "Súkromné alebo zdieľané",
-            "p": "Rozhoduješ pri každej poznámke zvlášť."
-          },
-          {
-            "t": "Ľahko ich nájdeš",
-            "p": "Dôležité pripni a filtruj ich podľa štítkov."
-          }
+          { "t": "Celá rodina alebo len pár ľudí", "p": "Rodinný chat už tam je. Založ skupinu pre rodičov alebo na oslavu s prekvapením." },
+          { "t": "Fotky, hlasovky, súbory", "p": "Nahovor až päť minút alebo pošli list zo školy ako súbor." },
+          { "t": "Prečítate to len vy", "p": "Správy sú šifrované end-to-end. Neprečíta ich ani Daili." }
+        ],
+        "faq": [
+          { "q": "Môže chat používať aj moje dieťa?", "a": "Áno, s vlastným prihlásením. Rodič môže dieťaťu chat kedykoľvek vypnúť." },
+          { "q": "Je chat aj na webe?", "a": "Nie. Chat funguje v aplikácii na telefónoch a tabletoch." }
+        ]
+      },
+      "family-map": {
+        "lead": "Jedna mapa pre rodinu. Je vypnutá, kým ju nezapneš, a zdieľanie môžeš kedykoľvek pozastaviť alebo ukončiť.",
+        "benefits": [
+          { "t": "Ty určuješ, čo uvidia ostatní", "p": "Tvoje presné miesto alebo len mesto." },
+          { "t": "Vieš, kedy dorazia", "p": "Ulož domov, školu alebo tréning a dostaneš správu, keď niekto príde alebo odíde." },
+          { "t": "Daili sa nepozrie", "p": "Tvoja poloha je šifrovaná. Vidia ju len ľudia z rodiny, ktorí tú svoju zdieľajú tiež." }
+        ],
+        "faq": [
+          { "q": "Môžem ju zapnúť svojmu dieťaťu?", "a": "Nie. Ty o to požiadaš a dieťa súhlasí na svojom telefóne. Vždy vidí, že ho rodina môže vidieť." }
+        ]
+      },
+      "meal-plan": {
+        "lead": "Raňajky, obed a večera na celý týždeň, z tvojich receptov alebo jednoducho napísané.",
+        "benefits": [
+          { "t": "Celý týždeň", "p": "Všetky jedlá na prvý pohľad." },
+          { "t": "Z tvojich receptov", "p": "Vyber uložený recept na ktorýkoľvek deň." },
+          { "t": "Nákup vybavený", "p": "Pošli suroviny z receptov na celý týždeň do nákupného zoznamu." }
         ],
         "faq": []
       },
       "recipes": {
         "lead": "Všetky rodinné recepty na jednom mieste, pripravené pre jedálniček aj nákupný zoznam.",
         "benefits": [
-          {
-            "t": "Import receptu",
-            "p": "Z webovej stránky, z videa na YouTube alebo z fotky strany kuchárky."
-          },
-          {
-            "t": "Suroviny do zoznamu",
-            "p": "Pošli ich do nákupného zoznamu naraz."
-          },
-          {
-            "t": "Vlastné štítky",
-            "p": "Trieď recepty podľa vlastných rodinných štítkov, napríklad Párty alebo Bez lepku."
-          }
+          { "t": "Import receptu", "p": "Z webovej stránky, z videa na YouTube alebo z fotky strany kuchárky." },
+          { "t": "Suroviny do zoznamu", "p": "Pošli ich do nákupného zoznamu naraz." },
+          { "t": "Vlastné štítky", "p": "Trieď recepty podľa vlastných rodinných štítkov, napríklad Párty alebo Bez lepku." }
         ],
         "faq": []
       },
-      "meal-plan": {
-        "lead": "Raňajky, obed a večera na celý týždeň, z tvojich receptov alebo jednoducho napísané.",
+      "habits": {
+        "lead": "Návyky vždy jedného človeka, pri každom návyku celý rok splnených dní. Každý splnený deň prinesie hviezdu k rodinnej odmene.",
         "benefits": [
-          {
-            "t": "Celý týždeň",
-            "p": "Všetky jedlá na prvý pohľad."
-          },
-          {
-            "t": "Z tvojich receptov",
-            "p": "Vyber uložený recept na ktorýkoľvek deň."
-          },
-          {
-            "t": "Nákup vybavený",
-            "p": "Pošli suroviny z receptov na celý týždeň do nákupného zoznamu."
-          }
+          { "t": "Vždy jeden človek", "p": "Prepínaj medzi členmi rodiny a pozri si návyky každého z nich." },
+          { "t": "Rok splnených dní", "p": "Každý návyk ukazuje celý rok, jeden štvorček za každý deň." },
+          { "t": "Rodinné odmeny", "p": "Vyberte si odmenu, napríklad výlet do kina. Keď ju hviezdy naplnia, naplánujte ju v kalendári." }
         ],
         "faq": []
+      },
+      "voice": {
+        "lead": "Povedz to, aj keď máš plné ruky. Daili to pridá za teba, a skôr než niečo zmení alebo vymaže, opýta sa.",
+        "benefits": [
+          { "t": "Pridáš jednou vetou", "p": "Udalosti, úlohy, nákupy, poznámky aj jedlá." },
+          { "t": "A aj meníš", "p": "„Presuň zubára na piatok na 15.“ Daili ti ukáže zmenu a ty ju potvrdíš." },
+          { "t": "Posielajú sa len slová", "p": "Do Google Gemini ide text, nikdy nahrávka tvojho hlasu." }
+        ],
+        "faq": [
+          { "q": "Ako často to môžem používať?", "a": "5-krát denne zadarmo, 50-krát denne s Daili Plus. Hlasové príkazy sú pre dospelých a potrebujú internet." }
+        ]
+      },
+      "notes": {
+        "lead": "Zapíš si to za dve sekundy a potom si to nechaj pre seba alebo to zdieľaj s rodinou.",
+        "benefits": [
+          { "t": "Rýchlo zapísané", "p": "Nadpis a poznámka, nič viac neprekáža." },
+          { "t": "Súkromné alebo zdieľané", "p": "Rozhoduješ pri každej poznámke zvlášť." },
+          { "t": "Ľahko ich nájdeš", "p": "Dôležité pripni a filtruj ich podľa štítkov." }
+        ],
+        "faq": []
+      },
+      "budget": {
+        "lead": "Rodinný rozpočet, ktorý zostane jednoduchý. Nastav limit, pridaj výdavok pár ťuknutiami a vždy budeš vedieť, koľko zostáva.",
+        "benefits": [
+          { "t": "Koľko zostáva, na prvý pohľad", "p": "Na deň aj podľa kategórie a ako si tento mesiac vedie oproti minulému." },
+          { "t": "Všetko, čo sa opakuje, na jednej obrazovke", "p": "Nájom, predplatné, výplata. Ktorúkoľvek položku ukončíš jedným ťuknutím." },
+          { "t": "Deľte spoločné výdavky", "p": "Daili spočíta, kto komu dlží, a vyrovnáte sa v aplikácii." },
+          { "t": "Ty rozhoduješ, kto to uvidí", "p": "Celá rodina, pár ľudí alebo len ty." }
+        ],
+        "faq": [
+          { "q": "Musím pripojiť banku?", "a": "Nie. Výdavky pridávaš ručne a Daili od teba nikdy nechce bankové údaje." },
+          { "q": "Dá sa používať bez internetu?", "a": "Áno, rozpočet uvidíš aj offline. Výdavok, ktorý sa nepodarilo odoslať, zostane v telefóne a odošle sa, keď budeš znova online." }
+        ]
       },
       "birthdays": {
         "lead": "Už nikdy nezabudneš na narodeniny. Daili odpočítava dni a pripomenie ich dosť skoro na to, aby si sa mohol pripraviť.",
         "benefits": [
-          {
-            "t": "Všetky narodeniny na jednom mieste",
-            "p": "Rodina, priatelia, starí rodičia a aj výročia."
-          },
-          {
-            "t": "Pripomienka včas",
-            "p": "Dosť skoro na to, aby darček nechýbal."
-          },
-          {
-            "t": "Import z kontaktov",
-            "p": "Pridaj narodeniny, ktoré už tvoj telefón pozná."
-          }
+          { "t": "Všetky narodeniny na jednom mieste", "p": "Rodina, priatelia, starí rodičia a aj výročia." },
+          { "t": "Pripomienka včas", "p": "Dosť skoro na to, aby darček nechýbal." },
+          { "t": "Import z kontaktov", "p": "Pridaj narodeniny, ktoré už tvoj telefón pozná." }
         ],
         "faq": []
+      },
+      "shift-plan": {
+        "lead": "Pre všetkých, čo pracujú na zmeny. Mesiac naplánuješ ťukaním na dni a rodina ho vidí v kalendári.",
+        "benefits": [
+          { "t": "Zmeny uložíš len raz", "p": "Ranná, poobedná, nočná: každá má svoje časy, farbu a pripomienku." },
+          { "t": "Vidí ich aj rodina", "p": "Z každej zmeny je udalosť v rodinnom kalendári." },
+          { "t": "Aj na počítači", "p": "Ak máš radšej veľkú obrazovku, naplánuj si mesiac na app.daili.app." }
+        ],
+        "faq": []
+      },
+      "exercise": {
+        "lead": "Krátke zostavy na doma, bez pomôcok. Vyber si jednu, ťukni na Štart a cvič s nami.",
+        "benefits": [
+          { "t": "Vidíš, ako na to", "p": "Každý cvik ukazuje krátke video vytvorené pomocou AI. Ak chceš, hrá k tomu hudba." },
+          { "t": "Ľahké, stredné, ťažké", "p": "Daili sa opýta, aké to bolo, a môže navrhnúť inú úroveň." },
+          { "t": "Cieľ na týždeň", "p": "Sleduj svoje minúty, dni a týždne v rade." }
+        ],
+        "faq": []
+      },
+      "focus": {
+        "lead": "Časovač na prácu alebo úlohy do školy, s prestávkami a kamarátom, ktorý zostane s tebou.",
+        "benefits": [
+          { "t": "Kolá, ktoré ti sadnú", "p": "Krátke, klasické, dlhé alebo s vlastným počtom minút." },
+          { "t": "Skutočné prestávky", "p": "Zvuk ti povie, že čas vypršal. Ďalšie kolo počká, kým sa pripravíš." },
+          { "t": "Na zamknutej obrazovke", "p": "Na iPhone vidíš zostávajúci čas bez otvárania aplikácie." }
+        ],
+        "faq": []
+      },
+      "contacts": {
+        "lead": "Dôležité čísla tvojej rodiny na jednom mieste, v každom telefóne.",
+        "benefits": [
+          { "t": "Uložíš raz, majú ich všetci", "p": "Lekár, škola, suseda s náhradným kľúčom." },
+          { "t": "Voláš jedným ťuknutím", "p": "Alebo pošli správu či si zobraz trasu." },
+          { "t": "Obľúbené navrchu", "p": "Daj hviezdičku číslam, ktoré potrebuješ najčastejšie." }
+        ],
+        "faq": []
+      },
+      "cycle": {
+        "lead": "Sleduj svoj cyklus a s nikým ho nezdieľaj. Nikto v rodine ho nevidí, ani to, že ho používaš.",
+        "benefits": [
+          { "t": "Zostáva v tvojom telefóne", "p": "Údaje o tvojom cykle sa nikdy neposielajú na servery Daili." },
+          { "t": "Úprimné odhady", "p": "Daili ukáže rozpätie dní, nie jeden presný dátum." },
+          { "t": "Diskrétne pripomienky", "p": "Na uzamknutej obrazovke je len to, že máš pripomienku, ak si nezvolíš inak." }
+        ],
+        "faq": [
+          { "q": "Je to zdravotnícka aplikácia?", "a": "Nie. Pomáha ti mať prehľad. Nedáva lekárske rady ani rady k antikoncepcii." }
+        ]
       },
       "weather": {
         "lead": "Dnešné počasie priamo tam, kde plánuješ deň, v °C alebo °F.",
         "benefits": [
-          {
-            "t": "Priamo na úvodnej obrazovke",
-            "p": "Žiadnu ďalšiu aplikáciu netreba otvárať."
-          },
-          {
-            "t": "Vieš, kedy začne pršať",
-            "p": "Dlaždica Počasie ukáže, kedy začne dážď, a predpoveď siaha 10 dní dopredu."
-          },
-          {
-            "t": "Počasie pre tvoje udalosti",
-            "p": "Pri dnešných udalostiach uvidíš, aké počasie ich čaká."
-          }
+          { "t": "Priamo na úvodnej obrazovke", "p": "Žiadnu ďalšiu aplikáciu netreba otvárať." },
+          { "t": "Vieš, kedy začne pršať", "p": "Dlaždica Počasie ukáže, kedy začne dážď, a predpoveď siaha 10 dní dopredu." },
+          { "t": "Počasie pre tvoje udalosti", "p": "Pri dnešných udalostiach uvidíš, aké počasie ich čaká." }
         ],
         "faq": []
       },
       "documents": {
-        "lead": "Dôležité dokumenty a fotky maj poruke bez toho, aby si ich niekam nahrával.",
+        "lead": "Maj dôležité dokumenty a fotky po ruke. Zostávajú v tvojom telefóne, kým ich nezdieľaš.",
         "benefits": [
-          {
-            "t": "Len v tvojom telefóne",
-            "p": "Súbory sa nikdy nedostanú na servery Daili a tvoja rodina ich nevidí."
-          },
-          {
-            "t": "V priečinkoch",
-            "p": "Kartičku poisťovne nájdeš za pár sekúnd."
-          },
-          {
-            "t": "V zálohe telefónu",
-            "p": "Záloha tvojho telefónu ich vie obnoviť v novom telefóne."
-          }
+          { "t": "V tvojom telefóne", "p": "Tvoje súbory nikto iný nevidí. Ak zdieľaš priečinok s rodinou, putuje šifrovaný end-to-end." },
+          { "t": "V priečinkoch", "p": "Kartičku poisťovne nájdeš za pár sekúnd." },
+          { "t": "V zálohe telefónu", "p": "Záloha tvojho telefónu ich vie obnoviť v novom telefóne." }
         ],
         "faq": []
       },
       "family": {
         "lead": "Pozvi celú rodinu, daj každému farbu a pridaj aj deti, ktoré ešte nemajú telefón.",
         "benefits": [
-          {
-            "t": "Pozvánka za pár sekúnd",
-            "p": "Šesťmiestny kód, odkaz alebo QR kód."
-          },
-          {
-            "t": "Farba pre každého",
-            "p": "Na prvý pohľad vidno, čia je to udalosť."
-          },
-          {
-            "t": "Viac než jedna skupina",
-            "p": "Tvoja rodina, starí rodičia, futbalový tím: až päť s jedným účtom."
-          }
+          { "t": "Pozvánka za pár sekúnd", "p": "Šesťmiestny kód, odkaz alebo QR kód." },
+          { "t": "Farba pre každého", "p": "Na prvý pohľad vidno, čia je to udalosť." },
+          { "t": "Viac než jedna skupina", "p": "Tvoja rodina, starí rodičia, futbalový tím: až päť s jedným účtom." }
         ],
         "faq": []
       }

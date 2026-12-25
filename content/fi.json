@@ -161,41 +161,41 @@
         { "slug": "calendar", "h3": "Kalenteri", "p": "Yksi yhteinen kalenteri koko perheelle, jokaisella oma värinsä.", "t": "Pianotunti", "s": "Tänään, 16.30 · Emma" },
         { "slug": "lists", "h3": "Listat", "p": "Lisää omenat keittiössä, kuittaa ne kaupassa. Kaikki näkevät ne heti.", "t": "Leipä", "s": "Marco kuittasi · juuri nyt" },
         { "slug": "todos", "h3": "Tehtävät", "p": "Kotityöt ja juoksevat asiat tekijän nimellä, joten mikään ei jää roikkumaan.", "t": "Vie roskat", "s": "Noah · huomenna, 8.00" },
-        { "slug": "budget", "h3": "Budjetti", "p": "Näe, paljonko tässä kuussa on jäljellä, mihin rahat menivät ja kuka on velkaa kenellekin.", "t": "{amount} jäljellä päivää kohden", "s": "Ruokaostokset · 9 päivää jäljellä" },
-        { "slug": "cycle", "h3": "Kierto", "p": "Yksityinen kuukautiskalenteri, joka pysyy puhelimessasi.", "t": "Kuukautiset 8–14 päivän päästä", "s": "Vain sinä näet tämän" },
-        { "slug": "habits", "h3": "Tavat", "p": "Yksi ihminen kerrallaan, ja jokaisessa tavassa koko vuoden tehdyt päivät. Jokainen onnistunut päivä tuo tähden.", "t": "Elokuvissa käynti · 34 / 40", "s": "Vielä 6 tähteä, sitten suunnitellaan" },
-        { "slug": "notes", "h3": "Muistiinpanot", "p": "Nopeat ajatukset, Wi-Fi-salasana, kuka hakee mummon. Pidä muistiinpano omana tai jaa se perheen kanssa.", "t": "Mummo tulee lauantaina klo 15", "s": "Jaettu perheen kanssa" },
-        { "slug": "recipes", "h3": "Reseptit", "p": "Tallenna perheen suosikit tai tuo resepti videosta tai kuvasta. Lähetä ainekset listalle yhdellä napautuksella.", "t": "Hapanimelä tahmea tofu", "s": "13 ainesosaa · Lisää Ostoksiin" },
+        { "slug": "chat", "h3": "Chat", "p": "Kirjoita koko perheelle tai vain muutamalle. Myös kuvat, ääniviestit ja tiedostot, ja vain chatissa olevat voivat lukea ne.", "t": "Olen matkalla kotiin", "s": "Marco · Perhe" },
+        { "slug": "family-map", "h3": "Perhekartta", "p": "Näe yhdellä kartalla, kuka on kotona ja kuka vielä matkalla. Jokainen päättää itse, mitä muut näkevät.", "t": "Emma saapui kouluun", "s": "Juuri nyt" },
         { "slug": "meal-plan", "h3": "Ruokalista", "p": "Suunnittele viikon aamiaiset, lounaat ja päivälliset, niin kukaan ei kysy kuudelta, mitä on ruoaksi.", "t": "Kasviscurry", "s": "Päivällinen · maanantai" },
+        { "slug": "recipes", "h3": "Reseptit", "p": "Tallenna perheen suosikit tai tuo resepti videosta tai kuvasta. Lähetä ainekset listalle yhdellä napautuksella.", "t": "Hapanimelä tahmea tofu", "s": "13 ainesosaa · Lisää Ostoksiin" },
+        { "slug": "habits", "h3": "Tavat", "p": "Yksi ihminen kerrallaan, ja jokaisessa tavassa koko vuoden tehdyt päivät. Jokainen onnistunut päivä tuo tähden.", "t": "Elokuvissa käynti · 34 / 40", "s": "Vielä 6 tähteä, sitten suunnitellaan" },
+        { "slug": "voice", "h3": "Sano vain", "p": "Kädet täynnä? Napauta mikrofonia ja sano, mitä tarvitset. Daili vie sen oikeaan paikkaan.", "t": "Hammaslääkäri siirtyi", "s": "Perjantai, 15.00" },
+        { "slug": "notes", "h3": "Muistiinpanot", "p": "Nopeat ajatukset, Wi-Fi-salasana, kuka hakee mummon. Pidä muistiinpano omana tai jaa se perheen kanssa.", "t": "Mummo tulee lauantaina klo 15", "s": "Jaettu perheen kanssa" },
+        { "slug": "budget", "h3": "Budjetti", "p": "Näe, paljonko tässä kuussa on jäljellä, mihin rahat menivät ja kuka on velkaa kenellekin.", "t": "{amount} jäljellä päivää kohden", "s": "Ruokaostokset · 9 päivää jäljellä" },
         { "slug": "birthdays", "h3": "Syntymäpäivät", "p": "Laskuri perheen jokaiseen syntymäpäivään ja muistutus ajoissa, jotta lahja ehditään hankkia.", "t": "Emma täyttää 12", "s": "3 päivän ja 12 tunnin päästä" },
+        { "slug": "shift-plan", "h3": "Vuorolista", "p": "Tallenna työvuorosi kerran ja napauta sitten päiviä. Koko perhe näkee, milloin olet töissä.", "t": "Aamuvuoro", "s": "Huomenna, 6.00–14.00" },
+        { "slug": "exercise", "h3": "Liikunta", "p": "Lyhyitä harjoituksia ilman välineitä, mallivideoiden ja musiikin kanssa. Yksin tai yhdessä lasten kanssa.", "t": "Viikkotavoite: 3 päivää", "s": "2 tehty, 1 jäljellä" },
+        { "slug": "focus", "h3": "Keskittyminen", "p": "Töitä tai läksyjä kierroksina, taukoja välissä. Kaveri pitää sinulle seuraa.", "t": "Kierros 1/2", "s": "12 minuuttia jäljellä" },
+        { "slug": "contacts", "h3": "Yhteystiedot", "p": "Lääkäri, koulu, lastenhoitaja: tallenna numero kerran, niin se on koko perheellä.", "t": "Clara", "s": "Lastenhoitaja · Soita tai viestitä" },
+        { "slug": "cycle", "h3": "Kierto", "p": "Yksityinen kuukautiskalenteri, joka pysyy puhelimessasi.", "t": "Kuukautiset 8–14 päivän päästä", "s": "Vain sinä näet tämän" },
         { "slug": "weather", "h3": "Sää", "p": "Päivän sää aloitusnäkymässä, niin tiedät, tarvitsevatko lapset takin.", "t": "Sadetta klo 15.00 alkaen", "s": "Ylin 16° · Alin 7°" },
-        { "slug": "documents", "h3": "Asiakirjat ja kuvat", "p": "Yksityinen holvi passeille ja tärkeille papereille, vain puhelimessasi.", "t": "Passi Lena.pdf", "s": "Pysyy tässä puhelimessa" },
+        { "slug": "documents", "h3": "Asiakirjat ja kuvat", "p": "Yksityinen holvi passeille ja tärkeille papereille. Se pysyy puhelimessasi, kunnes päätät jakaa kansion.", "t": "Passi Lena.pdf", "s": "Pysyy tässä puhelimessa" },
         { "slug": "family", "h3": "Perhe", "p": "Kutsu kaikki koodilla, linkillä tai QR-koodilla ja lisää lapset, joilla ei vielä ole puhelinta.", "t": "Emma liittyi Bergerin perheeseen", "s": "Juuri nyt" }
       ]
     },
     "calendars": {
       "h3": "Kalenterisi yhdessä",
-      "p": "Yhdistä Google, Outlook tai Apple (iCloud) ja muuta niiden tapahtumia Dailissa — molempiin suuntiin. Myös puhelimen kalenterit ja pyhäpäivät näkyvät.",
-      "t": "Tämän puhelimen kalenterit",
-      "s": "Perheen suunnitelman vieressä",
-      "apple": {
-        "t": "Apple Kalenteri",
-        "s": "Kaksisuuntainen synkkaus"
-      }
+      "p": "Yhdistä Google, Outlook tai Apple (iCloud) ja muokkaa niiden tapahtumia Dailissa, molempiin suuntiin. Myös puhelimen kalenterit, koulun tai seuran linkki, kalenteritiedosto ja pyhäpäivät näkyvät.",
+      "cards": [
+        { "t": "Google Calendar", "s": "Kaksisuuntainen synkkaus" },
+        { "t": "Outlook-kalenteri", "s": "Kaksisuuntainen synkkaus" },
+        { "t": "Apple Kalenteri (iCloud)", "s": "Kaksisuuntainen synkkaus" }
+      ]
     },
     "plus": {
       "eyebrow": "Daili Plus",
       "h2a": "Enemmän irti:",
       "h2b": "Daili Intelligence",
-      "sub": "Fiksut apurit tekevät videoista, kuvista ja ideoista suunnitelmia, jotta ehdit taas olla perheen kanssa.",
-      "video": {
-        "h3": "Reseptit mistä tahansa videosta",
-        "p": "Liitä YouTube-linkki. Daili kirjaa ainekset ja työvaiheet puolestasi.",
-        "hd": "Tuotu videosta",
-        "title": "Rapea kikhernecurry",
-        "t": "12 ainesta · 6 vaihetta",
-        "s": "Tallennettu reseptikirjaan"
-      },
+      "sub": "Fiksut apurit tekevät lauseesta, kuvasta tai videosta suunnitelman, jotta ehdit taas olla perheen kanssa.",
+      "voice": { "h3": "Sano vain", "p": "”Siirrä hammaslääkäri perjantaille kello 15.” Sano se, ja Daili hoitaa. Ennen kuin mitään muutetaan tai poistetaan, Daili kysyy sinulta.", "hd": "Sinä sanot", "title": "”Hammaslääkäri pe klo 15”", "t": "Muutetaanko tämä tapahtuma?", "s": "Daili kysyy ensin" },
+      "video": { "h3": "Reseptit mistä tahansa videosta", "p": "Liitä YouTube-linkki. Daili kirjaa ainekset ja työvaiheet puolestasi.", "hd": "Tuotu videosta", "title": "Rapea kikhernecurry", "t": "12 ainesta · 6 vaihetta", "s": "Tallennettu reseptikirjaan" },
       "letter": {
         "h3": "Kuvaa tiedote, saat päivämäärät",
         "p": "Ota kuva koulun tiedotteesta. Daili löytää päivämäärät ja lisää ne kalenteriin.",
@@ -207,59 +207,31 @@
         ],
         "add": "Lisää kaikki 3"
       },
-      "ideas": {
-        "h3": "Ruokaideoita viikollesi",
-        "p": "Ideat lopussa? Saat päivällisehdotukset koko viikolle ja lisäät mieleisesi ruokalistaan.",
-        "hd": "Ehdotus torstaille",
-        "title": "Linssicurry",
-        "t": "45 min · perheen suosikki",
-        "s": "Napauta, niin se on torstaina",
-        "add": "Lisää ruokalistaan"
-      },
-      "fine": "Daili Plus -toiminnot käyttävät Google Geminiä, ja vain kun käytät niitä. Jokainen perhe saa 3 tekoälytoimintoa kuukaudessa ilmaiseksi; Daili Plus antaa 50 sekä 5 GB Daili-pilveä hintaan €9.99 vuodessa."
+      "cook": { "h3": "Kokkaa siitä, mitä on", "p": "Sano, mitä jääkaapissa on, kirjoita se tai ota kuva. Daili näyttää, mitkä omista resepteistäsi sopivat, ja keksii uusiakin ideoita.", "hd": "Siitä, mitä on", "title": "Kikherne-pinaattipannu", "t": "Kikherneet, pinaatti, riisi", "s": "Mitään ei puutu", "add": "Kokkaa tänään" },
+      "ideas": { "h3": "Ruokaideoita viikollesi", "p": "Ideat lopussa? Saat päivällisehdotukset koko viikolle ja lisäät mieleisesi ruokalistaan.", "hd": "Ehdotus torstaille", "title": "Linssicurry", "t": "45 min · perheen suosikki", "s": "Napauta, niin se on torstaina", "add": "Lisää ruokalistaan" },
+      "fine": "Daili Intelligence käyttää Google Geminiä, ja vain kun käytät sitä. Jokainen perhe saa 3 tekoälytoimintoa kuukaudessa ilmaiseksi; Daili Plus antaa 50 sekä 5 GB Daili-pilveä hintaan €9.99 vuodessa. Äänikomennot lasketaan erikseen: 5 päivässä ilmaiseksi, 50 päivässä Daili Plussalla."
     },
     "flow": {
       "h2": "Katso, miten se toimii",
-      "sub": "Neljä arjen hetkeä alusta loppuun.",
+      "sub": "Kuusi arjen hetkeä alusta loppuun.",
       "items": [
-        { "t": "Suunnittele viikko", "d": "Lisää Noahille uinti tiistaille. Se näkyy perheen jokaisessa puhelimessa, hänen värillään." },
-        { "t": "Jakakaa ostokset", "d": "Marco on kaupassa ja kuittaa omenat. Kotona näet sen heti, eikä mitään osteta kahdesti." },
-        { "t": "Kuittaa tehtävät", "d": "Noah saa pyykit valmiiksi ja kuittaa ne. Koko perhe näkee, mitä on vielä tekemättä." },
+        { "t": "Suunnittele viikko", "d": "Lisää Noahille hammaslääkäri. Se näkyy perheen jokaisessa puhelimessa, hänen värillään." },
+        { "t": "Sano vain", "d": "Soittiko hammaslääkäri uuden ajan? Sano se. Daili etsii tapahtuman, kysyy sinulta ja siirtää sen." },
+        { "t": "Jakakaa ostokset", "d": "Lisää omenat, kuittaa leipä. Kaikki näkevät sen heti, joten kukaan ei osta samaa kahdesti." },
+        { "t": "Päivälliseltä listalle", "d": "Illalla linssikeittoa? Lähetä kaikki ainekset ostoslistalle kerralla." },
+        { "t": "Jakakaa tehtävät", "d": "Noah auttaa Marcoa roskien kanssa, ja pyykit on pesty. Koko perhe näkee, mitä on vielä tekemättä." },
         { "t": "Pidä kiinni tavasta", "d": "Venyttele viisi minuuttia, kuittaa, ja päivä on tehty: taas yksi tähti perheen palkintoon." }
       ],
       "toasts": [
-        { "t": "Uimakoulu lisätty", "s": "Noah · tiistai 16.30" },
-        { "t": "Marco osti omenat", "s": "Ostokset · 2/7" },
-        { "t": "Noah hoiti pyykit", "s": "Kotityöt · 1 jäljellä" },
+        { "t": "Uusi meno Noahille", "s": "Hammasaika · huom. 10.00" },
+        { "t": "Hammaslääkäri siirtyi", "s": "Perjantai, 15.00" },
+        { "t": "Leipä on hoidettu", "s": "Kaikki näkevät sen" },
+        { "t": "Linssikeitto", "s": "Nyt ostoslistalla" },
+        { "t": "Pyykit pesty", "s": "Kotityöt · 4 jäljellä" },
         { "t": "Venyttely tehty", "s": "+1 tähti" }
-      ],
-      "pill": "Uinti 16.30"
+      ]
     },
-    "alt": {
-      "p_kitchen": "Äiti ja tytär pakkaavat eväsrasiaa keittiössä",
-      "p_market": "Pariskunta polkupyörineen torilla",
-      "p_teen": "Teini hymyilee puhelimelleen nukkuvan kissan vieressä",
-      "p_cake": "Isoäiti ja lapsenlapsi koristelevat syntymäpäiväkakkua",
-      "p_football": "Vanhempi appelsiinilohkojen kanssa lasten jalkapallotreeneissä",
-      "p_super": "Isä ja taapero ostavat vihanneksia",
-      "p_desk": "Teinityttö pöydän ääressä puhelimen ja läksyjen kanssa",
-      "p_balcony": "Isä ja tytär kastelevat kasveja parvekkeella",
-      "shot-home": "Daili-sovelluksen aloitusnäkymä",
-      "shot-calendar": "Perheen yhteinen kalenteri Daili-sovelluksessa",
-      "shot-shopping": "Yhteinen ostoslista Daili-sovelluksessa",
-      "shot-habits": "Koko vuoden tehdyt päivät jokaisessa tavassa Daili-sovelluksessa",
-      "shot-notes": "Perheen muistiinpanot Daili-sovelluksessa",
-      "shot-recipes": "Tallennetut reseptit Daili-sovelluksessa",
-      "shot-mealplan": "Viikon ruokalista Daili-sovelluksessa",
-      "shot-birthdays": "Tulevat syntymäpäivät Daili-sovelluksessa",
-      "shot-todos": "Yhteinen tehtävälista Daili-sovelluksessa",
-      "shot-budget": "Perheen budjetti Daili-sovelluksessa",
-      "shot-cycle": "Yksityinen kuukautiskalenteri Daili-sovelluksessa",
-      "shot-weather": "Sääennuste Daili-sovelluksessa",
-      "shot-documents": "Yksityinen asiakirjaholvi Daili-sovelluksessa",
-      "shot-family": "Perheenjäsenet Daili-sovelluksessa",
-      "shot-budget-split": "Kulujen jakaminen Daili-sovelluksessa: kuka on velkaa kenellekin, ja Merkitse maksetuksi"
-    },
+    "alt": { "p_kitchen": "Äiti ja tytär pakkaavat eväsrasiaa keittiössä", "p_market": "Pariskunta polkupyörineen torilla", "p_teen": "Teini hymyilee puhelimelleen nukkuvan kissan vieressä", "p_cake": "Isoäiti ja lapsenlapsi koristelevat syntymäpäiväkakkua", "p_football": "Vanhempi appelsiinilohkojen kanssa lasten jalkapallotreeneissä", "p_super": "Isä ja taapero ostavat vihanneksia", "p_desk": "Teinityttö pöydän ääressä puhelimen ja läksyjen kanssa", "p_balcony": "Isä ja tytär kastelevat kasveja parvekkeella", "shot-home": "Daili-sovelluksen aloitusnäkymä", "shot-calendar": "Perheen yhteinen kalenteri Daili-sovelluksessa", "shot-shopping": "Yhteinen ostoslista Daili-sovelluksessa", "shot-habits": "Koko vuoden tehdyt päivät jokaisessa tavassa Daili-sovelluksessa", "shot-notes": "Perheen muistiinpanot Daili-sovelluksessa", "shot-recipes": "Tallennetut reseptit Daili-sovelluksessa", "shot-mealplan": "Viikon ruokalista Daili-sovelluksessa", "shot-birthdays": "Tulevat syntymäpäivät Daili-sovelluksessa", "shot-todos": "Yhteinen tehtävälista Daili-sovelluksessa", "shot-budget": "Perheen budjetti Daili-sovelluksessa", "shot-cycle": "Yksityinen kuukautiskalenteri Daili-sovelluksessa", "shot-weather": "Sääennuste Daili-sovelluksessa", "shot-documents": "Yksityinen asiakirjaholvi Daili-sovelluksessa", "shot-family": "Perheenjäsenet Daili-sovelluksessa", "shot-budget-split": "Kulujen jakaminen Daili-sovelluksessa: kuka on velkaa kenellekin, ja Merkitse maksetuksi", "shot-chat": "Perheen chat Daili-sovelluksessa", "shot-map": "Perhekartta Daili-sovelluksessa", "shot-voice": "Äänikomento Daili-sovelluksessa", "shot-shifts": "Vuorolista Daili-sovelluksessa", "shot-exercise": "Liikuntaharjoitukset Daili-sovelluksessa", "shot-focus": "Keskittymisajastin Daili-sovelluksessa", "shot-contacts": "Perheen yhteiset yhteystiedot Daili-sovelluksessa", "shot-cookwith": "Kokkaa siitä, mitä on, Daili-sovelluksessa" },
     "screens": {
       "h2": "Jokaisella näytöllä kotonasi",
       "sub": "Vilkaise rannetta, aloitusnäyttöä tai keittiön seinää. Sama perheen suunnitelma kaikkialla.",
@@ -325,66 +297,26 @@
     "eyebrow": "Kysymykset",
     "h2": "Kysymyksiä ja vastauksia",
     "items": [
-      {
-        "q": "Mitä Daili maksaa?",
-        "a": "Dailin käyttö on ilmaista — kalenteri, listat, tehtävät, tavat, muistiinpanot, reseptit ja paljon muuta, ilman mainoksia ja ilman tietojen myyntiä. Daili Plus on vapaaehtoinen: yhdellä vuosihinnalla koko perheelle (€9.99 euroalueella; sovellus näyttää hinnan omassa valuutassasi) saatte 50 tekoälytoimintoa kuukaudessa ja 5 GB Daili-pilveä muistiinpanojen kuville ja tallenteille. Jokainen perhe saa 3 tekoälytoimintoa kuukaudessa ilmaiseksi."
-      },
-      {
-        "q": "Onko siitä selainversio?",
-        "a": "On. Avaa <a href=\"https://app.daili.app\">app.daili.app</a> millä tahansa selaimella tietokoneella ja kirjaudu samalla tilillä. Kalenteri, listat, ruokalista, syntymäpäivät ja perhe ovat kaikki siellä; kuvat ja asiakirjat pysyvät puhelimessa. Myös verkkosovellus toimii 25 kielellä."
-      },
-      {
-        "q": "Mitä kieliä sovellus puhuu?",
-        "a": "Sovellus puhuu 25 kieltä, kokonaan — myös lähettämänsä muistutukset: suomea, englantia, saksaa, ranskaa, espanjaa, italiaa, hollantia, portugalia, puolaa, tšekkiä, slovakkia, ruotsia, tanskaa, norjaa, turkkia, romaniaa, bulgariaa, kreikkaa, ukrainaa, indonesiaa, thaita, japania, koreaa ja kiinaa (yksinkertaistettua ja perinteistä)."
-      },
-      {
-        "q": "Millä puhelimilla se toimii?",
-        "a": "iPhonella ja Androidilla, yhdestä ja samasta jaetusta perhetilistä. Kaikki synkronoituu niiden välillä — ja verkkosovelluksen kanssa. Molemmissa on kotinäytön widgetit, ja lisäksi on Apple Watch -sovellus."
-      },
-      {
-        "q": "Onko Apple Watchille sovellus?",
-        "a": "On. Näet, mitä on seuraavaksi, illan ruoan ja seuraavan syntymäpäivän, ruksaat ostokset, tehtävät ja tavat sekä lisäät puheella ostoksen tai pikamuistiinpanon. Kello tarvitsee paritetun iPhonen, jossa on Daili. <a {help:anywhere-watch}>Lisää ohjeissa</a>"
-      },
-      {
-        "q": "Voivatko lapseni käyttää sitä?",
-        "a": "Kyllä — juuri siitä on kyse. Lapset ja teinit saavat omat tunnukset ja näkevät omat tehtävänsä ja menonsa. Pienimmät ilman sähköpostiosoitetta saavat hallitun profiilin, jota vanhempi ohjaa ja josta voi myöhemmin tulla oikeat tunnukset. Vanhemmat ovat ylläpitäjiä ja voivat poistaa profiilin ja sen tiedot milloin tahansa."
-      },
-      {
-        "q": "Miten kutsun perheeni?",
-        "a": "Avaa Perhe ja napauta Kutsu jäsen. Jaa 6-numeroinen koodi, QR-koodi tai linkki — kullakin koodilla yksi henkilö voi liittyä perheeseesi. Lasten, joilla ei ole puhelinta, ei tarvitse liittyä: lisää heidät sen sijaan kohdasta Lisää lapsi. <a {help:family-invite}>Lisää ohjeissa</a>"
-      },
-      {
-        "q": "Voinko kuulua useampaan perheeseen?",
-        "a": "Voit. Yksi tili voi kuulua jopa 5 perheeseen tai ryhmään — oma koti, isovanhemmat, urheiluseura tai koululuokka. Jokaisella on oma kalenteri ja omat listat, ja vaihdat niiden välillä yhdellä napautuksella. <a {help:family-groups}>Lisää ohjeissa</a>"
-      },
-      {
-        "q": "Voinko pitää asioita yksityisinä?",
-        "a": "Voit. Ota käyttöön Yksityinen tapahtuma tapahtumalle, Vain minä listalle tai Yksityinen tehtävä tehtävälle, niin vain sinä näet sen. Yksityiset kohteet eivät koskaan näy muulle perheelle — eivät kalenterissa, listoissa eivätkä toimintalistassa. <a {help:calendar-private}>Lisää ohjeissa</a>"
-      },
-      {
-        "q": "Toimiiko se ilman verkkoa?",
-        "a": "Kalenterin, listat ja tehtävät voit lukea ilman yhteyttä, ja muutokset synkronoituvat heti kun olet taas verkossa. Holvin kuvat ja asiakirjat ovat aina ilman verkkoa — ne ovat sinun puhelimessasi."
-      },
-      {
-        "q": "Voinko tuoda nykyisen kalenterini?",
-        "a": "Voit. Puhelimesi kalenterit näkyvät perhekalenterin rinnalla, vain omalla laitteellasi. Kun yhdistät Googlen, Outlookin tai Apple Kalenterin (iCloud), ne näkyvät kaikilla laitteillasi ja selaimessa — ja valitset itse, kuka perheessä näkee minkäkin. Kun asetat kalenterin tilaan Kaksisuuntainen, Dailissa lisäämäsi, muuttamasi tai poistamasi tapahtumat tallentuvat myös sinne, ja päinvastoin. Voit myös lisätä oman maasi pyhäpäivät. <a {help:calendar-phone-calendars}>Lisää ohjeissa</a>"
-      },
-      {
-        "q": "Onko perheen budjetti ja kierron seuranta?",
-        "a": "On, ja molemmat ilmaisia. Budjetti pitää kirjaa yhteisistä menoista ja laskuista ja jakaa kulut reilusti — ilman pankkiyhteyttä. Kierto on vain sinulle: se pysyy puhelimessasi ja sen varmuuskopiossa, ei koskaan palvelimillamme, eikä kukaan muu perheessä näe sitä. <a {help:budget-start}>Lisää ohjeissa</a>"
-      },
-      {
-        "q": "Toimiiko Daili ChatGPT:n, Clauden ja muiden tekoälysovellusten kanssa?",
-        "a": "Toimii. Löydät Dailin ChatGPT:n Plugins-osiosta, tai voit yhdistää sen Claudeen tai muuhun MCP:tä tukevaan tekoälysovellukseen. Kysy sitten, mitä tänään on, tai kerro, mitä lisätä, muuttaa tai poistaa. Se näkee vain valitsemasi perheen tai ryhmän — ei koskaan Budjettia, Kiertoa tai muiden yksityisiä kohteita. <a {help:anywhere-ai-apps}>Näin yhdistät</a>"
-      },
-      {
-        "q": "Missä tietoni säilytetään?",
-        "a": "Kalenterisi, listasi ja perheen tiedot ovat palvelimillamme Saksassa (EU). Holvin kuvat ja asiakirjat pysyvät puhelimessasi, ellet jaa kansiota tai albumia perheesi kanssa — silloin ne kulkevat päästä päähän salattuina ja odottavat palvelimellamme enintään 30 päivää. Myös muistiinpanojen kuvat ja tallenteet pysyvät puhelimessasi, ellet valitse Daili-pilveä (osa Daili Plussaa), joka säilyttää nekin Saksassa. Tarkemmin <a href=\"/privacy.html\">tietosuojaselosteessa</a>."
-      },
-      {
-        "q": "Miten poistan tilini?",
-        "a": "Avaa sovelluksessa Asetukset, napauta nimeäsi ja sitten Poista tili. Verkossa napsauta nimeäsi ja sitten Poista tili kohdassa Tili. Sinulla on 30 päivää aikaa muuttaa mielesi: kirjaudu sisään ja napauta Palauta tilini. Sen jälkeen tilisi ja tietosi poistetaan lopullisesti. Haluatko ensin kopion? Napauta Lataa omat tietoni ennen kuin aloitat. <a {help:account-delete}>Lisää ohjeissa</a>"
-      }
+      { "q": "Mitä Daili maksaa?", "a": "Dailin käyttö on ilmaista — kalenteri, listat, tehtävät, tavat, muistiinpanot, reseptit ja paljon muuta, ilman mainoksia ja ilman tietojen myyntiä. Daili Plus on vapaaehtoinen: yhdellä vuosihinnalla koko perheelle (€9.99 euroalueella; sovellus näyttää hinnan omassa valuutassasi) saatte 50 tekoälytoimintoa kuukaudessa ja 5 GB Daili-pilveä muistiinpanojen kuville ja tallenteille. Jokainen perhe saa 3 tekoälytoimintoa kuukaudessa ilmaiseksi." },
+      { "q": "Onko siitä selainversio?", "a": "On. Avaa <a href=\"https://app.daili.app\">app.daili.app</a> millä tahansa selaimella tietokoneella ja kirjaudu samalla tilillä. Kalenteri, listat, ruokalista, syntymäpäivät ja perhe ovat kaikki siellä; kuvat ja asiakirjat pysyvät puhelimessa. Myös verkkosovellus toimii 25 kielellä." },
+      { "q": "Mitä kieliä sovellus puhuu?", "a": "Sovellus puhuu 25 kieltä, kokonaan — myös lähettämänsä muistutukset: suomea, englantia, saksaa, ranskaa, espanjaa, italiaa, hollantia, portugalia, puolaa, tšekkiä, slovakkia, ruotsia, tanskaa, norjaa, turkkia, romaniaa, bulgariaa, kreikkaa, ukrainaa, indonesiaa, thaita, japania, koreaa ja kiinaa (yksinkertaistettua ja perinteistä)." },
+      { "q": "Millä puhelimilla se toimii?", "a": "iPhonella ja Androidilla, yhdestä ja samasta jaetusta perhetilistä. Kaikki synkronoituu niiden välillä — ja verkkosovelluksen kanssa. Molemmissa on kotinäytön widgetit, ja lisäksi on Apple Watch -sovellus." },
+      { "q": "Onko Apple Watchille sovellus?", "a": "On. Näet, mitä on seuraavaksi, illan ruoan ja seuraavan syntymäpäivän, ruksaat ostokset, tehtävät ja tavat sekä lisäät puheella ostoksen tai pikamuistiinpanon. Kello tarvitsee paritetun iPhonen, jossa on Daili. <a {help:anywhere-watch}>Lisää ohjeissa</a>" },
+      { "q": "Voivatko lapseni käyttää sitä?", "a": "Kyllä — juuri siitä on kyse. Lapset ja teinit saavat omat tunnukset ja näkevät omat tehtävänsä ja menonsa. Pienimmät ilman sähköpostiosoitetta saavat hallitun profiilin, jota vanhempi ohjaa ja josta voi myöhemmin tulla oikeat tunnukset. Vanhemmat ovat ylläpitäjiä ja voivat poistaa profiilin ja sen tiedot milloin tahansa." },
+      { "q": "Miten kutsun perheeni?", "a": "Avaa Perhe ja napauta Kutsu jäsen. Jaa 6-numeroinen koodi, QR-koodi tai linkki — kullakin koodilla yksi henkilö voi liittyä perheeseesi. Lasten, joilla ei ole puhelinta, ei tarvitse liittyä: lisää heidät sen sijaan kohdasta Lisää lapsi. <a {help:family-invite}>Lisää ohjeissa</a>" },
+      { "q": "Voinko kuulua useampaan perheeseen?", "a": "Voit. Yksi tili voi kuulua jopa 5 perheeseen tai ryhmään — oma koti, isovanhemmat, urheiluseura tai koululuokka. Jokaisella on oma kalenteri ja omat listat, ja vaihdat niiden välillä yhdellä napautuksella. <a {help:family-groups}>Lisää ohjeissa</a>" },
+      { "q": "Voinko pitää asioita yksityisinä?", "a": "Voit. Ota käyttöön Yksityinen tapahtuma tapahtumalle, Vain minä listalle tai Yksityinen tehtävä tehtävälle, niin vain sinä näet sen. Yksityiset kohteet eivät koskaan näy muulle perheelle — eivät kalenterissa, listoissa eivätkä toimintalistassa. <a {help:calendar-private}>Lisää ohjeissa</a>" },
+      { "q": "Kuka voi lukea perheen chatin?", "a": "Vain siinä mukana olevat. Viestit, kuvat ja tiedostot ovat päästä päähän salattuja, joten emme mekään voi lukea niitä. Vanhemmat näkevät vain ne chatit, joissa he itse ovat, ja he voivat kytkeä chatin pois lapselta. <a {help:chat-basics}>Lisää ohjeissa</a>" },
+      { "q": "Näkevätkö kaikki, missä olen?", "a": "Vain jos haluat. Perhekartta on pois päältä, kunnes kytket sen, ja vain omaa sijaintiaan jakavat näkevät toisensa. Valitset tarkan paikan tai pelkän paikkakunnan, ja voit keskeyttää tai lopettaa milloin vain. Kukaan ei voi kytkeä sitä puolestasi, eikä Daili voi lukea sijaintiasi. <a {help:family-location}>Lisää ohjeissa</a>" },
+      { "q": "Toimiiko se ilman verkkoa?", "a": "Kalenterin, listat ja tehtävät voit lukea ilman yhteyttä, ja muutokset synkronoituvat heti kun olet taas verkossa. Holvin kuvat ja asiakirjat ovat aina ilman verkkoa — ne ovat sinun puhelimessasi." },
+      { "q": "Voinko tuoda nykyisen kalenterini?", "a": "Voit. Puhelimesi kalenterit näkyvät perhekalenterin rinnalla, vain omalla laitteellasi. Kun yhdistät Googlen, Outlookin tai Apple Kalenterin (iCloud), ne näkyvät kaikilla laitteillasi ja selaimessa — ja valitset itse, kuka perheessä näkee minkäkin. Kun asetat kalenterin tilaan Kaksisuuntainen, Dailissa lisäämäsi, muuttamasi tai poistamasi tapahtumat tallentuvat myös sinne, ja päinvastoin. Voit myös lisätä oman maasi pyhäpäivät. <a {help:calendar-phone-calendars}>Lisää ohjeissa</a>" },
+      { "q": "Onko perheen budjetti ja kierron seuranta?", "a": "On, ja molemmat ilmaisia. Budjetti pitää kirjaa yhteisistä menoista ja laskuista ja jakaa kulut reilusti — ilman pankkiyhteyttä. Kierto on vain sinulle: se pysyy puhelimessasi ja sen varmuuskopiossa, ei koskaan palvelimillamme, eikä kukaan muu perheessä näe sitä. <a {help:budget-start}>Lisää ohjeissa</a>" },
+      { "q": "Teen vuorotyötä. Voiko Daili auttaa?", "a": "Voi. Avaa kalenteri, napauta ”Näkymä” ja sitten ”Vuorolista”. Tallenna aamu-, ilta- tai yövuorosi kerran ja napauta sitten päiviä. Jokaisesta vuorosta tulee tapahtuma, jonka koko perhe näkee. <a {help:calendar-shift-plan}>Lisää ohjeissa</a>" },
+      { "q": "Voinko lisätä asioita puhumalla?", "a": "Voit. Napauta mikrofonia Koti-näkymässä ja sano asia, esimerkiksi ”Omenoita ja leipää ostoslistalle” tai ”Siirrä hammaslääkäri perjantaille kello 15”. Daili kysyy ennen kuin mitään muutetaan tai poistetaan. Aikuiset voivat tehdä tämän 5 kertaa päivässä ilmaiseksi ja 50 kertaa päivässä Daili Plussalla. <a {help:start-voice-commands}>Lisää ohjeissa</a>" },
+      { "q": "Onko tekoälyä pakko käyttää?", "a": "Ei. Kalenteri, listat ja kaikki muu toimivat ilman sitä. Tekoäly toimii vain, kun napautat tekoälypainiketta tai sanot äänikomennon, ja silloinkin Google Geminille lähetetään vain se, mitä siihen tarvitaan." },
+      { "q": "Toimiiko Daili ChatGPT:n, Clauden ja muiden tekoälysovellusten kanssa?", "a": "Toimii. Löydät Dailin ChatGPT:n Plugins-osiosta, tai voit yhdistää sen Claudeen tai muuhun MCP:tä tukevaan tekoälysovellukseen. Kysy sitten, mitä tänään on, tai kerro, mitä lisätä, muuttaa tai poistaa. Se näkee vain valitsemasi perheen tai ryhmän — ei koskaan Budjettia, Kiertoa tai muiden yksityisiä kohteita. <a {help:anywhere-ai-apps}>Näin yhdistät</a>" },
+      { "q": "Missä tietoni säilytetään?", "a": "Kalenterisi, listasi ja perheen tiedot ovat palvelimillamme Saksassa (EU). Holvin kuvat ja asiakirjat pysyvät puhelimessasi, ellet jaa kansiota tai albumia perheesi kanssa — silloin ne kulkevat päästä päähän salattuina ja odottavat palvelimellamme enintään 30 päivää. Myös muistiinpanojen kuvat ja tallenteet pysyvät puhelimessasi, ellet valitse Daili-pilveä (osa Daili Plussaa), joka säilyttää nekin Saksassa. Tarkemmin <a href=\"/privacy.html\">tietosuojaselosteessa</a>." },
+      { "q": "Miten poistan tilini?", "a": "Avaa sovelluksessa Asetukset, napauta nimeäsi ja sitten Poista tili. Verkossa napsauta nimeäsi ja sitten Poista tili kohdassa Tili. Sinulla on 30 päivää aikaa muuttaa mielesi: kirjaudu sisään ja napauta Palauta tilini. Sen jälkeen tilisi ja tietosi poistetaan lopullisesti. Haluatko ensin kopion? Napauta Lataa omat tietoni ennen kuin aloitat. <a {help:account-delete}>Lisää ohjeissa</a>" }
     ]
   },
 
@@ -419,255 +351,196 @@
     "close": "Sulje",
     "questions": "Kysymykset",
     "pages": {
-      "budget": {
-        "lead": "Perheen budjetti, joka pysyy yksinkertaisena. Aseta raja, lisää meno muutamalla napautuksella ja tiedä aina, paljonko on jäljellä.",
-        "benefits": [
-          {
-            "t": "Jäljellä oleva yhdellä silmäyksellä",
-            "p": "Päivää ja luokkaa kohden, ja miten tämä kuukausi vertautuu edelliseen."
-          },
-          {
-            "t": "Kaikki toistuva yhdellä näytöllä",
-            "p": "Vuokra, tilaukset, palkka. Lopeta yksi niistä yhdellä napautuksella."
-          },
-          {
-            "t": "Jaa yhteiset kulut",
-            "p": "Daili laskee, kuka on velkaa kenellekin, ja tasaatte velat sovelluksessa."
-          },
-          {
-            "t": "Sinä päätät, kuka sen näkee",
-            "p": "Koko perhe, muutama henkilö tai vain sinä."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Pitääkö pankki yhdistää?",
-            "a": "Ei. Lisäät menosi itse, eikä Daili koskaan kysy pankkitietojasi."
-          },
-          {
-            "q": "Voinko käyttää sitä ilman nettiä?",
-            "a": "Kyllä, näet budjettisi myös offline-tilassa. Meno, jota ei voitu lähettää, odottaa puhelimessasi ja lähtee, kun olet taas verkossa."
-          }
-        ]
-      },
-      "cycle": {
-        "lead": "Seuraa kiertoasi jakamatta sitä kenenkään kanssa. Kukaan perheessä ei näe sitä, eikä sitä, että käytät sitä.",
-        "benefits": [
-          {
-            "t": "Pysyy puhelimessasi",
-            "p": "Kiertotietojasi ei koskaan lähetetä Daili-palvelimille."
-          },
-          {
-            "t": "Rehelliset ennusteet",
-            "p": "Daili näyttää päivien vaihteluvälin, ei yhtä tarkkaa päivää."
-          },
-          {
-            "t": "Huomaamattomat muistutukset",
-            "p": "Lukitusnäytöllä lukee vain, että sinulla on muistutus, ellet valitse toisin."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Onko tämä lääketieteellinen sovellus?",
-            "a": "Ei. Se auttaa sinua pitämään kirjaa. Se ei anna lääketieteellisiä neuvoja eikä ehkäisyneuvoja."
-          }
-        ]
-      },
-      "habits": {
-        "lead": "Tavat yksi ihminen kerrallaan, ja jokaisessa tavassa koko vuoden tehdyt päivät. Jokainen onnistunut päivä tuo tähden perheen palkintoon.",
-        "benefits": [
-          {
-            "t": "Yksi kerrallaan",
-            "p": "Vaihda perheenjäsenestä toiseen ja näe jokaisen omat tavat."
-          },
-          {
-            "t": "Vuosi tehtyjä päiviä",
-            "p": "Jokainen tapa näyttää koko vuotensa, yksi ruutu jokaista päivää kohden."
-          },
-          {
-            "t": "Perheen palkinnot",
-            "p": "Valitse palkinnoksi vaikka elokuvissa käynti. Kun tähdet täyttävät sen, suunnittele se kalenteriin."
-          }
-        ],
-        "faq": []
-      },
       "calendar": {
         "lead": "Kaikki näkevät, mitä on tulossa, ja kaikki voivat lisätä menoja. Toistuvat tapahtumat, muistutukset ja Google-, Outlook- tai Apple-kalenterisi perheen suunnitelman vieressä, synkronoituna molempiin suuntiin.",
         "benefits": [
-          {
-            "t": "Toistuu niin kuin elämäkin",
-            "p": "Piano joka viikko, uinti joka toinen perjantai, tarkastus kerran vuodessa."
-          },
-          {
-            "t": "Muistutukset oikeille ihmisille",
-            "p": "Lisää tapahtumaan nimet, niin muistutus menee heille."
-          },
-          {
-            "t": "Myös muut kalenterisi",
-            "p": "Yhdistä Google, Outlook tai Apple ja muuta niiden tapahtumia Dailissa, molempiin suuntiin. Myös puhelimesi kalenterit näkyvät."
-          }
+          { "t": "Toistuu niin kuin elämäkin", "p": "Piano joka viikko, uinti joka toinen perjantai, tarkastus kerran vuodessa." },
+          { "t": "Muistutukset oikeille ihmisille", "p": "Lisää tapahtumaan nimet, niin muistutus menee heille." },
+          { "t": "Myös muut kalenterisi", "p": "Yhdistä Google, Outlook tai Apple ja muuta niiden tapahtumia Dailissa, molempiin suuntiin. Myös puhelimesi kalenterit näkyvät." }
         ],
         "faq": []
       },
       "lists": {
         "lead": "Ostoslistat, joita koko perhe täydentää, jaoteltuina luokkiin, ja aiemmin ostetut tuotteet ehdotuksina kirjoittaessa.",
         "benefits": [
-          {
-            "t": "Järjestyksessä kuin kaupassa",
-            "p": "Tuotteet menevät luokkiin, joten kuljet kaupan läpi kerran."
-          },
-          {
-            "t": "Myös omat listat",
-            "p": "Pidä lista vain itsellesi samassa sovelluksessa."
-          },
-          {
-            "t": "Suoraan reseptistä",
-            "p": "Lähetä reseptin ainekset listalle kerralla."
-          }
+          { "t": "Järjestyksessä kuin kaupassa", "p": "Tuotteet menevät luokkiin, joten kuljet kaupan läpi kerran." },
+          { "t": "Myös omat listat", "p": "Pidä lista vain itsellesi samassa sovelluksessa." },
+          { "t": "Suoraan reseptistä", "p": "Lähetä reseptin ainekset listalle kerralla." }
         ],
         "faq": []
       },
       "todos": {
         "lead": "Anna tehtävä yhdelle tai usealle, lisää muistutus ja näe, mitä on tehty.",
         "benefits": [
-          {
-            "t": "Kenelle tahansa",
-            "p": "Yhdelle, muutamalle tai lapselle, jolla ei ole omaa puhelinta."
-          },
-          {
-            "t": "Muistutus oikeaan aikaan",
-            "p": "Muistutus samana päivänä tai jo ennen."
-          },
-          {
-            "t": "Omat tehtävät",
-            "p": "Jotkin tehtävät näet vain sinä."
-          }
+          { "t": "Kenelle tahansa", "p": "Yhdelle, muutamalle tai lapselle, jolla ei ole omaa puhelinta." },
+          { "t": "Muistutus oikeaan aikaan", "p": "Muistutus samana päivänä tai jo ennen." },
+          { "t": "Omat tehtävät", "p": "Jotkin tehtävät näet vain sinä." }
         ],
         "faq": []
       },
-      "notes": {
-        "lead": "Kirjoita se ylös kahdessa sekunnissa ja pidä se itselläsi tai jaa se perheen kanssa.",
+      "chat": {
+        "lead": "Chat vain teidän perheellenne, aivan kalenterin ja listojen vieressä.",
         "benefits": [
-          {
-            "t": "Nopea kirjoittaa",
-            "p": "Otsikko ja muistiinpano, ei mitään ylimääräistä."
-          },
-          {
-            "t": "Oma tai jaettu",
-            "p": "Sinä päätät jokaisen muistiinpanon kohdalla."
-          },
-          {
-            "t": "Löydä se uudelleen",
-            "p": "Kiinnitä tärkeät ja suodata tunnisteen mukaan."
-          }
+          { "t": "Koko perhe tai vain muutama", "p": "Perheen chat on valmiina. Tee ryhmä vanhemmille tai yllätysjuhlia varten." },
+          { "t": "Kuvat, ääniviestit, tiedostot", "p": "Puhu jopa viisi minuuttia tai lähetä koulun tiedote tiedostona." },
+          { "t": "Vain te voitte lukea", "p": "Viestit ovat päästä päähän salattuja. Edes Daili ei voi lukea niitä." }
+        ],
+        "faq": [
+          { "q": "Voiko lapseni käyttää chatia?", "a": "Voi, omilla tunnuksillaan. Vanhempi voi kytkeä chatin pois lapselta milloin tahansa." },
+          { "q": "Onko chat myös selaimessa?", "a": "Ei. Chat toimii sovelluksessa puhelimilla ja tableteilla." }
+        ]
+      },
+      "family-map": {
+        "lead": "Yksi kartta perheelle. Se on pois päältä, kunnes kytket sen, ja voit keskeyttää tai lopettaa milloin vain.",
+        "benefits": [
+          { "t": "Sinä päätät, mitä muut näkevät", "p": "Tarkka paikkasi tai pelkkä paikkakunta." },
+          { "t": "Tiedä, milloin he ovat perillä", "p": "Tallenna koti, koulu tai treenipaikka ja saat viestin, kun joku saapuu tai lähtee." },
+          { "t": "Daili ei voi kurkistaa", "p": "Sijaintisi on salattu. Vain ne perheessäsi, jotka jakavat myös omansa, näkevät sen." }
+        ],
+        "faq": [
+          { "q": "Voinko kytkeä sen lapselleni?", "a": "Et. Sinä kysyt, ja lapsesi vastaa kyllä omalla puhelimellaan. Hän näkee aina, että perhe voi nähdä hänet." }
+        ]
+      },
+      "meal-plan": {
+        "lead": "Viikon aamiaiset, lounaat ja päivälliset resepteistänne tai vain kirjoitettuina.",
+        "benefits": [
+          { "t": "Koko viikko", "p": "Näe kaikki ateriat yhdellä silmäyksellä." },
+          { "t": "Resepteistänne", "p": "Valitse tallennettu resepti mille päivälle tahansa." },
+          { "t": "Ostokset hoidettu", "p": "Lähetä viikon reseptien ainekset ostoslistalle." }
         ],
         "faq": []
       },
       "recipes": {
         "lead": "Kaikki perheen reseptit yhdessä paikassa, valmiina ruokalistaan ja ostoslistaan.",
         "benefits": [
-          {
-            "t": "Tuo resepti",
-            "p": "Verkkosivulta, YouTube-videosta tai kuvasta keittokirjan sivusta."
-          },
-          {
-            "t": "Ainekset listalle",
-            "p": "Lähetä ne ostoslistalle kerralla."
-          },
-          {
-            "t": "Omat tunnisteet",
-            "p": "Järjestä reseptit perheen omilla tunnisteilla, kuten Juhlat tai Gluteeniton."
-          }
+          { "t": "Tuo resepti", "p": "Verkkosivulta, YouTube-videosta tai kuvasta keittokirjan sivusta." },
+          { "t": "Ainekset listalle", "p": "Lähetä ne ostoslistalle kerralla." },
+          { "t": "Omat tunnisteet", "p": "Järjestä reseptit perheen omilla tunnisteilla, kuten Juhlat tai Gluteeniton." }
         ],
         "faq": []
       },
-      "meal-plan": {
-        "lead": "Viikon aamiaiset, lounaat ja päivälliset resepteistänne tai vain kirjoitettuina.",
+      "habits": {
+        "lead": "Tavat yksi ihminen kerrallaan, ja jokaisessa tavassa koko vuoden tehdyt päivät. Jokainen onnistunut päivä tuo tähden perheen palkintoon.",
         "benefits": [
-          {
-            "t": "Koko viikko",
-            "p": "Näe kaikki ateriat yhdellä silmäyksellä."
-          },
-          {
-            "t": "Resepteistänne",
-            "p": "Valitse tallennettu resepti mille päivälle tahansa."
-          },
-          {
-            "t": "Ostokset hoidettu",
-            "p": "Lähetä viikon reseptien ainekset ostoslistalle."
-          }
+          { "t": "Yksi kerrallaan", "p": "Vaihda perheenjäsenestä toiseen ja näe jokaisen omat tavat." },
+          { "t": "Vuosi tehtyjä päiviä", "p": "Jokainen tapa näyttää koko vuotensa, yksi ruutu jokaista päivää kohden." },
+          { "t": "Perheen palkinnot", "p": "Valitse palkinnoksi vaikka elokuvissa käynti. Kun tähdet täyttävät sen, suunnittele se kalenteriin." }
         ],
         "faq": []
+      },
+      "voice": {
+        "lead": "Sano se, kun kädet ovat täynnä. Daili lisää sen puolestasi ja kysyy ennen kuin mitään muutetaan tai poistetaan.",
+        "benefits": [
+          { "t": "Lisää yhdellä lauseella", "p": "Tapahtumat, tehtävät, ostokset, muistiinpanot ja ateriat." },
+          { "t": "Muuta myös", "p": "”Siirrä hammaslääkäri perjantaille kello 15.” Daili näyttää muutoksen, ja sinä sanot kyllä." },
+          { "t": "Vain sanat lähetetään", "p": "Teksti menee Google Geminille, ei koskaan äänesi tallenne." }
+        ],
+        "faq": [
+          { "q": "Kuinka usein voin käyttää sitä?", "a": "5 kertaa päivässä ilmaiseksi, 50 kertaa päivässä Daili Plussalla. Äänikomennot ovat aikuisille ja vaativat nettiyhteyden." }
+        ]
+      },
+      "notes": {
+        "lead": "Kirjoita se ylös kahdessa sekunnissa ja pidä se itselläsi tai jaa se perheen kanssa.",
+        "benefits": [
+          { "t": "Nopea kirjoittaa", "p": "Otsikko ja muistiinpano, ei mitään ylimääräistä." },
+          { "t": "Oma tai jaettu", "p": "Sinä päätät jokaisen muistiinpanon kohdalla." },
+          { "t": "Löydä se uudelleen", "p": "Kiinnitä tärkeät ja suodata tunnisteen mukaan." }
+        ],
+        "faq": []
+      },
+      "budget": {
+        "lead": "Perheen budjetti, joka pysyy yksinkertaisena. Aseta raja, lisää meno muutamalla napautuksella ja tiedä aina, paljonko on jäljellä.",
+        "benefits": [
+          { "t": "Jäljellä oleva yhdellä silmäyksellä", "p": "Päivää ja luokkaa kohden, ja miten tämä kuukausi vertautuu edelliseen." },
+          { "t": "Kaikki toistuva yhdellä näytöllä", "p": "Vuokra, tilaukset, palkka. Lopeta yksi niistä yhdellä napautuksella." },
+          { "t": "Jaa yhteiset kulut", "p": "Daili laskee, kuka on velkaa kenellekin, ja tasaatte velat sovelluksessa." },
+          { "t": "Sinä päätät, kuka sen näkee", "p": "Koko perhe, muutama henkilö tai vain sinä." }
+        ],
+        "faq": [
+          { "q": "Pitääkö pankki yhdistää?", "a": "Ei. Lisäät menosi itse, eikä Daili koskaan kysy pankkitietojasi." },
+          { "q": "Voinko käyttää sitä ilman nettiä?", "a": "Kyllä, näet budjettisi myös offline-tilassa. Meno, jota ei voitu lähettää, odottaa puhelimessasi ja lähtee, kun olet taas verkossa." }
+        ]
       },
       "birthdays": {
         "lead": "Älä enää koskaan unohda syntymäpäivää. Daili laskee päiviä ja muistuttaa ajoissa, jotta ehdit suunnitella.",
         "benefits": [
-          {
-            "t": "Kaikki syntymäpäivät yhdessä paikassa",
-            "p": "Perhe, ystävät, isovanhemmat ja myös vuosipäivät."
-          },
-          {
-            "t": "Muistutus ajoissa",
-            "p": "Tarpeeksi aikaisin lahjan hankkimiseen."
-          },
-          {
-            "t": "Tuo yhteystiedoista",
-            "p": "Lisää syntymäpäivät, jotka puhelimesi jo tietää."
-          }
+          { "t": "Kaikki syntymäpäivät yhdessä paikassa", "p": "Perhe, ystävät, isovanhemmat ja myös vuosipäivät." },
+          { "t": "Muistutus ajoissa", "p": "Tarpeeksi aikaisin lahjan hankkimiseen." },
+          { "t": "Tuo yhteystiedoista", "p": "Lisää syntymäpäivät, jotka puhelimesi jo tietää." }
         ],
         "faq": []
+      },
+      "shift-plan": {
+        "lead": "Kaikille vuorotyötä tekeville. Suunnittele kuukausi napauttamalla päiviä, niin perhe näkee sen kalenterissa.",
+        "benefits": [
+          { "t": "Vuorot tallennettuna kerran", "p": "Aamu, ilta, yö: jokaisella omat ajat, väri ja muistutus." },
+          { "t": "Perhekin näkee ne", "p": "Jokaisesta vuorosta tulee tapahtuma perheen kalenteriin." },
+          { "t": "Myös tietokoneella", "p": "Suunnittele kuukausi osoitteessa app.daili.app, jos pidät isosta näytöstä." }
+        ],
+        "faq": []
+      },
+      "exercise": {
+        "lead": "Lyhyitä harjoituksia kotiin, ilman välineitä. Valitse yksi, napauta Aloita ja tee mukana.",
+        "benefits": [
+          { "t": "Näet, miten liike tehdään", "p": "Lyhyt tekoälyllä tehty mallivideo näyttää jokaisen liikkeen. Musiikki soi, jos haluat." },
+          { "t": "Helppo, keskitaso tai vaativa", "p": "Daili kysyy, miltä tuntui, ja voi ehdottaa toista tasoa." },
+          { "t": "Tavoite viikolle", "p": "Näet minuuttisi, päiväsi ja peräkkäiset viikkosi." }
+        ],
+        "faq": []
+      },
+      "focus": {
+        "lead": "Ajastin töihin tai läksyihin, taukoja välissä ja kaveri, joka pysyy seurassasi.",
+        "benefits": [
+          { "t": "Sinulle sopivat kierrokset", "p": "Lyhyt, klassinen tai pitkä, tai omat minuuttisi." },
+          { "t": "Oikeat tauot", "p": "Äänimerkki kertoo, kun aika on lopussa. Seuraava kierros odottaa, kunnes olet valmis." },
+          { "t": "Lukitulla näytöllä", "p": "iPhonessa näet jäljellä olevan ajan avaamatta sovellusta." }
+        ],
+        "faq": []
+      },
+      "contacts": {
+        "lead": "Perheen tärkeät numerot yhdessä paikassa, jokaisessa puhelimessa.",
+        "benefits": [
+          { "t": "Kerran tallennettu, kaikilla", "p": "Lääkäri, koulu, naapuri, jolla on vara-avain." },
+          { "t": "Soita yhdellä napautuksella", "p": "Tai lähetä viesti tai katso reitti." },
+          { "t": "Suosikit ylimpänä", "p": "Anna tähti numeroille, joita tarvitsette eniten." }
+        ],
+        "faq": []
+      },
+      "cycle": {
+        "lead": "Seuraa kiertoasi jakamatta sitä kenenkään kanssa. Kukaan perheessä ei näe sitä, eikä sitä, että käytät sitä.",
+        "benefits": [
+          { "t": "Pysyy puhelimessasi", "p": "Kiertotietojasi ei koskaan lähetetä Daili-palvelimille." },
+          { "t": "Rehelliset ennusteet", "p": "Daili näyttää päivien vaihteluvälin, ei yhtä tarkkaa päivää." },
+          { "t": "Huomaamattomat muistutukset", "p": "Lukitusnäytöllä lukee vain, että sinulla on muistutus, ellet valitse toisin." }
+        ],
+        "faq": [
+          { "q": "Onko tämä lääketieteellinen sovellus?", "a": "Ei. Se auttaa sinua pitämään kirjaa. Se ei anna lääketieteellisiä neuvoja eikä ehkäisyneuvoja." }
+        ]
       },
       "weather": {
         "lead": "Päivän sää juuri siellä, missä suunnittelet päivän, °C tai °F.",
         "benefits": [
-          {
-            "t": "Suoraan aloitusnäkymässä",
-            "p": "Ei toista sovellusta avattavaksi."
-          },
-          {
-            "t": "Tiedä, milloin sade alkaa",
-            "p": "Sää-ruutu kertoo, milloin sade alkaa, ja ennuste ulottuu 10 päivän päähän."
-          },
-          {
-            "t": "Sää tapahtumillesi",
-            "p": "Tämän päivän tapahtumat näyttävät, millainen sää niillä on."
-          }
+          { "t": "Suoraan aloitusnäkymässä", "p": "Ei toista sovellusta avattavaksi." },
+          { "t": "Tiedä, milloin sade alkaa", "p": "Sää-ruutu kertoo, milloin sade alkaa, ja ennuste ulottuu 10 päivän päähän." },
+          { "t": "Sää tapahtumillesi", "p": "Tämän päivän tapahtumat näyttävät, millainen sää niillä on." }
         ],
         "faq": []
       },
       "documents": {
-        "lead": "Pidä tärkeät paperit ja kuvat lähellä lataamatta niitä minnekään.",
+        "lead": "Pidä tärkeät paperit ja kuvat lähellä. Ne pysyvät puhelimessasi, kunnes jaat ne.",
         "benefits": [
-          {
-            "t": "Vain puhelimessasi",
-            "p": "Tiedostot eivät koskaan päädy Dailin palvelimille, eikä perheesi näe niitä."
-          },
-          {
-            "t": "Kansioihin järjestettynä",
-            "p": "Löydä vakuutuskortti sekunneissa."
-          },
-          {
-            "t": "Puhelimesi varmuuskopiossa",
-            "p": "Puhelimesi oma varmuuskopio voi palauttaa ne uuteen puhelimeen."
-          }
+          { "t": "Puhelimessasi", "p": "Kukaan muu ei näe tiedostojasi. Jos jaat kansion perheesi kanssa, se kulkee päästä päähän salattuna." },
+          { "t": "Kansioihin järjestettynä", "p": "Löydä vakuutuskortti sekunneissa." },
+          { "t": "Puhelimesi varmuuskopiossa", "p": "Puhelimesi oma varmuuskopio voi palauttaa ne uuteen puhelimeen." }
         ],
         "faq": []
       },
       "family": {
         "lead": "Tuo koko perhe mukaan, anna kaikille oma väri ja lisää lapset, joilla ei vielä ole puhelinta.",
         "benefits": [
-          {
-            "t": "Kutsu sekunneissa",
-            "p": "Kuusinumeroinen koodi, linkki tai QR-koodi."
-          },
-          {
-            "t": "Jokaiselle oma väri",
-            "p": "Näe yhdellä silmäyksellä, kenen tapahtuma on kyseessä."
-          },
-          {
-            "t": "Useampi kuin yksi ryhmä",
-            "p": "Perhe, isovanhemmat, jalkapallojoukkue: jopa viisi yhdellä tilillä."
-          }
+          { "t": "Kutsu sekunneissa", "p": "Kuusinumeroinen koodi, linkki tai QR-koodi." },
+          { "t": "Jokaiselle oma väri", "p": "Näe yhdellä silmäyksellä, kenen tapahtuma on kyseessä." },
+          { "t": "Useampi kuin yksi ryhmä", "p": "Perhe, isovanhemmat, jalkapallojoukkue: jopa viisi yhdellä tilillä." }
         ],
         "faq": []
       }

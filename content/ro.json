@@ -161,41 +161,41 @@
         { "slug": "calendar", "h3": "Calendar", "p": "Un singur calendar comun pentru toată familia, fiecare cu culoarea lui.", "t": "Lecție de pian", "s": "Azi, 16:30 · Emma" },
         { "slug": "lists", "h3": "Liste", "p": "Adaugi merele în bucătărie, le bifezi în magazin. Toată lumea vede imediat.", "t": "Pâine", "s": "Bifat de Marco · acum" },
         { "slug": "todos", "h3": "Sarcini", "p": "Treburi și comisioane cu un nume pe ele, ca nimic să nu rămână între doi oameni.", "t": "Scoate gunoiul", "s": "Noah · mâine, 08:00" },
-        { "slug": "budget", "h3": "Buget", "p": "Vezi cât a rămas luna asta, pe ce s-au dus banii și cine cui datorează.", "t": "Rămas: {amount} pe zi", "s": "Alimente · încă 9 zile" },
-        { "slug": "cycle", "h3": "Ciclu", "p": "Un jurnal privat al ciclului, care rămâne pe telefonul tău.", "t": "Menstruația în 8–14 zile", "s": "Doar tu vezi asta" },
-        { "slug": "habits", "h3": "Obiceiuri", "p": "Câte o persoană pe rând, un an de zile bifate la fiecare obicei. Fiecare zi încheiată aduce o stea.", "t": "Seară la cinema · 34 / 40", "s": "Încă 6 stele, apoi o planifici" },
-        { "slug": "notes", "h3": "Notițe", "p": "Gânduri rapide, parola de Wi-Fi, cine o ia pe bunica. Păstrează o notiță doar pentru tine sau partajeaz-o cu familia.", "t": "Bunica vine sâmbătă la 15:00", "s": "Partajată cu familia" },
-        { "slug": "recipes", "h3": "Rețete", "p": "Păstrează rețetele preferate ale familiei sau importă una dintr-un video ori dintr-o poză. Trimite ingredientele pe listă dintr-o atingere.", "t": "Tofu glazurat dulce-acrișor", "s": "13 ingrediente · Adaugă la Cumpărături" },
+        { "slug": "chat", "h3": "Chat", "p": "Scrie întregii familii sau doar câtorva. Și poze, mesaje vocale și fișiere, iar ele pot fi citite doar de cei din chat.", "t": "Sunt pe drum spre casă", "s": "Marco · Familie" },
+        { "slug": "family-map", "h3": "Harta familiei", "p": "Vezi pe o singură hartă cine e acasă și cine e încă pe drum. Fiecare decide ce pot vedea ceilalți.", "t": "Emma a ajuns la școală", "s": "Chiar acum" },
         { "slug": "meal-plan", "h3": "Meniu", "p": "Planifică micul dejun, prânzul și cina pentru toată săptămâna, ca nimeni să nu mai întrebe la șase ce e de mâncare.", "t": "Curry de legume", "s": "Cină · luni" },
+        { "slug": "recipes", "h3": "Rețete", "p": "Păstrează rețetele preferate ale familiei sau importă una dintr-un video ori dintr-o poză. Trimite ingredientele pe listă dintr-o atingere.", "t": "Tofu glazurat dulce-acrișor", "s": "13 ingrediente · Adaugă la Cumpărături" },
+        { "slug": "habits", "h3": "Obiceiuri", "p": "Câte o persoană pe rând, un an de zile bifate la fiecare obicei. Fiecare zi încheiată aduce o stea.", "t": "Seară la cinema · 34 / 40", "s": "Încă 6 stele, apoi o planifici" },
+        { "slug": "voice", "h3": "Doar spune", "p": "Ai mâinile ocupate? Apasă pe microfon și spune de ce ai nevoie. Daili pune totul la locul potrivit.", "t": "Dentistul s-a mutat", "s": "Vineri, 15:00" },
+        { "slug": "notes", "h3": "Notițe", "p": "Gânduri rapide, parola de Wi-Fi, cine o ia pe bunica. Păstrează o notiță doar pentru tine sau partajeaz-o cu familia.", "t": "Bunica vine sâmbătă la 15:00", "s": "Partajată cu familia" },
+        { "slug": "budget", "h3": "Buget", "p": "Vezi cât a rămas luna asta, pe ce s-au dus banii și cine cui datorează.", "t": "Rămas: {amount} pe zi", "s": "Alimente · încă 9 zile" },
         { "slug": "birthdays", "h3": "Zile de naștere", "p": "Numărătoare inversă pentru fiecare zi de naștere din familie și un memento la timp pentru cadou.", "t": "Emma împlinește 12 ani", "s": "Peste 3 zile și 12 ore" },
+        { "slug": "shift-plan", "h3": "Plan de ture", "p": "Salvezi turele o dată, apoi atingi zilele. Toată familia vede când ești la serviciu.", "t": "Tura de dimineață", "s": "Mâine, 06:00–14:00" },
+        { "slug": "exercise", "h3": "Exerciții", "p": "Antrenamente scurte fără echipament, cu clipuri demonstrative și muzică. Singur sau împreună cu copiii.", "t": "Țintă: 3 zile pe săptămână", "s": "2 făcute, încă 1" },
+        { "slug": "focus", "h3": "Concentrare", "p": "Lucru sau teme în runde, cu pauze între ele. Prietenul tău îți ține companie.", "t": "Runda 1 din 2", "s": "Încă 12 minute" },
+        { "slug": "contacts", "h3": "Contacte", "p": "Medicul, școala, bona: salvezi un număr o dată și îl are toată familia.", "t": "Clara", "s": "Bonă · Sună sau scrie" },
+        { "slug": "cycle", "h3": "Ciclu", "p": "Un jurnal privat al ciclului, care rămâne pe telefonul tău.", "t": "Menstruația în 8–14 zile", "s": "Doar tu vezi asta" },
         { "slug": "weather", "h3": "Vremea", "p": "Vremea de azi pe ecranul principal, ca să știi dacă cei mici au nevoie de geacă.", "t": "Ploaie de la 15:00", "s": "Max. 16° · Min. 7°" },
-        { "slug": "documents", "h3": "Documente și poze", "p": "Un seif privat pentru pașapoarte și acte importante, doar pe telefonul tău.", "t": "Pașaport Lena.pdf", "s": "Rămâne pe acest telefon" },
+        { "slug": "documents", "h3": "Documente și poze", "p": "Un seif privat pentru pașapoarte și acte importante. Rămâne pe telefonul tău până decizi să partajezi un dosar.", "t": "Pașaport Lena.pdf", "s": "Rămâne pe acest telefon" },
         { "slug": "family", "h3": "Familie", "p": "Invită pe toată lumea cu un cod, un link sau un cod QR și adaugă copiii care încă nu au telefon.", "t": "Emma a intrat în familia Berger", "s": "Chiar acum" }
       ]
     },
     "calendars": {
       "h3": "Calendarele tale, la un loc",
-      "p": "Conectează Google, Outlook sau Apple (iCloud) și modifică evenimentele lor în Daili — în ambele sensuri. Apar și calendarele din telefon și sărbătorile legale.",
-      "t": "Calendarele de pe telefon",
-      "s": "Afișate lângă planul familiei",
-      "apple": {
-        "t": "Calendar Apple",
-        "s": "Sincronizat în 2 sensuri"
-      }
+      "p": "Conectează Google, Outlook sau Apple (iCloud) și modifică evenimentele lor în Daili, în ambele sensuri. Apar și calendarele de pe telefon, un link de la școală sau de la club, un fișier de calendar și sărbătorile legale.",
+      "cards": [
+        { "t": "Google Calendar", "s": "Sincronizat în 2 sensuri" },
+        { "t": "Calendar Outlook", "s": "Sincronizat în 2 sensuri" },
+        { "t": "Calendar Apple (iCloud)", "s": "Sincronizat în 2 sensuri" }
+      ]
     },
     "plus": {
       "eyebrow": "Daili Plus",
       "h2a": "Mergi mai departe cu",
       "h2b": "Daili Intelligence",
-      "sub": "Asistenți inteligenți care transformă videoclipuri, poze și idei în planuri, ca să ai mai mult timp pentru familie.",
-      "video": {
-        "h3": "Rețete din orice videoclip",
-        "p": "Lipește un link de YouTube. Daili notează pentru tine ingredientele și pașii.",
-        "hd": "Importată din videoclip",
-        "title": "Curry de năut crocant",
-        "t": "12 ingrediente · 6 pași",
-        "s": "Salvată în caietul de rețete"
-      },
+      "sub": "Ajutoare inteligente care transformă o propoziție, o poză sau un videoclip într-un plan, ca să te întorci la familia ta.",
+      "voice": { "h3": "Doar spune", "p": "„Mută dentistul vineri la 3.” Spui, și Daili face. Înainte să schimbe sau să șteargă ceva, te întreabă.", "hd": "Tu spui", "title": "„Mută dentistul vineri la 3”", "t": "Modifici acest eveniment?", "s": "Daili te întreabă mai întâi" },
+      "video": { "h3": "Rețete din orice videoclip", "p": "Lipește un link de YouTube. Daili notează pentru tine ingredientele și pașii.", "hd": "Importată din videoclip", "title": "Curry de năut crocant", "t": "12 ingrediente · 6 pași", "s": "Salvată în caietul de rețete" },
       "letter": {
         "h3": "Fă o poză, primești datele",
         "p": "Fă o poză anunțului de la școală. Daili găsește datele și le adaugă în calendar.",
@@ -207,59 +207,31 @@
         ],
         "add": "Adaugă-le pe toate 3"
       },
-      "ideas": {
-        "h3": "Idei de cină pentru săptămână",
-        "p": "Nu mai ai idei? Primești sugestii de cină pentru toată săptămâna și le adaugi în meniu pe cele care îți plac.",
-        "hd": "Sugestie pentru joi",
-        "title": "Curry de linte",
-        "t": "45 min · preferata familiei",
-        "s": "Atinge ca s-o pui joi",
-        "add": "Adaugă în meniu"
-      },
-      "fine": "Funcțiile Daili Plus folosesc Google Gemini și doar atunci când le folosești. Fiecare familie primește gratuit 3 acțiuni AI pe lună; Daili Plus oferă 50, plus 5 GB în cloud-ul Daili, pentru €9.99 pe an."
+      "cook": { "h3": "Gătește cu ce ai în casă", "p": "Spune ce ai în frigider, scrie sau fă o poză. Daili îți arată care dintre rețetele tale se potrivesc și are și idei noi.", "hd": "Cu ce ai în casă", "title": "Năut cu spanac la tigaie", "t": "Năut, spanac, orez", "s": "Nu lipsește nimic", "add": "Gătește azi" },
+      "ideas": { "h3": "Idei de cină pentru săptămână", "p": "Nu mai ai idei? Primești sugestii de cină pentru toată săptămâna și le adaugi în meniu pe cele care îți plac.", "hd": "Sugestie pentru joi", "title": "Curry de linte", "t": "45 min · preferata familiei", "s": "Atinge ca s-o pui joi", "add": "Adaugă în meniu" },
+      "fine": "Daili Intelligence folosește Google Gemini și doar atunci când îl folosești. Fiecare familie primește gratuit 3 acțiuni AI pe lună; Daili Plus oferă 50, plus 5 GB în cloud-ul Daili, pentru €9.99 pe an. Comenzile vocale se numără separat: 5 pe zi gratuit, 50 pe zi cu Daili Plus."
     },
     "flow": {
       "h2": "Vezi cum funcționează",
-      "sub": "Patru momente de zi cu zi, de la început la sfârșit.",
+      "sub": "Șase momente de zi cu zi, de la început la sfârșit.",
       "items": [
-        { "t": "Planifică săptămâna", "d": "Adaugi înotul lui Noah marți. Apare pe fiecare telefon din familie, în culoarea lui." },
-        { "t": "Împarte cumpărăturile", "d": "Marco e în magazin și bifează merele. Acasă vezi imediat, fără cumpărături duble." },
-        { "t": "Bifează sarcinile", "d": "Noah termină rufele și le bifează. Toată familia vede ce mai e de făcut." },
+        { "t": "Planifică săptămâna", "d": "Adaugi dentistul lui Noah. Apare pe fiecare telefon din familie, în culoarea lui." },
+        { "t": "Doar spune", "d": "A sunat dentistul și ai altă oră? Spune. Daili găsește evenimentul, te întreabă și îl mută." },
+        { "t": "Împarte cumpărăturile", "d": "Notezi merele, bifezi pâinea. Toți văd imediat, așa că nimeni nu cumpără de două ori." },
+        { "t": "De la cină la listă", "d": "Supă de linte diseară? Trimite ingredientele pe lista de cumpărături, toate odată." },
+        { "t": "Împarte sarcinile", "d": "Noah îl ajută pe Marco cu gunoiul, iar rufele sunt spălate. Toată familia vede ce a mai rămas." },
         { "t": "Păstrează un obicei", "d": "Cinci minute de stretching, o bifă, și ziua e gata: încă o stea pentru recompensa familiei." }
       ],
       "toasts": [
-        { "t": "Curs de înot adăugat", "s": "Noah · marți 16:30" },
-        { "t": "Marco a luat merele", "s": "Cumpărături · 2 din 7" },
-        { "t": "Noah a spălat rufele", "s": "Casă · încă 1 azi" },
+        { "t": "Eveniment pentru Noah", "s": "Dentist · Mâine, 10:00" },
+        { "t": "Dentistul s-a mutat", "s": "Vineri, 15:00" },
+        { "t": "Pâinea e luată", "s": "Toți văd" },
+        { "t": "Supă de linte", "s": "Pe lista de cumpărături" },
+        { "t": "Rufe spălate", "s": "Casă · au rămas 4" },
         { "t": "Stretching gata", "s": "+1 stea" }
-      ],
-      "pill": "Înot 16:30"
+      ]
     },
-    "alt": {
-      "p_kitchen": "O mamă și fiica ei pregătesc pachețelul în bucătărie",
-      "p_market": "Un cuplu cu biciclete la piață",
-      "p_teen": "Un adolescent zâmbește la telefon lângă o pisică ce doarme",
-      "p_cake": "O bunică și nepotul ei decorează un tort aniversar",
-      "p_football": "Un părinte cu felii de portocală la antrenamentul de fotbal al copiilor",
-      "p_super": "Un tată și copilul lui mic cumpără legume",
-      "p_desk": "O adolescentă la birou cu telefonul și temele",
-      "p_balcony": "Un tată și fiica lui udă plantele pe balcon",
-      "shot-home": "Ecranul principal al aplicației Daili",
-      "shot-calendar": "Calendarul comun al familiei în aplicația Daili",
-      "shot-shopping": "O listă de cumpărături comună în aplicația Daili",
-      "shot-habits": "Un an de zile bifate la fiecare obicei în aplicația Daili",
-      "shot-notes": "Notițele familiei în aplicația Daili",
-      "shot-recipes": "Rețete salvate în aplicația Daili",
-      "shot-mealplan": "Meniul săptămânii în aplicația Daili",
-      "shot-birthdays": "Zilele de naștere care urmează în aplicația Daili",
-      "shot-todos": "O listă de sarcini comună în aplicația Daili",
-      "shot-budget": "Un buget al familiei în aplicația Daili",
-      "shot-cycle": "Jurnalul privat al ciclului în aplicația Daili",
-      "shot-weather": "Prognoza meteo în aplicația Daili",
-      "shot-documents": "Seiful privat pentru documente în aplicația Daili",
-      "shot-family": "Membrii familiei în aplicația Daili",
-      "shot-budget-split": "Împarte cheltuielile în aplicația Daili: cine cui datorează și Marchează ca plătit"
-    },
+    "alt": { "p_kitchen": "O mamă și fiica ei pregătesc pachețelul în bucătărie", "p_market": "Un cuplu cu biciclete la piață", "p_teen": "Un adolescent zâmbește la telefon lângă o pisică ce doarme", "p_cake": "O bunică și nepotul ei decorează un tort aniversar", "p_football": "Un părinte cu felii de portocală la antrenamentul de fotbal al copiilor", "p_super": "Un tată și copilul lui mic cumpără legume", "p_desk": "O adolescentă la birou cu telefonul și temele", "p_balcony": "Un tată și fiica lui udă plantele pe balcon", "shot-home": "Ecranul principal al aplicației Daili", "shot-calendar": "Calendarul comun al familiei în aplicația Daili", "shot-shopping": "O listă de cumpărături comună în aplicația Daili", "shot-habits": "Un an de zile bifate la fiecare obicei în aplicația Daili", "shot-notes": "Notițele familiei în aplicația Daili", "shot-recipes": "Rețete salvate în aplicația Daili", "shot-mealplan": "Meniul săptămânii în aplicația Daili", "shot-birthdays": "Zilele de naștere care urmează în aplicația Daili", "shot-todos": "O listă de sarcini comună în aplicația Daili", "shot-budget": "Un buget al familiei în aplicația Daili", "shot-cycle": "Jurnalul privat al ciclului în aplicația Daili", "shot-weather": "Prognoza meteo în aplicația Daili", "shot-documents": "Seiful privat pentru documente în aplicația Daili", "shot-family": "Membrii familiei în aplicația Daili", "shot-budget-split": "Împarte cheltuielile în aplicația Daili: cine cui datorează și Marchează ca plătit", "shot-chat": "Chatul familiei în aplicația Daili", "shot-map": "Harta familiei în aplicația Daili", "shot-voice": "O comandă vocală în aplicația Daili", "shot-shifts": "Planul de ture în aplicația Daili", "shot-exercise": "Exercițiile în aplicația Daili", "shot-focus": "Cronometrul de concentrare în aplicația Daili", "shot-contacts": "Contactele comune ale familiei în aplicația Daili", "shot-cookwith": "Gătește cu ce avem, în aplicația Daili" },
     "screens": {
       "h2": "Pe fiecare ecran din casă",
       "sub": "O privire la încheietură, pe ecranul telefonului sau pe peretele din bucătărie. Același plan de familie, peste tot.",
@@ -325,66 +297,26 @@
     "eyebrow": "Întrebări",
     "h2": "Întrebări și răspunsuri",
     "items": [
-      {
-        "q": "Cât costă Daili?",
-        "a": "Daili se folosește gratuit — calendar, liste, sarcini, obiceiuri, notițe, rețete și altele, fără reclame și fără vânzare de date. Daili Plus este opțional: un singur preț anual pentru toată familia (€9.99 în zona euro; aplicația îți arată prețul în moneda ta) îți dă 50 de acțiuni AI pe lună și 5 GB în cloud-ul Daili pentru imaginile și înregistrările din notițe. Fiecare familie primește gratuit 3 acțiuni AI pe lună."
-      },
-      {
-        "q": "Există o versiune web?",
-        "a": "Da. Deschide <a href=\"https://app.daili.app\">app.daili.app</a> în orice browser de pe calculator și conectează-te cu același cont. Calendarul, listele, mesele, zilele de naștere și familia sunt toate acolo; pozele și documentele rămân pe telefon. Și aplicația web există în 25 de limbi."
-      },
-      {
-        "q": "Ce limbi vorbește aplicația?",
-        "a": "Aplicația vorbește 25 de limbi, complet — inclusiv memento-urile pe care le trimite: engleză, germană, franceză, spaniolă, italiană, neerlandeză, portugheză, poloneză, cehă, slovacă, suedeză, daneză, norvegiană, finlandeză, turcă, română, bulgară, greacă, ucraineană, indoneziană, thailandeză, japoneză, coreeană și chineză (simplificată și tradițională)."
-      },
-      {
-        "q": "Pe ce telefoane merge?",
-        "a": "Pe iPhone și Android, dintr-un singur cont de familie comun. Totul se sincronizează între ele — și cu aplicația web. Pe amândouă ai widgeturi pentru ecranul principal, plus o aplicație pentru Apple Watch."
-      },
-      {
-        "q": "Există o aplicație pentru Apple Watch?",
-        "a": "Da. Vezi ce urmează, cina din seara asta și următoarea zi de naștere, bifează cumpărături, sarcini și obiceiuri și adaugă prin voce un articol de cumpărături sau o notiță rapidă. Ceasul are nevoie de un iPhone asociat, cu Daili. <a {help:anywhere-watch}>Mai multe în Ajutor</a>"
-      },
-      {
-        "q": "Pot să o folosească și copiii mei?",
-        "a": "Da — tocmai asta e ideea. Copiii și adolescenții primesc propriul cont și își văd propriile sarcini și evenimente. Cei mici, fără adresă de e-mail, primesc un profil gestionat, controlat de un părinte, care poate deveni mai târziu un cont adevărat. Părinții sunt administratori și pot șterge oricând un profil împreună cu datele lui."
-      },
-      {
-        "q": "Cum îmi invit familia?",
-        "a": "Deschide Familie și apasă pe Invită un membru. Trimite codul de 6 cifre, codul QR sau linkul — fiecare cod îi permite unei singure persoane să intre în familia ta. Copiii fără telefon nu trebuie să intre: adaugă-i cu Adaugă un copil. <a {help:family-invite}>Mai multe în Ajutor</a>"
-      },
-      {
-        "q": "Pot face parte din mai multe familii?",
-        "a": "Da. Un cont poate face parte din cel mult 5 familii sau grupuri — casa ta, bunicii, clubul sportiv sau clasa de la școală. Fiecare are propriul calendar și propriile liste, iar trecerea de la una la alta se face cu o singură atingere. <a {help:family-groups}>Mai multe în Ajutor</a>"
-      },
-      {
-        "q": "Pot păstra unele lucruri private?",
-        "a": "Da. Activează Eveniment privat pentru un eveniment, Doar eu pentru o listă sau Sarcină privată pentru o sarcină, și doar tu le vezi. Elementele private nu apar niciodată pentru restul familiei — nici în calendar, nici în liste, nici în fluxul de activitate. <a {help:calendar-private}>Mai multe în Ajutor</a>"
-      },
-      {
-        "q": "Merge fără internet?",
-        "a": "Poți citi calendarul, listele și sarcinile fără conexiune, iar modificările se sincronizează imediat ce revii online. Pozele și documentele din seif sunt mereu offline — stau pe telefonul tău."
-      },
-      {
-        "q": "Pot să aduc calendarul pe care îl am deja?",
-        "a": "Da. Calendarele de pe telefonul tău apar lângă calendarul familiei, doar pe dispozitivul tău. Conectează Google, Outlook sau Calendar Apple (iCloud) și le vezi pe toate dispozitivele tale și pe web — tu alegi cine din familie vede fiecare calendar. Dacă setezi unul pe Bidirecțional, ce adaugi, modifici sau ștergi în Daili se salvează și acolo, și invers. Poți adăuga și sărbătorile legale din țara ta. <a {help:calendar-phone-calendars}>Mai multe în Ajutor</a>"
-      },
-      {
-        "q": "Există un buget de familie și o urmărire a ciclului?",
-        "a": "Da, amândouă gratuite. Buget ține evidența cheltuielilor comune și a facturilor și împarte corect costurile — fără conectare la bancă. Ciclu e doar pentru tine: rămâne pe telefonul tău și în backupul lui, niciodată pe serverele noastre, și nimeni altcineva din familie nu îl poate vedea. <a {help:budget-start}>Mai multe în Ajutor</a>"
-      },
-      {
-        "q": "Funcționează Daili cu aplicații AI precum ChatGPT și Claude?",
-        "a": "Da. Găsește Daili în Plugins din ChatGPT sau conectează-l în Claude ori în altă aplicație AI care acceptă MCP, apoi întreabă ce e azi sau spune-i ce să adauge, să modifice sau să șteargă. Vede doar familia sau grupul pe care îl alegi — niciodată Buget, Ciclu sau elementele private ale altora. <a {help:anywhere-ai-apps}>Cum conectezi</a>"
-      },
-      {
-        "q": "Unde îmi sunt stocate datele?",
-        "a": "Calendarul, listele și datele familiei stau pe serverele noastre din Germania (UE). Pozele și documentele din seif rămân pe telefonul tău, cu excepția cazului în care partajezi un dosar sau un album cu familia — atunci călătoresc criptate end-to-end și așteaptă pe serverul nostru cel mult 30 de zile. Imaginile și înregistrările din notițe rămân și ele pe telefon, cu excepția cazului în care alegi cloud-ul Daili (parte din Daili Plus), care le păstrează tot în Germania. Detalii în <a href=\"/privacy.html\">politica de confidențialitate</a>."
-      },
-      {
-        "q": "Cum îmi șterg contul?",
-        "a": "În aplicație, deschide Setări, apasă pe numele tău, apoi pe Șterge contul. Pe web, dă clic pe numele tău, apoi, la Cont, pe Șterge contul. Ai 30 de zile să te răzgândești: conectează-te și apasă pe Recuperează-mi contul. După aceea, contul și datele tale sunt șterse definitiv. Vrei mai întâi o copie? Apasă pe Descarcă datele mele înainte să începi. <a {help:account-delete}>Mai multe în Ajutor</a>"
-      }
+      { "q": "Cât costă Daili?", "a": "Daili se folosește gratuit — calendar, liste, sarcini, obiceiuri, notițe, rețete și altele, fără reclame și fără vânzare de date. Daili Plus este opțional: un singur preț anual pentru toată familia (€9.99 în zona euro; aplicația îți arată prețul în moneda ta) îți dă 50 de acțiuni AI pe lună și 5 GB în cloud-ul Daili pentru imaginile și înregistrările din notițe. Fiecare familie primește gratuit 3 acțiuni AI pe lună." },
+      { "q": "Există o versiune web?", "a": "Da. Deschide <a href=\"https://app.daili.app\">app.daili.app</a> în orice browser de pe calculator și conectează-te cu același cont. Calendarul, listele, mesele, zilele de naștere și familia sunt toate acolo; pozele și documentele rămân pe telefon. Și aplicația web există în 25 de limbi." },
+      { "q": "Ce limbi vorbește aplicația?", "a": "Aplicația vorbește 25 de limbi, complet — inclusiv memento-urile pe care le trimite: engleză, germană, franceză, spaniolă, italiană, neerlandeză, portugheză, poloneză, cehă, slovacă, suedeză, daneză, norvegiană, finlandeză, turcă, română, bulgară, greacă, ucraineană, indoneziană, thailandeză, japoneză, coreeană și chineză (simplificată și tradițională)." },
+      { "q": "Pe ce telefoane merge?", "a": "Pe iPhone și Android, dintr-un singur cont de familie comun. Totul se sincronizează între ele — și cu aplicația web. Pe amândouă ai widgeturi pentru ecranul principal, plus o aplicație pentru Apple Watch." },
+      { "q": "Există o aplicație pentru Apple Watch?", "a": "Da. Vezi ce urmează, cina din seara asta și următoarea zi de naștere, bifează cumpărături, sarcini și obiceiuri și adaugă prin voce un articol de cumpărături sau o notiță rapidă. Ceasul are nevoie de un iPhone asociat, cu Daili. <a {help:anywhere-watch}>Mai multe în Ajutor</a>" },
+      { "q": "Pot să o folosească și copiii mei?", "a": "Da — tocmai asta e ideea. Copiii și adolescenții primesc propriul cont și își văd propriile sarcini și evenimente. Cei mici, fără adresă de e-mail, primesc un profil gestionat, controlat de un părinte, care poate deveni mai târziu un cont adevărat. Părinții sunt administratori și pot șterge oricând un profil împreună cu datele lui." },
+      { "q": "Cum îmi invit familia?", "a": "Deschide Familie și apasă pe Invită un membru. Trimite codul de 6 cifre, codul QR sau linkul — fiecare cod îi permite unei singure persoane să intre în familia ta. Copiii fără telefon nu trebuie să intre: adaugă-i cu Adaugă un copil. <a {help:family-invite}>Mai multe în Ajutor</a>" },
+      { "q": "Pot face parte din mai multe familii?", "a": "Da. Un cont poate face parte din cel mult 5 familii sau grupuri — casa ta, bunicii, clubul sportiv sau clasa de la școală. Fiecare are propriul calendar și propriile liste, iar trecerea de la una la alta se face cu o singură atingere. <a {help:family-groups}>Mai multe în Ajutor</a>" },
+      { "q": "Pot păstra unele lucruri private?", "a": "Da. Activează Eveniment privat pentru un eveniment, Doar eu pentru o listă sau Sarcină privată pentru o sarcină, și doar tu le vezi. Elementele private nu apar niciodată pentru restul familiei — nici în calendar, nici în liste, nici în fluxul de activitate. <a {help:calendar-private}>Mai multe în Ajutor</a>" },
+      { "q": "Cine poate citi chatul familiei?", "a": "Doar cei din el. Mesajele, pozele și fișierele sunt criptate end-to-end, așa că nici noi nu le putem citi. Părinții văd doar chaturile în care sunt și pot dezactiva chatul pentru un copil. <a {help:chat-basics}>Mai multe în Ajutor</a>" },
+      { "q": "Poate toată lumea să vadă unde sunt?", "a": "Doar dacă vrei tu. Harta familiei e oprită până o pornești și se văd între ei doar cei care își partajează locația. Alegi locul exact sau doar localitatea și poți pune pauză sau opri oricând. Nimeni nu o poate porni în locul tău, iar Daili nu îți poate citi poziția. <a {help:family-location}>Mai multe în Ajutor</a>" },
+      { "q": "Merge fără internet?", "a": "Poți citi calendarul, listele și sarcinile fără conexiune, iar modificările se sincronizează imediat ce revii online. Pozele și documentele din seif sunt mereu offline — stau pe telefonul tău." },
+      { "q": "Pot să aduc calendarul pe care îl am deja?", "a": "Da. Calendarele de pe telefonul tău apar lângă calendarul familiei, doar pe dispozitivul tău. Conectează Google, Outlook sau Calendar Apple (iCloud) și le vezi pe toate dispozitivele tale și pe web — tu alegi cine din familie vede fiecare calendar. Dacă setezi unul pe Bidirecțional, ce adaugi, modifici sau ștergi în Daili se salvează și acolo, și invers. Poți adăuga și sărbătorile legale din țara ta. <a {help:calendar-phone-calendars}>Mai multe în Ajutor</a>" },
+      { "q": "Există un buget de familie și o urmărire a ciclului?", "a": "Da, amândouă gratuite. Buget ține evidența cheltuielilor comune și a facturilor și împarte corect costurile — fără conectare la bancă. Ciclu e doar pentru tine: rămâne pe telefonul tău și în backupul lui, niciodată pe serverele noastre, și nimeni altcineva din familie nu îl poate vedea. <a {help:budget-start}>Mai multe în Ajutor</a>" },
+      { "q": "Lucrez în ture. Mă poate ajuta Daili?", "a": "Da. Deschide calendarul, apasă pe Vizualizare, apoi pe Plan de ture. Salvezi o dată tura de dimineață, de după-amiază sau de noapte, apoi atingi zilele. Fiecare tură devine un eveniment pe care îl vede toată familia. <a {help:calendar-shift-plan}>Mai multe în Ajutor</a>" },
+      { "q": "Pot adăuga lucruri prin voce?", "a": "Da. Apasă pe microfon în Acasă și spune, de exemplu „Mere și pâine pe lista de cumpărături” sau „Mută dentistul vineri la 3”. Daili întreabă înainte să schimbe sau să șteargă ceva. Adulții pot face asta de 5 ori pe zi gratuit și de 50 de ori pe zi cu Daili Plus. <a {help:start-voice-commands}>Mai multe în Ajutor</a>" },
+      { "q": "Trebuie să folosesc AI?", "a": "Nu. Calendarul, listele și tot restul merg și fără. AI-ul lucrează doar când apeși un buton AI sau dai o comandă vocală, și atunci ajunge la Google Gemini doar ce e nevoie pentru asta." },
+      { "q": "Funcționează Daili cu aplicații AI precum ChatGPT și Claude?", "a": "Da. Găsește Daili în Plugins din ChatGPT sau conectează-l în Claude ori în altă aplicație AI care acceptă MCP, apoi întreabă ce e azi sau spune-i ce să adauge, să modifice sau să șteargă. Vede doar familia sau grupul pe care îl alegi — niciodată Buget, Ciclu sau elementele private ale altora. <a {help:anywhere-ai-apps}>Cum conectezi</a>" },
+      { "q": "Unde îmi sunt stocate datele?", "a": "Calendarul, listele și datele familiei stau pe serverele noastre din Germania (UE). Pozele și documentele din seif rămân pe telefonul tău, cu excepția cazului în care partajezi un dosar sau un album cu familia — atunci călătoresc criptate end-to-end și așteaptă pe serverul nostru cel mult 30 de zile. Imaginile și înregistrările din notițe rămân și ele pe telefon, cu excepția cazului în care alegi cloud-ul Daili (parte din Daili Plus), care le păstrează tot în Germania. Detalii în <a href=\"/privacy.html\">politica de confidențialitate</a>." },
+      { "q": "Cum îmi șterg contul?", "a": "În aplicație, deschide Setări, apasă pe numele tău, apoi pe Șterge contul. Pe web, dă clic pe numele tău, apoi, la Cont, pe Șterge contul. Ai 30 de zile să te răzgândești: conectează-te și apasă pe Recuperează-mi contul. După aceea, contul și datele tale sunt șterse definitiv. Vrei mai întâi o copie? Apasă pe Descarcă datele mele înainte să începi. <a {help:account-delete}>Mai multe în Ajutor</a>" }
     ]
   },
 
@@ -419,255 +351,196 @@
     "close": "Închide",
     "questions": "Întrebări",
     "pages": {
-      "budget": {
-        "lead": "Un buget de familie care rămâne simplu. Setezi o limită, adaugi o cheltuială din câteva atingeri și știi mereu cât a rămas.",
-        "benefits": [
-          {
-            "t": "Cât a rămas, dintr-o privire",
-            "p": "Pe zi, pe categorie și cum stă luna asta față de cea trecută."
-          },
-          {
-            "t": "Tot ce se repetă, pe un singur ecran",
-            "p": "Chirie, abonamente, salariu. Oprești oricare dintr-o atingere."
-          },
-          {
-            "t": "Împarte cheltuielile comune",
-            "p": "Daili calculează cine cui datorează, iar datoriile le achitați în aplicație."
-          },
-          {
-            "t": "Tu alegi cine vede",
-            "p": "Toată familia, câțiva oameni sau doar tu."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Trebuie să-mi conectez banca?",
-            "a": "Nu. Tu adaugi ce cheltuiești, iar Daili nu îți cere niciodată datele bancare."
-          },
-          {
-            "q": "O pot folosi fără internet?",
-            "a": "Da, îți vezi bugetul și offline. O cheltuială care nu a putut fi trimisă rămâne pe telefon, gata de trimis când ești din nou online."
-          }
-        ]
-      },
-      "cycle": {
-        "lead": "Urmărește-ți ciclul fără să-l împarți cu nimeni. Nimeni din familie nu-l poate vedea și nici nu vede că îl folosești.",
-        "benefits": [
-          {
-            "t": "Rămâne pe telefonul tău",
-            "p": "Datele ciclului tău nu ajung niciodată pe serverele Daili."
-          },
-          {
-            "t": "Estimări oneste",
-            "p": "Daili îți arată un interval de zile, nu o dată exactă."
-          },
-          {
-            "t": "Mementouri discrete",
-            "p": "Pe ecranul de blocare scrie doar că ai un memento, dacă nu alegi altfel."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Este o aplicație medicală?",
-            "a": "Nu. Te ajută să ții evidența. Nu oferă sfaturi medicale sau despre contracepție."
-          }
-        ]
-      },
-      "habits": {
-        "lead": "Obiceiuri pentru câte o persoană, cu un an de zile bifate la fiecare. Fiecare zi încheiată aduce o stea pentru o recompensă a familiei.",
-        "benefits": [
-          {
-            "t": "Câte o persoană",
-            "p": "Treci de la un membru al familiei la altul și vezi obiceiurile fiecăruia."
-          },
-          {
-            "t": "Un an de zile bifate",
-            "p": "Fiecare obicei își arată tot anul, câte un pătrățel pentru fiecare zi."
-          },
-          {
-            "t": "Recompense pentru familie",
-            "p": "Alege o recompensă, ca o seară la cinema. Când stelele o umplu, planific-o în calendar."
-          }
-        ],
-        "faq": []
-      },
       "calendar": {
         "lead": "Toată lumea vede ce urmează și oricine poate adăuga ceva. Evenimente care se repetă, mementouri și calendarul tău Google, Outlook sau Apple chiar lângă planul familiei, sincronizat în ambele sensuri.",
         "benefits": [
-          {
-            "t": "Se repetă cum se repetă viața",
-            "p": "Pian în fiecare săptămână, înot din două în două vineri, un control o dată pe an."
-          },
-          {
-            "t": "Mementouri pentru cine trebuie",
-            "p": "Pune nume pe un eveniment, iar mementoul ajunge la ei."
-          },
-          {
-            "t": "Și celelalte calendare",
-            "p": "Conectează Google, Outlook sau Apple și modifică evenimentele lor în Daili, în ambele sensuri. Apar și calendarele din telefon."
-          }
+          { "t": "Se repetă cum se repetă viața", "p": "Pian în fiecare săptămână, înot din două în două vineri, un control o dată pe an." },
+          { "t": "Mementouri pentru cine trebuie", "p": "Pune nume pe un eveniment, iar mementoul ajunge la ei." },
+          { "t": "Și celelalte calendare", "p": "Conectează Google, Outlook sau Apple și modifică evenimentele lor în Daili, în ambele sensuri. Apar și calendarele din telefon." }
         ],
         "faq": []
       },
       "lists": {
         "lead": "Liste de cumpărături completate de toată familia, sortate pe categorii, cu ce ai mai cumpărat sugerat în timp ce scrii.",
         "benefits": [
-          {
-            "t": "În ordinea din magazin",
-            "p": "Produsele intră în categorii, așa că treci prin magazin o singură dată."
-          },
-          {
-            "t": "Și liste private",
-            "p": "Păstrează o listă doar pentru tine, în aceeași aplicație."
-          },
-          {
-            "t": "Direct dintr-o rețetă",
-            "p": "Trimite ingredientele unei rețete pe listă dintr-o dată."
-          }
+          { "t": "În ordinea din magazin", "p": "Produsele intră în categorii, așa că treci prin magazin o singură dată." },
+          { "t": "Și liste private", "p": "Păstrează o listă doar pentru tine, în aceeași aplicație." },
+          { "t": "Direct dintr-o rețetă", "p": "Trimite ingredientele unei rețete pe listă dintr-o dată." }
         ],
         "faq": []
       },
       "todos": {
         "lead": "Dă o sarcină unei persoane sau mai multora, adaugă un memento și vezi ce s-a făcut.",
         "benefits": [
-          {
-            "t": "Pentru oricine",
-            "p": "O persoană, câteva sau un copil care nu are încă telefon."
-          },
-          {
-            "t": "Un memento la momentul potrivit",
-            "p": "În ziua respectivă sau înainte."
-          },
-          {
-            "t": "Sarcini private",
-            "p": "Unele sarcini le vezi doar tu."
-          }
+          { "t": "Pentru oricine", "p": "O persoană, câteva sau un copil care nu are încă telefon." },
+          { "t": "Un memento la momentul potrivit", "p": "În ziua respectivă sau înainte." },
+          { "t": "Sarcini private", "p": "Unele sarcini le vezi doar tu." }
         ],
         "faq": []
       },
-      "notes": {
-        "lead": "Notezi în două secunde, apoi o păstrezi pentru tine sau o partajezi cu familia.",
+      "chat": {
+        "lead": "Un chat doar pentru familia ta, chiar lângă calendar și liste.",
         "benefits": [
-          {
-            "t": "Rapid de scris",
-            "p": "Un titlu și o notiță, atât."
-          },
-          {
-            "t": "Privată sau partajată",
-            "p": "Tu decizi pentru fiecare notiță."
-          },
-          {
-            "t": "O găsești din nou",
-            "p": "Fixează-le pe cele importante și filtrează-le după etichetă."
-          }
+          { "t": "Toată familia sau doar câțiva", "p": "Chatul familiei există deja. Fă un grup pentru părinți sau pentru o petrecere surpriză." },
+          { "t": "Poze, mesaje vocale, fișiere", "p": "Vorbești până la cinci minute sau trimiți biletul de la școală ca fișier." },
+          { "t": "Doar voi îl puteți citi", "p": "Mesajele sunt criptate end-to-end. Nici Daili nu le poate citi." }
+        ],
+        "faq": [
+          { "q": "Copilul meu poate folosi chatul?", "a": "Da, cu propriul cont. Un părinte poate dezactiva oricând chatul pentru un copil." },
+          { "q": "Chatul există și pe web?", "a": "Nu. Chatul funcționează în aplicație, pe telefoane și tablete." }
+        ]
+      },
+      "family-map": {
+        "lead": "O hartă pentru familie. E oprită până o pornești și poți pune pauză sau opri oricând.",
+        "benefits": [
+          { "t": "Tu decizi ce văd ceilalți", "p": "Locul exact sau doar localitatea." },
+          { "t": "Știi când ajung", "p": "Salvezi casa, școala sau antrenamentul și primești un mesaj când cineva ajunge sau pleacă." },
+          { "t": "Daili nu se poate uita", "p": "Poziția ta e criptată. O văd doar cei din familie care și-o partajează și ei pe a lor." }
+        ],
+        "faq": [
+          { "q": "O pot porni pentru copilul meu?", "a": "Nu. Tu întrebi, iar copilul acceptă pe telefonul lui. Vede mereu că familia îl poate vedea." }
+        ]
+      },
+      "meal-plan": {
+        "lead": "Micul dejun, prânzul și cina pentru toată săptămâna, din rețetele tale sau scrise pur și simplu.",
+        "benefits": [
+          { "t": "Toată săptămâna", "p": "Toate mesele dintr-o privire." },
+          { "t": "Din rețetele tale", "p": "Alege o rețetă salvată pentru orice zi." },
+          { "t": "Cumpărăturile, rezolvate", "p": "Trimite ingredientele rețetelor din săptămână pe lista de cumpărături." }
         ],
         "faq": []
       },
       "recipes": {
         "lead": "Toate rețetele familiei într-un singur loc, gata pentru meniu și lista de cumpărături.",
         "benefits": [
-          {
-            "t": "Importă o rețetă",
-            "p": "Dintr-o pagină web, un video YouTube sau o poză cu pagina unei cărți de bucate."
-          },
-          {
-            "t": "Ingredientele pe listă",
-            "p": "Trimite-le pe lista de cumpărături dintr-o dată."
-          },
-          {
-            "t": "Etichetele tale",
-            "p": "Sortează rețetele cu etichetele familiei tale, de exemplu Petrecere sau Fără gluten."
-          }
+          { "t": "Importă o rețetă", "p": "Dintr-o pagină web, un video YouTube sau o poză cu pagina unei cărți de bucate." },
+          { "t": "Ingredientele pe listă", "p": "Trimite-le pe lista de cumpărături dintr-o dată." },
+          { "t": "Etichetele tale", "p": "Sortează rețetele cu etichetele familiei tale, de exemplu Petrecere sau Fără gluten." }
         ],
         "faq": []
       },
-      "meal-plan": {
-        "lead": "Micul dejun, prânzul și cina pentru toată săptămâna, din rețetele tale sau scrise pur și simplu.",
+      "habits": {
+        "lead": "Obiceiuri pentru câte o persoană, cu un an de zile bifate la fiecare. Fiecare zi încheiată aduce o stea pentru o recompensă a familiei.",
         "benefits": [
-          {
-            "t": "Toată săptămâna",
-            "p": "Toate mesele dintr-o privire."
-          },
-          {
-            "t": "Din rețetele tale",
-            "p": "Alege o rețetă salvată pentru orice zi."
-          },
-          {
-            "t": "Cumpărăturile, rezolvate",
-            "p": "Trimite ingredientele rețetelor din săptămână pe lista de cumpărături."
-          }
+          { "t": "Câte o persoană", "p": "Treci de la un membru al familiei la altul și vezi obiceiurile fiecăruia." },
+          { "t": "Un an de zile bifate", "p": "Fiecare obicei își arată tot anul, câte un pătrățel pentru fiecare zi." },
+          { "t": "Recompense pentru familie", "p": "Alege o recompensă, ca o seară la cinema. Când stelele o umplu, planific-o în calendar." }
         ],
         "faq": []
+      },
+      "voice": {
+        "lead": "Spune când ai mâinile ocupate. Daili adaugă pentru tine și întreabă înainte să schimbe sau să șteargă ceva.",
+        "benefits": [
+          { "t": "Adaugi cu o propoziție", "p": "Evenimente, sarcini, cumpărături, notițe și mese." },
+          { "t": "Și modifici", "p": "„Mută dentistul vineri la 3.” Daili îți arată schimbarea, iar tu spui da." },
+          { "t": "Se trimit doar cuvintele", "p": "La Google Gemini ajunge textul, niciodată înregistrarea vocii tale." }
+        ],
+        "faq": [
+          { "q": "Cât de des îl pot folosi?", "a": "De 5 ori pe zi gratuit, de 50 de ori pe zi cu Daili Plus. Comenzile vocale sunt pentru adulți și au nevoie de internet." }
+        ]
+      },
+      "notes": {
+        "lead": "Notezi în două secunde, apoi o păstrezi pentru tine sau o partajezi cu familia.",
+        "benefits": [
+          { "t": "Rapid de scris", "p": "Un titlu și o notiță, atât." },
+          { "t": "Privată sau partajată", "p": "Tu decizi pentru fiecare notiță." },
+          { "t": "O găsești din nou", "p": "Fixează-le pe cele importante și filtrează-le după etichetă." }
+        ],
+        "faq": []
+      },
+      "budget": {
+        "lead": "Un buget de familie care rămâne simplu. Setezi o limită, adaugi o cheltuială din câteva atingeri și știi mereu cât a rămas.",
+        "benefits": [
+          { "t": "Cât a rămas, dintr-o privire", "p": "Pe zi, pe categorie și cum stă luna asta față de cea trecută." },
+          { "t": "Tot ce se repetă, pe un singur ecran", "p": "Chirie, abonamente, salariu. Oprești oricare dintr-o atingere." },
+          { "t": "Împarte cheltuielile comune", "p": "Daili calculează cine cui datorează, iar datoriile le achitați în aplicație." },
+          { "t": "Tu alegi cine vede", "p": "Toată familia, câțiva oameni sau doar tu." }
+        ],
+        "faq": [
+          { "q": "Trebuie să-mi conectez banca?", "a": "Nu. Tu adaugi ce cheltuiești, iar Daili nu îți cere niciodată datele bancare." },
+          { "q": "O pot folosi fără internet?", "a": "Da, îți vezi bugetul și offline. O cheltuială care nu a putut fi trimisă rămâne pe telefon, gata de trimis când ești din nou online." }
+        ]
       },
       "birthdays": {
         "lead": "Nu mai uita nicio zi de naștere. Daili numără zilele și îți amintește destul de devreme ca să te pregătești.",
         "benefits": [
-          {
-            "t": "Toate zilele de naștere într-un loc",
-            "p": "Familie, prieteni, bunici și aniversări."
-          },
-          {
-            "t": "Un memento la timp",
-            "p": "Destul de devreme ca să iei cadoul."
-          },
-          {
-            "t": "Importă din contacte",
-            "p": "Adaugă zilele de naștere pe care telefonul le știe deja."
-          }
+          { "t": "Toate zilele de naștere într-un loc", "p": "Familie, prieteni, bunici și aniversări." },
+          { "t": "Un memento la timp", "p": "Destul de devreme ca să iei cadoul." },
+          { "t": "Importă din contacte", "p": "Adaugă zilele de naștere pe care telefonul le știe deja." }
         ],
         "faq": []
+      },
+      "shift-plan": {
+        "lead": "Pentru cine lucrează în ture. Planifici luna atingând zilele, iar familia o vede în calendar.",
+        "benefits": [
+          { "t": "Turele tale, salvate o dată", "p": "Dimineață, după-amiază, noapte: fiecare cu orele, culoarea și memento-ul ei." },
+          { "t": "O vede și familia", "p": "Fiecare tură devine un eveniment în calendarul familiei." },
+          { "t": "Și pe calculator", "p": "Planifici luna pe app.daili.app dacă preferi un ecran mare." }
+        ],
+        "faq": []
+      },
+      "exercise": {
+        "lead": "Antrenamente scurte pentru acasă, fără echipament. Alegi unul, apeși Începe și urmărești.",
+        "benefits": [
+          { "t": "Vezi cum se face", "p": "Un clip demonstrativ scurt, făcut cu AI, arată fiecare exercițiu. Cu muzică, dacă vrei." },
+          { "t": "Ușor, mediu sau greu", "p": "Daili întreabă cum a fost și poate propune alt nivel." },
+          { "t": "O țintă pentru săptămână", "p": "Vezi minutele, zilele și săptămânile la rând." }
+        ],
+        "faq": []
+      },
+      "focus": {
+        "lead": "Un cronometru pentru lucru sau teme, cu pauze și un prieten care rămâne cu tine.",
+        "benefits": [
+          { "t": "Runde pe măsura ta", "p": "Scurte, clasice sau lungi, ori cu minutele tale." },
+          { "t": "Pauze adevărate", "p": "Un sunet te anunță când s-a terminat timpul. Runda următoare așteaptă până ești gata." },
+          { "t": "Pe ecranul de blocare", "p": "Pe iPhone vezi timpul rămas fără să deschizi aplicația." }
+        ],
+        "faq": []
+      },
+      "contacts": {
+        "lead": "Numerele importante ale familiei într-un singur loc, pe fiecare telefon.",
+        "benefits": [
+          { "t": "Salvate o dată, pentru toți", "p": "Medicul, școala, vecina cu cheia de rezervă." },
+          { "t": "O atingere și suni", "p": "Sau trimiți un mesaj, sau vezi traseul." },
+          { "t": "Favoritele, sus", "p": "Pune o stea la numerele de care ai nevoie cel mai des." }
+        ],
+        "faq": []
+      },
+      "cycle": {
+        "lead": "Urmărește-ți ciclul fără să-l împarți cu nimeni. Nimeni din familie nu-l poate vedea și nici nu vede că îl folosești.",
+        "benefits": [
+          { "t": "Rămâne pe telefonul tău", "p": "Datele ciclului tău nu ajung niciodată pe serverele Daili." },
+          { "t": "Estimări oneste", "p": "Daili îți arată un interval de zile, nu o dată exactă." },
+          { "t": "Mementouri discrete", "p": "Pe ecranul de blocare scrie doar că ai un memento, dacă nu alegi altfel." }
+        ],
+        "faq": [
+          { "q": "Este o aplicație medicală?", "a": "Nu. Te ajută să ții evidența. Nu oferă sfaturi medicale sau despre contracepție." }
+        ]
       },
       "weather": {
         "lead": "Vremea zilei chiar acolo unde îți planifici ziua, în °C sau °F.",
         "benefits": [
-          {
-            "t": "Direct pe ecranul principal",
-            "p": "Fără să mai deschizi altă aplicație."
-          },
-          {
-            "t": "Știi când vine ploaia",
-            "p": "Cardul Vremea îți spune când începe ploaia, iar prognoza merge 10 zile înainte."
-          },
-          {
-            "t": "Vremea pentru evenimentele tale",
-            "p": "Evenimentele de azi arată ce vreme le așteaptă."
-          }
+          { "t": "Direct pe ecranul principal", "p": "Fără să mai deschizi altă aplicație." },
+          { "t": "Știi când vine ploaia", "p": "Cardul Vremea îți spune când începe ploaia, iar prognoza merge 10 zile înainte." },
+          { "t": "Vremea pentru evenimentele tale", "p": "Evenimentele de azi arată ce vreme le așteaptă." }
         ],
         "faq": []
       },
       "documents": {
-        "lead": "Ține actele și pozele importante la îndemână, fără să le încarci nicăieri.",
+        "lead": "Ține aproape actele și pozele importante. Rămân pe telefon până le partajezi.",
         "benefits": [
-          {
-            "t": "Doar pe telefonul tău",
-            "p": "Fișierele nu ajung niciodată pe serverele Daili, iar familia ta nu le poate vedea."
-          },
-          {
-            "t": "Sortate în dosare",
-            "p": "Găsești cardul de asigurare în câteva secunde."
-          },
-          {
-            "t": "În backupul telefonului",
-            "p": "Backupul telefonului le poate aduce înapoi pe un telefon nou."
-          }
+          { "t": "Pe telefonul tău", "p": "Nimeni altcineva nu-ți vede fișierele. Dacă partajezi un dosar cu familia, călătorește criptat end-to-end." },
+          { "t": "Sortate în dosare", "p": "Găsești cardul de asigurare în câteva secunde." },
+          { "t": "În backupul telefonului", "p": "Backupul telefonului le poate aduce înapoi pe un telefon nou." }
         ],
         "faq": []
       },
       "family": {
         "lead": "Adu toată familia, dă-i fiecăruia o culoare și adaugă copiii care încă nu au telefon.",
         "benefits": [
-          {
-            "t": "Inviți în câteva secunde",
-            "p": "Un cod din șase cifre, un link sau un cod QR."
-          },
-          {
-            "t": "O culoare pentru fiecare",
-            "p": "Vezi dintr-o privire al cui e evenimentul."
-          },
-          {
-            "t": "Mai multe grupuri",
-            "p": "Familia ta, bunicii, echipa de fotbal: până la cinci cu un singur cont."
-          }
+          { "t": "Inviți în câteva secunde", "p": "Un cod din șase cifre, un link sau un cod QR." },
+          { "t": "O culoare pentru fiecare", "p": "Vezi dintr-o privire al cui e evenimentul." },
+          { "t": "Mai multe grupuri", "p": "Familia ta, bunicii, echipa de fotbal: până la cinci cu un singur cont." }
         ],
         "faq": []
       }

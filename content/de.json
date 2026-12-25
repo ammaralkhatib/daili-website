@@ -161,41 +161,41 @@
         { "slug": "calendar", "h3": "Kalender", "p": "Ein gemeinsamer Kalender für die ganze Familie, jede Person in ihrer eigenen Farbe.", "t": "Klavierstunde", "s": "Heute, 16:30 · Emma" },
         { "slug": "lists", "h3": "Listen", "p": "Äpfel in der Küche eintragen, im Laden abhaken. Alle sehen es sofort.", "t": "Brot", "s": "Von Marco abgehakt · gerade" },
         { "slug": "todos", "h3": "Aufgaben", "p": "Haushalt und Erledigungen mit Namen dran, damit keiner denkt, der andere macht es.", "t": "Müll rausbringen", "s": "Noah · morgen, 08:00" },
-        { "slug": "budget", "h3": "Budget", "p": "Seht, was diesen Monat noch übrig ist, wohin das Geld gegangen ist und wer wem etwas schuldet.", "t": "Noch {amount} pro Tag", "s": "Lebensmittel · noch 9 Tage" },
-        { "slug": "cycle", "h3": "Zyklus", "p": "Ein privater Periodenkalender, der auf deinem Handy bleibt.", "t": "Nächste Periode in 8–14 Tagen", "s": "Nur du kannst das sehen" },
-        { "slug": "habits", "h3": "Gewohnheiten", "p": "Immer eine Person im Blick, ein ganzes Jahr voller Haken bei jeder Gewohnheit. Jeder geschaffte Tag bringt einen Stern.", "t": "Kinobesuch · 34 / 40", "s": "Noch 6 Sterne, dann planen wir" },
-        { "slug": "notes", "h3": "Notizen", "p": "Schnelle Gedanken, das WLAN-Passwort, wer Oma abholt. Behaltet eine Notiz für euch oder teilt sie mit der Familie.", "t": "Oma kommt Samstag um 15 Uhr", "s": "Mit der Familie geteilt" },
-        { "slug": "recipes", "h3": "Rezepte", "p": "Bewahrt eure Lieblingsrezepte auf oder importiert eines aus einem Video oder Foto. Die Zutaten landen mit einem Tipp auf eurer Liste.", "t": "Süß-saurer Knuspertofu", "s": "13 Zutaten · Zu Einkaufen hinzufügen" },
+        { "slug": "chat", "h3": "Chat", "p": "Schreibt der ganzen Familie oder nur ein paar von euch. Auch Fotos, Sprachnachrichten und Dateien, und lesen können sie nur die Leute im Chat.", "t": "Bin auf dem Heimweg", "s": "Marco · Familie" },
+        { "slug": "family-map", "h3": "Familienkarte", "p": "Seht auf einer Karte, wer zu Hause ist und wer noch unterwegs ist. Jeder entscheidet selbst, was die anderen sehen.", "t": "Emma ist in der Schule", "s": "Gerade eben" },
         { "slug": "meal-plan", "h3": "Essensplan", "p": "Plant Frühstück, Mittag- und Abendessen für die ganze Woche, damit um sechs keiner fragt, was es heute gibt.", "t": "Gemüsecurry", "s": "Abendessen · Montag" },
+        { "slug": "recipes", "h3": "Rezepte", "p": "Bewahrt eure Lieblingsrezepte auf oder importiert eines aus einem Video oder Foto. Die Zutaten landen mit einem Tipp auf eurer Liste.", "t": "Süß-saurer Knuspertofu", "s": "13 Zutaten · Zu Einkaufen hinzufügen" },
+        { "slug": "habits", "h3": "Gewohnheiten", "p": "Immer eine Person im Blick, ein ganzes Jahr voller Haken bei jeder Gewohnheit. Jeder geschaffte Tag bringt einen Stern.", "t": "Kinobesuch · 34 / 40", "s": "Noch 6 Sterne, dann planen wir" },
+        { "slug": "voice", "h3": "Einfach sagen", "p": "Keine Hand frei? Tipp aufs Mikrofon und sag, was du brauchst. Daili trägt es an der richtigen Stelle ein.", "t": "Zahnarzt verschoben", "s": "Freitag, 15:00" },
+        { "slug": "notes", "h3": "Notizen", "p": "Schnelle Gedanken, das WLAN-Passwort, wer Oma abholt. Behaltet eine Notiz für euch oder teilt sie mit der Familie.", "t": "Oma kommt Samstag um 15 Uhr", "s": "Mit der Familie geteilt" },
+        { "slug": "budget", "h3": "Budget", "p": "Seht, was diesen Monat noch übrig ist, wohin das Geld gegangen ist und wer wem etwas schuldet.", "t": "Noch {amount} pro Tag", "s": "Lebensmittel · noch 9 Tage" },
         { "slug": "birthdays", "h3": "Geburtstage", "p": "Countdowns für jeden Geburtstag in der Familie und eine Erinnerung, rechtzeitig das Geschenk zu besorgen.", "t": "Emma wird 12", "s": "In 3 Tagen, 12 Stunden" },
+        { "slug": "shift-plan", "h3": "Dienstplan", "p": "Speichert eure Schichten einmal und tippt dann die Tage an. Die ganze Familie sieht, wann ihr arbeitet.", "t": "Frühdienst", "s": "Morgen, 06:00–14:00" },
+        { "slug": "exercise", "h3": "Training", "p": "Kurze Übungsabläufe ohne Geräte, mit Demo-Videos und Musik. Allein oder zusammen mit den Kindern.", "t": "Wochenziel: 3 Tage", "s": "2 geschafft, 1 fehlt noch" },
+        { "slug": "focus", "h3": "Fokus", "p": "Arbeit oder Hausaufgaben in Runden, mit Pausen dazwischen. Dein Kumpel leistet dir Gesellschaft.", "t": "Runde 1 von 2", "s": "Noch 12 Minuten" },
+        { "slug": "contacts", "h3": "Kontakte", "p": "Arztpraxis, Schule, Babysitterin: Speichert eine Nummer einmal, und die ganze Familie hat sie.", "t": "Clara", "s": "Babysitterin · Anruf oder Nachricht" },
+        { "slug": "cycle", "h3": "Zyklus", "p": "Ein privater Periodenkalender, der auf deinem Handy bleibt.", "t": "Nächste Periode in 8–14 Tagen", "s": "Nur du kannst das sehen" },
         { "slug": "weather", "h3": "Wetter", "p": "Das Wetter von heute auf dem Startbildschirm, damit ihr wisst, ob die Kinder eine Jacke brauchen.", "t": "Regen ab 15:00", "s": "H 16° · T 7°" },
-        { "slug": "documents", "h3": "Dokumente & Fotos", "p": "Ein privater Tresor für Pässe und wichtige Papiere, nur auf deinem Handy.", "t": "Reisepass Lena.pdf", "s": "Bleibt auf diesem Handy" },
+        { "slug": "documents", "h3": "Dokumente & Fotos", "p": "Ein privater Tresor für Pässe und wichtige Papiere. Er bleibt auf deinem Handy, bis du einen Ordner teilst.", "t": "Reisepass Lena.pdf", "s": "Bleibt auf diesem Handy" },
         { "slug": "family", "h3": "Familie", "p": "Ladet alle per Code, Link oder QR-Code ein und fügt auch die Kinder hinzu, die noch kein Handy haben.", "t": "Emma ist neu bei Familie Berger", "s": "Gerade eben" }
       ]
     },
     "calendars": {
       "h3": "Eure Kalender, alle zusammen",
-      "p": "Verbindet Google, Outlook oder Apple (iCloud) und ändert ihre Termine in Daili — beidseitig. Handykalender und Feiertage sind auch dabei.",
-      "t": "Kalender auf diesem Handy",
-      "s": "Neben dem Familienplan zu sehen",
-      "apple": {
-        "t": "Apple Kalender",
-        "s": "Beidseitig synchronisiert"
-      }
+      "p": "Verbindet Google, Outlook oder Apple (iCloud) und ändert deren Termine in Daili, in beide Richtungen. Auch die Kalender auf eurem Handy, ein Link von Schule oder Verein, eine Kalenderdatei und Feiertage werden angezeigt.",
+      "cards": [
+        { "t": "Google Calendar", "s": "Beidseitig synchronisiert" },
+        { "t": "Outlook Kalender", "s": "Beidseitig synchronisiert" },
+        { "t": "Apple Kalender (iCloud)", "s": "Beidseitig synchronisiert" }
+      ]
     },
     "plus": {
       "eyebrow": "Daili Plus",
       "h2a": "Noch mehr drin mit",
       "h2b": "Daili Intelligence",
-      "sub": "Kluge Helfer machen aus Videos, Fotos und Ideen fertige Pläne, damit ihr wieder Zeit für die Familie habt.",
-      "video": {
-        "h3": "Rezepte aus jedem Video",
-        "p": "YouTube-Link einfügen. Daili schreibt Zutaten und Schritte für euch auf.",
-        "hd": "Aus Video importiert",
-        "title": "Knuspriges Kichererbsen-Curry",
-        "t": "12 Zutaten · 6 Schritte",
-        "s": "In der Rezeptbox gespeichert"
-      },
+      "sub": "Kluge Helfer machen aus einem Satz, einem Foto oder einem Video einen Plan, damit ihr wieder Zeit für die Familie habt.",
+      "voice": { "h3": "Einfach sagen", "p": "„Verschieb den Zahnarzt auf Freitag um 15 Uhr.“ Sag es, und Daili macht es. Bevor etwas geändert oder gelöscht wird, fragt Daili dich.", "hd": "Du sagst", "title": "„Zahnarzt auf Freitag, 15 Uhr“", "t": "Diesen Termin ändern?", "s": "Daili fragt dich zuerst" },
+      "video": { "h3": "Rezepte aus jedem Video", "p": "YouTube-Link einfügen. Daili schreibt Zutaten und Schritte für euch auf.", "hd": "Aus Video importiert", "title": "Knuspriges Kichererbsen-Curry", "t": "12 Zutaten · 6 Schritte", "s": "In der Rezeptbox gespeichert" },
       "letter": {
         "h3": "Elternbrief knipsen, Termine drin",
         "p": "Fotografiert den Elternbrief der Schule. Daili findet die Termine und trägt sie in euren Kalender ein.",
@@ -207,59 +207,31 @@
         ],
         "add": "Alle 3 eintragen"
       },
-      "ideas": {
-        "h3": "Essensideen für eure Woche",
-        "p": "Keine Idee mehr? Holt euch Vorschläge fürs Abendessen der ganzen Woche und setzt die, die euch gefallen, auf den Essensplan.",
-        "hd": "Vorschlag für Donnerstag",
-        "title": "Linsencurry",
-        "t": "45 Min. · Familienliebling",
-        "s": "Tippen für Donnerstag",
-        "add": "Auf den Essensplan"
-      },
-      "fine": "Die Funktionen von Daili Plus nutzen Google Gemini, und nur dann, wenn ihr sie verwendet. Jede Familie bekommt 3 KI-Aktionen im Monat kostenlos; Daili Plus bringt 50, dazu 5 GB Daili Cloud, für €9.99 im Jahr."
+      "cook": { "h3": "Kochen mit dem, was da ist", "p": "Sag, was im Kühlschrank ist, tipp es ein oder mach ein Foto. Daili zeigt, welche deiner Rezepte passen, und hat auch neue Ideen.", "hd": "Mit dem, was da ist", "title": "Kichererbsen-Spinat-Pfanne", "t": "Kichererbsen, Spinat, Reis", "s": "Nichts fehlt", "add": "Heute kochen" },
+      "ideas": { "h3": "Essensideen für eure Woche", "p": "Keine Idee mehr? Holt euch Vorschläge fürs Abendessen der ganzen Woche und setzt die, die euch gefallen, auf den Essensplan.", "hd": "Vorschlag für Donnerstag", "title": "Linsencurry", "t": "45 Min. · Familienliebling", "s": "Tippen für Donnerstag", "add": "Auf den Essensplan" },
+      "fine": "Daili Intelligence nutzt Google Gemini, und nur dann, wenn ihr es verwendet. Jede Familie bekommt 3 KI-Aktionen im Monat kostenlos; Daili Plus bringt 50, dazu 5 GB Daili Cloud, für €9.99 im Jahr. Sprachbefehle zählen extra: 5 am Tag kostenlos, 50 am Tag mit Daili Plus."
     },
     "flow": {
       "h2": "So sieht das im Alltag aus",
-      "sub": "Vier Momente aus dem Familienalltag, von Anfang bis Ende.",
+      "sub": "Sechs Momente aus dem Familienalltag, von Anfang bis Ende.",
       "items": [
-        { "t": "Die Woche planen", "d": "Tragt Schwimmen für Noah am Dienstag ein. Es erscheint auf jedem Handy der Familie, in seiner Farbe." },
-        { "t": "Gemeinsam einkaufen", "d": "Marco ist im Supermarkt und hakt die Äpfel ab. Zu Hause seht ihr es sofort, nichts wird doppelt gekauft." },
-        { "t": "Aufgaben abhaken", "d": "Noah ist mit der Wäsche fertig und hakt sie ab. Die ganze Familie sieht, was noch offen ist." },
+        { "t": "Die Woche planen", "d": "Tragt den Zahnarzt für Noah ein. Der Termin erscheint auf jedem Handy der Familie, in seiner Farbe." },
+        { "t": "Einfach sagen", "d": "Der Zahnarzt hat angerufen und hat eine neue Zeit? Sag es. Daili findet den Termin, fragt dich und verschiebt ihn." },
+        { "t": "Gemeinsam einkaufen", "d": "Tragt die Äpfel ein, hakt das Brot ab. Alle sehen es sofort, damit es keiner doppelt kauft." },
+        { "t": "Vom Essen auf die Liste", "d": "Heute Abend Linsensuppe? Schickt alle Zutaten auf einmal auf eure Einkaufsliste." },
+        { "t": "Aufgaben verteilen", "d": "Noah hilft Marco mit dem Müll, und die Wäsche ist erledigt. Die ganze Familie sieht, was noch offen ist." },
         { "t": "Dranbleiben", "d": "Fünf Minuten dehnen, abhaken, und der Tag ist geschafft: ein Stern mehr für die Familienbelohnung." }
       ],
       "toasts": [
-        { "t": "Schwimmkurs eingetragen", "s": "Noah · Dienstag 16:30" },
-        { "t": "Marco hat die Äpfel", "s": "Einkaufen · 2 von 7" },
-        { "t": "Noah: Wäsche erledigt", "s": "Haushalt · heute noch 1" },
+        { "t": "Neuer Termin für Noah", "s": "Zahnarzt · Morgen, 10:00" },
+        { "t": "Zahnarzt verschoben", "s": "Freitag, 15:00" },
+        { "t": "Brot ist erledigt", "s": "Alle sehen es" },
+        { "t": "Linsensuppe", "s": "Jetzt auf der Liste" },
+        { "t": "Wäsche erledigt", "s": "Haushalt · noch 4 offen" },
         { "t": "Dehnen erledigt", "s": "+1 Stern" }
-      ],
-      "pill": "Schwimmen"
+      ]
     },
-    "alt": {
-      "p_kitchen": "Mutter und Tochter packen in der Küche eine Brotdose",
-      "p_market": "Ein Paar mit Fahrrädern auf dem Wochenmarkt",
-      "p_teen": "Ein Teenager lächelt aufs Handy, neben ihm schläft eine Katze",
-      "p_cake": "Oma und Enkel verzieren eine Geburtstagstorte",
-      "p_football": "Ein Elternteil mit Orangenstücken beim Kinderfußballtraining",
-      "p_super": "Vater und Kleinkind kaufen Gemüse ein",
-      "p_desk": "Eine Jugendliche am Schreibtisch mit Handy und Hausaufgaben",
-      "p_balcony": "Vater und Tochter gießen Pflanzen auf dem Balkon",
-      "shot-home": "Der Startbildschirm der Daili-App",
-      "shot-calendar": "Der gemeinsame Familienkalender in der Daili-App",
-      "shot-shopping": "Eine gemeinsame Einkaufsliste in der Daili-App",
-      "shot-habits": "Ein ganzes Jahr erledigter Tage bei jeder Gewohnheit in der Daili-App",
-      "shot-notes": "Notizen der Familie in der Daili-App",
-      "shot-recipes": "Gespeicherte Rezepte in der Daili-App",
-      "shot-mealplan": "Der Essensplan der Woche in der Daili-App",
-      "shot-birthdays": "Kommende Geburtstage in der Daili-App",
-      "shot-todos": "Eine gemeinsame Aufgabenliste in der Daili-App",
-      "shot-budget": "Ein Familienbudget in der Daili-App",
-      "shot-cycle": "Der private Zykluskalender in der Daili-App",
-      "shot-weather": "Die Wettervorhersage in der Daili-App",
-      "shot-documents": "Der private Dokumententresor in der Daili-App",
-      "shot-family": "Die Familienmitglieder in der Daili-App",
-      "shot-budget-split": "Kosten teilen in der Daili-App: wer wem etwas schuldet, und „Als bezahlt markieren“"
-    },
+    "alt": { "p_kitchen": "Mutter und Tochter packen in der Küche eine Brotdose", "p_market": "Ein Paar mit Fahrrädern auf dem Wochenmarkt", "p_teen": "Ein Teenager lächelt aufs Handy, neben ihm schläft eine Katze", "p_cake": "Oma und Enkel verzieren eine Geburtstagstorte", "p_football": "Ein Elternteil mit Orangenstücken beim Kinderfußballtraining", "p_super": "Vater und Kleinkind kaufen Gemüse ein", "p_desk": "Eine Jugendliche am Schreibtisch mit Handy und Hausaufgaben", "p_balcony": "Vater und Tochter gießen Pflanzen auf dem Balkon", "shot-home": "Der Startbildschirm der Daili-App", "shot-calendar": "Der gemeinsame Familienkalender in der Daili-App", "shot-shopping": "Eine gemeinsame Einkaufsliste in der Daili-App", "shot-habits": "Ein ganzes Jahr erledigter Tage bei jeder Gewohnheit in der Daili-App", "shot-notes": "Notizen der Familie in der Daili-App", "shot-recipes": "Gespeicherte Rezepte in der Daili-App", "shot-mealplan": "Der Essensplan der Woche in der Daili-App", "shot-birthdays": "Kommende Geburtstage in der Daili-App", "shot-todos": "Eine gemeinsame Aufgabenliste in der Daili-App", "shot-budget": "Ein Familienbudget in der Daili-App", "shot-cycle": "Der private Zykluskalender in der Daili-App", "shot-weather": "Die Wettervorhersage in der Daili-App", "shot-documents": "Der private Dokumententresor in der Daili-App", "shot-family": "Die Familienmitglieder in der Daili-App", "shot-budget-split": "Kosten teilen in der Daili-App: wer wem etwas schuldet, und „Als bezahlt markieren“", "shot-chat": "Der Familienchat in der Daili-App", "shot-map": "Die Familienkarte in der Daili-App", "shot-voice": "Ein Sprachbefehl in der Daili-App", "shot-shifts": "Der Dienstplan in der Daili-App", "shot-exercise": "Übungsabläufe in der Daili-App", "shot-focus": "Der Fokus-Timer in der Daili-App", "shot-contacts": "Die geteilten Familienkontakte in der Daili-App", "shot-cookwith": "Kochen mit dem, was da ist, in der Daili-App" },
     "screens": {
       "h2": "Auf jedem Bildschirm zu Hause",
       "sub": "Ein Blick aufs Handgelenk, auf den Startbildschirm oder an die Küchenwand. Derselbe Familienplan, überall.",
@@ -325,66 +297,26 @@
     "eyebrow": "FAQ",
     "h2": "Häufige Fragen",
     "items": [
-      {
-        "q": "Was kostet Daili?",
-        "a": "Daili ist kostenlos nutzbar — Kalender, Listen, Aufgaben, Gewohnheiten, Notizen, Rezepte und mehr, ohne Werbung und ohne Datenverkauf. Daili Plus ist freiwillig: ein Jahrespreis für die ganze Familie (€9.99 im Euroraum; die App zeigt den Preis in deiner Währung) bringt 50 KI-Aktionen im Monat und 5 GB Daili Cloud für Bilder und Aufnahmen in Notizen. Jede Familie bekommt 3 KI-Aktionen im Monat kostenlos."
-      },
-      {
-        "q": "Gibt es eine Web-Version?",
-        "a": "Ja. Öffne <a href=\"https://app.daili.app\">app.daili.app</a> in einem beliebigen Browser am Computer und melde dich mit demselben Konto an. Kalender, Listen, Mahlzeiten, Geburtstage und Familie sind alle da; Fotos und Dokumente bleiben auf deinem Handy. Die Web-App gibt es auch in 25 Sprachen."
-      },
-      {
-        "q": "Welche Sprachen spricht die App?",
-        "a": "Die App spricht 25 Sprachen, vollständig — auch die Erinnerungen, die sie schickt: Deutsch, Englisch, Französisch, Spanisch, Italienisch, Niederländisch, Portugiesisch, Polnisch, Tschechisch, Slowakisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Türkisch, Rumänisch, Bulgarisch, Griechisch, Ukrainisch, Indonesisch, Thailändisch, Japanisch, Koreanisch und Chinesisch (vereinfacht und traditionell)."
-      },
-      {
-        "q": "Auf welchen Handys läuft sie?",
-        "a": "iPhone und Android, aus einem gemeinsamen Familienkonto. Alles synchronisiert zwischen beiden — und mit der Web-App. Auf beiden gibt es Widgets für den Startbildschirm, dazu eine App für die Apple Watch."
-      },
-      {
-        "q": "Gibt es eine App für die Apple Watch?",
-        "a": "Ja. Sieh, was als Nächstes ansteht, was es heute zum Abendessen gibt und wer als Nächstes Geburtstag hat, hake Einkäufe, Aufgaben und Gewohnheiten ab und füg per Sprache einen Einkauf oder eine schnelle Notiz hinzu. Die Uhr braucht ein gekoppeltes iPhone mit Daili. <a {help:anywhere-watch}>Mehr in der Hilfe</a>"
-      },
-      {
-        "q": "Können meine Kinder sie nutzen?",
-        "a": "Ja — genau dafür ist sie da. Kinder und Teenager bekommen einen eigenen Login und sehen ihre eigenen Aufgaben und Termine. Die Kleinen ohne E-Mail-Adresse bekommen ein verwaltetes Profil, das ein Elternteil steuert und später zu einem echten Login machen kann. Eltern sind Admins und können ein Profil samt Daten jederzeit löschen."
-      },
-      {
-        "q": "Wie lade ich meine Familie ein?",
-        "a": "Öffne Familie und tippe auf Mitglied einladen. Teile den 6-stelligen Code, den QR-Code oder den Link — mit jedem Code kann eine Person deiner Familie beitreten. Kinder ohne eigenes Handy müssen nicht beitreten: Füg sie stattdessen mit Kind hinzufügen hinzu. <a {help:family-invite}>Mehr in der Hilfe</a>"
-      },
-      {
-        "q": "Kann ich in mehr als einer Familie sein?",
-        "a": "Ja. Ein Konto kann in bis zu 5 Familien oder Gruppen sein — dein Zuhause, die Großeltern, der Sportverein oder die Schulklasse. Jede hat ihren eigenen Kalender und eigene Listen, und du wechselst mit einem Tipp. <a {help:family-groups}>Mehr in der Hilfe</a>"
-      },
-      {
-        "q": "Kann ich etwas privat halten?",
-        "a": "Ja. Schalte Privater Termin für einen Termin ein, Nur ich für eine Liste oder Private Aufgabe für eine Aufgabe — dann siehst nur du sie. Private Einträge tauchen beim Rest der Familie nie auf — nicht im Kalender, nicht in den Listen und nicht in den Aktivitäten. <a {help:calendar-private}>Mehr in der Hilfe</a>"
-      },
-      {
-        "q": "Funktioniert sie offline?",
-        "a": "Kalender, Listen und To-dos kannst du ohne Verbindung lesen; Änderungen synchronisieren, sobald du wieder online bist. Fotos und Dokumente im Tresor sind immer offline — sie liegen auf deinem Handy."
-      },
-      {
-        "q": "Kann ich meinen bestehenden Kalender mitnehmen?",
-        "a": "Ja. Die Kalender auf deinem Handy stehen neben dem Familienkalender, nur auf deinem Gerät. Verbindest du Google, Outlook oder Apple Kalender (iCloud), siehst du sie auf all deinen Geräten und im Web — und du wählst, wer in der Familie welchen Kalender sieht. Stellst du einen auf Beidseitig, wird alles, was du in Daili hinzufügst, änderst oder löschst, auch dort gespeichert, und umgekehrt. Außerdem kannst du die Feiertage deines Landes hinzufügen. <a {help:calendar-phone-calendars}>Mehr in der Hilfe</a>"
-      },
-      {
-        "q": "Gibt es ein Familienbudget und einen Zyklustracker?",
-        "a": "Ja, beides kostenlos. Budget behält gemeinsame Ausgaben und Rechnungen im Blick und teilt Kosten fair auf — ohne Bankverbindung. Zyklus ist nur für dich: Er bleibt auf deinem Handy und in dessen Backup, nie auf unseren Servern, und niemand sonst in der Familie kann ihn sehen. <a {help:budget-start}>Mehr in der Hilfe</a>"
-      },
-      {
-        "q": "Funktioniert Daili mit KI-Apps wie ChatGPT und Claude?",
-        "a": "Ja. Such Daili unter Plugins in ChatGPT oder verbinde es in Claude oder einer anderen KI-App, die MCP unterstützt, und frag dann, was heute ansteht, oder sag ihr, was sie eintragen, ändern oder löschen soll. Sie sieht nur die Familie oder Gruppe, die du auswählst — nie Budget, Zyklus oder private Einträge anderer. <a {help:anywhere-ai-apps}>So verbindest du eine App</a>"
-      },
-      {
-        "q": "Wo liegen meine Daten?",
-        "a": "Kalender, Listen und Familiendaten liegen auf unseren Servern in Deutschland (EU). Fotos und Dokumente im Tresor bleiben auf deinem Handy, außer du teilst einen Ordner oder ein Album mit deiner Familie — dann reisen sie Ende-zu-Ende-verschlüsselt und warten höchstens 30 Tage auf unserem Server. Auch Bilder und Aufnahmen in Notizen bleiben auf deinem Handy, außer du wählst die Daili Cloud (Teil von Daili Plus) — sie speichert sie ebenfalls in Deutschland. Details in der <a href=\"/datenschutz.html\">Datenschutzerklärung</a>."
-      },
-      {
-        "q": "Wie lösche ich mein Konto?",
-        "a": "Öffne in der App die Einstellungen, tippe auf deinen Namen und dann auf Konto löschen. Im Web klickst du auf deinen Namen und dann unter Konto auf Konto löschen. 30 Tage lang kannst du es dir anders überlegen: Melde dich an und tippe auf Konto wiederherstellen. Danach sind dein Konto und deine Daten endgültig gelöscht. Du willst vorher eine Kopie? Tippe vor dem Löschen auf Meine Daten herunterladen. <a {help:account-delete}>Mehr in der Hilfe</a>"
-      }
+      { "q": "Was kostet Daili?", "a": "Daili ist kostenlos nutzbar — Kalender, Listen, Aufgaben, Gewohnheiten, Notizen, Rezepte und mehr, ohne Werbung und ohne Datenverkauf. Daili Plus ist freiwillig: ein Jahrespreis für die ganze Familie (€9.99 im Euroraum; die App zeigt den Preis in deiner Währung) bringt 50 KI-Aktionen im Monat und 5 GB Daili Cloud für Bilder und Aufnahmen in Notizen. Jede Familie bekommt 3 KI-Aktionen im Monat kostenlos." },
+      { "q": "Gibt es eine Web-Version?", "a": "Ja. Öffne <a href=\"https://app.daili.app\">app.daili.app</a> in einem beliebigen Browser am Computer und melde dich mit demselben Konto an. Kalender, Listen, Mahlzeiten, Geburtstage und Familie sind alle da; Fotos und Dokumente bleiben auf deinem Handy. Die Web-App gibt es auch in 25 Sprachen." },
+      { "q": "Welche Sprachen spricht die App?", "a": "Die App spricht 25 Sprachen, vollständig — auch die Erinnerungen, die sie schickt: Deutsch, Englisch, Französisch, Spanisch, Italienisch, Niederländisch, Portugiesisch, Polnisch, Tschechisch, Slowakisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Türkisch, Rumänisch, Bulgarisch, Griechisch, Ukrainisch, Indonesisch, Thailändisch, Japanisch, Koreanisch und Chinesisch (vereinfacht und traditionell)." },
+      { "q": "Auf welchen Handys läuft sie?", "a": "iPhone und Android, aus einem gemeinsamen Familienkonto. Alles synchronisiert zwischen beiden — und mit der Web-App. Auf beiden gibt es Widgets für den Startbildschirm, dazu eine App für die Apple Watch." },
+      { "q": "Gibt es eine App für die Apple Watch?", "a": "Ja. Sieh, was als Nächstes ansteht, was es heute zum Abendessen gibt und wer als Nächstes Geburtstag hat, hake Einkäufe, Aufgaben und Gewohnheiten ab und füg per Sprache einen Einkauf oder eine schnelle Notiz hinzu. Die Uhr braucht ein gekoppeltes iPhone mit Daili. <a {help:anywhere-watch}>Mehr in der Hilfe</a>" },
+      { "q": "Können meine Kinder sie nutzen?", "a": "Ja — genau dafür ist sie da. Kinder und Teenager bekommen einen eigenen Login und sehen ihre eigenen Aufgaben und Termine. Die Kleinen ohne E-Mail-Adresse bekommen ein verwaltetes Profil, das ein Elternteil steuert und später zu einem echten Login machen kann. Eltern sind Admins und können ein Profil samt Daten jederzeit löschen." },
+      { "q": "Wie lade ich meine Familie ein?", "a": "Öffne Familie und tippe auf Mitglied einladen. Teile den 6-stelligen Code, den QR-Code oder den Link — mit jedem Code kann eine Person deiner Familie beitreten. Kinder ohne eigenes Handy müssen nicht beitreten: Füg sie stattdessen mit Kind hinzufügen hinzu. <a {help:family-invite}>Mehr in der Hilfe</a>" },
+      { "q": "Kann ich in mehr als einer Familie sein?", "a": "Ja. Ein Konto kann in bis zu 5 Familien oder Gruppen sein — dein Zuhause, die Großeltern, der Sportverein oder die Schulklasse. Jede hat ihren eigenen Kalender und eigene Listen, und du wechselst mit einem Tipp. <a {help:family-groups}>Mehr in der Hilfe</a>" },
+      { "q": "Kann ich etwas privat halten?", "a": "Ja. Schalte Privater Termin für einen Termin ein, Nur ich für eine Liste oder Private Aufgabe für eine Aufgabe — dann siehst nur du sie. Private Einträge tauchen beim Rest der Familie nie auf — nicht im Kalender, nicht in den Listen und nicht in den Aktivitäten. <a {help:calendar-private}>Mehr in der Hilfe</a>" },
+      { "q": "Wer kann den Familienchat lesen?", "a": "Nur die Leute im Chat. Nachrichten, Fotos und Dateien sind Ende-zu-Ende-verschlüsselt, nicht einmal wir können sie lesen. Eltern sehen nur die Chats, in denen sie selbst sind, und können den Chat für ein Kind ausschalten. <a {help:chat-basics}>Mehr in der Hilfe</a>" },
+      { "q": "Kann jeder sehen, wo ich bin?", "a": "Nur, wenn du das willst. Die Familienkarte ist aus, bis du sie einschaltest, und nur wer den eigenen Standort teilt, sieht die anderen. Du wählst deinen genauen Ort oder nur den Ortsnamen und kannst jederzeit pausieren oder aufhören. Niemand kann sie für dich einschalten, und Daili kann deinen Standort nicht lesen. <a {help:family-location}>Mehr in der Hilfe</a>" },
+      { "q": "Funktioniert sie offline?", "a": "Kalender, Listen und To-dos kannst du ohne Verbindung lesen; Änderungen synchronisieren, sobald du wieder online bist. Fotos und Dokumente im Tresor sind immer offline — sie liegen auf deinem Handy." },
+      { "q": "Kann ich meinen bestehenden Kalender mitnehmen?", "a": "Ja. Die Kalender auf deinem Handy stehen neben dem Familienkalender, nur auf deinem Gerät. Verbindest du Google, Outlook oder Apple Kalender (iCloud), siehst du sie auf all deinen Geräten und im Web — und du wählst, wer in der Familie welchen Kalender sieht. Stellst du einen auf Beidseitig, wird alles, was du in Daili hinzufügst, änderst oder löschst, auch dort gespeichert, und umgekehrt. Außerdem kannst du die Feiertage deines Landes hinzufügen. <a {help:calendar-phone-calendars}>Mehr in der Hilfe</a>" },
+      { "q": "Gibt es ein Familienbudget und einen Zyklustracker?", "a": "Ja, beides kostenlos. Budget behält gemeinsame Ausgaben und Rechnungen im Blick und teilt Kosten fair auf — ohne Bankverbindung. Zyklus ist nur für dich: Er bleibt auf deinem Handy und in dessen Backup, nie auf unseren Servern, und niemand sonst in der Familie kann ihn sehen. <a {help:budget-start}>Mehr in der Hilfe</a>" },
+      { "q": "Ich arbeite im Schichtdienst. Hilft mir Daili?", "a": "Ja. Öffne den Kalender, tippe auf „Ansicht“ und dann auf „Dienstplan“. Speichere deine Früh-, Spät- oder Nachtschicht einmal und tippe dann die Tage an. Jede Schicht wird zu einem Termin, den die ganze Familie sieht. <a {help:calendar-shift-plan}>Mehr in der Hilfe</a>" },
+      { "q": "Kann ich etwas per Sprache eintragen?", "a": "Ja. Tippe auf Home auf das Mikrofon und sag es, zum Beispiel „Äpfel und Brot auf die Einkaufsliste“ oder „Verschieb den Zahnarzt auf Freitag um 15 Uhr“. Daili fragt, bevor etwas geändert oder gelöscht wird. Erwachsene können das 5-mal am Tag kostenlos und mit Daili Plus 50-mal am Tag. <a {help:start-voice-commands}>Mehr in der Hilfe</a>" },
+      { "q": "Muss ich KI nutzen?", "a": "Nein. Kalender, Listen und alles andere funktionieren auch ohne. KI läuft nur, wenn du auf eine KI-Schaltfläche tippst oder einen Sprachbefehl sprichst, und dann geht nur das an Google Gemini, was dafür nötig ist." },
+      { "q": "Funktioniert Daili mit KI-Apps wie ChatGPT und Claude?", "a": "Ja. Such Daili unter Plugins in ChatGPT oder verbinde es in Claude oder einer anderen KI-App, die MCP unterstützt, und frag dann, was heute ansteht, oder sag ihr, was sie eintragen, ändern oder löschen soll. Sie sieht nur die Familie oder Gruppe, die du auswählst — nie Budget, Zyklus oder private Einträge anderer. <a {help:anywhere-ai-apps}>So verbindest du eine App</a>" },
+      { "q": "Wo liegen meine Daten?", "a": "Kalender, Listen und Familiendaten liegen auf unseren Servern in Deutschland (EU). Fotos und Dokumente im Tresor bleiben auf deinem Handy, außer du teilst einen Ordner oder ein Album mit deiner Familie — dann reisen sie Ende-zu-Ende-verschlüsselt und warten höchstens 30 Tage auf unserem Server. Auch Bilder und Aufnahmen in Notizen bleiben auf deinem Handy, außer du wählst die Daili Cloud (Teil von Daili Plus) — sie speichert sie ebenfalls in Deutschland. Details in der <a href=\"/datenschutz.html\">Datenschutzerklärung</a>." },
+      { "q": "Wie lösche ich mein Konto?", "a": "Öffne in der App die Einstellungen, tippe auf deinen Namen und dann auf Konto löschen. Im Web klickst du auf deinen Namen und dann unter Konto auf Konto löschen. 30 Tage lang kannst du es dir anders überlegen: Melde dich an und tippe auf Konto wiederherstellen. Danach sind dein Konto und deine Daten endgültig gelöscht. Du willst vorher eine Kopie? Tippe vor dem Löschen auf Meine Daten herunterladen. <a {help:account-delete}>Mehr in der Hilfe</a>" }
     ]
   },
 
@@ -419,255 +351,196 @@
     "close": "Schließen",
     "questions": "Fragen",
     "pages": {
-      "budget": {
-        "lead": "Ein Familienbudget, das einfach bleibt. Limit setzen, eine Ausgabe in wenigen Schritten eintragen und immer wissen, was noch übrig ist.",
-        "benefits": [
-          {
-            "t": "Was übrig ist, auf einen Blick",
-            "p": "Pro Tag und pro Kategorie, und wie dieser Monat im Vergleich zum letzten dasteht."
-          },
-          {
-            "t": "Alles, was sich wiederholt, auf einem Bildschirm",
-            "p": "Miete, Abos, Gehalt. Mit einem Tipp beendest du eins davon."
-          },
-          {
-            "t": "Kosten teilen",
-            "p": "Daili rechnet aus, wer wem etwas schuldet, und ihr gleicht es in der App aus."
-          },
-          {
-            "t": "Du bestimmst, wer es sieht",
-            "p": "Die ganze Familie, ein paar Personen oder nur du."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Muss ich mein Bankkonto verbinden?",
-            "a": "Nein. Du trägst deine Ausgaben selbst ein, und Daili fragt nie nach deinen Bankdaten."
-          },
-          {
-            "q": "Geht das auch ohne Internet?",
-            "a": "Ja, dein Budget siehst du auch offline. Eine Ausgabe, die nicht gesendet werden konnte, bleibt auf deinem Handy, bereit zum Senden, sobald du wieder online bist."
-          }
-        ]
-      },
-      "cycle": {
-        "lead": "Behalte deinen Zyklus im Blick, ohne ihn mit jemandem zu teilen. Niemand in der Familie kann ihn sehen oder sehen, dass du ihn nutzt.",
-        "benefits": [
-          {
-            "t": "Bleibt auf deinem Handy",
-            "p": "Deine Zyklusdaten werden nie an die Server von Daili gesendet."
-          },
-          {
-            "t": "Ehrliche Vorhersagen",
-            "p": "Daili zeigt einen Zeitraum von Tagen, kein genaues Datum."
-          },
-          {
-            "t": "Diskrete Erinnerungen",
-            "p": "Auf dem Sperrbildschirm steht nur, dass du eine Erinnerung hast, außer du stellst es anders ein."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Ist das eine medizinische App?",
-            "a": "Nein. Sie hilft dir, den Überblick zu behalten. Sie gibt keine medizinischen Ratschläge und keine Beratung zur Verhütung."
-          }
-        ]
-      },
-      "habits": {
-        "lead": "Gewohnheiten für jeweils eine Person, mit einem Jahr voller Haken bei jeder Gewohnheit. Jeder geschaffte Tag bringt einen Stern für eure Belohnung.",
-        "benefits": [
-          {
-            "t": "Immer eine Person im Blick",
-            "p": "Wechsle zwischen den Familienmitgliedern und sieh dir die Gewohnheiten jeder Person an."
-          },
-          {
-            "t": "Ein Jahr voller Haken",
-            "p": "Jede Gewohnheit zeigt ihr ganzes Jahr, ein Kästchen für jeden Tag."
-          },
-          {
-            "t": "Familienbelohnungen",
-            "p": "Legt eine Belohnung fest, etwa einen Kinobesuch. Ist sie voller Sterne, plant ihr sie im Kalender."
-          }
-        ],
-        "faq": []
-      },
       "calendar": {
         "lead": "Alle sehen, was ansteht, und alle können etwas eintragen. Wiederkehrende Termine, Erinnerungen und euer Google-, Outlook- oder Apple-Kalender direkt neben dem Familienplan, beidseitig synchronisiert.",
         "benefits": [
-          {
-            "t": "Wiederholt sich wie das Leben",
-            "p": "Klavier jede Woche, Schwimmen jeden zweiten Freitag, die Vorsorge einmal im Jahr."
-          },
-          {
-            "t": "Erinnerungen für die Richtigen",
-            "p": "Setz Namen an einen Termin, und die Erinnerung geht an sie."
-          },
-          {
-            "t": "Auch deine anderen Kalender",
-            "p": "Verbinde Google, Outlook oder Apple und ändere ihre Termine in Daili, beidseitig. Auch deine Handykalender sind dabei."
-          }
+          { "t": "Wiederholt sich wie das Leben", "p": "Klavier jede Woche, Schwimmen jeden zweiten Freitag, die Vorsorge einmal im Jahr." },
+          { "t": "Erinnerungen für die Richtigen", "p": "Setz Namen an einen Termin, und die Erinnerung geht an sie." },
+          { "t": "Auch deine anderen Kalender", "p": "Verbinde Google, Outlook oder Apple und ändere ihre Termine in Daili, beidseitig. Auch deine Handykalender sind dabei." }
         ],
         "faq": []
       },
       "lists": {
         "lead": "Einkaufslisten, die die ganze Familie füllt, nach Kategorien sortiert und mit Vorschlägen aus dem, was ihr schon mal gekauft habt.",
         "benefits": [
-          {
-            "t": "Sortiert wie im Laden",
-            "p": "Alles landet in Kategorien, so geht ihr nur einmal durch den Laden."
-          },
-          {
-            "t": "Auch private Listen",
-            "p": "Führ eine Liste nur für dich, in derselben App."
-          },
-          {
-            "t": "Direkt aus dem Rezept",
-            "p": "Schick die Zutaten eines Rezepts auf einmal auf die Liste."
-          }
+          { "t": "Sortiert wie im Laden", "p": "Alles landet in Kategorien, so geht ihr nur einmal durch den Laden." },
+          { "t": "Auch private Listen", "p": "Führ eine Liste nur für dich, in derselben App." },
+          { "t": "Direkt aus dem Rezept", "p": "Schick die Zutaten eines Rezepts auf einmal auf die Liste." }
         ],
         "faq": []
       },
       "todos": {
         "lead": "Gib eine Aufgabe an eine Person oder an mehrere, füg eine Erinnerung hinzu und sieh, was erledigt ist.",
         "benefits": [
-          {
-            "t": "Für jeden",
-            "p": "Eine Person, ein paar oder ein Kind ohne eigenes Handy."
-          },
-          {
-            "t": "Ein Stups zur richtigen Zeit",
-            "p": "Eine Erinnerung am Tag selbst oder vorher."
-          },
-          {
-            "t": "Private Aufgaben",
-            "p": "Manche Aufgaben siehst nur du."
-          }
+          { "t": "Für jeden", "p": "Eine Person, ein paar oder ein Kind ohne eigenes Handy." },
+          { "t": "Ein Stups zur richtigen Zeit", "p": "Eine Erinnerung am Tag selbst oder vorher." },
+          { "t": "Private Aufgaben", "p": "Manche Aufgaben siehst nur du." }
         ],
         "faq": []
       },
-      "notes": {
-        "lead": "In zwei Sekunden aufgeschrieben, dann für dich behalten oder mit der Familie teilen.",
+      "chat": {
+        "lead": "Ein Chat nur für eure Familie, direkt neben Kalender und Listen.",
         "benefits": [
-          {
-            "t": "Schnell geschrieben",
-            "p": "Ein Titel und eine Notiz, nichts im Weg."
-          },
-          {
-            "t": "Privat oder geteilt",
-            "p": "Du entscheidest bei jeder einzelnen Notiz."
-          },
-          {
-            "t": "Schnell wiedergefunden",
-            "p": "Heft die wichtigen oben an und filtere nach Tag."
-          }
+          { "t": "Die ganze Familie oder nur ein paar", "p": "Der Familienchat ist schon da. Legt eine Gruppe für die Eltern an oder für eine Überraschungsparty." },
+          { "t": "Fotos, Sprachnachrichten, Dateien", "p": "Sprecht bis zu fünf Minuten oder schickt den Elternbrief als Datei." },
+          { "t": "Nur ihr könnt es lesen", "p": "Nachrichten sind Ende-zu-Ende-verschlüsselt. Nicht einmal Daili kann sie lesen." }
+        ],
+        "faq": [
+          { "q": "Kann mein Kind den Chat nutzen?", "a": "Ja, mit eigenem Login. Ein Elternteil kann den Chat für ein Kind jederzeit ausschalten." },
+          { "q": "Gibt es den Chat auch im Web?", "a": "Nein. Der Chat funktioniert in der App auf Handys und Tablets." }
+        ]
+      },
+      "family-map": {
+        "lead": "Eine Karte für die Familie. Sie ist aus, bis du sie einschaltest, und du kannst jederzeit pausieren oder aufhören.",
+        "benefits": [
+          { "t": "Du entscheidest, was andere sehen", "p": "Deinen genauen Ort oder nur den Ortsnamen." },
+          { "t": "Wisst, wann alle ankommen", "p": "Speichert Zuhause, Schule oder Training und bekommt eine Nachricht, wenn jemand ankommt oder geht." },
+          { "t": "Daili kann nicht hinschauen", "p": "Dein Standort ist verschlüsselt. Nur wer in deiner Familie den eigenen auch teilt, kann ihn sehen." }
+        ],
+        "faq": [
+          { "q": "Kann ich sie für mein Kind einschalten?", "a": "Nein. Du fragst, und dein Kind sagt auf dem eigenen Handy Ja. Es sieht immer, dass die Familie es sehen kann." }
+        ]
+      },
+      "meal-plan": {
+        "lead": "Frühstück, Mittag- und Abendessen für die Woche, aus euren Rezepten oder einfach eingetippt.",
+        "benefits": [
+          { "t": "Die ganze Woche", "p": "Alle Mahlzeiten auf einen Blick." },
+          { "t": "Aus euren Rezepten", "p": "Wähl für jeden Tag ein gespeichertes Rezept." },
+          { "t": "Einkauf erledigt", "p": "Schick die Zutaten der Wochenrezepte auf eure Einkaufsliste." }
         ],
         "faq": []
       },
       "recipes": {
         "lead": "Alle eure Familienrezepte an einem Ort, bereit für den Essensplan und die Einkaufsliste.",
         "benefits": [
-          {
-            "t": "Rezepte importieren",
-            "p": "Von einer Webseite, aus einem YouTube-Video oder vom Foto einer Kochbuchseite."
-          },
-          {
-            "t": "Zutaten auf die Liste",
-            "p": "Schick sie auf einmal auf eure Einkaufsliste."
-          },
-          {
-            "t": "Eure eigenen Tags",
-            "p": "Sortiert Rezepte mit euren eigenen Tags, etwa Party oder Glutenfrei."
-          }
+          { "t": "Rezepte importieren", "p": "Von einer Webseite, aus einem YouTube-Video oder vom Foto einer Kochbuchseite." },
+          { "t": "Zutaten auf die Liste", "p": "Schick sie auf einmal auf eure Einkaufsliste." },
+          { "t": "Eure eigenen Tags", "p": "Sortiert Rezepte mit euren eigenen Tags, etwa Party oder Glutenfrei." }
         ],
         "faq": []
       },
-      "meal-plan": {
-        "lead": "Frühstück, Mittag- und Abendessen für die Woche, aus euren Rezepten oder einfach eingetippt.",
+      "habits": {
+        "lead": "Gewohnheiten für jeweils eine Person, mit einem Jahr voller Haken bei jeder Gewohnheit. Jeder geschaffte Tag bringt einen Stern für eure Belohnung.",
         "benefits": [
-          {
-            "t": "Die ganze Woche",
-            "p": "Alle Mahlzeiten auf einen Blick."
-          },
-          {
-            "t": "Aus euren Rezepten",
-            "p": "Wähl für jeden Tag ein gespeichertes Rezept."
-          },
-          {
-            "t": "Einkauf erledigt",
-            "p": "Schick die Zutaten der Wochenrezepte auf eure Einkaufsliste."
-          }
+          { "t": "Immer eine Person im Blick", "p": "Wechsle zwischen den Familienmitgliedern und sieh dir die Gewohnheiten jeder Person an." },
+          { "t": "Ein Jahr voller Haken", "p": "Jede Gewohnheit zeigt ihr ganzes Jahr, ein Kästchen für jeden Tag." },
+          { "t": "Familienbelohnungen", "p": "Legt eine Belohnung fest, etwa einen Kinobesuch. Ist sie voller Sterne, plant ihr sie im Kalender." }
         ],
         "faq": []
+      },
+      "voice": {
+        "lead": "Sag es, wenn du keine Hand frei hast. Daili trägt es für dich ein und fragt, bevor etwas geändert oder gelöscht wird.",
+        "benefits": [
+          { "t": "Mit einem Satz eintragen", "p": "Termine, Aufgaben, Einkäufe, Notizen und Essen." },
+          { "t": "Auch ändern", "p": "„Verschieb den Zahnarzt auf Freitag um 15 Uhr.“ Daili zeigt dir die Änderung, und du sagst Ja." },
+          { "t": "Nur die Wörter werden gesendet", "p": "Der Text geht an Google Gemini, nie die Aufnahme deiner Stimme." }
+        ],
+        "faq": [
+          { "q": "Wie oft kann ich das nutzen?", "a": "5-mal am Tag kostenlos, 50-mal am Tag mit Daili Plus. Sprachbefehle sind für Erwachsene und brauchen Internet." }
+        ]
+      },
+      "notes": {
+        "lead": "In zwei Sekunden aufgeschrieben, dann für dich behalten oder mit der Familie teilen.",
+        "benefits": [
+          { "t": "Schnell geschrieben", "p": "Ein Titel und eine Notiz, nichts im Weg." },
+          { "t": "Privat oder geteilt", "p": "Du entscheidest bei jeder einzelnen Notiz." },
+          { "t": "Schnell wiedergefunden", "p": "Heft die wichtigen oben an und filtere nach Tag." }
+        ],
+        "faq": []
+      },
+      "budget": {
+        "lead": "Ein Familienbudget, das einfach bleibt. Limit setzen, eine Ausgabe in wenigen Schritten eintragen und immer wissen, was noch übrig ist.",
+        "benefits": [
+          { "t": "Was übrig ist, auf einen Blick", "p": "Pro Tag und pro Kategorie, und wie dieser Monat im Vergleich zum letzten dasteht." },
+          { "t": "Alles, was sich wiederholt, auf einem Bildschirm", "p": "Miete, Abos, Gehalt. Mit einem Tipp beendest du eins davon." },
+          { "t": "Kosten teilen", "p": "Daili rechnet aus, wer wem etwas schuldet, und ihr gleicht es in der App aus." },
+          { "t": "Du bestimmst, wer es sieht", "p": "Die ganze Familie, ein paar Personen oder nur du." }
+        ],
+        "faq": [
+          { "q": "Muss ich mein Bankkonto verbinden?", "a": "Nein. Du trägst deine Ausgaben selbst ein, und Daili fragt nie nach deinen Bankdaten." },
+          { "q": "Geht das auch ohne Internet?", "a": "Ja, dein Budget siehst du auch offline. Eine Ausgabe, die nicht gesendet werden konnte, bleibt auf deinem Handy, bereit zum Senden, sobald du wieder online bist." }
+        ]
       },
       "birthdays": {
         "lead": "Nie wieder einen Geburtstag vergessen. Daili zählt runter und erinnert dich früh genug zum Planen.",
         "benefits": [
-          {
-            "t": "Alle Geburtstage an einem Ort",
-            "p": "Familie, Freunde, Großeltern und auch Jahrestage."
-          },
-          {
-            "t": "Eine Erinnerung zur rechten Zeit",
-            "p": "Früh genug, um das Geschenk zu besorgen."
-          },
-          {
-            "t": "Aus den Kontakten importieren",
-            "p": "Füg die Geburtstage hinzu, die dein Handy schon kennt."
-          }
+          { "t": "Alle Geburtstage an einem Ort", "p": "Familie, Freunde, Großeltern und auch Jahrestage." },
+          { "t": "Eine Erinnerung zur rechten Zeit", "p": "Früh genug, um das Geschenk zu besorgen." },
+          { "t": "Aus den Kontakten importieren", "p": "Füg die Geburtstage hinzu, die dein Handy schon kennt." }
         ],
         "faq": []
+      },
+      "shift-plan": {
+        "lead": "Für alle, die im Schichtdienst arbeiten. Plant den Monat durch Antippen der Tage, und die Familie sieht es im Kalender.",
+        "benefits": [
+          { "t": "Schichten einmal speichern", "p": "Früh, spät, Nacht: jede mit eigenen Zeiten, eigener Farbe und Erinnerung." },
+          { "t": "Die Familie sieht es auch", "p": "Jede Schicht wird zu einem Termin im Familienkalender." },
+          { "t": "Auch am Computer", "p": "Plant den Monat auf app.daili.app, wenn ihr lieber einen großen Bildschirm habt." }
+        ],
+        "faq": []
+      },
+      "exercise": {
+        "lead": "Kurze Übungsabläufe für zu Hause, ohne Geräte. Such dir einen aus, tipp auf Start und mach mit.",
+        "benefits": [
+          { "t": "Du siehst, wie es geht", "p": "Ein kurzes Demo-Video, mit KI erstellt, zeigt jede Übung. Dazu läuft Musik, wenn du magst." },
+          { "t": "Leicht, mittel oder schwer", "p": "Daili fragt, wie es war, und kann ein anderes Level vorschlagen." },
+          { "t": "Ein Ziel für die Woche", "p": "Sieh deine Minuten, deine Tage und deine Wochen in Folge." }
+        ],
+        "faq": []
+      },
+      "focus": {
+        "lead": "Ein Timer für Arbeit oder Hausaufgaben, mit Pausen dazwischen und einem Kumpel, der bei dir bleibt.",
+        "benefits": [
+          { "t": "Runden, die zu dir passen", "p": "Kurz, klassisch oder lang, oder deine eigenen Minuten." },
+          { "t": "Echte Pausen", "p": "Ein Ton sagt dir, wenn die Zeit um ist. Die nächste Runde wartet, bis du bereit bist." },
+          { "t": "Auf deinem Sperrbildschirm", "p": "Auf dem iPhone siehst du die restliche Zeit, ohne die App zu öffnen." }
+        ],
+        "faq": []
+      },
+      "contacts": {
+        "lead": "Die wichtigen Nummern eurer Familie an einem Ort, auf jedem Handy.",
+        "benefits": [
+          { "t": "Einmal speichern, für alle da", "p": "Arztpraxis, Schule, die Nachbarin mit dem Ersatzschlüssel." },
+          { "t": "Anrufen mit einem Tipp", "p": "Oder eine Nachricht schicken oder die Route anzeigen." },
+          { "t": "Favoriten ganz oben", "p": "Gebt den Nummern, die ihr am häufigsten braucht, einen Stern." }
+        ],
+        "faq": []
+      },
+      "cycle": {
+        "lead": "Behalte deinen Zyklus im Blick, ohne ihn mit jemandem zu teilen. Niemand in der Familie kann ihn sehen oder sehen, dass du ihn nutzt.",
+        "benefits": [
+          { "t": "Bleibt auf deinem Handy", "p": "Deine Zyklusdaten werden nie an die Server von Daili gesendet." },
+          { "t": "Ehrliche Vorhersagen", "p": "Daili zeigt einen Zeitraum von Tagen, kein genaues Datum." },
+          { "t": "Diskrete Erinnerungen", "p": "Auf dem Sperrbildschirm steht nur, dass du eine Erinnerung hast, außer du stellst es anders ein." }
+        ],
+        "faq": [
+          { "q": "Ist das eine medizinische App?", "a": "Nein. Sie hilft dir, den Überblick zu behalten. Sie gibt keine medizinischen Ratschläge und keine Beratung zur Verhütung." }
+        ]
       },
       "weather": {
         "lead": "Das Wetter des Tages genau dort, wo ihr den Tag plant, in °C oder °F.",
         "benefits": [
-          {
-            "t": "Direkt auf dem Startbildschirm",
-            "p": "Keine zweite App nötig."
-          },
-          {
-            "t": "Wissen, wann der Regen kommt",
-            "p": "Die Wetter-Kachel sagt, wann der Regen beginnt, und die Vorhersage reicht 10 Tage weit."
-          },
-          {
-            "t": "Wetter für eure Termine",
-            "p": "Die Termine von heute zeigen, welches Wetter sie erwartet."
-          }
+          { "t": "Direkt auf dem Startbildschirm", "p": "Keine zweite App nötig." },
+          { "t": "Wissen, wann der Regen kommt", "p": "Die Wetter-Kachel sagt, wann der Regen beginnt, und die Vorhersage reicht 10 Tage weit." },
+          { "t": "Wetter für eure Termine", "p": "Die Termine von heute zeigen, welches Wetter sie erwartet." }
         ],
         "faq": []
       },
       "documents": {
-        "lead": "Wichtige Papiere und Fotos immer dabei, ohne sie irgendwo hochzuladen.",
+        "lead": "Habt wichtige Papiere und Fotos griffbereit. Sie bleiben auf eurem Handy, bis ihr sie teilt.",
         "benefits": [
-          {
-            "t": "Nur auf deinem Handy",
-            "p": "Dateien gehen nie auf die Server von Daili, und deine Familie kann sie nicht sehen."
-          },
-          {
-            "t": "In Ordnern sortiert",
-            "p": "Die Versichertenkarte in Sekunden finden."
-          },
-          {
-            "t": "Im Backup deines Handys",
-            "p": "Das Backup deines Handys bringt sie auf ein neues Handy zurück."
-          }
+          { "t": "Auf deinem Handy", "p": "Niemand sonst sieht deine Dateien. Teilst du einen Ordner mit deiner Familie, ist er unterwegs Ende-zu-Ende-verschlüsselt." },
+          { "t": "In Ordnern sortiert", "p": "Die Versichertenkarte in Sekunden finden." },
+          { "t": "Im Backup deines Handys", "p": "Das Backup deines Handys bringt sie auf ein neues Handy zurück." }
         ],
         "faq": []
       },
       "family": {
         "lead": "Holt die ganze Familie dazu, gebt allen eine Farbe und fügt die Kinder hinzu, die noch kein Handy haben.",
         "benefits": [
-          {
-            "t": "In Sekunden eingeladen",
-            "p": "Ein sechsstelliger Code, ein Link oder ein QR-Code."
-          },
-          {
-            "t": "Eine Farbe für jeden",
-            "p": "Auf einen Blick sehen, wessen Termin es ist."
-          },
-          {
-            "t": "Mehr als eine Gruppe",
-            "p": "Eure Familie, die Großeltern, die Fußballmannschaft: bis zu fünf mit einem Konto."
-          }
+          { "t": "In Sekunden eingeladen", "p": "Ein sechsstelliger Code, ein Link oder ein QR-Code." },
+          { "t": "Eine Farbe für jeden", "p": "Auf einen Blick sehen, wessen Termin es ist." },
+          { "t": "Mehr als eine Gruppe", "p": "Eure Familie, die Großeltern, die Fußballmannschaft: bis zu fünf mit einem Konto." }
         ],
         "faq": []
       }

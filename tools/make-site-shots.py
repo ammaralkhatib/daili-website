@@ -1,38 +1,32 @@
 #!/usr/bin/env python3
-"""Turn the store pipeline's plain phone captures into the site's screenshots.
+"""Turn the app's plain screenshots into the site's pictures.
 
-    python3 tools/make-site-shots.py            # every locale in SHOT_LOCALE
-    python3 tools/make-site-shots.py de fr      # just these site locales
-    python3 tools/make-site-shots.py --check    # measure, write nothing
-    python3 tools/make-site-shots.py --only shot-recipes   # one screen, every locale
-    python3 tools/make-site-shots.py --from-help           # HELP_SHOT_SOURCES instead
-    python3 tools/make-site-shots.py --watch               # WATCH_SHOT_SOURCES instead
+    python3 tools/make-site-shots.py --app <dir>            # the phone screens, every locale
+    python3 tools/make-site-shots.py --app <dir> de fr      # just these site locales
+    python3 tools/make-site-shots.py --app <dir> --only shot-recipes
+    python3 tools/make-site-shots.py --watch <dir>          # the Apple Watch, every locale
 
-Reads  ../store-shots/raw/<store-locale>/<01-dashboard…10-recipes>.png
-Writes static/assets/img/shots/<site-locale>/<shot-*>.webp   (640 px wide)
+--app reads <dir>/<site-locale>/<shot-…>.png, made in familyplanner-app by
+`tool/site-shots.sh shots <dir> all` (the real app with the demo family, one
+picture per name in APP_SHOTS), and writes
+static/assets/img/shots/<site-locale>/<shot-…>.webp, 640 px wide.
 
---from-help reads static/help/media/<site-locale>/<id>.webp instead (the Help
-center's pictures, for screens the store pipeline has no capture of, see
-HELP_SHOT_SOURCES) and needs no store-shots sibling. A locale without the help
-picture is skipped and falls back to shots/en/ like any missing screenshot.
+--watch reads <dir>/<store-locale>/<1-up-next…>.png (familyplanner-app's
+tool/watch-shots.sh, ../store-listings/watch-shots; 416 x 496) and lays each one
+into Apple's own watch picture (WATCH_FRAME, "Product Bezels" from
+developer.apple.com/design/resources). Apple's rules for that picture: use it as
+it is, never tilt, crop, cover, recolour or shadow it, and never pass the empty
+frame on. So only the finished picture is saved here; the frame file stays out
+of this repo.
 
---watch reads ../store-listings/watch-shots/<store-locale>/<1-up-next…>.png
-(the Apple Watch store captures, 416 × 496, see WATCH_SHOT_SOURCES) and writes
-them 320 px wide. A store locale with no watch folder is a problem, like a
-missing store capture.
+The output is **committed**: the build must succeed on a machine that has none
+of the sources, so this script runs by hand when the captures change and never
+as part of `npm run build`. A locale without captures falls back to shots/en/.
 
-The output is **committed**. The build must succeed on a machine that has no
-store-shots/ sibling, so this script runs by hand when the captures change and
-never as part of `npm run build`.
-
-Pillow is the only dependency, and it is the one ../store-shots/ already needs
-(`pip3 install pillow`). This is Python rather than part of build.mjs because
-Node's standard library has no image support and this repo has no npm
-dependencies — see README.
-
-The locale map and the raw-name → site-name map are read out of site.config.mjs
-so there is exactly one copy of each. If the regex stops matching, the script
-fails loudly rather than quietly converting nothing.
+Pillow is the only dependency. This is Python rather than part of build.mjs
+because Node's standard library has no image support and this repo has no npm
+dependencies (see README). The names come out of site.config.mjs, so there is
+one copy of each; if the regex stops matching, the script fails loudly.
 """
 
 import argparse
@@ -41,159 +35,128 @@ import sys
 from pathlib import Path
 
 try:
-    from PIL import Image
+    from PIL import Image, ImageDraw
 except ImportError:
     sys.exit("Pillow is missing.  pip3 install pillow")
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "site.config.mjs"
-RAW = ROOT.parent / "store-shots" / "raw"
-HELP_MEDIA = ROOT / "static" / "help" / "media"
-WATCH_RAW = ROOT.parent / "store-listings" / "watch-shots"
-WATCH_WIDTH = 320      # the watch is 158 px wide on the page; 2× is enough
 OUT = ROOT / "static" / "assets" / "img" / "shots"
 
-WIDTH = 640            # the intrinsic width the site has always used
-# The help pictures are 720 × 1564, a hair shorter than the store captures
-# (640 × 1390.2 at our width). They are scaled to the store shots' exact size,
-# so IMAGE_SIZES['shot-'] stays one size: a 0.06 % stretch nobody can see.
-HELP_SIZE = (640, 1391)
+SIZE = (640, 1391)     # IMAGE_SIZES['shot-']
 QUALITY = 80           # webp
 BUDGET = 45 * 1024     # per-file size budget
 MIN_QUALITY = 65       # the fallback: a file over budget steps down to here, 5 at a time
 
+WATCH_FRAME = (Path.home() / "Claude/Projects/Family Planner/watch-bezel-2026-12-15"
+               / "Apple Watch S11 - 46mm - Aluminum Space Gray + Sport Band Anchor Blue.png")
+WATCH_FRAME_SIZE = (560, 880)
+WATCH_SCREEN = (72, 192, 416, 496)   # x, y, width, height of the frame's opening
+WATCH_SIZE = (336, 528)              # IMAGE_SIZES['shot-watch-']: 2x the page's 168 px
+
+
+def config(name, shape):
+    """The text between `export const <name> = [ or {` and its closing line."""
+    src = CONFIG.read_text(encoding="utf-8")
+    m = re.search(r"export const %s = \%s(.*?)\n\%s;" % (name, *shape), src, re.S)
+    if not m:
+        sys.exit(f"{CONFIG.name}: no `export const {name} = {shape[0]} … {shape[1]};`: it "
+                 f"moved or changed shape, and this script reads it from there.")
+    return re.sub(r"//[^\n]*", "", m.group(1))
+
 
 def js_map(name):
-    """Pull `export const <name> = { … };` out of site.config.mjs.
-
-    A deliberately small parser: both maps it reads are flat string→string
-    literals, and anything else in that shape is a mistake worth failing on.
-    """
-    src = CONFIG.read_text(encoding="utf-8")
-    m = re.search(r"export const %s = \{(.*?)\n\};" % name, src, re.S)
-    if not m:
-        sys.exit(f"{CONFIG.name}: no `export const {name} = {{ … }};` — the map "
-                 f"moved or changed shape, and this script reads it from there.")
-    body = re.sub(r"//[^\n]*", "", m.group(1))          # drop line comments
-    pairs = re.findall(r"['\"]?([\w-]+)['\"]?\s*:\s*'([^']+)'", body)
-    if not pairs:
-        sys.exit(f"{CONFIG.name}: {name} parsed to nothing.")
-    return dict(pairs)
+    pairs = re.findall(r"['\"]?([\w-]+)['\"]?\s*:\s*'([^']+)'", config(name, "{}"))
+    return dict(pairs) or sys.exit(f"{CONFIG.name}: {name} parsed to nothing.")
 
 
-def flatten(im):
-    """The captures are RGBA and opaque; every other image on the site is RGB.
-    Dropping the dead alpha channel saves a few KB and keeps the set uniform.
-    If a capture ever really is transparent, composite it on white rather than
-    letting the page colour show through the middle of a phone screen."""
-    if im.mode not in ("RGBA", "LA", "P"):
-        return im.convert("RGB")
-    im = im.convert("RGBA")
-    bg = Image.new("RGB", im.size, (255, 255, 255))
-    bg.paste(im, mask=im.getchannel("A"))
-    return bg
+def js_list(name):
+    items = re.findall(r"'([^']+)'", config(name, "[]"))
+    return items or sys.exit(f"{CONFIG.name}: {name} parsed to nothing.")
+
+
+def phone(src):
+    with Image.open(src) as im:
+        return im.convert("RGB").resize(SIZE, Image.LANCZOS)
+
+
+def opening(frame):
+    """White where the frame's screen shows. The capture is a full rectangle and
+    its corners would stick out past the round case, so everything the empty
+    ground around the watch reaches is taken off."""
+    ground = frame.getchannel("A").point(lambda a: 0 if a >= 250 else 255)
+    for corner in ((0, 0), (WATCH_FRAME_SIZE[0] - 1, 0)):
+        ImageDraw.floodfill(ground, corner, 0)
+    return ground
+
+
+def watch(src, frame, mask):
+    x, y, w, h = WATCH_SCREEN
+    with Image.open(src) as im:
+        if im.size != (w, h):
+            sys.exit(f"{src} is {im.size}, the watch's screen is {(w, h)}")
+        screen = Image.new("RGBA", WATCH_FRAME_SIZE)
+        screen.paste(im.convert("RGBA"), (x, y))
+    out = Image.new("RGBA", WATCH_FRAME_SIZE)
+    out.paste(screen, (0, 0), mask)
+    out.alpha_composite(frame)
+    return out.resize(WATCH_SIZE, Image.LANCZOS)
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("locales", nargs="*", help="site locales; default: all mapped")
-    ap.add_argument("--check", action="store_true", help="measure, write nothing")
-    ap.add_argument("--only", action="append", metavar="SHOT",
-                    help="convert only this site name (e.g. shot-recipes); repeatable. "
-                         "A new screen then does not re-encode the committed ones.")
-    ap.add_argument("--from-help", action="store_true",
-                    help="read the Help center's pictures (HELP_SHOT_SOURCES), not the store captures")
-    ap.add_argument("--watch", action="store_true",
-                    help="read the Apple Watch captures (WATCH_SHOT_SOURCES), not the phone ones")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    src = ap.add_mutually_exclusive_group(required=True)
+    src.add_argument("--app", type=Path, metavar="DIR", help="the phone screens")
+    src.add_argument("--watch", type=Path, metavar="DIR", help="the Apple Watch screens")
+    ap.add_argument("locales", nargs="*", help="site locales; default: every one in SHOT_LOCALE")
+    ap.add_argument("--only", action="append", metavar="SHOT", help="just this site name; repeatable")
     args = ap.parse_args()
-    if args.from_help and args.watch:
-        sys.exit("--from-help and --watch are two different sources; pick one.")
 
     shot_locale = js_map("SHOT_LOCALE")
-    sources = js_map("HELP_SHOT_SOURCES" if args.from_help
-                     else "WATCH_SHOT_SOURCES" if args.watch else "SHOT_SOURCES")
+    sources = js_map("WATCH_SHOT_SOURCES") if args.watch else {n: n for n in js_list("APP_SHOTS")}
     if args.only:
         missing = [s for s in args.only if s not in sources.values()]
         if missing:
-            sys.exit(f"not in SHOT_SOURCES: {', '.join(missing)}")
+            sys.exit(f"not a site picture: {', '.join(missing)}")
         sources = {raw: name for raw, name in sources.items() if name in args.only}
-
     wanted = args.locales or list(shot_locale)
     unknown = [loc for loc in wanted if loc not in shot_locale]
     if unknown:
-        sys.exit(f"not in SHOT_LOCALE: {', '.join(unknown)}\n"
-                 f"mapped locales: {', '.join(shot_locale)}")
+        sys.exit(f"not in SHOT_LOCALE: {', '.join(unknown)}")
 
-    raw_root = WATCH_RAW if args.watch else RAW
-    if not args.from_help and not raw_root.is_dir():
-        sys.exit(f"{raw_root} does not exist. This script needs that sibling "
-                 f"checkout; the site build does not.")
+    frame = mask = None
+    if args.watch:
+        frame = Image.open(WATCH_FRAME).convert("RGBA")
+        if frame.size != WATCH_FRAME_SIZE:
+            sys.exit(f"{WATCH_FRAME.name} is {frame.size}, expected {WATCH_FRAME_SIZE}")
+        mask = opening(frame)
 
-    rows, sizes, problems, skipped = [], set(), [], []
+    problems, sizes = [], []
     for loc in wanted:
-        src_dir = HELP_MEDIA / loc if args.from_help else raw_root / shot_locale[loc]
-        if not src_dir.is_dir():
-            (skipped if args.from_help else problems).append(f"{loc}: {src_dir} is missing")
-            continue
-        dest_dir = OUT / loc
-        if not args.check:
-            dest_dir.mkdir(parents=True, exist_ok=True)
+        folder = args.watch / shot_locale[loc] if args.watch else args.app / loc
+        (OUT / loc).mkdir(parents=True, exist_ok=True)
         for raw, name in sources.items():
-            src = src_dir / (f"{raw}.webp" if args.from_help else f"{raw}.png")
-            if not src.is_file():
-                (skipped if args.from_help else problems).append(f"{loc}: {src} is missing")
+            file = folder / f"{raw}.png"
+            if not file.is_file():
+                problems.append(f"{loc}: {file} is missing")
                 continue
-            with Image.open(src) as im:
-                w = WATCH_WIDTH if args.watch else WIDTH
-                size = HELP_SIZE if args.from_help else (w, round(im.height * w / im.width))
-                out = flatten(im).resize(size, Image.LANCZOS)
-            width, height = size
-            sizes.add((width, height))
-            dest = dest_dir / f"{name}.webp"
-            q = QUALITY
-            if not args.check:
+            out = watch(file, frame, mask) if args.watch else phone(file)
+            dest, q = OUT / loc / f"{name}.webp", QUALITY
+            out.save(dest, "WEBP", quality=q, method=6)
+            # A busy screen can land just over budget at 80: only that file
+            # drops quality, the rest of the set keeps 80.
+            while dest.stat().st_size > BUDGET and q > MIN_QUALITY:
+                q -= 5
                 out.save(dest, "WEBP", quality=q, method=6)
-                # A busy screen (the habits room) can land just over budget at
-                # 80. Only that file drops quality; the rest of the set keeps 80.
-                while dest.stat().st_size > BUDGET and q > MIN_QUALITY:
-                    q -= 5
-                    out.save(dest, "WEBP", quality=q, method=6)
-            kb = dest.stat().st_size / 1024 if dest.is_file() else 0.0
-            rows.append((loc, name, f"{width}x{height}", kb, q))
-
-    if rows:
-        print(f"{'locale':<8} {'file':<16} {'intrinsic':<11} {'size':>8}")
-        print("-" * 46)
-        over = lowered = 0
-        for loc, name, dim, kb, q in rows:
-            flag = "  ← over budget" if kb * 1024 > BUDGET else ""
-            over += bool(flag)
-            if q != QUALITY:
-                flag += f"  (quality {q})"
-                lowered += 1
-            print(f"{loc:<8} {name:<16} {dim:<11} {kb:7.1f}K{flag}")
-        print("-" * 46)
-        every = [kb for _, _, _, kb, _ in rows]
-        print(f"{len(rows)} files · {sum(every):.0f}K total · "
-              f"largest {max(every):.1f}K · budget {BUDGET / 1024:.0f}K each")
-        if lowered:
-            print(f"{lowered} file(s) needed a lower quality to fit the budget.")
-        if over:
-            print(f"⚠ {over} file(s) over budget even at quality {MIN_QUALITY} — lower WIDTH.")
-        print(f"\nIntrinsic size produced: "
-              f"{', '.join(f'{w}x{h}' for w, h in sorted(sizes))}")
-        if len(sizes) > 1:
-            print("⚠ the raw captures are not all one aspect ratio; "
-                  "IMAGE_SIZES['shot-'] can only carry one.")
-        key = "shot-watch-" if args.watch else "shot-"
-        print(f"→ site.config.mjs IMAGE_SIZES['{key}'] must say exactly that.")
-
-    if skipped:
-        print("\nNo help picture, falls back to shots/en/:\n" + "\n".join(skipped))
+            kb = dest.stat().st_size / 1024
+            sizes.append(kb)
+            if kb * 1024 > BUDGET:
+                print(f"over budget: {loc}/{name} {kb:.0f}K at quality {q}")
+    if sizes:
+        print(f"{len(sizes)} files, {sum(sizes):.0f}K in all, the largest {max(sizes):.0f}K")
     if problems:
-        print("\n" + "\n".join(problems), file=sys.stderr)
-        return 1
-    return 0
+        print("\n".join(problems), file=sys.stderr)
+    return 1 if problems else 0
 
 
 if __name__ == "__main__":

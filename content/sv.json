@@ -161,41 +161,41 @@
         { "slug": "calendar", "h3": "Kalender", "p": "En gemensam kalender för hela familjen, där alla har sin egen färg.", "t": "Pianolektion", "s": "I dag, 16.30 · Emma" },
         { "slug": "lists", "h3": "Listor", "p": "Skriv upp äpplen i köket, bocka av dem i affären. Alla ser det direkt.", "t": "Bröd", "s": "Avbockat av Marco · nyss" },
         { "slug": "todos", "h3": "Uppgifter", "p": "Sysslor och ärenden med ett namn på, så att inget faller mellan stolarna.", "t": "Slänga soporna", "s": "Noah · i morgon, 08.00" },
-        { "slug": "budget", "h3": "Hushållsbudget", "p": "Se vad som finns kvar den här månaden, vart pengarna tog vägen och vem som är skyldig vem.", "t": "{amount} kvar om dagen", "s": "Livsmedel · 9 dagar kvar" },
-        { "slug": "cycle", "h3": "Menscykel", "p": "En privat menskalender som stannar på din telefon.", "t": "Nästa mens om 8–14 dagar", "s": "Bara du kan se det här" },
-        { "slug": "habits", "h3": "Vanor", "p": "En person i taget, ett helt år av bockar på varje vana. Varje klar dag ger en stjärna.", "t": "Biobesök · 34 / 40", "s": "6 stjärnor till, sen planerar vi" },
-        { "slug": "notes", "h3": "Anteckningar", "p": "Snabba tankar, Wi-Fi-lösenordet, vem som hämtar mormor. Håll en anteckning privat eller dela den med familjen.", "t": "Mormor kommer lördag kl. 15", "s": "Delad med familjen" },
-        { "slug": "recipes", "h3": "Recept", "p": "Spara familjens favoriter, eller importera ett från en video eller ett foto. Skicka ingredienserna till listan med ett tryck.", "t": "Sötsur klibbig tofu", "s": "13 ingredienser · Lägg till i Inköp" },
+        { "slug": "chat", "h3": "Chatt", "p": "Skriv till hela familjen eller bara några av er. Foton, röstmeddelanden och filer också, och bara de som är med i chatten kan läsa dem.", "t": "Jag är på väg hem", "s": "Marco · Familj" },
+        { "slug": "family-map", "h3": "Familjekarta", "p": "Se på en karta vem som är hemma och vem som fortfarande är på väg. Alla bestämmer själva vad de andra får se.", "t": "Emma har kommit till skolan", "s": "Nyss" },
         { "slug": "meal-plan", "h3": "Matsedel", "p": "Planera veckans frukost, lunch och middag, så att ingen frågar vad det blir till middag klockan sex.", "t": "Grönsakscurry", "s": "Middag · måndag" },
+        { "slug": "recipes", "h3": "Recept", "p": "Spara familjens favoriter, eller importera ett från en video eller ett foto. Skicka ingredienserna till listan med ett tryck.", "t": "Sötsur klibbig tofu", "s": "13 ingredienser · Lägg till i Inköp" },
+        { "slug": "habits", "h3": "Vanor", "p": "En person i taget, ett helt år av bockar på varje vana. Varje klar dag ger en stjärna.", "t": "Biobesök · 34 / 40", "s": "6 stjärnor till, sen planerar vi" },
+        { "slug": "voice", "h3": "Bara säg det", "p": "Händerna fulla? Tryck på mikrofonen och säg vad du behöver. Daili lägger det på rätt ställe.", "t": "Tandläkaren är flyttad", "s": "Fredag, 15.00" },
+        { "slug": "notes", "h3": "Anteckningar", "p": "Snabba tankar, Wi-Fi-lösenordet, vem som hämtar mormor. Håll en anteckning privat eller dela den med familjen.", "t": "Mormor kommer lördag kl. 15", "s": "Delad med familjen" },
+        { "slug": "budget", "h3": "Hushållsbudget", "p": "Se vad som finns kvar den här månaden, vart pengarna tog vägen och vem som är skyldig vem.", "t": "{amount} kvar om dagen", "s": "Livsmedel · 9 dagar kvar" },
         { "slug": "birthdays", "h3": "Födelsedagar", "p": "Nedräkning till varje födelsedag i familjen, och en påminnelse i tid för att hinna köpa present.", "t": "Emma fyller 12", "s": "Om 3 dagar och 12 timmar" },
+        { "slug": "shift-plan", "h3": "Skiftschema", "p": "Spara dina skift en gång och tryck sedan på dagarna. Hela familjen ser när du jobbar.", "t": "Morgonskift", "s": "I morgon, 06.00–14.00" },
+        { "slug": "exercise", "h3": "Träning", "p": "Korta övningspass utan redskap, med demovideor och musik. Själv eller tillsammans med barnen.", "t": "Veckomål: 3 dagar", "s": "2 klara, 1 kvar" },
+        { "slug": "focus", "h3": "Fokus", "p": "Jobb eller läxor i rundor, med pauser emellan. Din kompis håller dig sällskap.", "t": "Runda 1 av 2", "s": "12 minuter kvar" },
+        { "slug": "contacts", "h3": "Kontakter", "p": "Läkaren, skolan, barnvakten: spara ett nummer en gång, så har hela familjen det.", "t": "Clara", "s": "Barnvakt · Ring eller skriv" },
+        { "slug": "cycle", "h3": "Menscykel", "p": "En privat menskalender som stannar på din telefon.", "t": "Nästa mens om 8–14 dagar", "s": "Bara du kan se det här" },
         { "slug": "weather", "h3": "Väder", "p": "Dagens väder på startskärmen, så att du vet om barnen behöver jacka.", "t": "Regn från 15.00", "s": "Max 16° · Min 7°" },
-        { "slug": "documents", "h3": "Dokument och foton", "p": "Ett privat valv för pass och viktiga papper, bara på din telefon.", "t": "Pass Lena.pdf", "s": "Stannar på den här telefonen" },
+        { "slug": "documents", "h3": "Dokument och foton", "p": "Ett privat valv för pass och viktiga papper. Det stannar i din telefon tills du väljer att dela en mapp.", "t": "Pass Lena.pdf", "s": "Stannar på den här telefonen" },
         { "slug": "family", "h3": "Familj", "p": "Bjud in alla med en kod, en länk eller en QR-kod, och lägg till barnen som inte har en egen telefon än.", "t": "Emma gick med i familjen Berger", "s": "Nyss" }
       ]
     },
     "calendars": {
       "h3": "Era kalendrar, samlade",
-      "p": "Anslut Google, Outlook eller Apple (iCloud) och ändra deras händelser i Daili — åt båda hållen. Mobilens kalendrar och helgdagar syns också.",
-      "t": "Kalendrar på den här mobilen",
-      "s": "Visas bredvid familjens plan",
-      "apple": {
-        "t": "Apple Kalender",
-        "s": "Synkas åt båda hållen"
-      }
+      "p": "Anslut Google, Outlook eller Apple (iCloud) och ändra deras händelser i Daili, åt båda håll. Kalendrarna i telefonen, en länk från skolan eller klubben, en kalenderfil och helgdagar visas också.",
+      "cards": [
+        { "t": "Google Calendar", "s": "Synkas åt båda hållen" },
+        { "t": "Outlook Kalender", "s": "Synkas åt båda hållen" },
+        { "t": "Apple Kalender (iCloud)", "s": "Synkas åt båda hållen" }
+      ]
     },
     "plus": {
       "eyebrow": "Daili Plus",
       "h2a": "Gå längre med",
       "h2b": "Daili Intelligence",
-      "sub": "Smarta hjälpare som gör videor, foton och idéer till planer, så att ni får mer tid med familjen.",
-      "video": {
-        "h3": "Recept från vilken video som helst",
-        "p": "Klistra in en YouTube-länk. Daili skriver ner ingredienserna och stegen åt dig.",
-        "hd": "Importerat från video",
-        "title": "Krispig kikärtscurry",
-        "t": "12 ingredienser · 6 steg",
-        "s": "Sparat i receptsamlingen"
-      },
+      "sub": "Smarta hjälpare som gör en mening, ett foto eller en video till en plan, så att ni får tid med familjen igen.",
+      "voice": { "h3": "Bara säg det", "p": "”Flytta tandläkaren till fredag klockan 15.” Säg det, så gör Daili det. Innan något ändras eller raderas frågar Daili dig.", "hd": "Du säger", "title": "”Tandläkaren till fredag 15”", "t": "Ändra den här händelsen?", "s": "Daili frågar dig först" },
+      "video": { "h3": "Recept från vilken video som helst", "p": "Klistra in en YouTube-länk. Daili skriver ner ingredienserna och stegen åt dig.", "hd": "Importerat från video", "title": "Krispig kikärtscurry", "t": "12 ingredienser · 6 steg", "s": "Sparat i receptsamlingen" },
       "letter": {
         "h3": "Fota brevet, få datumen",
         "p": "Ta en bild på brevet från skolan. Daili hittar datumen och lägger in dem i kalendern.",
@@ -207,59 +207,31 @@
         ],
         "add": "Lägg till alla 3"
       },
-      "ideas": {
-        "h3": "Middagstips för veckan",
-        "p": "Slut på idéer? Få middagsförslag för hela veckan och lägg till de du gillar i matsedeln.",
-        "hd": "Förslag för torsdag",
-        "title": "Linscurry",
-        "t": "45 min · familjefavorit",
-        "s": "Tryck för att lägga på torsdag",
-        "add": "Lägg i matsedeln"
-      },
-      "fine": "Funktionerna i Daili Plus använder Google Gemini, och bara när du använder dem. Alla familjer får 3 AI-åtgärder i månaden gratis; Daili Plus ger 50, plus 5 GB i Daili-molnet, för €9.99 per år."
+      "cook": { "h3": "Laga mat med det ni har", "p": "Säg vad som finns i kylen, skriv det eller ta ett foto. Daili visar vilka av dina recept som passar och har nya idéer också.", "hd": "Med det du har", "title": "Kikärtspanna med spenat", "t": "Kikärtor, spenat, ris", "s": "Inget saknas", "add": "Laga i dag" },
+      "ideas": { "h3": "Middagstips för veckan", "p": "Slut på idéer? Få middagsförslag för hela veckan och lägg till de du gillar i matsedeln.", "hd": "Förslag för torsdag", "title": "Linscurry", "t": "45 min · familjefavorit", "s": "Tryck för att lägga på torsdag", "add": "Lägg i matsedeln" },
+      "fine": "Daili Intelligence använder Google Gemini, och bara när du använder det. Alla familjer får 3 AI-åtgärder i månaden gratis; Daili Plus ger 50, plus 5 GB i Daili-molnet, för €9.99 per år. Röstkommandon räknas för sig: 5 om dagen gratis, 50 om dagen med Daili Plus."
     },
     "flow": {
       "h2": "Se hur det funkar",
-      "sub": "Fyra vardagsögonblick, från början till slut.",
+      "sub": "Sex vardagsögonblick, från början till slut.",
       "items": [
-        { "t": "Planera veckan", "d": "Lägg in simning för Noah på tisdag. Det dyker upp i varje mobil i familjen, i hans färg." },
-        { "t": "Dela på handlingen", "d": "Marco är i affären och bockar av äpplena. Hemma ser du det direkt, inga dubbelköp." },
-        { "t": "Bocka av uppgifterna", "d": "Noah blir klar med tvätten och bockar av den. Hela familjen ser vad som är kvar." },
+        { "t": "Planera veckan", "d": "Lägg in tandläkaren för Noah. Det dyker upp i varje mobil i familjen, i hans färg." },
+        { "t": "Bara säg det", "d": "Har tandläkaren ringt med en ny tid? Säg det. Daili hittar händelsen, frågar dig och flyttar den." },
+        { "t": "Dela på handlingen", "d": "Skriv upp äpplena, bocka av brödet. Alla ser det direkt, så ingen köper det två gånger." },
+        { "t": "Från middagen till listan", "d": "Linssoppa i kväll? Skicka alla ingredienser till inköpslistan på en gång." },
+        { "t": "Dela upp uppgifterna", "d": "Noah hjälper Marco med soporna och tvätten är klar. Hela familjen ser vad som är kvar." },
         { "t": "Håll en vana", "d": "Stretcha i fem minuter, bocka av, och dagen är klar: en stjärna till för familjebelöningen." }
       ],
       "toasts": [
-        { "t": "Simskola tillagd", "s": "Noah · tisdag 16.30" },
-        { "t": "Marco köpte äpplena", "s": "Inköp · 2 av 7" },
-        { "t": "Noah fixade tvätten", "s": "Hushåll · 1 kvar i dag" },
+        { "t": "Ny händelse för Noah", "s": "Tandläkare · Imorgon 10.00" },
+        { "t": "Tandläkaren är flyttad", "s": "Fredag, 15.00" },
+        { "t": "Brödet är klart", "s": "Alla ser det" },
+        { "t": "Linssoppa", "s": "Nu på inköpslistan" },
+        { "t": "Tvätten är klar", "s": "Hushåll · 4 kvar" },
         { "t": "Stretch klar", "s": "+1 stjärna" }
-      ],
-      "pill": "Sim 16.30"
+      ]
     },
-    "alt": {
-      "p_kitchen": "En mamma och dotter packar en matlåda i köket",
-      "p_market": "Ett par med cyklar på torget",
-      "p_teen": "En tonåring ler mot mobilen bredvid en sovande katt",
-      "p_cake": "En mormor och barnbarn dekorerar en födelsedagstårta",
-      "p_football": "En förälder med apelsinklyftor på barnens fotbollsträning",
-      "p_super": "En pappa och ett litet barn handlar grönsaker",
-      "p_desk": "En tonårstjej vid skrivbordet med mobil och läxor",
-      "p_balcony": "En pappa och dotter vattnar växter på balkongen",
-      "shot-home": "Startskärmen i Daili-appen",
-      "shot-calendar": "Den delade familjekalendern i Daili-appen",
-      "shot-shopping": "En delad inköpslista i Daili-appen",
-      "shot-habits": "Ett år av klara dagar för varje vana i Daili-appen",
-      "shot-notes": "Familjens anteckningar i Daili-appen",
-      "shot-recipes": "Sparade recept i Daili-appen",
-      "shot-mealplan": "Veckans matsedel i Daili-appen",
-      "shot-birthdays": "Kommande födelsedagar i Daili-appen",
-      "shot-todos": "En delad uppgiftslista i Daili-appen",
-      "shot-budget": "En hushållsbudget i Daili-appen",
-      "shot-cycle": "Den privata menskalendern i Daili-appen",
-      "shot-weather": "Väderprognosen i Daili-appen",
-      "shot-documents": "Det privata dokumentvalvet i Daili-appen",
-      "shot-family": "Familjemedlemmarna i Daili-appen",
-      "shot-budget-split": "Dela kostnader i Daili-appen: vem som är skyldig vem, och Markera som betald"
-    },
+    "alt": { "p_kitchen": "En mamma och dotter packar en matlåda i köket", "p_market": "Ett par med cyklar på torget", "p_teen": "En tonåring ler mot mobilen bredvid en sovande katt", "p_cake": "En mormor och barnbarn dekorerar en födelsedagstårta", "p_football": "En förälder med apelsinklyftor på barnens fotbollsträning", "p_super": "En pappa och ett litet barn handlar grönsaker", "p_desk": "En tonårstjej vid skrivbordet med mobil och läxor", "p_balcony": "En pappa och dotter vattnar växter på balkongen", "shot-home": "Startskärmen i Daili-appen", "shot-calendar": "Den delade familjekalendern i Daili-appen", "shot-shopping": "En delad inköpslista i Daili-appen", "shot-habits": "Ett år av klara dagar för varje vana i Daili-appen", "shot-notes": "Familjens anteckningar i Daili-appen", "shot-recipes": "Sparade recept i Daili-appen", "shot-mealplan": "Veckans matsedel i Daili-appen", "shot-birthdays": "Kommande födelsedagar i Daili-appen", "shot-todos": "En delad uppgiftslista i Daili-appen", "shot-budget": "En hushållsbudget i Daili-appen", "shot-cycle": "Den privata menskalendern i Daili-appen", "shot-weather": "Väderprognosen i Daili-appen", "shot-documents": "Det privata dokumentvalvet i Daili-appen", "shot-family": "Familjemedlemmarna i Daili-appen", "shot-budget-split": "Dela kostnader i Daili-appen: vem som är skyldig vem, och Markera som betald", "shot-chat": "Familjechatten i Daili-appen", "shot-map": "Familjekartan i Daili-appen", "shot-voice": "Ett röstkommando i Daili-appen", "shot-shifts": "Skiftschemat i Daili-appen", "shot-exercise": "Övningspass i Daili-appen", "shot-focus": "Fokustimern i Daili-appen", "shot-contacts": "Familjens delade kontakter i Daili-appen", "shot-cookwith": "Laga mat med det ni har i Daili-appen" },
     "screens": {
       "h2": "På varje skärm där hemma",
       "sub": "En blick på handleden, hemskärmen eller köksväggen. Samma familjeplan, överallt.",
@@ -325,66 +297,26 @@
     "eyebrow": "Frågor",
     "h2": "Frågor, besvarade",
     "items": [
-      {
-        "q": "Vad kostar Daili?",
-        "a": "Daili är gratis att använda — kalender, listor, uppgifter, vanor, anteckningar, recept och mer, utan reklam och utan att uppgifter säljs. Daili Plus är valfritt: ett årspris för hela familjen (€9.99 i euroområdet; appen visar priset i din valuta) ger er 50 AI-åtgärder i månaden och 5 GB i Daili-molnet för bilder och inspelningar i anteckningar. Alla familjer får 3 AI-åtgärder i månaden gratis."
-      },
-      {
-        "q": "Finns det en webbversion?",
-        "a": "Ja. Öppna <a href=\"https://app.daili.app\">app.daili.app</a> i vilken webbläsare som helst på datorn och logga in med samma konto. Kalender, listor, matsedel, födelsedagar och familj finns där; foton och dokument stannar i telefonen. Webbappen finns också på 25 språk."
-      },
-      {
-        "q": "Vilka språk talar appen?",
-        "a": "Appen talar 25 språk, fullt ut — även påminnelserna den skickar: svenska, engelska, tyska, franska, spanska, italienska, nederländska, portugisiska, polska, tjeckiska, slovakiska, danska, norska, finska, turkiska, rumänska, bulgariska, grekiska, ukrainska, indonesiska, thailändska, japanska, koreanska och kinesiska (förenklad och traditionell)."
-      },
-      {
-        "q": "Vilka telefoner funkar den på?",
-        "a": "iPhone och Android, från ett och samma delade familjekonto. Allt synkroniseras mellan dem — och med webbappen. Det finns widgetar för hemskärmen på båda, och en app för Apple Watch."
-      },
-      {
-        "q": "Finns det en app för Apple Watch?",
-        "a": "Ja. Se vad som händer härnäst, kvällens middag och nästa födelsedag, bocka av inköp, uppgifter och vanor, och lägg till en vara eller en snabbanteckning med rösten. Klockan behöver en parkopplad iPhone med Daili. <a {help:anywhere-watch}>Mer i hjälpen</a>"
-      },
-      {
-        "q": "Kan mina barn använda den?",
-        "a": "Ja — det är hela poängen. Barn och tonåringar får egen inloggning och ser sina egna uppgifter och tider. De små utan e-postadress får en hanterad profil som en förälder styr och som kan bli en riktig inloggning senare. Föräldrar är administratörer och kan ta bort en profil och dess uppgifter när som helst."
-      },
-      {
-        "q": "Hur bjuder jag in min familj?",
-        "a": "Öppna Familj och tryck på Bjud in medlem. Dela den 6-siffriga koden, QR-koden eller länken — varje kod låter en person gå med i familjen. Barn utan egen telefon behöver inte gå med: lägg till dem med Lägg till barn i stället. <a {help:family-invite}>Mer i hjälpen</a>"
-      },
-      {
-        "q": "Kan jag vara med i fler än en familj?",
-        "a": "Ja. Ett konto kan vara med i upp till 5 familjer eller grupper — hemmet, mor- och farföräldrarna, idrottsföreningen eller skolklassen. Var och en har sin egen kalender och sina egna listor, och du byter med ett tryck. <a {help:family-groups}>Mer i hjälpen</a>"
-      },
-      {
-        "q": "Kan jag hålla saker privata?",
-        "a": "Ja. Slå på Privat händelse för en händelse, Bara jag för en lista eller Privat uppgift för en uppgift, så ser bara du den. Privata saker syns aldrig för resten av familjen — inte i kalendern, inte i listorna och inte under Aktivitet. <a {help:calendar-private}>Mer i hjälpen</a>"
-      },
-      {
-        "q": "Funkar den utan nät?",
-        "a": "Du kan läsa kalendern, listorna och uppgifterna utan uppkoppling, och ändringar synkroniseras så snart du är online igen. Foton och dokument i kassaskåpet är alltid offline — de finns i din telefon."
-      },
-      {
-        "q": "Kan jag ta med min nuvarande kalender?",
-        "a": "Ja. Kalendrarna i din telefon visas bredvid familjekalendern, bara på din enhet. Ansluter du Google, Outlook eller Apple Kalender (iCloud) syns de på alla dina enheter och i webbläsaren — och du väljer vem i familjen som ser vilken. Ställer du en på Tvåvägs sparas det du lägger till, ändrar eller tar bort i Daili även där, och tvärtom. Du kan också lägga till helgdagarna i ditt land. <a {help:calendar-phone-calendars}>Mer i hjälpen</a>"
-      },
-      {
-        "q": "Finns det en familjebudget och en menskalender?",
-        "a": "Ja, båda gratis. Hushållsbudget håller koll på gemensamma utgifter och räkningar och delar kostnader rättvist — utan koppling till banken. Menscykel är bara för dig: den stannar i din telefon och dess säkerhetskopia, aldrig på våra servrar, och ingen annan i familjen kan se den. <a {help:budget-start}>Mer i hjälpen</a>"
-      },
-      {
-        "q": "Fungerar Daili med AI-appar som ChatGPT och Claude?",
-        "a": "Ja. Hitta Daili under Plugins i ChatGPT, eller anslut Daili i Claude eller en annan AI-app som stöder MCP, och fråga sedan vad som händer i dag eller säg vad den ska lägga till, ändra eller radera. Den ser bara den familj eller grupp du väljer — aldrig Hushållsbudget, Menscykel eller andras privata saker. <a {help:anywhere-ai-apps}>Så ansluter du</a>"
-      },
-      {
-        "q": "Var sparas mina uppgifter?",
-        "a": "Din kalender, dina listor och familjens uppgifter ligger på våra servrar i Tyskland (EU). Foton och dokument i kassaskåpet stannar i din telefon, om du inte delar en mapp eller ett album med din familj — då färdas de end-to-end-krypterade och väntar på vår server i högst 30 dagar. Bilder och inspelningar i anteckningar stannar också i telefonen, om du inte väljer Daili-molnet (ingår i Daili Plus), som också lagrar dem i Tyskland. Mer i <a href=\"/privacy.html\">integritetspolicyn</a>."
-      },
-      {
-        "q": "Hur raderar jag mitt konto?",
-        "a": "Öppna Inställningar i appen, tryck på ditt namn och sedan på Radera konto. På webben klickar du på ditt namn och sedan på Radera konto under Konto. Du har 30 dagar på dig att ångra dig: logga in och tryck på Återställ mitt konto. Därefter raderas ditt konto och dina uppgifter för gott. Vill du ha en kopia först? Tryck på Ladda ner mina uppgifter innan du börjar. <a {help:account-delete}>Mer i hjälpen</a>"
-      }
+      { "q": "Vad kostar Daili?", "a": "Daili är gratis att använda — kalender, listor, uppgifter, vanor, anteckningar, recept och mer, utan reklam och utan att uppgifter säljs. Daili Plus är valfritt: ett årspris för hela familjen (€9.99 i euroområdet; appen visar priset i din valuta) ger er 50 AI-åtgärder i månaden och 5 GB i Daili-molnet för bilder och inspelningar i anteckningar. Alla familjer får 3 AI-åtgärder i månaden gratis." },
+      { "q": "Finns det en webbversion?", "a": "Ja. Öppna <a href=\"https://app.daili.app\">app.daili.app</a> i vilken webbläsare som helst på datorn och logga in med samma konto. Kalender, listor, matsedel, födelsedagar och familj finns där; foton och dokument stannar i telefonen. Webbappen finns också på 25 språk." },
+      { "q": "Vilka språk talar appen?", "a": "Appen talar 25 språk, fullt ut — även påminnelserna den skickar: svenska, engelska, tyska, franska, spanska, italienska, nederländska, portugisiska, polska, tjeckiska, slovakiska, danska, norska, finska, turkiska, rumänska, bulgariska, grekiska, ukrainska, indonesiska, thailändska, japanska, koreanska och kinesiska (förenklad och traditionell)." },
+      { "q": "Vilka telefoner funkar den på?", "a": "iPhone och Android, från ett och samma delade familjekonto. Allt synkroniseras mellan dem — och med webbappen. Det finns widgetar för hemskärmen på båda, och en app för Apple Watch." },
+      { "q": "Finns det en app för Apple Watch?", "a": "Ja. Se vad som händer härnäst, kvällens middag och nästa födelsedag, bocka av inköp, uppgifter och vanor, och lägg till en vara eller en snabbanteckning med rösten. Klockan behöver en parkopplad iPhone med Daili. <a {help:anywhere-watch}>Mer i hjälpen</a>" },
+      { "q": "Kan mina barn använda den?", "a": "Ja — det är hela poängen. Barn och tonåringar får egen inloggning och ser sina egna uppgifter och tider. De små utan e-postadress får en hanterad profil som en förälder styr och som kan bli en riktig inloggning senare. Föräldrar är administratörer och kan ta bort en profil och dess uppgifter när som helst." },
+      { "q": "Hur bjuder jag in min familj?", "a": "Öppna Familj och tryck på Bjud in medlem. Dela den 6-siffriga koden, QR-koden eller länken — varje kod låter en person gå med i familjen. Barn utan egen telefon behöver inte gå med: lägg till dem med Lägg till barn i stället. <a {help:family-invite}>Mer i hjälpen</a>" },
+      { "q": "Kan jag vara med i fler än en familj?", "a": "Ja. Ett konto kan vara med i upp till 5 familjer eller grupper — hemmet, mor- och farföräldrarna, idrottsföreningen eller skolklassen. Var och en har sin egen kalender och sina egna listor, och du byter med ett tryck. <a {help:family-groups}>Mer i hjälpen</a>" },
+      { "q": "Kan jag hålla saker privata?", "a": "Ja. Slå på Privat händelse för en händelse, Bara jag för en lista eller Privat uppgift för en uppgift, så ser bara du den. Privata saker syns aldrig för resten av familjen — inte i kalendern, inte i listorna och inte under Aktivitet. <a {help:calendar-private}>Mer i hjälpen</a>" },
+      { "q": "Vem kan läsa familjechatten?", "a": "Bara de som är med i den. Meddelanden, foton och filer är end-to-end-krypterade, så inte ens vi kan läsa dem. Föräldrar ser bara de chattar de själva är med i, och de kan stänga av chatten för ett barn. <a {help:chat-basics}>Mer i hjälpen</a>" },
+      { "q": "Kan alla se var jag är?", "a": "Bara om du vill det. Familjekartan är avstängd tills du slår på den, och bara de som delar sin egen plats ser varandra. Du väljer din exakta plats eller bara orten, och du kan pausa eller sluta när som helst. Ingen kan slå på den åt dig, och Daili kan inte läsa din position. <a {help:family-location}>Mer i hjälpen</a>" },
+      { "q": "Funkar den utan nät?", "a": "Du kan läsa kalendern, listorna och uppgifterna utan uppkoppling, och ändringar synkroniseras så snart du är online igen. Foton och dokument i kassaskåpet är alltid offline — de finns i din telefon." },
+      { "q": "Kan jag ta med min nuvarande kalender?", "a": "Ja. Kalendrarna i din telefon visas bredvid familjekalendern, bara på din enhet. Ansluter du Google, Outlook eller Apple Kalender (iCloud) syns de på alla dina enheter och i webbläsaren — och du väljer vem i familjen som ser vilken. Ställer du en på Tvåvägs sparas det du lägger till, ändrar eller tar bort i Daili även där, och tvärtom. Du kan också lägga till helgdagarna i ditt land. <a {help:calendar-phone-calendars}>Mer i hjälpen</a>" },
+      { "q": "Finns det en familjebudget och en menskalender?", "a": "Ja, båda gratis. Hushållsbudget håller koll på gemensamma utgifter och räkningar och delar kostnader rättvist — utan koppling till banken. Menscykel är bara för dig: den stannar i din telefon och dess säkerhetskopia, aldrig på våra servrar, och ingen annan i familjen kan se den. <a {help:budget-start}>Mer i hjälpen</a>" },
+      { "q": "Jag jobbar skift. Kan Daili hjälpa?", "a": "Ja. Öppna kalendern, tryck på ”Vy” och sedan på ”Skiftschema”. Spara ditt morgon-, kvälls- eller nattskift en gång och tryck sedan på dagarna. Varje skift blir en händelse som hela familjen kan se. <a {help:calendar-shift-plan}>Mer i hjälpen</a>" },
+      { "q": "Kan jag lägga till saker med rösten?", "a": "Ja. Tryck på mikrofonen på Hem och säg det, till exempel ”Äpplen och bröd på inköpslistan” eller ”Flytta tandläkaren till fredag klockan 15”. Daili frågar innan något ändras eller raderas. Vuxna kan göra det 5 gånger om dagen gratis och 50 gånger om dagen med Daili Plus. <a {help:start-voice-commands}>Mer i hjälpen</a>" },
+      { "q": "Måste jag använda AI?", "a": "Nej. Kalendern, listorna och allt annat fungerar utan. AI körs bara när du trycker på en AI-knapp eller säger ett röstkommando, och då skickas bara det som behövs för just det till Google Gemini." },
+      { "q": "Fungerar Daili med AI-appar som ChatGPT och Claude?", "a": "Ja. Hitta Daili under Plugins i ChatGPT, eller anslut Daili i Claude eller en annan AI-app som stöder MCP, och fråga sedan vad som händer i dag eller säg vad den ska lägga till, ändra eller radera. Den ser bara den familj eller grupp du väljer — aldrig Hushållsbudget, Menscykel eller andras privata saker. <a {help:anywhere-ai-apps}>Så ansluter du</a>" },
+      { "q": "Var sparas mina uppgifter?", "a": "Din kalender, dina listor och familjens uppgifter ligger på våra servrar i Tyskland (EU). Foton och dokument i kassaskåpet stannar i din telefon, om du inte delar en mapp eller ett album med din familj — då färdas de end-to-end-krypterade och väntar på vår server i högst 30 dagar. Bilder och inspelningar i anteckningar stannar också i telefonen, om du inte väljer Daili-molnet (ingår i Daili Plus), som också lagrar dem i Tyskland. Mer i <a href=\"/privacy.html\">integritetspolicyn</a>." },
+      { "q": "Hur raderar jag mitt konto?", "a": "Öppna Inställningar i appen, tryck på ditt namn och sedan på Radera konto. På webben klickar du på ditt namn och sedan på Radera konto under Konto. Du har 30 dagar på dig att ångra dig: logga in och tryck på Återställ mitt konto. Därefter raderas ditt konto och dina uppgifter för gott. Vill du ha en kopia först? Tryck på Ladda ner mina uppgifter innan du börjar. <a {help:account-delete}>Mer i hjälpen</a>" }
     ]
   },
 
@@ -419,255 +351,196 @@
     "close": "Stäng",
     "questions": "Frågor",
     "pages": {
-      "budget": {
-        "lead": "En hushållsbudget som förblir enkel. Sätt en gräns, lägg till en utgift med några tryck och vet alltid vad som finns kvar.",
-        "benefits": [
-          {
-            "t": "Vad som finns kvar, med en blick",
-            "p": "Per dag och per kategori, och hur den här månaden står sig mot förra."
-          },
-          {
-            "t": "Allt som upprepas, på en skärm",
-            "p": "Hyra, prenumerationer, lön. Stoppa en med ett enda tryck."
-          },
-          {
-            "t": "Dela gemensamma kostnader",
-            "p": "Daili räknar ut vem som är skyldig vem, och ni gör upp i appen."
-          },
-          {
-            "t": "Du väljer vem som ser den",
-            "p": "Hela familjen, några personer eller bara du."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Måste jag koppla min bank?",
-            "a": "Nej. Du lägger själv in vad du spenderar, och Daili ber aldrig om dina bankuppgifter."
-          },
-          {
-            "q": "Kan jag använda den utan internet?",
-            "a": "Ja, du kan se din budget offline. En utgift som inte kunde skickas stannar på din telefon, redo att skickas när du är online igen."
-          }
-        ]
-      },
-      "cycle": {
-        "lead": "Följ din menscykel utan att dela den med någon. Ingen i familjen kan se den, eller se att du använder den.",
-        "benefits": [
-          {
-            "t": "Stannar på din telefon",
-            "p": "Dina cykeldata skickas aldrig till servrarna hos Daili."
-          },
-          {
-            "t": "Ärliga förutsägelser",
-            "p": "Daili visar ett spann av dagar, inte ett exakt datum."
-          },
-          {
-            "t": "Diskreta påminnelser",
-            "p": "Låsskärmen säger bara att du har en påminnelse, om du inte väljer något annat."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Är det här en medicinsk app?",
-            "a": "Nej. Den hjälper dig att hålla koll. Den ger inga medicinska råd och inga råd om preventivmedel."
-          }
-        ]
-      },
-      "habits": {
-        "lead": "Vanor för en person i taget, med ett helt år av klara dagar för varje vana. Varje klar dag ger en stjärna till er familjebelöning.",
-        "benefits": [
-          {
-            "t": "En person i taget",
-            "p": "Byt mellan familjemedlemmarna och se varje persons vanor."
-          },
-          {
-            "t": "Ett år av klara dagar",
-            "p": "Varje vana visar hela året, en ruta för varje dag."
-          },
-          {
-            "t": "Familjebelöningar",
-            "p": "Välj en belöning, som ett biobesök. När stjärnorna har fyllt den planerar ni den i kalendern."
-          }
-        ],
-        "faq": []
-      },
       "calendar": {
         "lead": "Alla ser vad som är på gång, och alla kan lägga till. Återkommande händelser, påminnelser och din Google-, Outlook- eller Apple-kalender direkt bredvid familjens planering, synkade åt båda hållen.",
         "benefits": [
-          {
-            "t": "Upprepas som livet gör",
-            "p": "Piano varje vecka, simning varannan fredag, en kontroll en gång om året."
-          },
-          {
-            "t": "Påminnelser till rätt personer",
-            "p": "Sätt namn på en händelse, så går påminnelsen till dem."
-          },
-          {
-            "t": "Dina andra kalendrar också",
-            "p": "Anslut Google, Outlook eller Apple och ändra deras händelser i Daili, åt båda hållen. Dina telefonkalendrar syns också."
-          }
+          { "t": "Upprepas som livet gör", "p": "Piano varje vecka, simning varannan fredag, en kontroll en gång om året." },
+          { "t": "Påminnelser till rätt personer", "p": "Sätt namn på en händelse, så går påminnelsen till dem." },
+          { "t": "Dina andra kalendrar också", "p": "Anslut Google, Outlook eller Apple och ändra deras händelser i Daili, åt båda hållen. Dina telefonkalendrar syns också." }
         ],
         "faq": []
       },
       "lists": {
         "lead": "Inköpslistor som hela familjen fyller i, sorterade i kategorier, med det ni har köpt förut som förslag medan du skriver.",
         "benefits": [
-          {
-            "t": "Sorterat som i affären",
-            "p": "Varorna hamnar i kategorier, så du går genom affären en gång."
-          },
-          {
-            "t": "Privata listor också",
-            "p": "Ha en lista bara för dig själv, i samma app."
-          },
-          {
-            "t": "Direkt från ett recept",
-            "p": "Skicka ett recepts ingredienser till listan på en gång."
-          }
+          { "t": "Sorterat som i affären", "p": "Varorna hamnar i kategorier, så du går genom affären en gång." },
+          { "t": "Privata listor också", "p": "Ha en lista bara för dig själv, i samma app." },
+          { "t": "Direkt från ett recept", "p": "Skicka ett recepts ingredienser till listan på en gång." }
         ],
         "faq": []
       },
       "todos": {
         "lead": "Ge en uppgift till en person eller till flera, lägg till en påminnelse och se vad som är klart.",
         "benefits": [
-          {
-            "t": "Ge den till vem som helst",
-            "p": "En person, några stycken eller ett barn utan egen telefon."
-          },
-          {
-            "t": "En knuff i rätt tid",
-            "p": "En påminnelse på dagen, eller innan."
-          },
-          {
-            "t": "Privata uppgifter",
-            "p": "Vissa uppgifter ser bara du."
-          }
+          { "t": "Ge den till vem som helst", "p": "En person, några stycken eller ett barn utan egen telefon." },
+          { "t": "En knuff i rätt tid", "p": "En påminnelse på dagen, eller innan." },
+          { "t": "Privata uppgifter", "p": "Vissa uppgifter ser bara du." }
         ],
         "faq": []
       },
-      "notes": {
-        "lead": "Skriv ner det på två sekunder, och behåll det för dig själv eller dela det med familjen.",
+      "chat": {
+        "lead": "En chatt bara för er familj, precis bredvid kalendern och listorna.",
         "benefits": [
-          {
-            "t": "Snabbt att skriva",
-            "p": "En rubrik och en anteckning, inget som är i vägen."
-          },
-          {
-            "t": "Privat eller delad",
-            "p": "Du bestämmer för varje anteckning."
-          },
-          {
-            "t": "Hitta den igen",
-            "p": "Fäst de viktiga och filtrera dem efter tagg."
-          }
+          { "t": "Hela familjen eller bara några", "p": "Familjechatten finns redan. Gör en grupp för föräldrarna, eller för en överraskningsfest." },
+          { "t": "Foton, röstmeddelanden, filer", "p": "Prata i upp till fem minuter, eller skicka brevet från skolan som fil." },
+          { "t": "Bara ni kan läsa", "p": "Meddelandena är end-to-end-krypterade. Inte ens Daili kan läsa dem." }
+        ],
+        "faq": [
+          { "q": "Kan mitt barn använda chatten?", "a": "Ja, med egen inloggning. En förälder kan stänga av chatten för ett barn när som helst." },
+          { "q": "Finns chatten på webben också?", "a": "Nej. Chatten fungerar i appen på mobiler och surfplattor." }
+        ]
+      },
+      "family-map": {
+        "lead": "En karta för familjen. Den är avstängd tills du slår på den, och du kan pausa eller sluta när som helst.",
+        "benefits": [
+          { "t": "Du bestämmer vad andra ser", "p": "Din exakta plats, eller bara orten." },
+          { "t": "Vet när de är framme", "p": "Spara hemmet, skolan eller träningen och få ett meddelande när någon kommer eller går." },
+          { "t": "Daili kan inte titta", "p": "Din position är krypterad. Bara de i familjen som också delar sin egen kan se den." }
+        ],
+        "faq": [
+          { "q": "Kan jag slå på den för mitt barn?", "a": "Nej. Du frågar, och ditt barn säger ja i sin egen telefon. Barnet ser alltid att familjen kan se det." }
+        ]
+      },
+      "meal-plan": {
+        "lead": "Frukost, lunch och middag för veckan, från era recept eller bara inskrivet.",
+        "benefits": [
+          { "t": "Hela veckan", "p": "Se alla måltider på en gång." },
+          { "t": "Från era recept", "p": "Välj ett sparat recept för vilken dag som helst." },
+          { "t": "Inköpen klara", "p": "Skicka ingredienserna från veckans recept till inköpslistan." }
         ],
         "faq": []
       },
       "recipes": {
         "lead": "Alla familjens recept på ett ställe, redo för matsedeln och inköpslistan.",
         "benefits": [
-          {
-            "t": "Importera ett recept",
-            "p": "Från en webbsida, en YouTube-video eller ett foto av en sida i en kokbok."
-          },
-          {
-            "t": "Ingredienserna till listan",
-            "p": "Skicka dem till inköpslistan på en gång."
-          },
-          {
-            "t": "Egna taggar",
-            "p": "Sortera recepten med familjens egna etiketter, som Fest eller Glutenfritt."
-          }
+          { "t": "Importera ett recept", "p": "Från en webbsida, en YouTube-video eller ett foto av en sida i en kokbok." },
+          { "t": "Ingredienserna till listan", "p": "Skicka dem till inköpslistan på en gång." },
+          { "t": "Egna taggar", "p": "Sortera recepten med familjens egna etiketter, som Fest eller Glutenfritt." }
         ],
         "faq": []
       },
-      "meal-plan": {
-        "lead": "Frukost, lunch och middag för veckan, från era recept eller bara inskrivet.",
+      "habits": {
+        "lead": "Vanor för en person i taget, med ett helt år av klara dagar för varje vana. Varje klar dag ger en stjärna till er familjebelöning.",
         "benefits": [
-          {
-            "t": "Hela veckan",
-            "p": "Se alla måltider på en gång."
-          },
-          {
-            "t": "Från era recept",
-            "p": "Välj ett sparat recept för vilken dag som helst."
-          },
-          {
-            "t": "Inköpen klara",
-            "p": "Skicka ingredienserna från veckans recept till inköpslistan."
-          }
+          { "t": "En person i taget", "p": "Byt mellan familjemedlemmarna och se varje persons vanor." },
+          { "t": "Ett år av klara dagar", "p": "Varje vana visar hela året, en ruta för varje dag." },
+          { "t": "Familjebelöningar", "p": "Välj en belöning, som ett biobesök. När stjärnorna har fyllt den planerar ni den i kalendern." }
         ],
         "faq": []
+      },
+      "voice": {
+        "lead": "Säg det när händerna är fulla. Daili lägger in det åt dig och frågar innan något ändras eller raderas.",
+        "benefits": [
+          { "t": "Lägg till med en mening", "p": "Händelser, uppgifter, inköp, anteckningar och måltider." },
+          { "t": "Ändra också", "p": "”Flytta tandläkaren till fredag klockan 15.” Daili visar ändringen, och du säger ja." },
+          { "t": "Bara orden skickas", "p": "Texten går till Google Gemini, aldrig inspelningen av din röst." }
+        ],
+        "faq": [
+          { "q": "Hur ofta kan jag använda det?", "a": "5 gånger om dagen gratis, 50 gånger om dagen med Daili Plus. Röstkommandon är för vuxna och kräver internet." }
+        ]
+      },
+      "notes": {
+        "lead": "Skriv ner det på två sekunder, och behåll det för dig själv eller dela det med familjen.",
+        "benefits": [
+          { "t": "Snabbt att skriva", "p": "En rubrik och en anteckning, inget som är i vägen." },
+          { "t": "Privat eller delad", "p": "Du bestämmer för varje anteckning." },
+          { "t": "Hitta den igen", "p": "Fäst de viktiga och filtrera dem efter tagg." }
+        ],
+        "faq": []
+      },
+      "budget": {
+        "lead": "En hushållsbudget som förblir enkel. Sätt en gräns, lägg till en utgift med några tryck och vet alltid vad som finns kvar.",
+        "benefits": [
+          { "t": "Vad som finns kvar, med en blick", "p": "Per dag och per kategori, och hur den här månaden står sig mot förra." },
+          { "t": "Allt som upprepas, på en skärm", "p": "Hyra, prenumerationer, lön. Stoppa en med ett enda tryck." },
+          { "t": "Dela gemensamma kostnader", "p": "Daili räknar ut vem som är skyldig vem, och ni gör upp i appen." },
+          { "t": "Du väljer vem som ser den", "p": "Hela familjen, några personer eller bara du." }
+        ],
+        "faq": [
+          { "q": "Måste jag koppla min bank?", "a": "Nej. Du lägger själv in vad du spenderar, och Daili ber aldrig om dina bankuppgifter." },
+          { "q": "Kan jag använda den utan internet?", "a": "Ja, du kan se din budget offline. En utgift som inte kunde skickas stannar på din telefon, redo att skickas när du är online igen." }
+        ]
       },
       "birthdays": {
         "lead": "Missa aldrig en födelsedag igen. Daili räknar ner och påminner dig i god tid så att du hinner planera.",
         "benefits": [
-          {
-            "t": "Alla födelsedagar på ett ställe",
-            "p": "Familj, vänner, mor- och farföräldrar, och bemärkelsedagar också."
-          },
-          {
-            "t": "En påminnelse i tid",
-            "p": "Tillräckligt tidigt för att hinna köpa present."
-          },
-          {
-            "t": "Importera från kontakter",
-            "p": "Lägg till födelsedagarna som telefonen redan känner till."
-          }
+          { "t": "Alla födelsedagar på ett ställe", "p": "Familj, vänner, mor- och farföräldrar, och bemärkelsedagar också." },
+          { "t": "En påminnelse i tid", "p": "Tillräckligt tidigt för att hinna köpa present." },
+          { "t": "Importera från kontakter", "p": "Lägg till födelsedagarna som telefonen redan känner till." }
         ],
         "faq": []
+      },
+      "shift-plan": {
+        "lead": "För alla som jobbar skift. Planera månaden genom att trycka på dagar, så ser familjen det i kalendern.",
+        "benefits": [
+          { "t": "Skiften sparade en gång", "p": "Morgon, kväll, natt: vart och ett med egna tider, färg och påminnelse." },
+          { "t": "Familjen ser det också", "p": "Varje skift blir en händelse i familjekalendern." },
+          { "t": "På datorn också", "p": "Planera månaden på app.daili.app om du gillar en stor skärm." }
+        ],
+        "faq": []
+      },
+      "exercise": {
+        "lead": "Korta övningspass för hemma, utan redskap. Välj ett, tryck på Starta och häng med.",
+        "benefits": [
+          { "t": "Du ser hur man gör", "p": "En kort demovideo, gjord med AI, visar varje övning. Musik spelas om du vill." },
+          { "t": "Lätt, medel eller svår", "p": "Daili frågar hur det gick och kan föreslå en annan nivå." },
+          { "t": "Ett mål för veckan", "p": "Se dina minuter, dina dagar och dina veckor i rad." }
+        ],
+        "faq": []
+      },
+      "focus": {
+        "lead": "En timer för jobb eller läxor, med pauser emellan och en kompis som stannar hos dig.",
+        "benefits": [
+          { "t": "Rundor som passar dig", "p": "Kort, klassisk eller lång, eller dina egna minuter." },
+          { "t": "Riktiga pauser", "p": "Ett ljud säger till när tiden är slut. Nästa runda väntar tills du är redo." },
+          { "t": "På din låsskärm", "p": "På iPhone ser du tiden som är kvar utan att öppna appen." }
+        ],
+        "faq": []
+      },
+      "contacts": {
+        "lead": "Familjens viktiga nummer på ett ställe, i varje mobil.",
+        "benefits": [
+          { "t": "Sparat en gång, finns för alla", "p": "Läkaren, skolan, grannen med extranyckeln." },
+          { "t": "Ett tryck för att ringa", "p": "Eller skicka ett meddelande, eller få vägbeskrivning." },
+          { "t": "Favoriter överst", "p": "Ge en stjärna till numren ni behöver oftast." }
+        ],
+        "faq": []
+      },
+      "cycle": {
+        "lead": "Följ din menscykel utan att dela den med någon. Ingen i familjen kan se den, eller se att du använder den.",
+        "benefits": [
+          { "t": "Stannar på din telefon", "p": "Dina cykeldata skickas aldrig till servrarna hos Daili." },
+          { "t": "Ärliga förutsägelser", "p": "Daili visar ett spann av dagar, inte ett exakt datum." },
+          { "t": "Diskreta påminnelser", "p": "Låsskärmen säger bara att du har en påminnelse, om du inte väljer något annat." }
+        ],
+        "faq": [
+          { "q": "Är det här en medicinsk app?", "a": "Nej. Den hjälper dig att hålla koll. Den ger inga medicinska råd och inga råd om preventivmedel." }
+        ]
       },
       "weather": {
         "lead": "Dagens väder precis där du planerar dagen, i °C eller °F.",
         "benefits": [
-          {
-            "t": "Direkt på startskärmen",
-            "p": "Ingen annan app att öppna."
-          },
-          {
-            "t": "Vet när regnet kommer",
-            "p": "Väder-rutan säger när regnet börjar, och prognosen sträcker sig 10 dagar framåt."
-          },
-          {
-            "t": "Väder för dina händelser",
-            "p": "Dagens händelser visar vilket väder de får."
-          }
+          { "t": "Direkt på startskärmen", "p": "Ingen annan app att öppna." },
+          { "t": "Vet när regnet kommer", "p": "Väder-rutan säger när regnet börjar, och prognosen sträcker sig 10 dagar framåt." },
+          { "t": "Väder för dina händelser", "p": "Dagens händelser visar vilket väder de får." }
         ],
         "faq": []
       },
       "documents": {
-        "lead": "Ha viktiga papper och foton nära till hands, utan att ladda upp dem någonstans.",
+        "lead": "Ha viktiga papper och foton nära. De stannar i din telefon tills du delar dem.",
         "benefits": [
-          {
-            "t": "Bara på din telefon",
-            "p": "Filerna går aldrig till Dailis servrar, och familjen kan inte se dem."
-          },
-          {
-            "t": "Sorterat i mappar",
-            "p": "Hitta försäkringskortet på några sekunder."
-          },
-          {
-            "t": "I telefonens säkerhetskopia",
-            "p": "Telefonens egen säkerhetskopia kan föra över dem till en ny telefon."
-          }
+          { "t": "I din telefon", "p": "Ingen annan ser dina filer. Delar du en mapp med din familj skickas den end-to-end-krypterad." },
+          { "t": "Sorterat i mappar", "p": "Hitta försäkringskortet på några sekunder." },
+          { "t": "I telefonens säkerhetskopia", "p": "Telefonens egen säkerhetskopia kan föra över dem till en ny telefon." }
         ],
         "faq": []
       },
       "family": {
         "lead": "Ta med hela familjen, ge alla en färg och lägg till barnen som inte har en egen telefon än.",
         "benefits": [
-          {
-            "t": "Bjud in på några sekunder",
-            "p": "En sexsiffrig kod, en länk eller en QR-kod."
-          },
-          {
-            "t": "En färg för alla",
-            "p": "Se direkt vems händelse det är."
-          },
-          {
-            "t": "Mer än en grupp",
-            "p": "Familjen, mor- och farföräldrarna, fotbollslaget: upp till fem med ett konto."
-          }
+          { "t": "Bjud in på några sekunder", "p": "En sexsiffrig kod, en länk eller en QR-kod." },
+          { "t": "En färg för alla", "p": "Se direkt vems händelse det är." },
+          { "t": "Mer än en grupp", "p": "Familjen, mor- och farföräldrarna, fotbollslaget: upp till fem med ett konto." }
         ],
         "faq": []
       }

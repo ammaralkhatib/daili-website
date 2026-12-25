@@ -161,41 +161,41 @@
         { "slug": "calendar", "h3": "Agenda", "p": "Eén gedeelde agenda voor het hele gezin, iedereen in een eigen kleur.", "t": "Pianoles", "s": "Vandaag, 16:30 · Emma" },
         { "slug": "lists", "h3": "Lijsten", "p": "Zet appels op de lijst in de keuken, vink ze af in de winkel. Iedereen ziet het meteen.", "t": "Brood", "s": "Afgevinkt door Marco · net" },
         { "slug": "todos", "h3": "Taken", "p": "Klusjes en taken met een naam erbij, zodat niemand denkt dat de ander het zou doen.", "t": "Vuilnis buitenzetten", "s": "Noah · morgen, 08:00" },
-        { "slug": "budget", "h3": "Budget", "p": "Zie wat er deze maand nog over is, waar het geld heen ging en wie wie wat schuldig is.", "t": "Nog {amount} per dag", "s": "Boodschappen · nog 9 dagen" },
-        { "slug": "cycle", "h3": "Cyclus", "p": "Een privé menstruatiekalender die op je eigen telefoon blijft.", "t": "Menstruatie over 8–14 dagen", "s": "Alleen jij kunt dit zien" },
-        { "slug": "habits", "h3": "Gewoontes", "p": "Eén persoon tegelijk, een heel jaar vol vinkjes bij elke gewoonte. Elke voltooide dag levert een ster op.", "t": "Naar de bioscoop · 34 / 40", "s": "Nog 6 sterren, dan plannen we het" },
-        { "slug": "notes", "h3": "Notities", "p": "Snelle ideeën, het wifi-wachtwoord, wie oma ophaalt. Houd een notitie voor jezelf of deel hem met het gezin.", "t": "Oma komt zaterdag om 15:00", "s": "Gedeeld met het gezin" },
-        { "slug": "recipes", "h3": "Recepten", "p": "Bewaar de favoriete gezinsrecepten, of importeer er een uit een video of foto. Zet de ingrediënten met één tik op je lijst.", "t": "Zoetzure kleverige tofu", "s": "13 ingrediënten · Naar Boodschappen" },
+        { "slug": "chat", "h3": "Chat", "p": "Schrijf naar het hele gezin of naar een paar van jullie. Ook foto's, spraakberichten en bestanden, en alleen de mensen in de chat kunnen ze lezen.", "t": "Ik ben onderweg naar huis", "s": "Marco · Gezin" },
+        { "slug": "family-map", "h3": "Familiekaart", "p": "Zie op één kaart wie er thuis is en wie er nog onderweg is. Iedereen bepaalt zelf wat de anderen zien.", "t": "Emma is op school aangekomen", "s": "Zojuist" },
         { "slug": "meal-plan", "h3": "Menuplanner", "p": "Plan ontbijt, lunch en avondeten voor de hele week, zodat niemand om zes uur vraagt wat we eten.", "t": "Groentecurry", "s": "Avondeten · maandag" },
+        { "slug": "recipes", "h3": "Recepten", "p": "Bewaar de favoriete gezinsrecepten, of importeer er een uit een video of foto. Zet de ingrediënten met één tik op je lijst.", "t": "Zoetzure kleverige tofu", "s": "13 ingrediënten · Naar Boodschappen" },
+        { "slug": "habits", "h3": "Gewoontes", "p": "Eén persoon tegelijk, een heel jaar vol vinkjes bij elke gewoonte. Elke voltooide dag levert een ster op.", "t": "Naar de bioscoop · 34 / 40", "s": "Nog 6 sterren, dan plannen we het" },
+        { "slug": "voice", "h3": "Spreek het in", "p": "Handen vol? Tik op de microfoon en zeg wat je nodig hebt. Daili zet het op de juiste plek.", "t": "Tandarts is verzet", "s": "Vrijdag, 15:00" },
+        { "slug": "notes", "h3": "Notities", "p": "Snelle ideeën, het wifi-wachtwoord, wie oma ophaalt. Houd een notitie voor jezelf of deel hem met het gezin.", "t": "Oma komt zaterdag om 15:00", "s": "Gedeeld met het gezin" },
+        { "slug": "budget", "h3": "Budget", "p": "Zie wat er deze maand nog over is, waar het geld heen ging en wie wie wat schuldig is.", "t": "Nog {amount} per dag", "s": "Boodschappen · nog 9 dagen" },
         { "slug": "birthdays", "h3": "Verjaardagen", "p": "Aftellen naar elke verjaardag in het gezin, en op tijd een herinnering om het cadeau te halen.", "t": "Emma wordt 12", "s": "Over 3 dagen en 12 uur" },
+        { "slug": "shift-plan", "h3": "Dienstrooster", "p": "Sla je diensten één keer op en tik daarna de dagen aan. Het hele gezin ziet wanneer je werkt.", "t": "Vroege dienst", "s": "Morgen, 06:00–14:00" },
+        { "slug": "exercise", "h3": "Training", "p": "Korte oefenrondes zonder materiaal, met voorbeeldvideo's en muziek. Alleen of samen met de kinderen.", "t": "Weekdoel: 3 dagen", "s": "2 gedaan, nog 1" },
+        { "slug": "focus", "h3": "Focus", "p": "Werk of huiswerk in rondes, met pauzes ertussen. Je maatje houdt je gezelschap.", "t": "Ronde 1 van 2", "s": "Nog 12 minuten" },
+        { "slug": "contacts", "h3": "Contacten", "p": "De dokter, de school, de oppas: sla een nummer één keer op en het hele gezin heeft het.", "t": "Clara", "s": "Oppas · Bel of stuur een bericht" },
+        { "slug": "cycle", "h3": "Cyclus", "p": "Een privé menstruatiekalender die op je eigen telefoon blijft.", "t": "Menstruatie over 8–14 dagen", "s": "Alleen jij kunt dit zien" },
         { "slug": "weather", "h3": "Weer", "p": "Het weer van vandaag op je beginscherm, zodat je weet of de kinderen een jas nodig hebben.", "t": "Regen vanaf 15:00", "s": "Max 16° · Min 7°" },
-        { "slug": "documents", "h3": "Documenten en foto's", "p": "Een privékluis voor paspoorten en belangrijke papieren, alleen op je telefoon.", "t": "Paspoort Lena.pdf", "s": "Blijft op deze telefoon" },
+        { "slug": "documents", "h3": "Documenten en foto's", "p": "Een privékluis voor paspoorten en belangrijke papieren. Alles blijft op je telefoon tot je een map deelt.", "t": "Paspoort Lena.pdf", "s": "Blijft op deze telefoon" },
         { "slug": "family", "h3": "Gezin", "p": "Nodig iedereen uit met een code, een link of een QR-code, en voeg de kinderen toe die nog geen telefoon hebben.", "t": "Emma hoort nu bij de Bergers", "s": "Zojuist" }
       ]
     },
     "calendars": {
       "h3": "Je agenda's, bij elkaar",
-      "p": "Koppel Google, Outlook of Apple (iCloud) en wijzig hun afspraken in Daili — in twee richtingen. Telefoonagenda's en feestdagen staan er ook bij.",
-      "t": "Agenda's op deze telefoon",
-      "s": "Te zien naast de gezinsagenda",
-      "apple": {
-        "t": "Apple Agenda",
-        "s": "Tweewegsynchronisatie"
-      }
+      "p": "Koppel Google, Outlook of Apple (iCloud) en wijzig hun afspraken in Daili, in beide richtingen. De agenda's op je telefoon, een link van school of de club, een agendabestand en feestdagen zie je ook.",
+      "cards": [
+        { "t": "Google Calendar", "s": "Tweewegsynchronisatie" },
+        { "t": "Outlook Agenda", "s": "Tweewegsynchronisatie" },
+        { "t": "Apple Agenda (iCloud)", "s": "Tweewegsynchronisatie" }
+      ]
     },
     "plus": {
       "eyebrow": "Daili Plus",
       "h2a": "Een stap verder met",
       "h2b": "Daili Intelligence",
-      "sub": "Slimme hulpjes die van video's, foto's en ideeën plannen maken, zodat jij weer tijd hebt voor je gezin.",
-      "video": {
-        "h3": "Recepten uit elke video",
-        "p": "Plak een YouTube-link. Daili schrijft de ingrediënten en de stappen voor je op.",
-        "hd": "Uit video geïmporteerd",
-        "title": "Krokante kikkererwtencurry",
-        "t": "12 ingrediënten · 6 stappen",
-        "s": "Bewaard in je receptenboek"
-      },
+      "sub": "Slimme hulpjes die van een zin, een foto of een video een plan maken, zodat jij weer tijd hebt voor je gezin.",
+      "voice": { "h3": "Spreek het in", "p": "“Verzet de tandarts naar vrijdag om 15 uur.” Zeg het en Daili regelt het. Voordat er iets wordt gewijzigd of verwijderd, vraagt Daili het eerst.", "hd": "Jij zegt", "title": "“Tandarts naar vrijdag, 15 uur”", "t": "Deze afspraak wijzigen?", "s": "Daili vraagt het je eerst" },
+      "video": { "h3": "Recepten uit elke video", "p": "Plak een YouTube-link. Daili schrijft de ingrediënten en de stappen voor je op.", "hd": "Uit video geïmporteerd", "title": "Krokante kikkererwtencurry", "t": "12 ingrediënten · 6 stappen", "s": "Bewaard in je receptenboek" },
       "letter": {
         "h3": "Foto van de brief, data in je agenda",
         "p": "Maak een foto van de brief van school. Daili vindt de data en zet ze in je agenda.",
@@ -207,59 +207,31 @@
         ],
         "add": "Alle 3 toevoegen"
       },
-      "ideas": {
-        "h3": "Ideeën voor het avondeten",
-        "p": "Geen inspiratie meer? Krijg voorstellen voor het avondeten van de hele week en zet wat je lekker vindt op je menu.",
-        "hd": "Voorstel voor donderdag",
-        "title": "Linzencurry",
-        "t": "45 min · gezinsfavoriet",
-        "s": "Tik om op donderdag te zetten",
-        "add": "Op het menu zetten"
-      },
-      "fine": "Functies van Daili Plus gebruiken Google Gemini, en alleen als jij ze gebruikt. Elk gezin krijgt 3 AI-acties per maand gratis; Daili Plus geeft er 50, plus 5 GB Daili-cloud, voor €9.99 per jaar."
+      "cook": { "h3": "Koken met wat we hebben", "p": "Zeg wat er in de koelkast ligt, typ het of maak een foto. Daili laat zien welke van je recepten passen en heeft ook nieuwe ideeën.", "hd": "Met wat je in huis hebt", "title": "Kikkererwtenpan met spinazie", "t": "Kikkererwten, spinazie, rijst", "s": "Niets ontbreekt", "add": "Vandaag koken" },
+      "ideas": { "h3": "Ideeën voor het avondeten", "p": "Geen inspiratie meer? Krijg voorstellen voor het avondeten van de hele week en zet wat je lekker vindt op je menu.", "hd": "Voorstel voor donderdag", "title": "Linzencurry", "t": "45 min · gezinsfavoriet", "s": "Tik om op donderdag te zetten", "add": "Op het menu zetten" },
+      "fine": "Daili Intelligence gebruikt Google Gemini, en alleen als jij het gebruikt. Elk gezin krijgt 3 AI-acties per maand gratis; Daili Plus geeft er 50, plus 5 GB Daili-cloud, voor €9.99 per jaar. Spraakopdrachten tellen apart: 5 per dag gratis, 50 per dag met Daili Plus."
     },
     "flow": {
       "h2": "Zo werkt het",
-      "sub": "Vier alledaagse momenten, van begin tot eind.",
+      "sub": "Zes alledaagse momenten, van begin tot eind.",
       "items": [
-        { "t": "Plan de week", "d": "Zet zwemmen voor Noah op dinsdag. Het verschijnt op elke telefoon in het gezin, in zijn kleur." },
-        { "t": "Deel de boodschappen", "d": "Marco is in de winkel en vinkt de appels af. Thuis zie je het meteen, niets wordt dubbel gekocht." },
-        { "t": "Vink taken af", "d": "Noah is klaar met de was en vinkt het af. Het hele gezin ziet wat er nog openstaat." },
+        { "t": "Plan de week", "d": "Zet de tandarts voor Noah erin. De afspraak verschijnt op elke telefoon in het gezin, in zijn kleur." },
+        { "t": "Spreek het in", "d": "Belde de tandarts met een nieuwe tijd? Zeg het. Daili zoekt de afspraak op, vraagt het je en verzet hem." },
+        { "t": "Deel de boodschappen", "d": "Schrijf de appels op, vink het brood af. Iedereen ziet het meteen, dus niemand koopt het dubbel." },
+        { "t": "Van avondeten naar de lijst", "d": "Vanavond linzensoep? Zet alle ingrediënten in één keer op je boodschappenlijst." },
+        { "t": "Verdeel de taken", "d": "Noah helpt Marco met het vuilnis en de was is gedaan. Het hele gezin ziet wat er nog openstaat." },
         { "t": "Houd een gewoonte vol", "d": "Vijf minuten rekken, afvinken, en de dag zit erop: weer een ster voor de gezinsbeloning." }
       ],
       "toasts": [
-        { "t": "Zwemles toegevoegd", "s": "Noah · dinsdag 16:30" },
-        { "t": "Marco heeft de appels", "s": "Boodschappen · 2 van 7" },
-        { "t": "Noah deed de was", "s": "Huishouden · nog 1 vandaag" },
+        { "t": "Nieuwe afspraak: Noah", "s": "Tandarts · Morgen, 10:00" },
+        { "t": "Tandarts is verzet", "s": "Vrijdag, 15:00" },
+        { "t": "Brood is gedaan", "s": "Iedereen ziet het" },
+        { "t": "Linzensoep", "s": "Staat nu op je lijst" },
+        { "t": "De was is gedaan", "s": "Huishouden · nog 4" },
         { "t": "Rekken gedaan", "s": "+1 ster" }
-      ],
-      "pill": "Zwem 16:30"
+      ]
     },
-    "alt": {
-      "p_kitchen": "Een moeder en dochter maken in de keuken een lunchtrommel klaar",
-      "p_market": "Een stel met fietsen op de markt",
-      "p_teen": "Een tiener lacht naar zijn telefoon naast een slapende kat",
-      "p_cake": "Een oma en kleinzoon versieren een verjaardagstaart",
-      "p_football": "Een ouder met partjes sinaasappel bij de voetbaltraining van de kinderen",
-      "p_super": "Een vader en peuter kopen groente",
-      "p_desk": "Een tienermeisje aan haar bureau met telefoon en huiswerk",
-      "p_balcony": "Een vader en dochter geven planten water op het balkon",
-      "shot-home": "Het startscherm van de Daili-app",
-      "shot-calendar": "De gedeelde gezinsagenda in de Daili-app",
-      "shot-shopping": "Een gedeelde boodschappenlijst in de Daili-app",
-      "shot-habits": "Een heel jaar aan voltooide dagen bij elke gewoonte in de Daili-app",
-      "shot-notes": "Notities van het gezin in de Daili-app",
-      "shot-recipes": "Bewaarde recepten in de Daili-app",
-      "shot-mealplan": "De menuplanner van de week in de Daili-app",
-      "shot-birthdays": "Komende verjaardagen in de Daili-app",
-      "shot-todos": "Een gedeelde takenlijst in de Daili-app",
-      "shot-budget": "Een gezinsbudget in de Daili-app",
-      "shot-cycle": "De privé cycluskalender in de Daili-app",
-      "shot-weather": "De weersverwachting in de Daili-app",
-      "shot-documents": "De privékluis voor documenten in de Daili-app",
-      "shot-family": "De gezinsleden in de Daili-app",
-      "shot-budget-split": "Kosten delen in de Daili-app: wie wie wat schuldig is, en Markeren als betaald"
-    },
+    "alt": { "p_kitchen": "Een moeder en dochter maken in de keuken een lunchtrommel klaar", "p_market": "Een stel met fietsen op de markt", "p_teen": "Een tiener lacht naar zijn telefoon naast een slapende kat", "p_cake": "Een oma en kleinzoon versieren een verjaardagstaart", "p_football": "Een ouder met partjes sinaasappel bij de voetbaltraining van de kinderen", "p_super": "Een vader en peuter kopen groente", "p_desk": "Een tienermeisje aan haar bureau met telefoon en huiswerk", "p_balcony": "Een vader en dochter geven planten water op het balkon", "shot-home": "Het startscherm van de Daili-app", "shot-calendar": "De gedeelde gezinsagenda in de Daili-app", "shot-shopping": "Een gedeelde boodschappenlijst in de Daili-app", "shot-habits": "Een heel jaar aan voltooide dagen bij elke gewoonte in de Daili-app", "shot-notes": "Notities van het gezin in de Daili-app", "shot-recipes": "Bewaarde recepten in de Daili-app", "shot-mealplan": "De menuplanner van de week in de Daili-app", "shot-birthdays": "Komende verjaardagen in de Daili-app", "shot-todos": "Een gedeelde takenlijst in de Daili-app", "shot-budget": "Een gezinsbudget in de Daili-app", "shot-cycle": "De privé cycluskalender in de Daili-app", "shot-weather": "De weersverwachting in de Daili-app", "shot-documents": "De privékluis voor documenten in de Daili-app", "shot-family": "De gezinsleden in de Daili-app", "shot-budget-split": "Kosten delen in de Daili-app: wie wie wat schuldig is, en Markeren als betaald", "shot-chat": "De gezinschat in de Daili-app", "shot-map": "De familiekaart in de Daili-app", "shot-voice": "Een spraakopdracht in de Daili-app", "shot-shifts": "Het dienstrooster in de Daili-app", "shot-exercise": "Oefenrondes in de Daili-app", "shot-focus": "De focustimer in de Daili-app", "shot-contacts": "De gedeelde gezinscontacten in de Daili-app", "shot-cookwith": "Koken met wat we hebben in de Daili-app" },
     "screens": {
       "h2": "Op elk scherm in huis",
       "sub": "Een blik op je pols, je beginscherm of de keukenmuur. Dezelfde gezinsagenda, overal.",
@@ -325,66 +297,26 @@
     "eyebrow": "Vragen",
     "h2": "Vragen, beantwoord",
     "items": [
-      {
-        "q": "Wat kost Daili?",
-        "a": "Daili is gratis te gebruiken — agenda, lijsten, taken, gewoontes, notities, recepten en meer, zonder reclame en zonder verkoop van gegevens. Daili Plus is optioneel: één jaarprijs voor het hele gezin (€9.99 in de eurozone; de app toont de prijs in jouw valuta) geeft je 50 AI-acties per maand en 5 GB Daili-cloud voor afbeeldingen en opnames bij notities. Elk gezin krijgt 3 AI-acties per maand gratis."
-      },
-      {
-        "q": "Is er een webversie?",
-        "a": "Ja. Open <a href=\"https://app.daili.app\">app.daili.app</a> in een willekeurige browser op de computer en log in met hetzelfde account. Agenda, lijsten, maaltijden, verjaardagen en gezin staan er allemaal; foto's en documenten blijven op je telefoon. De webapp is er ook in 25 talen."
-      },
-      {
-        "q": "Welke talen spreekt de app?",
-        "a": "De app spreekt 25 talen, volledig — ook de herinneringen die hij stuurt: Nederlands, Engels, Duits, Frans, Spaans, Italiaans, Portugees, Pools, Tsjechisch, Slowaaks, Zweeds, Deens, Noors, Fins, Turks, Roemeens, Bulgaars, Grieks, Oekraïens, Indonesisch, Thai, Japans, Koreaans en Chinees (vereenvoudigd en traditioneel)."
-      },
-      {
-        "q": "Op welke telefoons werkt hij?",
-        "a": "Op iPhone en Android, vanuit één gedeeld gezinsaccount. Alles synchroniseert tussen beide — en met de webapp. Op allebei zijn er widgets voor het beginscherm, en er is een app voor de Apple Watch."
-      },
-      {
-        "q": "Is er een app voor de Apple Watch?",
-        "a": "Ja. Zie wat er straks is, het eten van vanavond en de volgende verjaardag, vink boodschappen, taken en gewoontes af en voeg met je stem een boodschap of een snelle notitie toe. Het horloge heeft een gekoppelde iPhone met Daili nodig. <a {help:anywhere-watch}>Meer in de hulp</a>"
-      },
-      {
-        "q": "Kunnen mijn kinderen hem gebruiken?",
-        "a": "Ja — daar is hij juist voor. Kinderen en tieners krijgen een eigen login en zien hun eigen taken en afspraken. De kleintjes zonder e-mailadres krijgen een beheerd profiel dat een ouder bestuurt en dat later een echte login kan worden. Ouders zijn beheerder en kunnen een profiel en de gegevens ervan altijd verwijderen."
-      },
-      {
-        "q": "Hoe nodig ik mijn gezin uit?",
-        "a": "Open Gezin en tik op Lid uitnodigen. Deel de 6-cijferige code, de QR-code of de link — met elke code kan één persoon lid worden van je gezin. Kinderen zonder telefoon hoeven geen lid te worden: voeg ze in plaats daarvan toe met Kind toevoegen. <a {help:family-invite}>Meer in de hulp</a>"
-      },
-      {
-        "q": "Kan ik in meer dan één gezin zitten?",
-        "a": "Ja. Eén account kan in maximaal 5 gezinnen of groepen zitten — je eigen huishouden, opa en oma, de sportclub of de klas. Elk heeft een eigen agenda en eigen lijsten, en je wisselt met één tik. <a {help:family-groups}>Meer in de hulp</a>"
-      },
-      {
-        "q": "Kan ik dingen privé houden?",
-        "a": "Ja. Zet Privé-afspraak aan voor een afspraak, Alleen ik voor een lijst of Privétaak voor een taak, en alleen jij ziet het. Privé-items verschijnen nooit bij de rest van het gezin — niet in de agenda, niet in de lijsten en niet in Activiteit. <a {help:calendar-private}>Meer in de hulp</a>"
-      },
-      {
-        "q": "Werkt hij offline?",
-        "a": "Je agenda, lijsten en taken kun je zonder verbinding bekijken, en wijzigingen synchroniseren zodra je weer online bent. Foto's en documenten in de kluis staan altijd offline — die blijven op je telefoon."
-      },
-      {
-        "q": "Kan ik mijn huidige agenda meenemen?",
-        "a": "Ja. De agenda's op je telefoon staan naast de gezinsagenda, alleen op jouw apparaat. Koppel je Google, Outlook of Apple Agenda (iCloud), dan zie je ze op al je apparaten en op het web — en jij kiest wie in het gezin welke agenda ziet. Zet je er een op Tweeweg, dan wordt wat je in Daili toevoegt, wijzigt of verwijdert ook daar opgeslagen, en andersom. Je kunt ook de feestdagen van je land toevoegen. <a {help:calendar-phone-calendars}>Meer in de hulp</a>"
-      },
-      {
-        "q": "Is er een gezinsbudget en een cyclustracker?",
-        "a": "Ja, allebei gratis. Budget houdt gedeelde uitgaven en rekeningen bij en verdeelt kosten eerlijk — zonder koppeling met je bank. Cyclus is alleen voor jou: het blijft op je telefoon en in de back-up daarvan, nooit op onze servers, en niemand anders in het gezin kan het zien. <a {help:budget-start}>Meer in de hulp</a>"
-      },
-      {
-        "q": "Werkt Daili met AI-apps zoals ChatGPT en Claude?",
-        "a": "Ja. Vind Daili bij Plugins in ChatGPT, of koppel hem in Claude of een andere AI-app die MCP ondersteunt en vraag wat er vandaag is, of zeg wat hij moet toevoegen, wijzigen of verwijderen. Hij ziet alleen het gezin of de groep die je kiest — nooit Budget, Cyclus of privé-items van anderen. <a {help:anywhere-ai-apps}>Zo koppel je een app</a>"
-      },
-      {
-        "q": "Waar staan mijn gegevens?",
-        "a": "Je agenda, lijsten en gezinsgegevens staan op onze servers in Duitsland (EU). Foto's en documenten in de kluis blijven op je telefoon, tenzij je een map of album met je gezin deelt — dan reizen ze end-to-end versleuteld en wachten ze maximaal 30 dagen op onze server. Afbeeldingen en opnames bij notities blijven ook op je telefoon, tenzij je voor de Daili-cloud kiest (onderdeel van Daili Plus); die bewaart ze eveneens in Duitsland. Details in de <a href=\"/privacy.html\">privacyverklaring</a>."
-      },
-      {
-        "q": "Hoe verwijder ik mijn account?",
-        "a": "Open in de app Instellingen, tik op je naam en dan op Account verwijderen. Op het web klik je op je naam en dan onder Account op Account verwijderen. Je hebt 30 dagen om je te bedenken: log in en tik op Mijn account herstellen. Daarna zijn je account en je gegevens definitief verwijderd. Eerst een kopie? Tik op Mijn gegevens downloaden voordat je begint. <a {help:account-delete}>Meer in de hulp</a>"
-      }
+      { "q": "Wat kost Daili?", "a": "Daili is gratis te gebruiken — agenda, lijsten, taken, gewoontes, notities, recepten en meer, zonder reclame en zonder verkoop van gegevens. Daili Plus is optioneel: één jaarprijs voor het hele gezin (€9.99 in de eurozone; de app toont de prijs in jouw valuta) geeft je 50 AI-acties per maand en 5 GB Daili-cloud voor afbeeldingen en opnames bij notities. Elk gezin krijgt 3 AI-acties per maand gratis." },
+      { "q": "Is er een webversie?", "a": "Ja. Open <a href=\"https://app.daili.app\">app.daili.app</a> in een willekeurige browser op de computer en log in met hetzelfde account. Agenda, lijsten, maaltijden, verjaardagen en gezin staan er allemaal; foto's en documenten blijven op je telefoon. De webapp is er ook in 25 talen." },
+      { "q": "Welke talen spreekt de app?", "a": "De app spreekt 25 talen, volledig — ook de herinneringen die hij stuurt: Nederlands, Engels, Duits, Frans, Spaans, Italiaans, Portugees, Pools, Tsjechisch, Slowaaks, Zweeds, Deens, Noors, Fins, Turks, Roemeens, Bulgaars, Grieks, Oekraïens, Indonesisch, Thai, Japans, Koreaans en Chinees (vereenvoudigd en traditioneel)." },
+      { "q": "Op welke telefoons werkt hij?", "a": "Op iPhone en Android, vanuit één gedeeld gezinsaccount. Alles synchroniseert tussen beide — en met de webapp. Op allebei zijn er widgets voor het beginscherm, en er is een app voor de Apple Watch." },
+      { "q": "Is er een app voor de Apple Watch?", "a": "Ja. Zie wat er straks is, het eten van vanavond en de volgende verjaardag, vink boodschappen, taken en gewoontes af en voeg met je stem een boodschap of een snelle notitie toe. Het horloge heeft een gekoppelde iPhone met Daili nodig. <a {help:anywhere-watch}>Meer in de hulp</a>" },
+      { "q": "Kunnen mijn kinderen hem gebruiken?", "a": "Ja — daar is hij juist voor. Kinderen en tieners krijgen een eigen login en zien hun eigen taken en afspraken. De kleintjes zonder e-mailadres krijgen een beheerd profiel dat een ouder bestuurt en dat later een echte login kan worden. Ouders zijn beheerder en kunnen een profiel en de gegevens ervan altijd verwijderen." },
+      { "q": "Hoe nodig ik mijn gezin uit?", "a": "Open Gezin en tik op Lid uitnodigen. Deel de 6-cijferige code, de QR-code of de link — met elke code kan één persoon lid worden van je gezin. Kinderen zonder telefoon hoeven geen lid te worden: voeg ze in plaats daarvan toe met Kind toevoegen. <a {help:family-invite}>Meer in de hulp</a>" },
+      { "q": "Kan ik in meer dan één gezin zitten?", "a": "Ja. Eén account kan in maximaal 5 gezinnen of groepen zitten — je eigen huishouden, opa en oma, de sportclub of de klas. Elk heeft een eigen agenda en eigen lijsten, en je wisselt met één tik. <a {help:family-groups}>Meer in de hulp</a>" },
+      { "q": "Kan ik dingen privé houden?", "a": "Ja. Zet Privé-afspraak aan voor een afspraak, Alleen ik voor een lijst of Privétaak voor een taak, en alleen jij ziet het. Privé-items verschijnen nooit bij de rest van het gezin — niet in de agenda, niet in de lijsten en niet in Activiteit. <a {help:calendar-private}>Meer in de hulp</a>" },
+      { "q": "Wie kan de gezinschat lezen?", "a": "Alleen de mensen in de chat. Berichten, foto's en bestanden zijn end-to-end versleuteld, dus zelfs wij kunnen ze niet lezen. Ouders zien alleen de chats waar ze zelf in zitten, en ze kunnen de chat voor een kind uitzetten. <a {help:chat-basics}>Meer in de hulp</a>" },
+      { "q": "Kan iedereen zien waar ik ben?", "a": "Alleen als jij dat wilt. De familiekaart staat uit tot je hem aanzet, en alleen mensen die hun eigen locatie delen zien elkaar. Je kiest je precieze plek of alleen de plaatsnaam, en je kunt altijd pauzeren of stoppen. Niemand kan hem voor jou aanzetten, en Daili kan je positie niet lezen. <a {help:family-location}>Meer in de hulp</a>" },
+      { "q": "Werkt hij offline?", "a": "Je agenda, lijsten en taken kun je zonder verbinding bekijken, en wijzigingen synchroniseren zodra je weer online bent. Foto's en documenten in de kluis staan altijd offline — die blijven op je telefoon." },
+      { "q": "Kan ik mijn huidige agenda meenemen?", "a": "Ja. De agenda's op je telefoon staan naast de gezinsagenda, alleen op jouw apparaat. Koppel je Google, Outlook of Apple Agenda (iCloud), dan zie je ze op al je apparaten en op het web — en jij kiest wie in het gezin welke agenda ziet. Zet je er een op Tweeweg, dan wordt wat je in Daili toevoegt, wijzigt of verwijdert ook daar opgeslagen, en andersom. Je kunt ook de feestdagen van je land toevoegen. <a {help:calendar-phone-calendars}>Meer in de hulp</a>" },
+      { "q": "Is er een gezinsbudget en een cyclustracker?", "a": "Ja, allebei gratis. Budget houdt gedeelde uitgaven en rekeningen bij en verdeelt kosten eerlijk — zonder koppeling met je bank. Cyclus is alleen voor jou: het blijft op je telefoon en in de back-up daarvan, nooit op onze servers, en niemand anders in het gezin kan het zien. <a {help:budget-start}>Meer in de hulp</a>" },
+      { "q": "Ik werk in ploegendienst. Kan Daili helpen?", "a": "Ja. Open de agenda, tik op ‘Weergave’ en dan op ‘Dienstrooster’. Sla je vroege, late of nachtdienst één keer op en tik daarna de dagen aan. Elke dienst wordt een afspraak die het hele gezin kan zien. <a {help:calendar-shift-plan}>Meer in de hulp</a>" },
+      { "q": "Kan ik dingen met mijn stem toevoegen?", "a": "Ja. Tik op Start op de microfoon en zeg het, bijvoorbeeld “Appels en brood op de boodschappenlijst” of “Verzet de tandarts naar vrijdag om 15 uur”. Daili vraagt het eerst voordat er iets wordt gewijzigd of verwijderd. Volwassenen kunnen dit 5 keer per dag gratis, en 50 keer per dag met Daili Plus. <a {help:start-voice-commands}>Meer in de hulp</a>" },
+      { "q": "Moet ik AI gebruiken?", "a": "Nee. De agenda, de lijsten en al het andere werken ook zonder. AI draait alleen als je op een AI-knop tikt of een spraakopdracht inspreekt, en dan gaat alleen wat daarvoor nodig is naar Google Gemini." },
+      { "q": "Werkt Daili met AI-apps zoals ChatGPT en Claude?", "a": "Ja. Vind Daili bij Plugins in ChatGPT, of koppel hem in Claude of een andere AI-app die MCP ondersteunt en vraag wat er vandaag is, of zeg wat hij moet toevoegen, wijzigen of verwijderen. Hij ziet alleen het gezin of de groep die je kiest — nooit Budget, Cyclus of privé-items van anderen. <a {help:anywhere-ai-apps}>Zo koppel je een app</a>" },
+      { "q": "Waar staan mijn gegevens?", "a": "Je agenda, lijsten en gezinsgegevens staan op onze servers in Duitsland (EU). Foto's en documenten in de kluis blijven op je telefoon, tenzij je een map of album met je gezin deelt — dan reizen ze end-to-end versleuteld en wachten ze maximaal 30 dagen op onze server. Afbeeldingen en opnames bij notities blijven ook op je telefoon, tenzij je voor de Daili-cloud kiest (onderdeel van Daili Plus); die bewaart ze eveneens in Duitsland. Details in de <a href=\"/privacy.html\">privacyverklaring</a>." },
+      { "q": "Hoe verwijder ik mijn account?", "a": "Open in de app Instellingen, tik op je naam en dan op Account verwijderen. Op het web klik je op je naam en dan onder Account op Account verwijderen. Je hebt 30 dagen om je te bedenken: log in en tik op Mijn account herstellen. Daarna zijn je account en je gegevens definitief verwijderd. Eerst een kopie? Tik op Mijn gegevens downloaden voordat je begint. <a {help:account-delete}>Meer in de hulp</a>" }
     ]
   },
 
@@ -419,255 +351,196 @@
     "close": "Sluiten",
     "questions": "Vragen",
     "pages": {
-      "budget": {
-        "lead": "Een gezinsbudget dat simpel blijft. Stel een limiet in, voeg met een paar tikken een uitgave toe en weet altijd wat er nog over is.",
-        "benefits": [
-          {
-            "t": "Wat er over is, in één oogopslag",
-            "p": "Per dag en per categorie, en hoe deze maand zich verhoudt tot de vorige."
-          },
-          {
-            "t": "Alles wat herhaalt, op één scherm",
-            "p": "Huur, abonnementen, salaris. Met één tik stop je er een."
-          },
-          {
-            "t": "Gedeelde kosten verdelen",
-            "p": "Daili rekent uit wie wie wat schuldig is, en jullie verrekenen het in de app."
-          },
-          {
-            "t": "Jij kiest wie het ziet",
-            "p": "Het hele gezin, een paar mensen of alleen jij."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Moet ik mijn bank koppelen?",
-            "a": "Nee. Je voert je uitgaven zelf in, en Daili vraagt nooit om je bankgegevens."
-          },
-          {
-            "q": "Werkt het zonder internet?",
-            "a": "Ja, je budget is ook offline te zien. Een uitgave die niet verstuurd kon worden, blijft op je telefoon, klaar om te versturen zodra je weer online bent."
-          }
-        ]
-      },
-      "cycle": {
-        "lead": "Houd je cyclus bij zonder hem met iemand te delen. Niemand in het gezin kan hem zien, of zien dat je dit gebruikt.",
-        "benefits": [
-          {
-            "t": "Blijft op je telefoon",
-            "p": "Je cyclusgegevens gaan nooit naar de servers van Daili."
-          },
-          {
-            "t": "Eerlijke voorspellingen",
-            "p": "Daili toont een reeks dagen, geen exacte datum."
-          },
-          {
-            "t": "Discrete herinneringen",
-            "p": "Op het vergrendelscherm staat alleen dat je een herinnering hebt, tenzij je iets anders kiest."
-          }
-        ],
-        "faq": [
-          {
-            "q": "Is dit een medische app?",
-            "a": "Nee. Het helpt je om alles bij te houden. Het geeft geen medisch advies en geen advies over anticonceptie."
-          }
-        ]
-      },
-      "habits": {
-        "lead": "Gewoontes voor één persoon tegelijk, met een heel jaar vinkjes bij elke gewoonte. Elke voltooide dag levert een ster op voor jullie gezinsbeloning.",
-        "benefits": [
-          {
-            "t": "Eén persoon tegelijk",
-            "p": "Wissel tussen gezinsleden en bekijk de gewoontes van iedereen apart."
-          },
-          {
-            "t": "Een jaar vol vinkjes",
-            "p": "Elke gewoonte toont het hele jaar, met een vakje voor elke dag."
-          },
-          {
-            "t": "Gezinsbeloningen",
-            "p": "Kies een beloning, zoals samen naar de bioscoop. Zit hij vol sterren? Plan hem dan in de agenda."
-          }
-        ],
-        "faq": []
-      },
       "calendar": {
         "lead": "Iedereen ziet wat er gaat komen, en iedereen kan iets toevoegen. Terugkerende afspraken, herinneringen en je Google-, Outlook- of Apple-agenda naast de gezinsagenda, in twee richtingen gesynchroniseerd.",
         "benefits": [
-          {
-            "t": "Herhaalt zoals het leven gaat",
-            "p": "Piano elke week, zwemmen om de week op vrijdag, één keer per jaar een controle."
-          },
-          {
-            "t": "Herinneringen voor de juiste mensen",
-            "p": "Zet namen bij een afspraak, en de herinnering gaat naar hen."
-          },
-          {
-            "t": "Ook je andere agenda's",
-            "p": "Koppel Google, Outlook of Apple en wijzig hun afspraken in Daili, in twee richtingen. Ook je telefoonagenda's staan erbij."
-          }
+          { "t": "Herhaalt zoals het leven gaat", "p": "Piano elke week, zwemmen om de week op vrijdag, één keer per jaar een controle." },
+          { "t": "Herinneringen voor de juiste mensen", "p": "Zet namen bij een afspraak, en de herinnering gaat naar hen." },
+          { "t": "Ook je andere agenda's", "p": "Koppel Google, Outlook of Apple en wijzig hun afspraken in Daili, in twee richtingen. Ook je telefoonagenda's staan erbij." }
         ],
         "faq": []
       },
       "lists": {
         "lead": "Boodschappenlijstjes die het hele gezin aanvult, ingedeeld in categorieën, met suggesties uit wat je eerder kocht terwijl je typt.",
         "benefits": [
-          {
-            "t": "Ingedeeld zoals de winkel",
-            "p": "Alles komt in categorieën, dus je loopt maar één keer door de winkel."
-          },
-          {
-            "t": "Ook privélijstjes",
-            "p": "Houd een lijstje alleen voor jezelf, in dezelfde app."
-          },
-          {
-            "t": "Direct uit een recept",
-            "p": "Zet de ingrediënten van een recept in één keer op de lijst."
-          }
+          { "t": "Ingedeeld zoals de winkel", "p": "Alles komt in categorieën, dus je loopt maar één keer door de winkel." },
+          { "t": "Ook privélijstjes", "p": "Houd een lijstje alleen voor jezelf, in dezelfde app." },
+          { "t": "Direct uit een recept", "p": "Zet de ingrediënten van een recept in één keer op de lijst." }
         ],
         "faq": []
       },
       "todos": {
         "lead": "Geef een taak aan één persoon of aan meerdere, voeg een herinnering toe en zie wat er gedaan is.",
         "benefits": [
-          {
-            "t": "Voor iedereen",
-            "p": "Eén persoon, een paar, of een kind zonder eigen telefoon."
-          },
-          {
-            "t": "Een seintje op het juiste moment",
-            "p": "Een herinnering op de dag zelf, of ervoor."
-          },
-          {
-            "t": "Privétaken",
-            "p": "Sommige taken zie alleen jij."
-          }
+          { "t": "Voor iedereen", "p": "Eén persoon, een paar, of een kind zonder eigen telefoon." },
+          { "t": "Een seintje op het juiste moment", "p": "Een herinnering op de dag zelf, of ervoor." },
+          { "t": "Privétaken", "p": "Sommige taken zie alleen jij." }
         ],
         "faq": []
       },
-      "notes": {
-        "lead": "Schrijf het in twee seconden op, en houd het voor jezelf of deel het met het gezin.",
+      "chat": {
+        "lead": "Een chat speciaal voor jullie gezin, vlak naast de agenda en de lijsten.",
         "benefits": [
-          {
-            "t": "Snel geschreven",
-            "p": "Een titel en een notitie, niets in de weg."
-          },
-          {
-            "t": "Privé of gedeeld",
-            "p": "Jij beslist het voor elke notitie."
-          },
-          {
-            "t": "Snel teruggevonden",
-            "p": "Zet de belangrijke vast bovenaan en filter op tag."
-          }
+          { "t": "Het hele gezin of een paar", "p": "De gezinschat staat al klaar. Maak een groep voor de ouders, of voor een verrassingsfeestje." },
+          { "t": "Foto's, spraak, bestanden", "p": "Spreek tot vijf minuten in, of stuur de brief van school als bestand." },
+          { "t": "Alleen jullie lezen het", "p": "Berichten zijn end-to-end versleuteld. Zelfs Daili kan ze niet lezen." }
+        ],
+        "faq": [
+          { "q": "Kan mijn kind de chat gebruiken?", "a": "Ja, met een eigen login. Een ouder kan de chat voor een kind altijd uitzetten." },
+          { "q": "Is de chat er ook op het web?", "a": "Nee. De chat werkt in de app op telefoons en tablets." }
+        ]
+      },
+      "family-map": {
+        "lead": "Eén kaart voor het gezin. Hij staat uit tot je hem aanzet, en je kunt altijd pauzeren of stoppen.",
+        "benefits": [
+          { "t": "Jij bepaalt wat anderen zien", "p": "Je precieze plek, of alleen de plaatsnaam." },
+          { "t": "Weet wanneer ze er zijn", "p": "Sla thuis, school of training op en krijg een bericht als iemand aankomt of vertrekt." },
+          { "t": "Daili kan niet meekijken", "p": "Je positie is versleuteld. Alleen gezinsleden die die van henzelf ook delen, kunnen hem zien." }
+        ],
+        "faq": [
+          { "q": "Kan ik hem aanzetten voor mijn kind?", "a": "Nee. Jij vraagt het, en je kind zegt ja op de eigen telefoon. Het ziet altijd dat het gezin kan meekijken." }
+        ]
+      },
+      "meal-plan": {
+        "lead": "Ontbijt, lunch en avondeten voor de week, gevuld met je recepten of gewoon ingetypt.",
+        "benefits": [
+          { "t": "De hele week", "p": "Zie elke maaltijd in één oogopslag." },
+          { "t": "Uit je recepten", "p": "Kies voor elke dag een bewaard recept." },
+          { "t": "Boodschappen geregeld", "p": "Zet de ingrediënten van de recepten van de week op je boodschappenlijstje." }
         ],
         "faq": []
       },
       "recipes": {
         "lead": "Alle gezinsrecepten op één plek, klaar voor de menuplanner en het boodschappenlijstje.",
         "benefits": [
-          {
-            "t": "Importeer een recept",
-            "p": "Van een website, een YouTube-video of een foto van een kookboekpagina."
-          },
-          {
-            "t": "Ingrediënten op de lijst",
-            "p": "Zet ze in één keer op je boodschappenlijstje."
-          },
-          {
-            "t": "Je eigen tags",
-            "p": "Sorteer recepten met de eigen labels van je gezin, zoals Feestje of Glutenvrij."
-          }
+          { "t": "Importeer een recept", "p": "Van een website, een YouTube-video of een foto van een kookboekpagina." },
+          { "t": "Ingrediënten op de lijst", "p": "Zet ze in één keer op je boodschappenlijstje." },
+          { "t": "Je eigen tags", "p": "Sorteer recepten met de eigen labels van je gezin, zoals Feestje of Glutenvrij." }
         ],
         "faq": []
       },
-      "meal-plan": {
-        "lead": "Ontbijt, lunch en avondeten voor de week, gevuld met je recepten of gewoon ingetypt.",
+      "habits": {
+        "lead": "Gewoontes voor één persoon tegelijk, met een heel jaar vinkjes bij elke gewoonte. Elke voltooide dag levert een ster op voor jullie gezinsbeloning.",
         "benefits": [
-          {
-            "t": "De hele week",
-            "p": "Zie elke maaltijd in één oogopslag."
-          },
-          {
-            "t": "Uit je recepten",
-            "p": "Kies voor elke dag een bewaard recept."
-          },
-          {
-            "t": "Boodschappen geregeld",
-            "p": "Zet de ingrediënten van de recepten van de week op je boodschappenlijstje."
-          }
+          { "t": "Eén persoon tegelijk", "p": "Wissel tussen gezinsleden en bekijk de gewoontes van iedereen apart." },
+          { "t": "Een jaar vol vinkjes", "p": "Elke gewoonte toont het hele jaar, met een vakje voor elke dag." },
+          { "t": "Gezinsbeloningen", "p": "Kies een beloning, zoals samen naar de bioscoop. Zit hij vol sterren? Plan hem dan in de agenda." }
         ],
         "faq": []
+      },
+      "voice": {
+        "lead": "Zeg het terwijl je je handen vol hebt. Daili voegt het voor je toe en vraagt het eerst voordat er iets wordt gewijzigd of verwijderd.",
+        "benefits": [
+          { "t": "Toevoegen met één zin", "p": "Afspraken, taken, boodschappen, notities en maaltijden." },
+          { "t": "Ook wijzigen", "p": "“Verzet de tandarts naar vrijdag om 15 uur.” Daili laat de wijziging zien en jij zegt ja." },
+          { "t": "Alleen woorden worden verstuurd", "p": "De tekst gaat naar Google Gemini, nooit de opname van je stem." }
+        ],
+        "faq": [
+          { "q": "Hoe vaak kan ik het gebruiken?", "a": "5 keer per dag gratis, 50 keer per dag met Daili Plus. Spraakopdrachten zijn voor volwassenen en hebben internet nodig." }
+        ]
+      },
+      "notes": {
+        "lead": "Schrijf het in twee seconden op, en houd het voor jezelf of deel het met het gezin.",
+        "benefits": [
+          { "t": "Snel geschreven", "p": "Een titel en een notitie, niets in de weg." },
+          { "t": "Privé of gedeeld", "p": "Jij beslist het voor elke notitie." },
+          { "t": "Snel teruggevonden", "p": "Zet de belangrijke vast bovenaan en filter op tag." }
+        ],
+        "faq": []
+      },
+      "budget": {
+        "lead": "Een gezinsbudget dat simpel blijft. Stel een limiet in, voeg met een paar tikken een uitgave toe en weet altijd wat er nog over is.",
+        "benefits": [
+          { "t": "Wat er over is, in één oogopslag", "p": "Per dag en per categorie, en hoe deze maand zich verhoudt tot de vorige." },
+          { "t": "Alles wat herhaalt, op één scherm", "p": "Huur, abonnementen, salaris. Met één tik stop je er een." },
+          { "t": "Gedeelde kosten verdelen", "p": "Daili rekent uit wie wie wat schuldig is, en jullie verrekenen het in de app." },
+          { "t": "Jij kiest wie het ziet", "p": "Het hele gezin, een paar mensen of alleen jij." }
+        ],
+        "faq": [
+          { "q": "Moet ik mijn bank koppelen?", "a": "Nee. Je voert je uitgaven zelf in, en Daili vraagt nooit om je bankgegevens." },
+          { "q": "Werkt het zonder internet?", "a": "Ja, je budget is ook offline te zien. Een uitgave die niet verstuurd kon worden, blijft op je telefoon, klaar om te versturen zodra je weer online bent." }
+        ]
       },
       "birthdays": {
         "lead": "Vergeet nooit meer een verjaardag. Daili telt af en herinnert je op tijd, zodat je iets kunt plannen.",
         "benefits": [
-          {
-            "t": "Alle verjaardagen op één plek",
-            "p": "Gezin, vrienden, opa en oma, en ook jubilea."
-          },
-          {
-            "t": "Op tijd een herinnering",
-            "p": "Vroeg genoeg om het cadeau te halen."
-          },
-          {
-            "t": "Importeer uit contacten",
-            "p": "Voeg de verjaardagen toe die je telefoon al kent."
-          }
+          { "t": "Alle verjaardagen op één plek", "p": "Gezin, vrienden, opa en oma, en ook jubilea." },
+          { "t": "Op tijd een herinnering", "p": "Vroeg genoeg om het cadeau te halen." },
+          { "t": "Importeer uit contacten", "p": "Voeg de verjaardagen toe die je telefoon al kent." }
         ],
         "faq": []
+      },
+      "shift-plan": {
+        "lead": "Voor iedereen die in ploegendienst werkt. Plan de maand door dagen aan te tikken, en het gezin ziet het in de agenda.",
+        "benefits": [
+          { "t": "Je diensten, één keer opgeslagen", "p": "Vroeg, laat, nacht: elk met eigen tijden, kleur en herinnering." },
+          { "t": "Het gezin ziet het ook", "p": "Elke dienst wordt een afspraak in de gezinsagenda." },
+          { "t": "Ook op de computer", "p": "Plan de maand op app.daili.app als je liever een groot scherm hebt." }
+        ],
+        "faq": []
+      },
+      "exercise": {
+        "lead": "Korte oefenrondes voor thuis, zonder materiaal. Kies er een, tik op Start en doe mee.",
+        "benefits": [
+          { "t": "Je ziet hoe het moet", "p": "Een korte voorbeeldvideo, gemaakt met AI, laat elke oefening zien. Muziek speelt erbij als je wilt." },
+          { "t": "Makkelijk, gemiddeld of moeilijk", "p": "Daili vraagt hoe het ging en kan een ander niveau voorstellen." },
+          { "t": "Een doel voor de week", "p": "Zie je minuten, je dagen en je weken op rij." }
+        ],
+        "faq": []
+      },
+      "focus": {
+        "lead": "Een timer voor werk of huiswerk, met pauzes ertussen en een maatje dat bij je blijft.",
+        "benefits": [
+          { "t": "Rondes die bij je passen", "p": "Kort, klassiek of lang, of je eigen aantal minuten." },
+          { "t": "Echte pauzes", "p": "Een geluidje zegt wanneer de tijd om is. De volgende ronde wacht tot jij klaar bent." },
+          { "t": "Op je toegangsscherm", "p": "Op de iPhone zie je de resterende tijd zonder de app te openen." }
+        ],
+        "faq": []
+      },
+      "contacts": {
+        "lead": "De belangrijke nummers van je gezin op één plek, op elke telefoon.",
+        "benefits": [
+          { "t": "Eén keer opslaan, voor iedereen", "p": "De dokter, de school, de buurvrouw met de reservesleutel." },
+          { "t": "Eén tik om te bellen", "p": "Of stuur een bericht, of bekijk de route." },
+          { "t": "Favorieten bovenaan", "p": "Geef de nummers die je het vaakst nodig hebt een ster." }
+        ],
+        "faq": []
+      },
+      "cycle": {
+        "lead": "Houd je cyclus bij zonder hem met iemand te delen. Niemand in het gezin kan hem zien, of zien dat je dit gebruikt.",
+        "benefits": [
+          { "t": "Blijft op je telefoon", "p": "Je cyclusgegevens gaan nooit naar de servers van Daili." },
+          { "t": "Eerlijke voorspellingen", "p": "Daili toont een reeks dagen, geen exacte datum." },
+          { "t": "Discrete herinneringen", "p": "Op het vergrendelscherm staat alleen dat je een herinnering hebt, tenzij je iets anders kiest." }
+        ],
+        "faq": [
+          { "q": "Is dit een medische app?", "a": "Nee. Het helpt je om alles bij te houden. Het geeft geen medisch advies en geen advies over anticonceptie." }
+        ]
       },
       "weather": {
         "lead": "Het weer van vandaag precies waar je de dag plant, in °C of °F.",
         "benefits": [
-          {
-            "t": "Gewoon op je beginscherm",
-            "p": "Geen tweede app nodig."
-          },
-          {
-            "t": "Weet wanneer de regen komt",
-            "p": "De Weer-tegel zegt wanneer het gaat regenen, en de verwachting kijkt 10 dagen vooruit."
-          },
-          {
-            "t": "Weer bij je afspraken",
-            "p": "De afspraken van vandaag laten zien welk weer ze krijgen."
-          }
+          { "t": "Gewoon op je beginscherm", "p": "Geen tweede app nodig." },
+          { "t": "Weet wanneer de regen komt", "p": "De Weer-tegel zegt wanneer het gaat regenen, en de verwachting kijkt 10 dagen vooruit." },
+          { "t": "Weer bij je afspraken", "p": "De afspraken van vandaag laten zien welk weer ze krijgen." }
         ],
         "faq": []
       },
       "documents": {
-        "lead": "Houd belangrijke papieren en foto's dichtbij, zonder ze ergens te uploaden.",
+        "lead": "Houd belangrijke papieren en foto's dichtbij. Ze blijven op je telefoon tot je ze deelt.",
         "benefits": [
-          {
-            "t": "Alleen op je telefoon",
-            "p": "Bestanden gaan nooit naar de servers van Daili, en je gezin kan ze niet zien."
-          },
-          {
-            "t": "Geordend in mappen",
-            "p": "Vind de zorgpas in een paar seconden."
-          },
-          {
-            "t": "In de back-up van je telefoon",
-            "p": "De eigen back-up van je telefoon zet ze terug op een nieuwe telefoon."
-          }
+          { "t": "Op je telefoon", "p": "Niemand anders ziet je bestanden. Deel je een map met je gezin, dan reist die end-to-end versleuteld." },
+          { "t": "Geordend in mappen", "p": "Vind de zorgpas in een paar seconden." },
+          { "t": "In de back-up van je telefoon", "p": "De eigen back-up van je telefoon zet ze terug op een nieuwe telefoon." }
         ],
         "faq": []
       },
       "family": {
         "lead": "Haal het hele gezin erbij, geef iedereen een kleur en voeg de kinderen toe die nog geen telefoon hebben.",
         "benefits": [
-          {
-            "t": "In een paar seconden uitgenodigd",
-            "p": "Een code van zes cijfers, een link of een QR-code."
-          },
-          {
-            "t": "Een kleur voor iedereen",
-            "p": "Zie in één oogopslag van wie de afspraak is."
-          },
-          {
-            "t": "Meer dan één groep",
-            "p": "Je gezin, opa en oma, het voetbalteam: tot vijf met één account."
-          }
+          { "t": "In een paar seconden uitgenodigd", "p": "Een code van zes cijfers, een link of een QR-code." },
+          { "t": "Een kleur voor iedereen", "p": "Zie in één oogopslag van wie de afspraak is." },
+          { "t": "Meer dan één groep", "p": "Je gezin, opa en oma, het voetbalteam: tot vijf met één account." }
         ],
         "faq": []
       }
