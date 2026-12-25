@@ -46,6 +46,7 @@
     "birthdays": { "title": "Birthdays", "summary": "Birthdays and celebrations, with a reminder before each one." },
     "contacts": { "title": "Contacts", "summary": "The numbers your family needs: doctor, school, babysitter." },
     "habits": { "title": "Habits & rewards", "summary": "Build habits together and collect stars for family rewards." },
+    "screen-time": { "title": "Screen time", "summary": "A breath before you scroll: pauses and limits for the apps you pick." },
     "cycle": { "title": "Cycle", "summary": "Track your period privately: next dates, how you feel, history." },
     "nutrition": { "title": "Nutrition", "summary": "A private food diary for adults — it stays on your phone." },
     "vault": { "title": "Documents & photos", "summary": "Keep papers and photos on your phone, sorted into folders and albums." },

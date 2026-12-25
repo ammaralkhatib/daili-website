@@ -45,6 +45,7 @@
     "birthdays": { "title": "生日", "summary": "生日和纪念日，每个都会提前提醒。" },
     "contacts": { "title": "联系人", "summary": "家里需要的号码：医生、学校、保姆。" },
     "habits": { "title": "习惯和奖励", "summary": "全家一起养成习惯，攒星星换家庭奖励。" },
+    "screen-time": { "title": "屏幕时间", "summary": "刷手机前，先深呼吸：给你选的应用设暂停和限额。" },
     "cycle": { "title": "生理周期", "summary": "私密记录经期：下次日期、你的感受和历史记录。" },
     "nutrition": { "title": "营养", "summary": "给成年人的私密饮食日记，只保存在你的手机上。" },
     "vault": { "title": "文件和照片", "summary": "把证件和照片存在手机上，分好文件夹和相册。" },

@@ -46,6 +46,7 @@
     "birthdays": { "title": "Födelsedagar", "summary": "Födelsedagar och firanden, med en påminnelse inför varje." },
     "contacts": { "title": "Kontakter", "summary": "Numren familjen behöver: läkare, skola, barnvakt." },
     "habits": { "title": "Vanor & belöningar", "summary": "Bygg vanor tillsammans och samla stjärnor till belöningar för hela familjen." },
+    "screen-time": { "title": "Skärmtid", "summary": "Ett andetag innan du scrollar: pauser och gränser för apparna du väljer." },
     "cycle": { "title": "Menscykel", "summary": "Håll koll på din mens privat: kommande datum, hur du mår, historik." },
     "nutrition": { "title": "Kost", "summary": "En privat matdagbok för vuxna – den stannar på din telefon." },
     "vault": { "title": "Dokument & foton", "summary": "Papper och foton på din telefon, sorterade i mappar och album." },

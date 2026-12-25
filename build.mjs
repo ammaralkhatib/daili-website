@@ -1336,6 +1336,7 @@ const HELP_GLYPHS = {
   cycle: '<path d="M12 3c3.5 4.2 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 2.5-6.8 6-11z"/>',
   // Website only (HELP_TOPICS `glyph`): the app draws chat with its own icon.
   chat: '<path d="M4 5h16v11H10l-5 4v-4H4z"/>',
+  hourglass: '<path d="M6 3h12M6 21h12"/><path d="M8 3v4l4 5 4-5V3M8 21v-4l4-5 4 5v4"/>',
 };
 for (const name of HELP_ICONS) {
   if (!(name in HELP_GLYPHS)) throw new Error(`HELP_ICONS has '${name}' but build.mjs HELP_GLYPHS has no drawing for it`);

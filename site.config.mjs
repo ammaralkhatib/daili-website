@@ -1543,6 +1543,7 @@ export const HELP_TOPICS = {
   birthdays:     { icon: 'cake', tone: '#148558' },
   contacts:      { icon: 'people', tone: '#2F7F7C' },
   habits:       { icon: 'paw', tone: '#A25E89' },
+  'screen-time': { icon: 'widget', tone: '#2F7F7C', glyph: 'hourglass' },
   cycle:         { icon: 'cycle', tone: '#B4566A' },
   nutrition:     { icon: 'meal', tone: '#3E6B58' },
   vault:         { icon: 'folder', tone: '#94691A' },

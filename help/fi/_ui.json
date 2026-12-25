@@ -46,6 +46,7 @@
     "birthdays": { "title": "Syntymäpäivät", "summary": "Syntymäpäivät ja juhlat, ja muistutus ennen jokaista." },
     "contacts": { "title": "Yhteystiedot", "summary": "Numerot, joita perheesi tarvitsee: lääkäri, koulu, lapsenvahti." },
     "habits": { "title": "Tavat ja palkinnot", "summary": "Rakentakaa tapoja yhdessä ja kerätkää tähtiä perheen palkintoihin." },
+    "screen-time": { "title": "Ruutuaika", "summary": "Hengähdys ennen selaamista: tauot ja rajat valitsemillesi sovelluksille." },
     "cycle": { "title": "Kierto", "summary": "Seuraa kuukautisiasi yksityisesti: seuraavat päivät, vointisi ja historia." },
     "nutrition": { "title": "Ravinto", "summary": "Yksityinen ruokapäiväkirja aikuisille – se pysyy puhelimessasi." },
     "vault": { "title": "Asiakirjat ja kuvat", "summary": "Paperit ja kuvat puhelimellasi, järjestettynä kansioihin ja albumeihin." },

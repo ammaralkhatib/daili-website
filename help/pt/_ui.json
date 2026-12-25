@@ -47,6 +47,7 @@
     "birthdays": { "title": "Aniversários", "summary": "Aniversários e comemorações, com um lembrete antes de cada um." },
     "contacts": { "title": "Contatos", "summary": "Os números de que sua família precisa: médico, escola, babá." },
     "habits": { "title": "Hábitos e recompensas", "summary": "Criem hábitos juntos e juntem estrelas para recompensas da família." },
+    "screen-time": { "title": "Tempo de tela", "summary": "Uma respiração antes de rolar a tela: pausas e limites para os apps que você escolher." },
     "cycle": { "title": "Ciclo", "summary": "Acompanhe sua menstruação com privacidade: próximas datas, como você se sente, histórico." },
     "nutrition": { "title": "Nutrição", "summary": "Um diário alimentar privado para adultos — tudo fica no seu celular." },
     "vault": { "title": "Documentos e fotos", "summary": "Papéis e fotos no seu celular, organizados em pastas e álbuns." },

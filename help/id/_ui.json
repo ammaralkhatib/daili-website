@@ -45,6 +45,7 @@
     "birthdays": { "title": "Ulang tahun", "summary": "Ulang tahun dan hari spesial, dengan pengingat sebelum setiap harinya." },
     "contacts": { "title": "Kontak", "summary": "Nomor yang dibutuhkan keluarga Anda: dokter, sekolah, pengasuh anak." },
     "habits": { "title": "Kebiasaan & hadiah", "summary": "Bangun kebiasaan bersama dan kumpulkan bintang untuk hadiah keluarga." },
+    "screen-time": { "title": "Waktu layar", "summary": "Tarik napas sebelum scroll: jeda dan batas untuk aplikasi yang Anda pilih." },
     "cycle": { "title": "Siklus", "summary": "Pantau haid secara pribadi: tanggal berikutnya, perasaan Anda, riwayat." },
     "nutrition": { "title": "Nutrisi", "summary": "Buku harian makanan pribadi untuk orang dewasa — datanya tetap di ponsel Anda." },
     "vault": { "title": "Dokumen & foto", "summary": "Simpan dokumen dan foto di ponsel, rapi dalam folder dan album." },

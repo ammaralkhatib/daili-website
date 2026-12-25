@@ -45,6 +45,7 @@
     "birthdays": { "title": "生日", "summary": "生日和紀念日，每一個都會提前提醒你。" },
     "contacts": { "title": "聯絡人", "summary": "家裡需要的號碼：醫生、學校、保母。" },
     "habits": { "title": "習慣和獎勵", "summary": "全家一起養成習慣，收集星星換家庭獎勵。" },
+    "screen-time": { "title": "螢幕使用時間", "summary": "滑手機前，先深呼吸：為你選的 App 設定暫停和上限。" },
     "cycle": { "title": "生理週期", "summary": "私密追蹤經期：下次日期、你的感受和歷史紀錄。" },
     "nutrition": { "title": "營養", "summary": "給成年人的私密飲食日記，只存在你的手機上。" },
     "vault": { "title": "文件和相片", "summary": "把文件和相片存在手機上，分好資料夾和相簿。" },
