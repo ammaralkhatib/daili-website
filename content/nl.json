@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Toevoegen met één zin", "p": "Afspraken, taken, boodschappen, notities en maaltijden." },
           { "t": "Ook wijzigen", "p": "“Verzet de tandarts naar vrijdag om 15 uur.” Daili laat de wijziging zien en jij zegt ja." },
-          { "t": "Alleen woorden worden verstuurd", "p": "De tekst gaat naar Google Gemini, nooit de opname van je stem." }
+          { "t": "Er wordt geen opname verstuurd", "p": "Google Gemini krijgt de tekst en namen zoals die van je lijsten en je gezin, nooit de opname van je stem." }
         ],
         "faq": [
           { "q": "Hoe vaak kan ik het gebruiken?", "a": "5 keer per dag gratis, 50 keer per dag met Daili Plus. Spraakopdrachten zijn voor volwassenen en hebben internet nodig." }

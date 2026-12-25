@@ -651,7 +651,13 @@
         next(1000);
       });
     });
-    items.forEach(function (it, k) { it.addEventListener("click", function () { show(k); }); });
+    // In one column the film stands above the steps: a tapped step brings it back into view.
+    var vis = $(".flow-vis");
+    items.forEach(function (it, k) { it.addEventListener("click", function () {
+      show(k);
+      var r = vis.getBoundingClientRect();
+      if (r.top < -r.height / 5) vis.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+    }); });
     if (still) { show(0); return; }
     ST.create({ trigger: ".flow-grid", start: "top 70%", end: "bottom 20%", onToggle: function (s) {
       live = s.isActive;

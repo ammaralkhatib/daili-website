@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Dodawaj jednym zdaniem", "p": "Wydarzenia, zadania, zakupy, notatki i posiłki." },
           { "t": "Zmieniaj też", "p": "„Przełóż dentystę na piątek na 15”. Daili pokaże ci zmianę, a ty ją potwierdzisz." },
-          { "t": "Wysyłane są tylko słowa", "p": "Do Google Gemini trafia tekst, nigdy nagranie twojego głosu." }
+          { "t": "Nagranie nie jest wysyłane", "p": "Google Gemini dostaje tekst oraz nazwy twoich list i imiona rodziny, nigdy nagranie twojego głosu." }
         ],
         "faq": [
           { "q": "Jak często mogę z tego korzystać?", "a": "5 razy dziennie za darmo, 50 razy dziennie z Daili Plus. Polecenia głosowe są dla dorosłych i wymagają internetu." }

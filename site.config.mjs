@@ -1698,8 +1698,7 @@ export const HOME_ICONS = {
  * `watch` is the hero watch's screen for the scene (2026-10-22/008): the
  * part after shot-watch- in WATCH_SHOT_SOURCES (build.mjs throws on any
  * other), or null to keep whatever the watch shows. The watch changes with
- * the phone, at the same moment, only when the key differs. Up next shows
- * the next birthday and tonight's dinner too, so birthdays and meals keep it.
+ * the phone, at the same moment, only when the key differs.
  */
 export const HERO_SCENES = [
   { id: 'calendar', shot: 'shot-calendar', watch: 'todos', cards: [['cal', 'lake'], ['cal', 'berry'], ['people', 'honey']] },
@@ -1902,6 +1901,8 @@ export const FLOW_STEPS = [
   { icon: 'todo', tone: 'leaf', tint: '#EEF3E6', toast: 'todo', toastTone: 'leaf', video: 'flow-todos' },
   { icon: 'star', tone: 'honey', tint: '#FAEFD6', toast: 'star', toastTone: 'honey', video: 'flow-habits' },
 ];
+/** The languages with their own films; check-build stops when one is missing. */
+export const FILM_LOCALES = ['en', 'de'];
 export const FLOW_VIDEO_SIZE = { width: 590, height: 1278 };
 
 /** The six privacy chips' glyphs, in home.privacy.chips order. */

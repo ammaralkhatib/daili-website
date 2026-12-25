@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Tilføj med én sætning", "p": "Begivenheder, opgaver, indkøb, noter og måltider." },
           { "t": "Ret det også", "p": "“Flyt tandlægen til fredag kl. 15.” Daili viser dig ændringen, og du siger ja." },
-          { "t": "Kun ordene bliver sendt", "p": "Teksten sendes til Google Gemini, aldrig optagelsen af din stemme." }
+          { "t": "Ingen optagelse bliver sendt", "p": "Google Gemini får teksten og navne som dine lister og din familie, aldrig optagelsen af din stemme." }
         ],
         "faq": [
           { "q": "Hvor tit kan jeg bruge det?", "a": "5 gange om dagen gratis, 50 gange om dagen med Daili Plus. Stemmekommandoer er for voksne og kræver internet." }

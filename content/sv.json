@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Lägg till med en mening", "p": "Händelser, uppgifter, inköp, anteckningar och måltider." },
           { "t": "Ändra också", "p": "”Flytta tandläkaren till fredag klockan 15.” Daili visar ändringen, och du säger ja." },
-          { "t": "Bara orden skickas", "p": "Texten går till Google Gemini, aldrig inspelningen av din röst." }
+          { "t": "Ingen inspelning skickas", "p": "Google Gemini får texten och namn som dina listor och din familj, aldrig inspelningen av din röst." }
         ],
         "faq": [
           { "q": "Hur ofta kan jag använda det?", "a": "5 gånger om dagen gratis, 50 gånger om dagen med Daili Plus. Röstkommandon är för vuxna och kräver internet." }

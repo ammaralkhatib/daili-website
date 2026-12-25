@@ -252,7 +252,7 @@ familyplanner-app, and turned into the site's files by Pillow scripts here:
 
 | What | Taken by (familyplanner-app) | Turned by (here) | Written to |
 |---|---|---|---|
-| phone screens | `tool/site-shots.sh shots <dir> all` | `python3 tools/make-site-shots.py --app <dir>` | `static/assets/img/shots/<loc>/shot-*.webp`, 640 px wide |
+| phone screens | `tool/site-shots.sh shots <dir> en`, then `all` (every language but English) | `python3 tools/make-site-shots.py --app <dir>` | `static/assets/img/shots/<loc>/shot-*.webp`, 640 px wide |
 | watch screens | the store's `watch-shots` captures | `python3 tools/make-site-shots.py --watch <dir>` | `…/shot-watch-*.webp`, in Apple's own watch frame |
 | "See it in action" films | `tool/site-shots.sh films <dir> en,de` | `python3 tools/make-site-films.py <dir>` (needs ffmpeg) | `static/assets/video/<loc>/flow-*.mp4` + first picture |
 

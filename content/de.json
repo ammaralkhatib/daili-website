@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Mit einem Satz eintragen", "p": "Termine, Aufgaben, Einkäufe, Notizen und Essen." },
           { "t": "Auch ändern", "p": "„Verschieb den Zahnarzt auf Freitag um 15 Uhr.“ Daili zeigt dir die Änderung, und du sagst Ja." },
-          { "t": "Nur die Wörter werden gesendet", "p": "Der Text geht an Google Gemini, nie die Aufnahme deiner Stimme." }
+          { "t": "Keine Aufnahme wird gesendet", "p": "Google Gemini bekommt den Text und Namen wie die eurer Listen und eurer Familie, nie die Aufnahme deiner Stimme." }
         ],
         "faq": [
           { "q": "Wie oft kann ich das nutzen?", "a": "5-mal am Tag kostenlos, 50-mal am Tag mit Daili Plus. Sprachbefehle sind für Erwachsene und brauchen Internet." }

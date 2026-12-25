@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Legg til med én setning", "p": "Hendelser, oppgaver, innkjøp, notater og måltider." },
           { "t": "Endre også", "p": "«Flytt tannlegen til fredag kl. 15.» Daili viser deg endringen, og du sier ja." },
-          { "t": "Bare ordene sendes", "p": "Teksten går til Google Gemini, aldri opptaket av stemmen din." }
+          { "t": "Ingen opptak blir sendt", "p": "Google Gemini får teksten og navn som listene dine og familien din, aldri opptaket av stemmen din." }
         ],
         "faq": [
           { "q": "Hvor ofte kan jeg bruke det?", "a": "5 ganger om dagen gratis, 50 ganger om dagen med Daili Plus. Talekommandoer er for voksne og krever internett." }

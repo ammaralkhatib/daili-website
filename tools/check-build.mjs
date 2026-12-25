@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { BASE_URL, LOCALES, DEFAULT_LOCALE, PAGES, RTL, dirFor, stores, MEMBERS_COUNT, REVIEWS, RATING, HERO_SCENES, HOME_FEATURES, FLOW_STEPS, BLOG_POSTS, BLOG_LOCALES, SHOT_LOCALE, APP_SHOTS, WATCH_SHOT_SOURCES, WEB_APP_URL, HELP_PUBLIC, LIVE_APP_VERSION, HELP_TOPICS, HELP_ICONS, HELP_LOCALES, WALL_GUIDE_PUBLIC } from '../site.config.mjs';
+import { BASE_URL, LOCALES, DEFAULT_LOCALE, PAGES, RTL, dirFor, stores, MEMBERS_COUNT, REVIEWS, RATING, HERO_SCENES, HOME_FEATURES, FLOW_STEPS, FILM_LOCALES, BLOG_POSTS, BLOG_LOCALES, SHOT_LOCALE, APP_SHOTS, WATCH_SHOT_SOURCES, WEB_APP_URL, HELP_PUBLIC, LIVE_APP_VERSION, HELP_TOPICS, HELP_ICONS, HELP_LOCALES, WALL_GUIDE_PUBLIC } from '../site.config.mjs';
 import { loadAllHelp, visibleHelp, CHAR_LOCALES } from './help-lib.mjs';
 import { loadBlogUi, loadBlogTranslations, judgeTranslations, englishLeftovers } from './blog-i18n.mjs';
 
@@ -1060,7 +1060,7 @@ for (const loc of LOCALES) {
       for (const need of ['data-flow-video', ' muted', ' playsinline', 'preload="none"']) {
         if (!tag.includes(need)) fail(out, `the step ${i + 1} <video> lacks ${need.trim()}`);
       }
-      const own = fs.existsSync(path.join(ROOT, 'static/assets/video', loc, `${name}.mp4`)) ? loc : DEFAULT_LOCALE;
+      const own = FILM_LOCALES.includes(loc) ? loc : DEFAULT_LOCALE;
       for (const [attr, ext] of [['src', 'mp4'], ['poster', 'webp']]) {
         const ref = `/assets/video/${own}/${name}.${ext}`;
         if (!tag.includes(`${attr}="${ref}?v=`)) fail(out, `the step ${i + 1} <video> has not ${attr}="${ref}?v=…"`);

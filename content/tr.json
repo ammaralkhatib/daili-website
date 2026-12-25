@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Tek cümleyle ekleyin", "p": "Etkinlikler, görevler, alışveriş, notlar ve yemekler." },
           { "t": "Değiştirin de", "p": "“Diş hekimini cuma saat 15'e al.” Daili değişikliği gösterir, siz evet dersiniz." },
-          { "t": "Yalnızca sözler gönderilir", "p": "Google Gemini'ye metin gider, ses kaydınız asla gitmez." }
+          { "t": "Ses kaydı gönderilmez", "p": "Google Gemini'ye metin ile listeleriniz ve aileniz gibi adlar gider, ses kaydınız asla gitmez." }
         ],
         "faq": [
           { "q": "Ne sıklıkta kullanabilirim?", "a": "Ücretsiz günde 5 kez, Daili Plus ile günde 50 kez. Sesli komutlar yetişkinler içindir ve internet gerektirir." }

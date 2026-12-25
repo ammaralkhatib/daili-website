@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Tambah dengan satu kalimat", "p": "Acara, tugas, belanja, catatan, dan menu makan." },
           { "t": "Ubah juga bisa", "p": "“Pindahkan dokter gigi ke Jumat jam 15.” Daili menunjukkan perubahannya, kamu tinggal bilang ya." },
-          { "t": "Hanya kata-katanya dikirim", "p": "Teksnya dikirim ke Google Gemini, rekaman suaramu tidak pernah." }
+          { "t": "Rekaman suara tidak dikirim", "p": "Google Gemini menerima teksnya dan nama seperti daftar dan keluargamu, tidak pernah rekaman suaramu." }
         ],
         "faq": [
           { "q": "Seberapa sering bisa dipakai?", "a": "5 kali sehari gratis, 50 kali sehari dengan Daili Plus. Perintah suara untuk orang dewasa dan butuh internet." }

@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Aggiungi con una frase", "p": "Eventi, attività, spesa, note e pasti." },
           { "t": "Modifica anche", "p": "«Sposta il dentista a venerdì alle 15». Daili ti mostra la modifica, e tu dici sì." },
-          { "t": "Si inviano solo le parole", "p": "Il testo va a Google Gemini, mai la registrazione della tua voce." }
+          { "t": "Nessuna registrazione inviata", "p": "Google Gemini riceve il testo e nomi come quelli delle tue liste e della tua famiglia, mai la registrazione della tua voce." }
         ],
         "faq": [
           { "q": "Quante volte posso usarli?", "a": "5 volte al giorno gratis, 50 volte al giorno con Daili Plus. I comandi vocali sono per gli adulti e richiedono internet." }

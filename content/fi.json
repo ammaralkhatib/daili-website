@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Lisää yhdellä lauseella", "p": "Tapahtumat, tehtävät, ostokset, muistiinpanot ja ateriat." },
           { "t": "Muuta myös", "p": "”Siirrä hammaslääkäri perjantaille kello 15.” Daili näyttää muutoksen, ja sinä sanot kyllä." },
-          { "t": "Vain sanat lähetetään", "p": "Teksti menee Google Geminille, ei koskaan äänesi tallenne." }
+          { "t": "Äänitallennetta ei lähetetä", "p": "Google Gemini saa tekstin sekä nimiä, kuten listojesi ja perheesi nimet, mutta ei koskaan äänesi tallennetta." }
         ],
         "faq": [
           { "q": "Kuinka usein voin käyttää sitä?", "a": "5 kertaa päivässä ilmaiseksi, 50 kertaa päivässä Daili Plussalla. Äänikomennot ovat aikuisille ja vaativat nettiyhteyden." }

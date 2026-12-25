@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Adaugi cu o propoziție", "p": "Evenimente, sarcini, cumpărături, notițe și mese." },
           { "t": "Și modifici", "p": "„Mută dentistul vineri la 3.” Daili îți arată schimbarea, iar tu spui da." },
-          { "t": "Se trimit doar cuvintele", "p": "La Google Gemini ajunge textul, niciodată înregistrarea vocii tale." }
+          { "t": "Nu se trimite nicio înregistrare", "p": "Google Gemini primește textul și nume precum cele ale listelor și ale familiei tale, niciodată înregistrarea vocii tale." }
         ],
         "faq": [
           { "q": "Cât de des îl pot folosi?", "a": "De 5 ori pe zi gratuit, de 50 de ori pe zi cu Daili Plus. Comenzile vocale sunt pentru adulți și au nevoie de internet." }

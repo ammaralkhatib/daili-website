@@ -576,8 +576,14 @@ html.landing footer{margin-top:40px}
   .home .cal-cards{inset-inline-start:4%;top:330px}
   .home .icard{margin-bottom:18px}
   .home .avs{height:180px}
-  .home .flow-grid{grid-template-columns:1fr}
-  .home .flow-vis{height:720px}
+  /* One column: title, film, then the steps, so a tapped step's film is in view. */
+  .home .flow-grid{grid-template-columns:1fr;gap:0}
+  .home .flow-grid>div:first-child{display:contents}
+  .home .flow-vis{order:1;height:612px;scroll-margin-top:56px}
+  .home .flow-vis .phone{width:256px;margin-left:-128px;top:36px}
+  .home .flow-vis .bgc{top:100px;height:380px}
+  .home .fl-list{order:2;gap:8px;margin-top:0;max-width:none}
+  .home .fl{padding:12px 16px}
   .home .bento{grid-template-columns:1fr}
   .home .bx.span2{grid-column:auto}
   /* the box takes its content's height, less the tablet's clipped foot */

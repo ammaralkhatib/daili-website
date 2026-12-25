@@ -433,7 +433,7 @@
         "benefits": [
           { "t": "Pridáš jednou vetou", "p": "Udalosti, úlohy, nákupy, poznámky aj jedlá." },
           { "t": "A aj meníš", "p": "„Presuň zubára na piatok na 15.“ Daili ti ukáže zmenu a ty ju potvrdíš." },
-          { "t": "Posielajú sa len slová", "p": "Do Google Gemini ide text, nikdy nahrávka tvojho hlasu." }
+          { "t": "Žiadna nahrávka sa neposiela", "p": "Google Gemini dostane text a názvy tvojich zoznamov či mená v rodine, nikdy nahrávku tvojho hlasu." }
         ],
         "faq": [
           { "q": "Ako často to môžem používať?", "a": "5-krát denne zadarmo, 50-krát denne s Daili Plus. Hlasové príkazy sú pre dospelých a potrebujú internet." }
