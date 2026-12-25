@@ -39,6 +39,12 @@ try:
 except ImportError:
     sys.exit("Pillow is missing.  pip3 install pillow")
 
+# The simulator's capture has the phone's camera bar only now and then; every
+# real phone and the films have it, so it is always drawn, where the captures
+# that have it show it.
+RAW_SIZE = (1320, 2868)
+ISLAND = (472, 42, 847, 151)
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "site.config.mjs"
 OUT = ROOT / "static" / "assets" / "img" / "shots"
@@ -77,7 +83,11 @@ def js_list(name):
 
 def phone(src):
     with Image.open(src) as im:
-        return im.convert("RGB").resize(SIZE, Image.LANCZOS)
+        im = im.convert("RGB")
+        if im.size != RAW_SIZE:
+            sys.exit(f"{src} is {im.size}, expected {RAW_SIZE} (iPhone 17 Pro Max)")
+        ImageDraw.Draw(im).rounded_rectangle(ISLAND, radius=(ISLAND[3] - ISLAND[1] + 1) // 2, fill=(0, 0, 0))
+        return im.resize(SIZE, Image.LANCZOS)
 
 
 def opening(frame):
