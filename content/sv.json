@@ -184,7 +184,7 @@
       "h3": "Era kalendrar, samlade",
       "p": "Anslut Google, Outlook eller Apple (iCloud) och ändra deras händelser i Daili, åt båda håll. Kalendrarna i telefonen, en länk från skolan eller klubben, en kalenderfil och helgdagar visas också.",
       "cards": [
-        { "t": "Google Calendar", "s": "Synkas åt båda hållen" },
+        { "t": "Google Kalender", "s": "Synkas åt båda hållen" },
         { "t": "Outlook Kalender", "s": "Synkas åt båda hållen" },
         { "t": "Apple Kalender (iCloud)", "s": "Synkas åt båda hållen" }
       ]

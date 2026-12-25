@@ -184,7 +184,7 @@
       "h3": "Eure Kalender, alle zusammen",
       "p": "Verbindet Google, Outlook oder Apple (iCloud) und ändert deren Termine in Daili, in beide Richtungen. Auch die Kalender auf eurem Handy, ein Link von Schule oder Verein, eine Kalenderdatei und Feiertage werden angezeigt.",
       "cards": [
-        { "t": "Google Calendar", "s": "Beidseitig synchronisiert" },
+        { "t": "Google Kalender", "s": "Beidseitig synchronisiert" },
         { "t": "Outlook Kalender", "s": "Beidseitig synchronisiert" },
         { "t": "Apple Kalender (iCloud)", "s": "Beidseitig synchronisiert" }
       ]

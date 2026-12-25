@@ -184,7 +184,7 @@
       "h3": "Kalenterisi yhdessä",
       "p": "Yhdistä Google, Outlook tai Apple (iCloud) ja muokkaa niiden tapahtumia Dailissa, molempiin suuntiin. Myös puhelimen kalenterit, koulun tai seuran linkki, kalenteritiedosto ja pyhäpäivät näkyvät.",
       "cards": [
-        { "t": "Google Calendar", "s": "Kaksisuuntainen synkkaus" },
+        { "t": "Google-kalenteri", "s": "Kaksisuuntainen synkkaus" },
         { "t": "Outlook-kalenteri", "s": "Kaksisuuntainen synkkaus" },
         { "t": "Apple Kalenteri (iCloud)", "s": "Kaksisuuntainen synkkaus" }
       ]

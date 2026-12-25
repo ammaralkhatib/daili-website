@@ -184,7 +184,7 @@
       "h3": "Seus calendários, juntos",
       "p": "Conecte o Google, o Outlook ou a Apple (iCloud) e altere os eventos deles no Daili, nos dois sentidos. Os calendários do seu celular, um link da escola ou do clube, um arquivo de calendário e os feriados também aparecem.",
       "cards": [
-        { "t": "Google Calendar", "s": "Sincronia bidirecional" },
+        { "t": "Google Agenda", "s": "Sincronia bidirecional" },
         { "t": "Calendário do Outlook", "s": "Sincronia bidirecional" },
         { "t": "Calendário da Apple (iCloud)", "s": "Sincronia bidirecional" }
       ]

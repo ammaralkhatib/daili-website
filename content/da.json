@@ -184,7 +184,7 @@
       "h3": "Jeres kalendere, samlet",
       "p": "Forbind Google, Outlook eller Apple (iCloud), og ret deres begivenheder i Daili, begge veje. Kalenderne på din telefon, et link fra skolen eller klubben, en kalenderfil og helligdage vises også.",
       "cards": [
-        { "t": "Google Calendar", "s": "Tovejssynkronisering" },
+        { "t": "Google Kalender", "s": "Tovejssynkronisering" },
         { "t": "Outlook Kalender", "s": "Tovejssynkronisering" },
         { "t": "Apple Kalender (iCloud)", "s": "Tovejssynkronisering" }
       ]

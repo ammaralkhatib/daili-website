@@ -184,7 +184,7 @@
       "h3": "Twoje kalendarze, razem",
       "p": "Połącz Google, Outlook lub Apple (iCloud) i zmieniaj ich wydarzenia w Daili, w obie strony. Widać też kalendarze z telefonu, link ze szkoły lub klubu, plik kalendarza i święta.",
       "cards": [
-        { "t": "Google Calendar", "s": "Zmiany w obie strony" },
+        { "t": "Kalendarz Google", "s": "Zmiany w obie strony" },
         { "t": "Kalendarz Outlook", "s": "Zmiany w obie strony" },
         { "t": "Kalendarz Apple (iCloud)", "s": "Zmiany w obie strony" }
       ]

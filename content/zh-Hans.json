@@ -184,7 +184,7 @@
       "h3": "你的日历，汇在一起",
       "p": "连接 Google、Outlook 或 Apple（iCloud），在 Daili 里修改日程，双向同步。手机上的日历、学校或社团的订阅链接、日历文件和节假日也都能显示。",
       "cards": [
-        { "t": "Google Calendar", "s": "双向同步" },
+        { "t": "Google日历", "s": "双向同步" },
         { "t": "Outlook日历", "s": "双向同步" },
         { "t": "Apple日历（iCloud）", "s": "双向同步" }
       ]

@@ -184,7 +184,7 @@
       "h3": "Je agenda's, bij elkaar",
       "p": "Koppel Google, Outlook of Apple (iCloud) en wijzig hun afspraken in Daili, in beide richtingen. De agenda's op je telefoon, een link van school of de club, een agendabestand en feestdagen zie je ook.",
       "cards": [
-        { "t": "Google Calendar", "s": "Tweewegsynchronisatie" },
+        { "t": "Google Agenda", "s": "Tweewegsynchronisatie" },
         { "t": "Outlook Agenda", "s": "Tweewegsynchronisatie" },
         { "t": "Apple Agenda (iCloud)", "s": "Tweewegsynchronisatie" }
       ]

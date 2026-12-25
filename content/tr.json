@@ -184,7 +184,7 @@
       "h3": "Takvimleriniz bir arada",
       "p": "Google, Outlook ya da Apple (iCloud) takviminizi bağlayın ve etkinliklerini Daili'de değiştirin, iki yönlü. Telefonunuzdaki takvimler, okuldan ya da kulüpten gelen bir bağlantı, takvim dosyası ve resmî tatiller de görünür.",
       "cards": [
-        { "t": "Google Calendar", "s": "Çift yönlü senkronizasyon" },
+        { "t": "Google Takvim", "s": "Çift yönlü senkronizasyon" },
         { "t": "Outlook Takvim", "s": "Çift yönlü senkronizasyon" },
         { "t": "Apple Takvim (iCloud)", "s": "Çift yönlü senkronizasyon" }
       ]

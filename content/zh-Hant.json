@@ -184,7 +184,7 @@
       "h3": "你的行事曆，匯在一起",
       "p": "連結 Google、Outlook 或 Apple（iCloud），在 Daili 裡修改行程，雙向同步。手機上的行事曆、學校或社團的訂閱連結、行事曆檔案和國定假日也都能顯示。",
       "cards": [
-        { "t": "Google Calendar", "s": "雙向同步" },
+        { "t": "Google日曆", "s": "雙向同步" },
         { "t": "Outlook行事曆", "s": "雙向同步" },
         { "t": "Apple行事曆（iCloud）", "s": "雙向同步" }
       ]

@@ -184,7 +184,7 @@
       "h3": "Tvoje kalendáre pokope",
       "p": "Pripoj Google, Outlook alebo Apple (iCloud) a upravuj ich udalosti v Daili, oboma smermi. Zobrazia sa aj kalendáre z telefónu, odkaz zo školy či z krúžku, súbor s kalendárom a štátne sviatky.",
       "cards": [
-        { "t": "Google Calendar", "s": "Synchronizuje obojsmerne" },
+        { "t": "Kalendár Google", "s": "Synchronizuje obojsmerne" },
         { "t": "Kalendár Outlook", "s": "Synchronizuje obojsmerne" },
         { "t": "Apple Kalendár (iCloud)", "s": "Synchronizuje obojsmerne" }
       ]
