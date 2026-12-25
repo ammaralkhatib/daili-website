@@ -11,7 +11,7 @@ Telefón môže vypnúť to, čo Čas pri obrazovke potrebuje, napríklad po akt
 2. Riaď sa otázkou telefónu alebo jeho nastaveniami.
 3. Keď sa vrátiš do daili, pravidlá znova fungujú.
 
-**Android:** tiché upozornenie ukazuje **Čas pred obrazovkou je zapnutý**. Zostáva tam, aby pauza prišla, aj keď je daili zatvorené.
+**Android:** tiché upozornenie ukazuje **Čas pri obrazovke je zapnutý**. Zostáva tam, aby pauza prišla, aj keď je daili zatvorené.
 
 **Nový telefón:** pravidlá sa neprenesú, takže si ich vytvor znova. Obnovuješ telefón zo zálohy iPhonu? Skontroluj aplikácie v každom pravidle. Kamene prejdú s tebou, keď sa prihlásiš.
 

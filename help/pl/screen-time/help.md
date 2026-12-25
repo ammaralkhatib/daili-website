@@ -11,7 +11,7 @@ Telefon może wyłączyć to, czego potrzebuje Czas ekranowy, na przykład po ak
 2. Postępuj zgodnie z pytaniem telefonu albo jego ustawieniami.
 3. Po powrocie do daili twoje reguły znowu działają.
 
-**Android:** ciche powiadomienie pokazuje **Czas przed ekranem działa**. Zostaje na stałe, żeby przerwa pojawiała się też wtedy, gdy daili jest zamknięte.
+**Android:** ciche powiadomienie pokazuje **Czas ekranowy jest włączony**. Zostaje na stałe, żeby przerwa pojawiała się też wtedy, gdy daili jest zamknięte.
 
 **Nowy telefon:** reguły nie przechodzą same, więc utwórz je od nowa. Przywracasz telefon z kopii zapasowej iPhone'a? Sprawdź aplikacje w każdej regule. Kamienie przejdą z tobą, gdy się zalogujesz.
 
