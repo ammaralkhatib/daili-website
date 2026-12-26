@@ -3,7 +3,7 @@ id: start-join
 title: Alătură-te unei familii cu un cod sau un cod QR
 summary: Ai primit o invitație? Scrie codul de 6 cifre sau scanează codul QR ca să te alături.
 keywords: alăturare, cod de invitație, cod, qr, scanare, alătură-te familiei, partener, soție, soț, bunici, link de invitație
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-26
 ---
 Cineva din familie îți poate trimite o invitație. Apoi te alături din câteva apăsări.
 
@@ -17,4 +17,4 @@ Prima ta familie? Apoi daili te întreabă **Pentru ce vrei să folosești Daili
 
 Ai primit în schimb un link de invitație? Apasă pe el și daili deschide același ecran.
 
-> Note: Un cod e valabil 7 zile și pentru o singură persoană. Dacă daili spune că a fost deja folosit, a expirat sau a fost anulat, cere unul nou.
+> Note: Un cod e valabil 7 zile și pentru cel mult 10 persoane. Dacă daili spune că a fost deja folosit, a expirat sau a fost anulat, cere unul nou.

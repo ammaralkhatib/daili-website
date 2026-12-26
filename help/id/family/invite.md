@@ -5,7 +5,7 @@ summary: Bagikan kode 6 digit, kode QR, atau tautan. Mereka bergabung dalam hitu
 keywords: undang, tambah anggota, pasangan, kode, qr, gabung, tautan, bagikan, undangan, kode baru, sendiri, kartu beranda
 tipTitle: Rencanakan bersama
 tipBody: Undang pasangan Anda. Kalian berdua melihat kalender dan daftar yang sama.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Di Beranda, ketuk **Keluarga**. Kode Anda tampil di bawah **Undang anggota**.
 2. Ketuk **Undang anggota**.
@@ -20,4 +20,4 @@ Masih Anda sendiri di keluarga? Mulai hari ke-2, sebuah kartu di Beranda menawar
 
 Undangan lewat email (**Kirim lewat email saja**) butuh email Anda yang sudah diverifikasi; kode dan tautan tidak. Apple kadang memblokir email ke iCloud; kirimkan juga kodenya.
 
-> Note: Kode berlaku 7 hari dan untuk satu orang. Salah orang? Ketuk **Buat kode baru** di **Undang anggota**; kode lama tidak berlaku lagi.
+> Note: Kode berlaku 7 hari dan untuk paling banyak 10 orang. Salah orang? Ketuk **Buat kode baru** di **Undang anggota**; kode lama tidak berlaku lagi.

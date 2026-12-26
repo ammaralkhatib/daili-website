@@ -3,7 +3,7 @@ id: start-join
 title: Liity perheeseen koodilla tai QR-koodilla
 summary: Saitko kutsun? Kirjoita 6-numeroinen koodi tai skannaa QR-koodi, niin pääset mukaan.
 keywords: liity, kutsukoodi, koodi, qr, skannaa, liity perheeseen, puoliso, vaimo, mies, isovanhemmat, kutsulinkki
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-26
 ---
 Joku perheestä voi lähettää sinulle kutsun. Sen jälkeen liityt muutamalla napautuksella.
 
@@ -17,4 +17,4 @@ Onko tämä ensimmäinen perheesi? Silloin daili kysyy **Mihin haluat käyttää
 
 Saitko sen sijaan kutsulinkin? Napauta sitä, niin daili avaa saman näkymän.
 
-> Note: Koodi on voimassa 7 päivää ja yhdelle henkilölle. Jos daili kertoo, että se on jo käytetty, vanhentunut tai peruttu, pyydä uusi.
+> Note: Koodi on voimassa 7 päivää ja toimii enintään 10 henkilölle. Jos daili kertoo, että se on jo käytetty, vanhentunut tai peruttu, pyydä uusi.

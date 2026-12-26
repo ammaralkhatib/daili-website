@@ -5,7 +5,7 @@ summary: Condividi un codice di 6 cifre, un codice QR o un link. Entra in pochi 
 keywords: invitare, aggiungere membro, partner, codice, qr, entrare, link, condividere, nuovo codice, da solo, scheda home
 tipTitle: Organizzatevi insieme
 tipBody: Invita il tuo partner. Vedete tutti e due lo stesso calendario e le stesse liste.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Nella schermata iniziale, tocca **Famiglia**. Il tuo codice compare sotto **Invita un membro**.
 2. Tocca **Invita un membro**.
@@ -20,4 +20,4 @@ Ancora solo tu in famiglia? Dal 2° giorno, una scheda nella schermata iniziale 
 
 Un invito per e-mail (**Invia invece per e-mail**) richiede la tua e-mail confermata; il codice e il link no. A volte Apple blocca le e-mail verso iCloud; manda anche il codice.
 
-> Note: Un codice vale 7 giorni e per una sola persona. Persona sbagliata? Tocca **Crea un nuovo codice** in **Invita membri**; i codici precedenti smettono di funzionare.
+> Note: Un codice vale 7 giorni e per un massimo di 10 persone. Persona sbagliata? Tocca **Crea un nuovo codice** in **Invita membri**; i codici precedenti smettono di funzionare.

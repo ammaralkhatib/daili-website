@@ -5,7 +5,7 @@ summary: Compartilhe um código de 6 dígitos, um código QR ou um link. A pesso
 keywords: convidar, adicionar membro, parceiro, parceira, código, qr, entrar, link, compartilhar, novo código, sozinho, cartão da tela inicial
 tipTitle: Planejem juntos
 tipBody: Convide seu parceiro ou sua parceira. Vocês dois veem o mesmo calendário e as mesmas listas.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Na tela inicial, toque em **Família**. Seu código aparece embaixo de **Convidar membro**.
 2. Toque em **Convidar membro**.
@@ -20,4 +20,4 @@ Ainda só você na família? A partir do 2º dia, um cartão na tela inicial ofe
 
 Um convite por e-mail (**Enviar por e-mail**) precisa do seu e-mail confirmado; o código e o link, não. Às vezes a Apple bloqueia e-mails para o iCloud; mande o código também.
 
-> Note: Um código vale por 7 dias e para uma pessoa. Pessoa errada? Toque em **Gerar um novo código** em **Convidar membros**; os códigos antigos deixam de funcionar.
+> Note: Um código vale por 7 dias e para até 10 pessoas. Pessoa errada? Toque em **Gerar um novo código** em **Convidar membros**; os códigos antigos deixam de funcionar.

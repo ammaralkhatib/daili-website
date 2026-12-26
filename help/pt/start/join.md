@@ -3,7 +3,7 @@ id: start-join
 title: Entrar em uma família com um código ou um código QR
 summary: Recebeu um convite? Digite o código de 6 dígitos ou escaneie o código QR para entrar.
 keywords: entrar, código de convite, código, qr, escanear, entrar na família, parceiro, esposa, marido, avós, link de convite
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-26
 ---
 Alguém da família pode mandar um convite para você. Aí você entra com poucos toques.
 
@@ -17,4 +17,4 @@ Sua primeira família? Depois, o daili pergunta **Para que você quer usar o Dai
 
 Recebeu um link de convite? Toque nele, e o daili abre a mesma tela.
 
-> Note: Um código vale por 7 dias e para uma só pessoa. Se o daili disser que ele já foi usado, venceu ou foi cancelado, peça um novo.
+> Note: Um código vale por 7 dias e para até 10 pessoas. Se o daili disser que ele já foi usado, venceu ou foi cancelado, peça um novo.

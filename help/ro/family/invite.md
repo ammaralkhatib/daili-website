@@ -5,7 +5,7 @@ summary: Trimite un cod de 6 cifre, un cod QR sau un link. Se alătură în cât
 keywords: invită, adaugă membru, partener, parteneră, cod, qr, alătură-te, link, distribuie, cod nou, singur, card pe ecranul principal
 tipTitle: Planificați împreună
 tipBody: Invită-ți partenerul sau partenera. Vedeți amândoi același calendar și aceleași liste.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Pe ecranul principal, apasă pe **Familie**. Codul tău apare sub **Invită un membru**.
 2. Apasă pe **Invită un membru**.
@@ -20,4 +20,4 @@ Abia ai creat o familie? Ecranul acesta se deschide o dată, cu **Adaugă un cop
 
 O invitație prin e-mail (**Trimite mai bine pe e-mail**) are nevoie de e-mailul tău confirmat; codul și linkul nu. Apple blochează uneori e-mailurile către iCloud; trimite și codul.
 
-> Note: Un cod e valabil 7 zile și pentru o singură persoană. Persoana greșită? Apasă pe **Obține un cod nou** în **Invită membri**; codurile mai vechi nu mai merg.
+> Note: Un cod e valabil 7 zile și pentru cel mult 10 persoane. Persoana greșită? Apasă pe **Obține un cod nou** în **Invită membri**; codurile mai vechi nu mai merg.

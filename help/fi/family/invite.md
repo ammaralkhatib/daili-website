@@ -5,7 +5,7 @@ summary: Jaa 6-numeroinen koodi, QR-koodi tai linkki. Toinen pääsee mukaan sek
 keywords: kutsu, lisää jäsen, puoliso, koodi, qr, liity, linkki, jaa, uusi koodi, yksin, aloitusnäytön kortti
 tipTitle: Suunnitelkaa yhdessä
 tipBody: Kutsu puolisosi. Näette molemmat saman kalenterin ja samat listat.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Napauta aloitusnäytöllä **Perhe**. Koodisi näkyy painikkeen **Kutsu jäsen** alla.
 2. Napauta **Kutsu jäsen**.
@@ -20,4 +20,4 @@ Vieläkö perheessä on vain sinä? Päivästä 2 alkaen aloitusnäytöllä on k
 
 Sähköpostikutsuun (**Lähetä sen sijaan sähköpostilla**) tarvitaan vahvistettu sähköpostisi; koodiin ja linkkiin ei. Apple estää joskus sähköposteja iCloud-osoitteisiin; lähetä myös koodi.
 
-> Note: Koodi on voimassa 7 päivää ja toimii yhdelle henkilölle. Väärä henkilö? Napauta näkymässä **Kutsu jäseniä** **Luo uusi koodi**; vanhemmat koodit lakkaavat toimimasta.
+> Note: Koodi on voimassa 7 päivää ja toimii enintään 10 henkilölle. Väärä henkilö? Napauta näkymässä **Kutsu jäseniä** **Luo uusi koodi**; vanhemmat koodit lakkaavat toimimasta.

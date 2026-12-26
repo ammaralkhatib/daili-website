@@ -3,7 +3,7 @@ id: start-join
 title: Pripoj sa k rodine pomocou kódu alebo QR kódu
 summary: Máš pozvánku? Zadaj 6-miestny kód alebo naskenuj QR kód a pripoj sa.
 keywords: pripojiť sa, kód pozvánky, kód, qr, skenovať, pozvánka, partner, manžel, manželka, starí rodičia, odkaz s pozvánkou
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-26
 ---
 Niekto z rodiny ti môže poslať pozvánku. Potom sa pripojíš pár ťuknutiami.
 
@@ -17,4 +17,4 @@ Tvoja prvá rodina? Potom sa daili opýta **Na čo chceš Daili používať?** V
 
 Namiesto toho máš odkaz s pozvánkou? Ťukni naň a daili otvorí rovnakú obrazovku.
 
-> Note: Kód platí 7 dní a pre jedného človeka. Ak daili povie, že už bol použitý, vypršal alebo bol zrušený, popros o nový.
+> Note: Kód platí 7 dní a až pre 10 ľudí. Ak daili povie, že už bol použitý, vypršal alebo bol zrušený, popros o nový.

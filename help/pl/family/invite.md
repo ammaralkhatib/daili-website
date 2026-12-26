@@ -5,7 +5,7 @@ summary: Udostępnij 6-cyfrowy kod, kod QR albo link. Dołączenie zajmuje kilka
 keywords: zaproś, dodaj członka, partner, partnerka, kod, qr, dołącz, link, udostępnij, nowy kod, sam, karta ekranu głównego
 tipTitle: Planujcie razem
 tipBody: Zaproś partnera albo partnerkę. Oboje widzicie ten sam kalendarz i te same listy.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Na ekranie głównym dotknij **Rodzina**. Twój kod widać pod **Zaproś członka**.
 2. Dotknij **Zaproś członka**.
@@ -20,4 +20,4 @@ Wciąż jesteś w rodzinie sam? Od 2. dnia karta na ekranie głównym proponuje 
 
 Zaproszenie e-mailem (**Wyślij zamiast tego e-mailem**) wymaga twojego potwierdzonego e-maila; kod i link nie. Apple czasem blokuje e-maile do iCloud, więc wyślij też kod.
 
-> Note: Kod działa przez 7 dni i dla jednej osoby. Nie ta osoba? Dotknij **Utwórz nowy kod** na ekranie **Zaproś członków**; starsze kody przestaną działać.
+> Note: Kod działa przez 7 dni i dla maksymalnie 10 osób. Nie ta osoba? Dotknij **Utwórz nowy kod** na ekranie **Zaproś członków**; starsze kody przestaną działać.

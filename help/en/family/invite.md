@@ -7,7 +7,7 @@ keywords: invite, add member, partner, code, qr, join, link, share, new code, al
 routes: /family, /family/invite
 tryIt: /family/invite
 since: 1.3.0
-updated: 2026-12-10
+updated: 2026-12-26
 order: 1
 media: family-invite
 related: start-home
@@ -29,4 +29,4 @@ Still only you in the family? From day 2, a Home card offers **Invite**. **I use
 
 An email invite (**Send by email instead**) needs your verified email; the code and link don't. Apple sometimes blocks emails to iCloud; send the code too.
 
-> Note: A code works for 7 days and one person. Wrong person? Tap **Get a new code** on **Invite members**; older codes stop working.
+> Note: A code works for 7 days and up to 10 people. Wrong person? Tap **Get a new code** on **Invite members**; older codes stop working.

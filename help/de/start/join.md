@@ -3,7 +3,7 @@ id: start-join
 title: Mit einem Code oder QR-Code einer Familie beitreten
 summary: Du hast eine Einladung? Gib den 6-stelligen Code ein oder scanne den QR-Code, um beizutreten.
 keywords: beitreten, einladungscode, code, qr, scannen, familie beitreten, partner, frau, mann, großeltern, einladungslink
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-26
 ---
 Jemand aus der Familie kann dir eine Einladung schicken. Dann trittst du mit ein paar Tipps bei.
 
@@ -17,4 +17,4 @@ Deine erste Familie? Dann fragt daili: **Wofür möchtest du Daili nutzen?** Wä
 
 Du hast stattdessen einen Einladungslink bekommen? Tippe darauf, und daili öffnet denselben Bildschirm.
 
-> Note: Ein Code gilt 7 Tage und für eine Person. Sagt daili, dass er schon benutzt, abgelaufen oder zurückgezogen ist, bitte um einen neuen.
+> Note: Ein Code gilt 7 Tage und für bis zu 10 Personen. Sagt daili, dass er schon benutzt, abgelaufen oder zurückgezogen ist, bitte um einen neuen.

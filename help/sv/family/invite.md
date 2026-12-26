@@ -5,7 +5,7 @@ summary: Dela en 6-siffrig kod, en QR-kod eller en länk. De är med på några 
 keywords: bjuda in, inbjudan, lägg till medlem, partner, kod, qr, gå med, länk, dela, ny kod, ensam, startskärmskort
 tipTitle: Planera tillsammans
 tipBody: Bjud in din partner. Ni ser båda samma kalender och listor.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Tryck på **Familj** på startskärmen. Din kod visas under **Bjud in medlem**.
 2. Tryck på **Bjud in medlem**.
@@ -20,4 +20,4 @@ Fortfarande bara du i familjen? Från dag 2 erbjuder ett kort på startskärmen 
 
 En inbjudan via e-post (**Skicka via e-post i stället**) kräver din bekräftade e-post; koden och länken gör det inte. Apple blockerar ibland mejl till iCloud; skicka koden också.
 
-> Note: En kod gäller i 7 dagar och för en person. Fel person? Tryck på **Skapa ny kod** på **Bjud in medlemmar**; äldre koder slutar fungera.
+> Note: En kod gäller i 7 dagar och för upp till 10 personer. Fel person? Tryck på **Skapa ny kod** på **Bjud in medlemmar**; äldre koder slutar fungera.

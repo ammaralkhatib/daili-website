@@ -5,7 +5,7 @@ summary: Zdieľaj 6-miestny kód, QR kód alebo odkaz. Pripojenie trvá pár sek
 keywords: pozvať, pozvánka, pridať člena, partner, partnerka, kód, qr, pripojiť sa, odkaz, nový kód, sám, karta na domovskej obrazovke
 tipTitle: Plánujte spolu
 tipBody: Pozvi partnera alebo partnerku. Obaja uvidíte rovnaký kalendár aj rovnaké zoznamy.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Na domovskej obrazovke ťukni na **Rodina**. Tvoj kód je pod **Pozvať člena**.
 2. Ťukni na **Pozvať člena**.
@@ -20,4 +20,4 @@ Si v rodine stále len ty? Od 2. dňa ponúkne karta na domovskej obrazovke **Po
 
 Pozvánka e-mailom (**Poslať radšej e-mailom**) potrebuje tvoj overený e-mail; kód a odkaz nie. Apple niekedy blokuje e-maily do iCloudu; pošli aj kód.
 
-> Note: Kód platí 7 dní a pre jedného človeka. Nesprávny človek? Na obrazovke **Pozvať členov** ťukni na **Vytvoriť nový kód**; staršie kódy prestanú platiť.
+> Note: Kód platí 7 dní a až pre 10 ľudí. Nesprávny človek? Na obrazovke **Pozvať členov** ťukni na **Vytvoriť nový kód**; staršie kódy prestanú platiť.

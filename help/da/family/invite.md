@@ -5,7 +5,7 @@ summary: Del en 6-cifret kode, en QR-kode eller et link. Så er de med på få s
 keywords: inviter, tilføj medlem, partner, kode, qr, deltag, link, del, ny kode, alene, kort på startskærmen
 tipTitle: Planlæg det sammen
 tipBody: Inviter din partner. I ser begge den samme kalender og de samme lister.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Tryk på **Familie** på startskærmen. Din kode står under **Inviter medlem**.
 2. Tryk på **Inviter medlem**.
@@ -20,4 +20,4 @@ Stadig kun dig i familien? Fra dag 2 tilbyder et kort på startskærmen **Invite
 
 En invitation via e-mail (**Send i stedet på mail**) kræver din bekræftede e-mail; koden og linket gør ikke. Apple blokerer nogle gange e-mails til iCloud; send også koden.
 
-> Note: En kode gælder i 7 dage og for én person. Forkert person? Tryk på **Lav en ny kode** på **Inviter medlemmer**; ældre koder holder op med at virke.
+> Note: En kode gælder i 7 dage og for op til 10 personer. Forkert person? Tryk på **Lav en ny kode** på **Inviter medlemmer**; ældre koder holder op med at virke.

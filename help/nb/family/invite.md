@@ -5,7 +5,7 @@ summary: Del en 6-sifret kode, en QR-kode eller en lenke. Så er de med på seku
 keywords: inviter, legg til medlem, partner, kode, qr, bli med, lenke, del, ny kode, alene, kort på startskjermen
 tipTitle: Planlegg det sammen
 tipBody: Inviter partneren din. Dere ser begge den samme kalenderen og de samme listene.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Trykk på **Familie** på startskjermen. Koden din vises under **Inviter medlem**.
 2. Trykk på **Inviter medlem**.
@@ -20,4 +20,4 @@ Fortsatt bare deg i familien? Fra dag 2 tilbyr et kort på startskjermen **Invit
 
 En invitasjon på e-post (**Send heller på e-post**) krever at e-posten din er bekreftet; koden og lenken gjør ikke det. Apple blokkerer noen ganger e-poster til iCloud; send koden også.
 
-> Note: En kode gjelder i 7 dager og for én person. Feil person? Trykk på **Lag ny kode** på **Inviter medlemmer**; eldre koder slutter å virke.
+> Note: En kode gjelder i 7 dager og for opptil 10 personer. Feil person? Trykk på **Lag ny kode** på **Inviter medlemmer**; eldre koder slutter å virke.

@@ -5,7 +5,7 @@ summary: Partage un code à 6 chiffres, un QR code ou un lien. La personne rejoi
 keywords: inviter, ajouter un membre, conjoint, partenaire, code, qr, rejoindre, lien, partager, nouveau code, seul, carte d'accueil
 tipTitle: Organisez-vous à deux
 tipBody: Invite ton ou ta partenaire. Vous voyez tous les deux le même agenda et les mêmes listes.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Sur l'écran d'accueil, touche **Famille**. Ton code s'affiche sous **Inviter un membre**.
 2. Touche **Inviter un membre**.
@@ -20,4 +20,4 @@ Encore seul dans la famille ? Dès le 2e jour, une carte sur l'écran d'accueil 
 
 Une invitation par e-mail (**Envoyer par e-mail à la place**) demande ton e-mail confirmé ; le code et le lien, non. Apple bloque parfois les e-mails vers iCloud ; envoie aussi le code.
 
-> Note: Un code est valable 7 jours et pour une seule personne. Mauvaise personne ? Touche **Obtenir un nouveau code** sur **Inviter des membres** ; les anciens codes ne marchent plus.
+> Note: Un code est valable 7 jours et pour 10 personnes au maximum. Mauvaise personne ? Touche **Obtenir un nouveau code** sur **Inviter des membres** ; les anciens codes ne marchent plus.

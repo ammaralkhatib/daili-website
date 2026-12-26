@@ -3,7 +3,7 @@ id: start-join
 title: Dołącz do rodziny za pomocą kodu albo kodu QR
 summary: Masz zaproszenie? Wpisz 6-cyfrowy kod albo zeskanuj kod QR, żeby dołączyć.
 keywords: dołącz, kod zaproszenia, kod, qr, skanuj, dołącz do rodziny, partner, żona, mąż, dziadkowie, link z zaproszeniem
-translatedFrom: 2026-10-27
+translatedFrom: 2026-12-26
 ---
 Ktoś z rodziny może wysłać ci zaproszenie. Wtedy dołączasz kilkoma dotknięciami.
 
@@ -17,4 +17,4 @@ Twoja pierwsza rodzina? Potem daili zapyta: **Do czego chcesz używać Daili?** 
 
 Masz link z zaproszeniem? Dotknij go, a daili otworzy ten sam ekran.
 
-> Note: Kod działa przez 7 dni i tylko dla jednej osoby. Jeśli daili napisze, że został już użyty, wygasł albo został anulowany, poproś o nowy.
+> Note: Kod działa przez 7 dni i dla maksymalnie 10 osób. Jeśli daili napisze, że został już użyty, wygasł albo został anulowany, poproś o nowy.

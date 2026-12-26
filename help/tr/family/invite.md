@@ -5,7 +5,7 @@ summary: 6 haneli bir kod, bir QR kodu ya da bir bağlantı paylaş. Saniyeler i
 keywords: davet et, üye ekle, eş, partner, kod, qr, katıl, bağlantı, paylaş, yeni kod, tek başına, ana ekran kartı
 tipTitle: Birlikte planlayın
 tipBody: Eşini davet et. İkiniz de aynı takvimi ve listeleri görürsünüz.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Ana ekranda **Aile** kutucuğuna dokun. Kodun **Üye davet et** altında görünür.
 2. **Üye davet et** düğmesine dokun.
@@ -20,4 +20,4 @@ Ailede hâlâ sadece sen mi varsın? 2. günden itibaren ana ekrandaki bir kart 
 
 E-postayla davet (**Bunun yerine e-postayla gönder**) için doğrulanmış e-postan gerekir; kod ve bağlantı için gerekmez. Apple bazen iCloud'a giden e-postaları engeller; kodu da gönder.
 
-> Note: Bir kod 7 gün ve tek bir kişi için geçerlidir. Yanlış kişi mi? **Üye davet et** ekranında **Yeni kod al** düğmesine dokun; eski kodlar artık çalışmaz.
+> Note: Bir kod 7 gün ve en fazla 10 kişi için geçerlidir. Yanlış kişi mi? **Üye davet et** ekranında **Yeni kod al** düğmesine dokun; eski kodlar artık çalışmaz.

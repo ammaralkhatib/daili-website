@@ -5,7 +5,7 @@ summary: Deel een 6-cijferige code, een QR-code of een link. Binnen een paar sec
 keywords: uitnodigen, lid toevoegen, partner, code, qr, deelnemen, link, delen, nieuwe code, alleen, startschermkaart
 tipTitle: Plan het samen
 tipBody: Nodig je partner uit. Jullie zien allebei dezelfde agenda en lijsten.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Tik op het startscherm op **Gezin**. Je code staat onder **Lid uitnodigen**.
 2. Tik op **Lid uitnodigen**.
@@ -20,4 +20,4 @@ Nog steeds alleen jij in het gezin? Vanaf dag 2 biedt een kaart op het startsche
 
 Voor een uitnodiging per e-mail (**In plaats daarvan per e-mail sturen**) heb je je bevestigde e-mailadres nodig; voor de code en de link niet. Apple blokkeert e-mails naar iCloud soms; stuur de code ook.
 
-> Note: Een code werkt 7 dagen en voor één persoon. Verkeerde persoon? Tik op **Leden uitnodigen** op **Nieuwe code maken**; oudere codes werken dan niet meer.
+> Note: Een code werkt 7 dagen en voor maximaal 10 personen. Verkeerde persoon? Tik op **Leden uitnodigen** op **Nieuwe code maken**; oudere codes werken dan niet meer.

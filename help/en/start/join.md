@@ -6,7 +6,7 @@ summary: Got an invite? Type the 6-digit code or scan the QR code to join.
 keywords: join, invite code, code, qr, scan, join family, partner, wife, husband, grandparents, invite link
 routes: /onboarding/join, /onboarding/join/scan
 since: 1.6.0
-updated: 2026-10-27
+updated: 2026-12-26
 media: start-join
 order: 4
 related: family-invite, start-create-family, start-features
@@ -23,4 +23,4 @@ Your first family? daili then asks **What do you want to use Daili for?** Pick w
 
 Got an invite link instead? Tap it, and daili opens the same screen.
 
-> Note: A code works for 7 days and for one person. If daili says it was already used, has expired or was cancelled, ask for a new one.
+> Note: A code works for 7 days and for up to 10 people. If daili says it was already used, has expired or was cancelled, ask for a new one.

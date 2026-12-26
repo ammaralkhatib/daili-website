@@ -5,7 +5,7 @@ summary: Teile einen 6-stelligen Code, einen QR-Code oder einen Link. In Sekunde
 keywords: einladen, mitglied hinzufügen, partner, code, qr, beitreten, link, teilen, neuer code, allein, startbildschirm-karte
 tipTitle: Plant gemeinsam
 tipBody: Lade deinen Partner ein. Ihr seht beide denselben Kalender und dieselben Listen.
-translatedFrom: 2026-12-10
+translatedFrom: 2026-12-26
 ---
 1. Tippe auf dem Startbildschirm auf **Familie**. Dein Code steht unter **Mitglied einladen**.
 2. Tippe auf **Mitglied einladen**.
@@ -20,4 +20,4 @@ Noch allein in der Familie? Ab Tag 2 bietet eine Karte auf dem Startbildschirm *
 
 Für eine Einladung per E-Mail (**Stattdessen per E-Mail senden**) brauchst du deine bestätigte E-Mail; Code und Link nicht. Apple blockiert E-Mails an iCloud manchmal; schick zusätzlich den Code.
 
-> Note: Ein Code gilt 7 Tage und für eine Person. Falsche Person? Tippe unter **Mitglieder einladen** auf **Neuen Code holen**; ältere Codes gelten dann nicht mehr.
+> Note: Ein Code gilt 7 Tage und für bis zu 10 Personen. Falsche Person? Tippe unter **Mitglieder einladen** auf **Neuen Code holen**; ältere Codes gelten dann nicht mehr.
