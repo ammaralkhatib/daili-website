@@ -14,4 +14,4 @@ Näin näet nimet:
 
 Viesti on luettu, kun joku avaa keskustelun. Pelkkä ilmoitus ei riitä.
 
-Etkö halua näyttää sitä? Napauta keskustelun nimeä ylhäällä ja kytke **Näytä, kun olen lukenut viestit** pois. Se koskee kaikkia keskustelujasi. Silloin et näe sitä muiltakaan.
+Etkö halua näyttää sitä? Napauta keskustelun nimeä ylhäällä ja kytke **Näytä, kun olen lukenut viestit** pois. Se koskee kaikkia keskustelujasi. Silloin et näe sitä muiltakaan. Niitä, jotka ovat kytkeneet sen pois, ei lasketa mukaan.

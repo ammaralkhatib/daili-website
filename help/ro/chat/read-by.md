@@ -14,4 +14,4 @@ Ca să vezi numele:
 
 Un mesaj este citit când cineva deschide chatul. Doar notificarea nu se pune.
 
-Nu vrei să arăți asta? Atinge numele chatului de sus și oprește **Arată când am citit mesajele**. Este valabil pentru toate chaturile tale. Atunci nu vezi asta nici la ceilalți.
+Nu vrei să arăți asta? Atinge numele chatului de sus și oprește **Arată când am citit mesajele**. Este valabil pentru toate chaturile tale. Atunci nu vezi asta nici la ceilalți. Cine a oprit asta nu este numărat.

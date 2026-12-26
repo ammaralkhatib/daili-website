@@ -14,4 +14,4 @@ So siehst du die Namen:
 
 Gelesen ist eine Nachricht erst, wenn jemand den Chat öffnet. Die Benachrichtigung allein zählt nicht.
 
-Du willst das nicht zeigen? Tippe oben auf den Namen des Chats und schalte **Zeigen, wenn ich Nachrichten gelesen habe** aus. Das gilt für alle deine Chats. Dann siehst du es auch bei anderen nicht.
+Du willst das nicht zeigen? Tippe oben auf den Namen des Chats und schalte **Zeigen, wenn ich Nachrichten gelesen habe** aus. Das gilt für alle deine Chats. Dann siehst du es auch bei anderen nicht. Wer es ausgeschaltet hat, wird nicht mitgezählt.

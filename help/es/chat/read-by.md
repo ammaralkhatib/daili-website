@@ -14,4 +14,4 @@ Para ver los nombres:
 
 Un mensaje cuenta como leído cuando alguien abre el chat. La notificación sola no cuenta.
 
-¿No quieres mostrarlo? Toca el nombre del chat arriba y desactiva **Mostrar cuándo he leído los mensajes**. Vale para todos tus chats. Entonces tampoco lo ves de los demás.
+¿No quieres mostrarlo? Toca el nombre del chat arriba y desactiva **Mostrar cuándo he leído los mensajes**. Vale para todos tus chats. Entonces tampoco lo ves de los demás. Quien lo ha desactivado no se cuenta.

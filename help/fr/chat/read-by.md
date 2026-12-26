@@ -14,4 +14,4 @@ Pour voir les noms :
 
 Un message compte comme lu quand quelqu'un ouvre la discussion. La notification seule ne compte pas.
 
-Tu ne veux pas le montrer ? Touche le nom de la discussion en haut et désactive **Montrer quand j’ai lu les messages**. Cela vaut pour toutes tes discussions. Tu ne le vois alors pas non plus chez les autres.
+Tu ne veux pas le montrer ? Touche le nom de la discussion en haut et désactive **Montrer quand j’ai lu les messages**. Cela vaut pour toutes tes discussions. Tu ne le vois alors pas non plus chez les autres. Les personnes qui l'ont désactivé ne sont pas comptées.

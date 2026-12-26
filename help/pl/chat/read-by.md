@@ -14,4 +14,4 @@ Obok godziny twoich wiadomości są małe znaczki. Jeden oznacza: wysłano. Dwa 
 
 Wiadomość jest przeczytana, gdy ktoś otworzy czat. Samo powiadomienie się nie liczy.
 
-Nie chcesz tego pokazywać? Dotknij nazwy czatu na górze i wyłącz **Pokazuj, że wiadomości są przeczytane**. Dotyczy to wszystkich twoich czatów. Wtedy nie widzisz tego też u innych.
+Nie chcesz tego pokazywać? Dotknij nazwy czatu na górze i wyłącz **Pokazuj, że wiadomości są przeczytane**. Dotyczy to wszystkich twoich czatów. Wtedy nie widzisz tego też u innych. Osoby, które to wyłączyły, nie są liczone.

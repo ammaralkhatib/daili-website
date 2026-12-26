@@ -14,4 +14,4 @@ Slik ser du navnene:
 
 En melding er lest når noen åpner chatten. Varselet alene teller ikke.
 
-Vil du ikke vise det? Trykk på navnet på chatten øverst, og slå av **Vis når jeg har lest meldinger**. Det gjelder alle chattene dine. Da ser du det heller ikke hos andre.
+Vil du ikke vise det? Trykk på navnet på chatten øverst, og slå av **Vis når jeg har lest meldinger**. Det gjelder alle chattene dine. Da ser du det heller ikke hos andre. Personer som har slått det av, telles ikke med.

@@ -14,4 +14,4 @@ Kendi mesajlarının saatinin yanında küçük tikler var. Biri gönderildi dem
 
 Biri sohbeti açınca mesaj okunmuş sayılır. Yalnızca bildirimi görmek sayılmaz.
 
-Göstermek istemiyor musun? Üstteki sohbet adına dokun ve **Mesajları okuduğumu göster** seçeneğini kapat. Bu tüm sohbetlerin için geçerlidir. O zaman başkalarınınkini de görmezsin.
+Göstermek istemiyor musun? Üstteki sohbet adına dokun ve **Mesajları okuduğumu göster** seçeneğini kapat. Bu tüm sohbetlerin için geçerlidir. O zaman başkalarınınkini de görmezsin. Bunu kapatan kişiler sayılmaz.

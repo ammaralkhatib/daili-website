@@ -14,4 +14,4 @@ Jak uvidíš jména:
 
 Zpráva je přečtená, až když někdo otevře chat. Samotné oznámení se nepočítá.
 
-Nechceš to ukazovat? Klepni nahoře na název chatu a vypni **Ukazovat, že mám zprávy přečtené**. Platí to pro všechny tvé chaty. Pak to neuvidíš ani u ostatních.
+Nechceš to ukazovat? Klepni nahoře na název chatu a vypni **Ukazovat, že mám zprávy přečtené**. Platí to pro všechny tvé chaty. Pak to neuvidíš ani u ostatních. Kdo to má vypnuté, se nepočítá.

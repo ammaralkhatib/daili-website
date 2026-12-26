@@ -14,4 +14,4 @@ Para ver os nomes:
 
 Uma mensagem conta como lida quando alguém abre o chat. Só a notificação não conta.
 
-Não quer mostrar? Toque no nome do chat no topo e desative **Mostrar quando li as mensagens**. Vale para todos os seus chats. Então você também não vê isso dos outros.
+Não quer mostrar? Toque no nome do chat no topo e desative **Mostrar quando li as mensagens**. Vale para todos os seus chats. Então você também não vê isso dos outros. Quem desativou não é contado.

@@ -14,4 +14,4 @@ Zo zie je de namen:
 
 Een bericht telt als gelezen als iemand de chat opent. Alleen de melding zien telt niet.
 
-Wil je dit niet laten zien? Tik bovenaan op de naam van de chat en zet **Laten zien wanneer ik berichten heb gelezen** uit. Dit geldt voor al je chats. Dan zie je het ook niet bij anderen.
+Wil je dit niet laten zien? Tik bovenaan op de naam van de chat en zet **Laten zien wanneer ik berichten heb gelezen** uit. Dit geldt voor al je chats. Dan zie je het ook niet bij anderen. Wie het heeft uitgezet, telt niet mee.

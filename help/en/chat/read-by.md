@@ -21,4 +21,4 @@ To see the names:
 
 A message counts as read when someone opens the chat. Seeing only the notification does not count.
 
-Don't want to show it? Tap the chat's name at the top and switch off **Show when I have read messages**. This is for all your chats. Then you don't see it from others either.
+Don't want to show it? Tap the chat's name at the top and switch off **Show when I have read messages**. This is for all your chats. Then you don't see it from others either. People who switched it off are not counted.

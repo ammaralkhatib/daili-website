@@ -14,4 +14,4 @@ Så ser du namnen:
 
 Ett meddelande är läst när någon öppnar chatten. Bara aviseringen räknas inte.
 
-Vill du inte visa det? Tryck på chattens namn högst upp och stäng av **Visa när jag har läst meddelanden**. Det gäller alla dina chattar. Då ser du det inte heller hos andra.
+Vill du inte visa det? Tryck på chattens namn högst upp och stäng av **Visa när jag har läst meddelanden**. Det gäller alla dina chattar. Då ser du det inte heller hos andra. Den som har stängt av det räknas inte.

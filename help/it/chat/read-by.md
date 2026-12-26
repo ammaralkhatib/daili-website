@@ -14,4 +14,4 @@ Per vedere i nomi:
 
 Un messaggio conta come letto quando qualcuno apre la chat. La sola notifica non conta.
 
-Non vuoi mostrarlo? Tocca il nome della chat in alto e disattiva **Mostra quando ho letto i messaggi**. Vale per tutte le tue chat. Allora non lo vedi nemmeno per gli altri.
+Non vuoi mostrarlo? Tocca il nome della chat in alto e disattiva **Mostra quando ho letto i messaggi**. Vale per tutte le tue chat. Allora non lo vedi nemmeno per gli altri. Chi l'ha disattivato non viene contato.

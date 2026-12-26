@@ -14,4 +14,4 @@ Untuk melihat namanya:
 
 Pesan dihitung sudah dibaca saat seseorang membuka chat. Melihat notifikasinya saja tidak dihitung.
 
-Tidak ingin menampilkannya? Ketuk nama chat di atas dan matikan **Tampilkan saat saya sudah membaca pesan**. Ini berlaku untuk semua chat kamu. Kamu pun tidak melihatnya dari orang lain.
+Tidak ingin menampilkannya? Ketuk nama chat di atas dan matikan **Tampilkan saat saya sudah membaca pesan**. Ini berlaku untuk semua chat kamu. Kamu pun tidak melihatnya dari orang lain. Orang yang mematikannya tidak dihitung.

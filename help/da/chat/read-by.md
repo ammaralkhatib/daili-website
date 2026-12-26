@@ -14,4 +14,4 @@ Sådan ser du navnene:
 
 En besked er læst, når nogen åbner chatten. Notifikationen alene tæller ikke.
 
-Vil du ikke vise det? Tryk på chattens navn øverst, og slå **Vis, når jeg har læst beskeder** fra. Det gælder alle dine chats. Så ser du det heller ikke hos andre.
+Vil du ikke vise det? Tryk på chattens navn øverst, og slå **Vis, når jeg har læst beskeder** fra. Det gælder alle dine chats. Så ser du det heller ikke hos andre. Personer, der har slået det fra, tælles ikke med.

@@ -14,4 +14,4 @@ Ako uvidíš mená:
 
 Správa je prečítaná, až keď niekto otvorí chat. Samotné upozornenie sa nepočíta.
 
-Nechceš to ukazovať? Ťukni hore na názov chatu a vypni **Ukazovať, že mám správy prečítané**. Platí to pre všetky tvoje chaty. Potom to neuvidíš ani pri ostatných.
+Nechceš to ukazovať? Ťukni hore na názov chatu a vypni **Ukazovať, že mám správy prečítané**. Platí to pre všetky tvoje chaty. Potom to neuvidíš ani pri ostatných. Kto to má vypnuté, sa nepočíta.
