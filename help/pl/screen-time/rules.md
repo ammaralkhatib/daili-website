@@ -3,7 +3,7 @@ id: screen-time-rules
 title: Przerwa, Limit czy Blokada: która reguła pasuje?
 summary: Odetchnij, zanim otworzy się aplikacja, miej kilka minut dziennie albo zamknij aplikacje na noc. Co robi każda reguła.
 keywords: przerwa, limit, blokada, minuty dziennie, pora snu, noc, oddech, gra, pytanie, otwarcia dziennie, kiedy, godziny
-translatedFrom: 2026-12-25
+translatedFrom: 2026-12-26
 ---
 Na górze reguły wybierasz jeden z trzech rodzajów.
 
@@ -15,8 +15,8 @@ Na górze reguły wybierasz jeden z trzech rodzajów.
 
 **Kiedy?** ustala dni i godziny reguły. Przy Przerwie albo Limicie dobrze sprawdza się **Zawsze**.
 
-Na iPhonie przerwa to własny ekran Apple: dotknij **Otwórz**, odetchnij, a potem jeszcze raz dotknij **Otwórz**. **Odpuść** zamyka aplikację.
+Na iPhonie dotknij **Otwórz** na stronie Apple. Otworzy się daili albo przyjdzie powiadomienie, którego trzeba dotknąć. Po przerwie wróć do swojej aplikacji. **Odpuść** zamyka aplikację.
 
-Na Androidzie kamień w piasku oddycha razem z tobą. Gdy włączona jest opcja **Potem gra**, przed otwarciem aplikacji szukasz par.
+Kamień w piasku oddycha razem z tobą. Gdy włączona jest opcja **Potem gra**, przed otwarciem aplikacji szukasz par.
 
 **Wypróbuj** w regule Przerwa pokazuje przerwę od razu, bez czekania na aplikację.

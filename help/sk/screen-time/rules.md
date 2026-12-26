@@ -3,7 +3,7 @@ id: screen-time-rules
 title: Pauza, Limit alebo Blokovanie: ktoré pravidlo sa hodí?
 summary: Nadýchni sa, kým sa aplikácia otvorí, maj pár minút denne alebo aplikácie v noci zavri. Čo robí ktoré pravidlo.
 keywords: pauza, limit, blokovanie, minúty denne, čas spánku, noc, nádych, hra, otázka, otvorenia denne, kedy, časy
-translatedFrom: 2026-12-25
+translatedFrom: 2026-12-26
 ---
 Hore v pravidle vyberieš jeden z troch druhov.
 
@@ -15,8 +15,8 @@ Hore v pravidle vyberieš jeden z troch druhov.
 
 **Kedy?** určuje dni a časy pravidla. Pre Pauzu alebo Limit sa hodí **Vždy**.
 
-Na iPhone je pauza vlastná obrazovka od Apple: ťukni na **Otvoriť**, nadýchni sa a potom znova ťukni na **Otvoriť**. **Nechať tak** aplikáciu zatvorí.
+Na iPhone ťukni na stránke od Apple na **Otvoriť**. Otvorí sa daili alebo ti pošle upozornenie, na ktoré ťukneš. Po pauze sa vráť do svojej aplikácie. **Nechať tak** aplikáciu zatvorí.
 
-Na Androide s tebou dýcha kameň v piesku. Keď je zapnutá voľba **Potom hra**, pred otvorením aplikácie nájdeš dvojice.
+Kameň v piesku dýcha s tebou. Keď je zapnutá voľba **Potom hra**, pred otvorením aplikácie nájdeš dvojice.
 
 **Vyskúšať** v pravidle Pauza ti ukáže pauzu hneď, bez čakania na aplikáciu.

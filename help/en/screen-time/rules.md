@@ -7,7 +7,7 @@ keywords: pause, limit, block, minutes a day, bedtime, night, breathe, game, que
 routes: /screen-time
 tryIt: /screen-time
 since: 1.21.0
-updated: 2026-12-25
+updated: 2026-12-26
 mediaPending: the rule sheet with Pause, Limit and Block; the pause in the sand
 order: 2
 related: screen-time-start, screen-time-lock, screen-time-week
@@ -22,8 +22,8 @@ Pick one of three kinds at the top of a rule.
 
 **When?** sets the days and times of a rule. **Always** is fine for a Pause or a Limit.
 
-On iPhone, the pause is Apple's own screen: tap **Open**, breathe, then tap **Open** again. **Leave it** closes the app.
+On iPhone, tap **Open** on Apple's page. daili opens, or sends you a message to tap. After the pause, go back to your app. **Leave it** closes the app.
 
-On Android, a stone in the sand breathes with you. With **Then play a game** on, you find the pairs before the app opens.
+A stone in the sand breathes with you. With **Then play a game** on, you find the pairs before the app opens.
 
 **Try it** in a Pause rule shows the pause without waiting for an app.

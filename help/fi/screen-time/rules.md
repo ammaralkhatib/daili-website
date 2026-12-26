@@ -3,7 +3,7 @@ id: screen-time-rules
 title: Tauko, Raja vai Esto: mikä sääntö sopii sinulle?
 summary: Hengitä ennen kuin sovellus aukeaa, saa muutama minuutti päivässä tai sulje sovellukset yöksi. Näin kukin sääntö toimii.
 keywords: tauko, raja, esto, minuuttia päivässä, nukkumaanmeno, yö, hengitys, peli, kysymys, avaukset, aikataulu
-translatedFrom: 2026-12-25
+translatedFrom: 2026-12-26
 ---
 Valitse säännön yläosasta yksi kolmesta tyypistä.
 
@@ -15,8 +15,8 @@ Valitse säännön yläosasta yksi kolmesta tyypistä.
 
 **Milloin?** asettaa säännön päivät ja ajat. **Aina** sopii hyvin taukoon tai rajaan.
 
-iPhonessa tauko on Applen oma näyttö: napauta **Avaa**, hengitä ja napauta sitten uudelleen **Avaa**. **Anna olla** sulkee sovelluksen.
+iPhonessa napauta Applen sivulla **Avaa**. daili aukeaa tai lähettää ilmoituksen, jota napautat. Palaa tauon jälkeen sovellukseesi. **Anna olla** sulkee sovelluksen.
 
-Androidissa kivi hiekassa hengittää kanssasi. Kun **Sitten peli** on päällä, etsit parit ennen kuin sovellus aukeaa.
+Kivi hiekassa hengittää kanssasi. Kun **Sitten peli** on päällä, etsit parit ennen kuin sovellus aukeaa.
 
 **Kokeile** taukosäännössä näyttää tauon odottamatta sovellusta.

@@ -3,7 +3,7 @@ id: screen-time-rules
 title: Pausa, Limite o Blocco: quale regola fa per te?
 summary: Respirare prima che un'app si apra, avere qualche minuto al giorno o chiudere le app di notte. Cosa fa ogni regola.
 keywords: pausa, limite, blocco, minuti al giorno, ora di dormire, notte, respirare, gioco, domanda, aperture al giorno, orari
-translatedFrom: 2026-12-25
+translatedFrom: 2026-12-26
 ---
 In cima a una regola scegli uno dei tre tipi.
 
@@ -15,8 +15,8 @@ In cima a una regola scegli uno dei tre tipi.
 
 **Quando?** imposta i giorni e gli orari di una regola. **Sempre** va bene per una Pausa o un Limite.
 
-Su iPhone la pausa è la schermata di Apple stessa: tocca **Apri**, respira, poi tocca di nuovo **Apri**. **Lascia stare** chiude l'app.
+Su iPhone tocca **Apri** nella pagina di Apple. daili si apre, oppure ti manda una notifica da toccare. Dopo la pausa torna alla tua app. **Lascia stare** chiude l'app.
 
-Su Android una pietra nella sabbia respira con te. Con **Poi un gioco** attivo, trovi le coppie prima che l'app si apra.
+Una pietra nella sabbia respira con te. Con **Poi un gioco** attivo, trovi le coppie prima che l'app si apra.
 
 **Prova**, in una regola Pausa, ti mostra la pausa senza aspettare un'app.

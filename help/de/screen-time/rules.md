@@ -3,7 +3,7 @@ id: screen-time-rules
 title: Pause, Limit oder Sperre: Welche Regel passt?
 summary: Atmen, bevor eine App aufgeht, ein paar Minuten am Tag oder nachts zu: Das macht jede Regel.
 keywords: pause, limit, sperre, minuten am tag, schlafenszeit, nacht, atmen, spiel, frage, öffnen am tag, wann, zeiten
-translatedFrom: 2026-12-25
+translatedFrom: 2026-12-26
 ---
 Oben in einer Regel wählst du eine von drei Arten.
 
@@ -15,8 +15,8 @@ Oben in einer Regel wählst du eine von drei Arten.
 
 **Wann?** legt Tage und Zeiten einer Regel fest. Für Pause und Limit passt **Immer** gut.
 
-Auf dem iPhone kommt für die Pause Apples eigener Bildschirm: Tippe auf **Öffnen**, atme, dann tippe noch einmal auf **Öffnen**. **Lieber nicht** schließt die App.
+Auf dem iPhone tippst du auf Apples Seite auf **Öffnen**. daili geht auf oder schickt dir eine Nachricht zum Antippen. Nach der Pause gehst du zurück zu deiner App. **Lieber nicht** schließt die App.
 
-Auf Android atmet ein Stein im Sand mit dir. Ist **Danach ein Spiel** an, findest du erst die Paare, dann öffnet die App.
+Ein Stein im Sand atmet mit dir. Ist **Danach ein Spiel** an, findest du erst die Paare, dann öffnet die App.
 
 **Ausprobieren** in einer Pause-Regel zeigt dir die Pause sofort.

@@ -3,7 +3,7 @@ id: screen-time-rules
 title: Pause, Grense eller Sperre: Hvilken regel passer?
 summary: Pust før en app åpnes, få noen minutter om dagen, eller steng apper om natten. Dette gjør hver regel.
 keywords: pause, grense, sperre, minutter om dagen, leggetid, natt, puste, spill, spørsmål, åpninger om dagen, når, tider
-translatedFrom: 2026-12-25
+translatedFrom: 2026-12-26
 ---
 Øverst i en regel velger du en av tre typer.
 
@@ -15,8 +15,8 @@ translatedFrom: 2026-12-25
 
 **Når?** bestemmer dagene og tidene for en regel. **Alltid** passer fint for en Pause eller en Grense.
 
-På iPhone er pausen Apples egen skjerm: Trykk på **Åpne**, pust, og trykk så på **Åpne** igjen. **La det være** lukker appen.
+På iPhone trykker du på **Åpne** på Apples side. daili åpnes, eller sender deg et varsel du kan trykke på. Gå tilbake til appen din etter pausen. **La det være** lukker appen.
 
-På Android puster en stein i sanden sammen med deg. Er **Så et spill** på, finner du parene før appen åpnes.
+En stein i sanden puster sammen med deg. Er **Så et spill** på, finner du parene før appen åpnes.
 
 **Prøv** i en Pause-regel viser pausen uten at du må vente på en app.
