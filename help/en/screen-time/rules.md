@@ -22,8 +22,8 @@ Pick one of three kinds at the top of a rule.
 
 **When?** sets the days and times of a rule. **Always** is fine for a Pause or a Limit.
 
-On iPhone, tap **Open** on Apple's page. daili opens, or sends you a message to tap. After the pause, go back to your app. **Leave it** closes the app.
+On iPhone, **Open** on Apple's page opens daili or sends a message to tap. After the pause, go back to your app. **Leave it** closes the app.
 
-A stone in the sand breathes with you. With **Then play a game** on, you find the pairs before the app opens.
+A stone in the sand breathes with you. With **Then play a game** on, find the pairs before the app opens.
 
 **Try it** in a Pause rule shows the pause without waiting for an app.
