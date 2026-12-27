@@ -250,13 +250,13 @@ const CUSTOMER_CARDS_WHY = 'customer cards (shop name, card number and a photo o
 
 /**
  * Nutrition (#63, #400): a scan sends one food photo or typed words to Claude
- * at Amazon Web Services in Ireland (health data, explicit consent). It must
+ * at Amazon Web Services in the EU (health data, explicit consent). It must
  * be in every locale before the app version that switches Nutrition on. The
  * paragraph must name the AI's host and the product database. The anchor is
  * on a <p>, invisible to the <h2> id comparison below.
  */
 const NUTRITION_MUST_CONTAIN = { terms: [], privacy: ['Amazon Web Services', 'Claude', 'Open Food Facts', '180', '<br>'] };
-const NUTRITION_WHY = 'Nutrition (food diary on the phone, AI scan at Amazon Web Services in Ireland) is in every locale — see the lane notes nutrition-papers';
+const NUTRITION_WHY = 'Nutrition (food diary on the phone, AI scan at Amazon Web Services in the EU) is in every locale — see the lane notes nutrition-papers';
 
 /**
  * Stock lists 2 (#611): places, best-before dates and barcodes are stored on
