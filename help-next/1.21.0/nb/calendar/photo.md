@@ -5,7 +5,7 @@ summary: Ta bilde av et brev fra skolen, en invitasjon eller en løpeseddel: dai
 keywords: bilde, skann, brev, invitasjon, løpeseddel, datoer, ki, kamera, skole, les bilde, vaktliste, vakter
 tipTitle: Gjør et skolebrev om til hendelser
 tipBody: Trykk på skanneikonet i Ny hendelse, ta bilde av brevet, så fyller daili ut datoene.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Datoer på papir? Skanneknappen i **Ny hendelse** leser dem.
 
@@ -19,7 +19,7 @@ Datoer på papir? Skanneknappen i **Ny hendelse** leser dem.
 
 En vaktliste fra jobben? Trykk på **Vaktliste**, og skriv navnet ditt slik det står der. Bare dine vakter leses, opptil to måneder.
 
-Trykt tekst virker best, håndskrift mindre godt. For en PDF tar du bilde av siden.
+Trykt tekst virker best, håndskrift mindre godt. For en PDF tar du bilde av siden. Det fungerer også på app.daili.app.
 
 > Note: KI er for voksne (18+). Bildet går til Googles KI for å bli lest, og slettes så, uten kameradata som posisjon. **Innstillinger** → **KI** → **KI-funksjoner (Google Gemini)** slår det av.
 

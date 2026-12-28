@@ -5,7 +5,7 @@ summary: Ota kuva koulun tiedotteesta, kutsusta tai lehtisestä, niin daili poim
 keywords: kuva, skannaa, tiedote, kutsu, lehtinen, päivämäärät, tekoäly, kamera, koulu, lue kuva, työvuorolista, vuorot
 tipTitle: Koulun tiedotteesta tapahtumiksi
 tipBody: Napauta Uusi tapahtuma -näkymässä skannauskuvaketta ja kuvaa tiedote, niin daili täyttää päivät.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Päivämääriä paperilla? Näkymän **Uusi tapahtuma** skannauspainike lukee ne.
 
@@ -19,7 +19,7 @@ Päivämääriä paperilla? Näkymän **Uusi tapahtuma** skannauspainike lukee n
 
 Työvuorolista? Napauta **Työvuorolista** ja kirjoita nimesi niin kuin se siinä lukee. Vain omat vuorosi luetaan, enintään kahden kuukauden ajalta.
 
-Painettu teksti toimii parhaiten, käsiala huonommin. PDF:stä ota kuva sivusta.
+Painettu teksti toimii parhaiten, käsiala huonommin. PDF:stä ota kuva sivusta. Tämä toimii myös osoitteessa app.daili.app.
 
 > Note: Tekoäly on aikuisille (18+). Kuva menee Googlen tekoälylle luettavaksi ja poistetaan sitten, ilman kameratietoja, kuten sijaintia. **Asetukset** → **Tekoäly** → **Tekoälyominaisuudet (Google Gemini)** laittaa sen pois päältä.
 

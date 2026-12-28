@@ -5,7 +5,7 @@ summary: Jedno dotknięcie i jest kolacja na każdy wolny wieczór w tygodniu: z
 keywords: jadłospis, zaproponuj, ai, zaplanuj tydzień, plan ai, pomysły na kolację, co na obiad, menu na tydzień, szybkie kolacje, wegetariańskie, dzieci
 tipTitle: Brak pomysłów na kolację?
 tipBody: Dotknij Plan AI na dole jadłospisu, a daili zaproponuje kolację na każdy wolny wieczór.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 ![Zakładka Plan. Zakreślony jest Plan AI na pasku na dole.](meals-suggest)
 
@@ -15,7 +15,7 @@ translatedFrom: 2026-12-23
 4. W **Twój tydzień – propozycja** odznacz dni, które pomijasz. **Zamień** daje inny pomysł. **Spróbuj ponownie** otwiera filtry (kosztuje jeszcze jedną propozycję).
 5. Dotknij przycisku dodawania, np. **Dodaj 3 kolacje**. **Dodaj do listy zakupów** dodaje składniki.
 
-Wypełniane są tylko wolne wieczory od dziś. Jeśli rodzina ma życzenia, przełącznik daje im pierwszeństwo.
+Wypełniane są tylko wolne wieczory od dziś. Jeśli rodzina ma życzenia, przełącznik daje im pierwszeństwo. Działa to też w app.daili.app.
 
 > Note: AI jest dla dorosłych (18+). Szare gwiazdki? Masz zapisane, że masz mniej niż 18 lat. Tytuły twoich przepisów, ostatnie posiłki, życzenia i to, co wpiszesz, trafiają do AI od Google, które niczego nie przechowuje. daili pyta, a wyłączysz to przez **Ustawienia** → **AI** → **Funkcje AI (Google Gemini)**.
 

@@ -5,7 +5,7 @@ summary: Fotografe uma carta da escola, um convite ou um folheto: o daili encont
 keywords: foto, digitalizar, carta, convite, folheto, datas, ia, câmera, escola, ler foto, escala de trabalho, turnos
 tipTitle: Transforme uma carta da escola em eventos
 tipBody: Toque no ícone de digitalizar em Evento novo, fotografe a carta e o daili preenche as datas.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Datas no papel? O botão de digitalizar em **Evento novo** as lê.
 
@@ -19,7 +19,7 @@ Datas no papel? O botão de digitalizar em **Evento novo** as lê.
 
 Uma escala de trabalho? Toque em **Escala de trabalho** e digite seu nome como está escrito nela. Só os seus turnos são lidos, até dois meses.
 
-Texto impresso funciona melhor, letra à mão nem tanto. Para um PDF, fotografe a página.
+Texto impresso funciona melhor, letra à mão nem tanto. Para um PDF, fotografe a página. Também funciona no app.daili.app.
 
 > Note: A IA é para adultos (18+). A foto vai para a IA do Google para ser lida e depois é apagada, sem dados da câmera como localização. **Configurações** → **IA** → **Funções de IA (Google Gemini)** desliga.
 

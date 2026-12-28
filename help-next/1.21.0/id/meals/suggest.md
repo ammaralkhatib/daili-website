@@ -5,7 +5,7 @@ summary: Satu ketukan menyarankan makan malam untuk tiap malam kosong minggu ini
 keywords: rencana makan, saran, ai, rencanakan minggu, rencana ai, ide makan malam, masak apa, menu mingguan, masakan cepat, vegetarian, anak
 tipTitle: Kehabisan ide makan malam?
 tipBody: Ketuk Rencana AI di bawah rencana makan, dan daili menyarankan makan malam untuk tiap malam kosong.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 ![Tab Rencana. Rencana AI di bilah bawah dilingkari.](meals-suggest)
 
@@ -15,7 +15,7 @@ translatedFrom: 2026-12-23
 4. Di **Minggu Anda, disarankan**, hapus centang hari yang dilewati. **Tukar** memberi ide lain. **Coba lagi** membuka filter lagi (memakai satu saran lagi).
 5. Ketuk tombol tambah, seperti **Tambah 3 makan malam**. **Tambahkan ke daftar belanja** menambahkan bahan-bahannya.
 
-Hanya malam kosong mulai hari ini yang diisi. Jika ada keinginan keluarga, sebuah sakelar mendahulukannya.
+Hanya malam kosong mulai hari ini yang diisi. Jika ada keinginan keluarga, sebuah sakelar mendahulukannya. Ini juga bisa di app.daili.app.
 
 > Note: AI untuk orang dewasa (18+). Bintang abu-abu? Anda menyatakan berusia di bawah 18. Judul resep, menu terakhir, keinginan, dan yang Anda ketik dikirim ke AI Google, yang tidak menyimpan apa pun. daili bertanya dulu, dan **Pengaturan** → **AI** → **Fitur AI (Google Gemini)** mematikannya.
 

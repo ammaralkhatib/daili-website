@@ -5,7 +5,7 @@ summary: Fotografiază o scrisoare de la școală, o invitație sau un pliant, i
 keywords: poză, scanare, scrisoare, invitație, pliant, date, ai, cameră, școală, citește poza, program de ture, ture
 tipTitle: Fă din scrisoarea școlii evenimente
 tipBody: Apasă pe pictograma de scanare din Eveniment nou, fotografiază scrisoarea și daili completează datele.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Date pe hârtie? Butonul de scanare din **Eveniment nou** le citește.
 
@@ -19,7 +19,7 @@ Date pe hârtie? Butonul de scanare din **Eveniment nou** le citește.
 
 Un program de la muncă? Apasă pe **Program de ture** și scrie numele tău cum apare în el. Sunt citite doar turele tale, până la două luni.
 
-Textul tipărit merge cel mai bine, scrisul de mână mai greu. Pentru un PDF, fotografiază pagina.
+Textul tipărit merge cel mai bine, scrisul de mână mai greu. Pentru un PDF, fotografiază pagina. Merge și pe app.daili.app.
 
 > Note: AI e pentru adulți (18+). Poza ajunge la AI-ul Google ca să fie citită, apoi e ștearsă, fără date ale camerei, cum ar fi locația. **Setări** → **AI** → **Funcții AI (Google Gemini)** o oprește.
 

@@ -5,7 +5,7 @@ summary: Fotografeer een schoolbrief, uitnodiging of flyer, en daili haalt de da
 keywords: foto, scannen, brief, uitnodiging, flyer, datums, ai, camera, school, foto lezen, dienstrooster, diensten
 tipTitle: Maak van een schoolbrief afspraken
 tipBody: Tik in Nieuwe afspraak op het scanicoon, fotografeer de brief, en daili vult de datums in.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Datums op papier? De scanknop in **Nieuwe afspraak** leest ze.
 
@@ -19,7 +19,7 @@ Datums op papier? De scanknop in **Nieuwe afspraak** leest ze.
 
 Een werkrooster? Tik op **Dienstrooster** en typ je naam zoals die erop staat. Alleen jouw diensten worden gelezen, tot twee maanden vooruit.
 
-Gedrukte tekst werkt het best, handschrift minder. Bij een pdf fotografeer je de pagina.
+Gedrukte tekst werkt het best, handschrift minder. Bij een pdf fotografeer je de pagina. Het werkt ook op app.daili.app.
 
 > Note: AI is voor volwassenen (18+). De foto gaat naar de AI van Google om gelezen te worden en wordt daarna verwijderd, zonder cameragegevens zoals de locatie. **Instellingen** → **AI** → **AI-functies (Google Gemini)** zet het uit.
 

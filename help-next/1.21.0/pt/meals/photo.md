@@ -5,7 +5,7 @@ summary: Fotografe um livro, um cartão escrito à mão ou uma captura de tela: 
 keywords: foto, câmera, livro de receitas, à mão, captura de tela, digitalizar receita, ia, salvar receita, imagem, várias fotos
 tipTitle: A receita da vovó, salva em segundos
 tipBody: Fotografe a página de um livro ou um cartão escrito à mão e o daili escreve a receita.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Tem uma receita no papel ou em uma captura de tela? O daili pode digitar para você.
 
@@ -16,7 +16,7 @@ Tem uma receita no papel ou em uma captura de tela? O daili pode digitar para vo
 3. Confira as imagens e toque em **Ler esta foto** ou **Ler 3 imagens**.
 4. O formulário **Receita nova** abre já preenchido. Confira as quantidades e toque em **Criar**.
 
-A receita sai no idioma do daili, seja qual for o idioma da página. Texto impresso ou escrito com clareza funciona melhor.
+A receita sai no idioma do daili, seja qual for o idioma da página. Texto impresso ou escrito com clareza funciona melhor. Também funciona no app.daili.app.
 
 > Note: A IA é para adultos (18+); o daili pergunta uma vez. As imagens vão para a IA do Google para serem lidas e depois são apagadas, sem dados da câmera como localização. O daili pergunta antes, e **Configurações** → **IA** → **Funções de IA (Google Gemini)** desliga.
 

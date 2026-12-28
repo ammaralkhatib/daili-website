@@ -5,7 +5,7 @@ summary: Haz una foto a una carta del colegio, una invitación o un folleto: dai
 keywords: foto, escanear, carta, invitación, folleto, fechas, ia, cámara, colegio, leer foto, cuadrante de turnos, turnos
 tipTitle: Convierte una carta del colegio en eventos
 tipBody: Toca el icono de escanear en Evento nuevo, fotografía la carta y daili rellena las fechas.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 ¿Fechas en papel? El botón de escanear de **Evento nuevo** las lee.
 
@@ -19,7 +19,7 @@ translatedFrom: 2026-12-23
 
 ¿Un turno de trabajo? Toca **Cuadrante de turnos** y escribe tu nombre como aparece en él. Solo se leen tus turnos, hasta dos meses.
 
-El texto impreso funciona mejor, la letra a mano menos. Para un PDF, fotografía la página.
+El texto impreso funciona mejor, la letra a mano menos. Para un PDF, fotografía la página. También funciona en app.daili.app.
 
 > Note: La IA es para adultos (18+). La foto va a la IA de Google para leerla y luego se borra, sin datos de cámara como la ubicación. **Ajustes** → **IA** → **Funciones de IA (Google Gemini)** la desactiva.
 

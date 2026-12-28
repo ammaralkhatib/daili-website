@@ -5,7 +5,7 @@ summary: Zrób zdjęcie listu ze szkoły, zaproszenia lub ulotki, a daili wyłow
 keywords: zdjęcie, skanuj, list, zaproszenie, ulotka, daty, ai, aparat, szkoła, odczytaj zdjęcie, grafik pracy, zmiany
 tipTitle: Zamień list ze szkoły w wydarzenia
 tipBody: Dotknij ikony skanowania w nowym wydarzeniu, sfotografuj list, a daili wpisze daty.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Daty na papierze? Przycisk skanowania w **Nowe wydarzenie** je odczyta.
 
@@ -19,7 +19,7 @@ Daty na papierze? Przycisk skanowania w **Nowe wydarzenie** je odczyta.
 
 Grafik z pracy? Dotknij **Grafik pracy** i wpisz swoje imię tak, jak jest na nim napisane. Odczytywane są tylko twoje zmiany, do dwóch miesięcy.
 
-Najlepiej działa druk, pismo ręczne gorzej. Przy PDF sfotografuj stronę.
+Najlepiej działa druk, pismo ręczne gorzej. Przy PDF sfotografuj stronę. Działa to też w app.daili.app.
 
 > Note: AI jest dla dorosłych (18+). Zdjęcie trafia do AI od Google, żeby je odczytać, a potem jest usuwane, bez danych z aparatu, takich jak lokalizacja. Wyłączysz to przez **Ustawienia** → **AI** → **Funkcje AI (Google Gemini)**.
 

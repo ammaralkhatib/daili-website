@@ -5,7 +5,7 @@ summary: Sfotografuj stronę książki, ręcznie pisaną kartkę lub zrzut ekran
 keywords: zdjęcie, aparat, książka kucharska, pismo ręczne, zrzut ekranu, skanuj przepis, ai, zapisz przepis, obrazek, kilka zdjęć
 tipTitle: Kartka z przepisem babci zapisana w kilka sekund
 tipBody: Sfotografuj stronę z książki albo ręcznie pisaną kartkę, a daili zapisze przepis.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Masz przepis na papierze albo na zrzucie ekranu? daili może go przepisać za ciebie.
 
@@ -16,7 +16,7 @@ Masz przepis na papierze albo na zrzucie ekranu? daili może go przepisać za ci
 3. Sprawdź zdjęcia z galerii i dotknij **Odczytaj to zdjęcie** albo **Odczytaj 3 zdjęcia**.
 4. Otworzy się wypełniony formularz **Nowy przepis**. Sprawdź ilości i dotknij **Utwórz**.
 
-Przepis powstaje w języku daili, bez względu na język strony. Najlepiej działa druk albo wyraźne pismo.
+Przepis powstaje w języku daili, bez względu na język strony. Najlepiej działa druk albo wyraźne pismo. Działa to też w app.daili.app.
 
 > Note: AI jest dla dorosłych (18+); daili pyta o to raz. Zdjęcia trafiają do AI od Google, żeby je odczytać, a potem są usuwane, bez danych z aparatu, takich jak lokalizacja. daili najpierw cię pyta, a wyłączysz to przez **Ustawienia** → **AI** → **Funkcje AI (Google Gemini)**.
 

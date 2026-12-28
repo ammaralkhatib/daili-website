@@ -5,7 +5,7 @@ summary: Odfoť stranu z kuchárky, ručne písanú kartičku alebo snímku obra
 keywords: fotka, fotoaparát, kuchárka, ručne písané, snímka obrazovky, naskenovať recept, ai, uložiť recept, obrázok, viac fotiek
 tipTitle: Babkin recept uložený za pár sekúnd
 tipBody: Odfoť stranu z kuchárky alebo ručne písanú kartičku a daili ti recept napíše.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Máš recept na papieri alebo na snímke obrazovky? daili ho za teba prepíše.
 
@@ -16,7 +16,7 @@ Máš recept na papieri alebo na snímke obrazovky? daili ho za teba prepíše.
 3. Skontroluj obrázky z galérie a ťukni na **Prečítať túto fotku** alebo **Prečítať 3 obrázky**.
 4. Otvorí sa formulár **Nový recept**, už vyplnený. Skontroluj množstvá a ťukni na **Vytvoriť**.
 
-Recept vyjde v jazyku daili, nech je strana v akomkoľvek. Najlepšie funguje tlačený alebo čitateľne písaný text.
+Recept vyjde v jazyku daili, nech je strana v akomkoľvek. Najlepšie funguje tlačený alebo čitateľne písaný text. Funguje to aj na app.daili.app.
 
 > Note: AI je pre dospelých (18+); daili sa opýta raz. Obrázky idú k AI od Googlu, aby ich prečítala, a potom sa vymažú, bez údajov z fotoaparátu, napríklad o polohe. daili sa ťa najprv opýta a vypneš to cez **Nastavenia** → **AI** → **Funkcie AI (Google Gemini)**.
 

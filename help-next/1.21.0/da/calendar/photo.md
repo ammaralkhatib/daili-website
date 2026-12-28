@@ -5,7 +5,7 @@ summary: Tag et billede af et brev fra skolen, en invitation eller en flyer: dai
 keywords: foto, scan, brev, invitation, flyer, datoer, ai, kamera, skole, læs foto, vagtplan, vagter
 tipTitle: Lav et brev fra skolen til begivenheder
 tipBody: Tryk på scanikonet i Ny begivenhed, tag et billede af brevet, og daili udfylder datoerne.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Datoer på papir? Scanknappen i **Ny begivenhed** læser dem.
 
@@ -19,7 +19,7 @@ Datoer på papir? Scanknappen i **Ny begivenhed** læser dem.
 
 En vagtplan fra arbejdet? Tryk på **Vagtplan**, og skriv dit navn, som det står på den. Kun dine vagter læses, op til to måneder.
 
-Trykt tekst virker bedst, håndskrift mindre godt. Til en PDF tager du et billede af siden.
+Trykt tekst virker bedst, håndskrift mindre godt. Til en PDF tager du et billede af siden. Det virker også på app.daili.app.
 
 > Note: AI er for voksne (18+). Billedet sendes til Googles AI, der læser det, og slettes så, uden kameradata som placering. **Indstillinger** → **AI** → **AI-funktioner (Google Gemini)** slår det fra.
 

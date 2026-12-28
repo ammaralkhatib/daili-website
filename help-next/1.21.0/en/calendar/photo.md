@@ -7,7 +7,7 @@ keywords: photo, scan, letter, invitation, flyer, dates, ai, camera, school, rea
 routes: /calendar/new, /calendar/photo-review
 tryIt: /calendar/new
 since: 1.7.0
-updated: 2026-12-23
+updated: 2026-12-28
 media: calendar-photo
 order: 3
 related: calendar-add-event, calendar-edit-delete, meals-share-sheet, meals-youtube, account-plus
@@ -27,8 +27,8 @@ Dates on paper? The scan button in **New event** reads them.
 
 A work roster? Tap **Shift roster** and type your name as written on it. Only your shifts are read, up to two months.
 
-Printed text works best, handwriting less so. For a PDF, photograph the page.
+Printed text works best, handwriting less so. For a PDF, photograph the page. Also on app.daili.app.
 
-> Note: AI is for adults (18+). The photo goes to Google's AI to be read, then is deleted, without camera data like location. **Settings** → **AI** → **AI features (Google Gemini)** switches it off.
+> Note: AI is for adults (18+). The photo goes to Google's AI to be read, then deleted, without camera data like location. **Settings** → **AI** → **AI features (Google Gemini)** switches it off.
 
-> Note: A photo read uses one AI action. Every family gets 3 AI actions a month free; Daili Plus gives 50.
+> Note: A photo read uses one AI action. Every family gets 3 a month free; Daili Plus gives 50.

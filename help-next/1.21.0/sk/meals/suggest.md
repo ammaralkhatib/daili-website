@@ -5,7 +5,7 @@ summary: Jedným ťuknutím dostaneš návrh večere na každý voľný večer v
 keywords: jedálniček, návrh, ai, naplánuj týždeň, plán ai, nápady na večeru, čo bude na večeru, týždenné menu, rýchle večere, vegetariánske, deti
 tipTitle: Došli ti nápady na večeru?
 tipBody: Ťukni dole v jedálničku na Plán AI a daili navrhne večeru na každý voľný večer.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 ![Karta Plán. Zakrúžkovaný je Plán AI v lište dole.](meals-suggest)
 
@@ -15,7 +15,7 @@ translatedFrom: 2026-12-23
 4. Na obrazovke **Tvoj týždeň – návrh** odškrtni dni, ktoré chceš vynechať. **Vymeniť** dá iný nápad. **Skúsiť znova** otvorí filtre (stojí ďalší návrh).
 5. Ťukni na tlačidlo pridania, napríklad **Pridať 3 večere**. **Pridať do nákupného zoznamu** pridá suroviny.
 
-Vyplnia sa len voľné večery odo dneška. Keď rodina niečo chce, prepínač to dá prednostne.
+Vyplnia sa len voľné večery odo dneška. Keď rodina niečo chce, prepínač to dá prednostne. Funguje to aj na app.daili.app.
 
 > Note: AI je pre dospelých (18+). Sivé hviezdičky? Znamenajú, že podľa tvojej odpovede nemáš 18. Názvy tvojich receptov, nedávne jedlá, priania a to, čo napíšeš, idú k AI od Googlu, ktorá si nič neukladá. daili sa pýta a vypneš to cez **Nastavenia** → **AI** → **Funkcie AI (Google Gemini)**.
 

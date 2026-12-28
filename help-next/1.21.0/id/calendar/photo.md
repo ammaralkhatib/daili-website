@@ -5,7 +5,7 @@ summary: Foto surat sekolah, undangan, atau selebaran, dan daili mengambil tangg
 keywords: foto, pindai, surat, undangan, selebaran, tanggal, ai, kamera, sekolah, baca foto, jadwal shift, shift
 tipTitle: Ubah surat sekolah menjadi acara
 tipBody: Ketuk ikon pindai di Acara baru, foto suratnya, dan daili mengisi tanggalnya.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Tanggalnya di kertas? Tombol pindai di **Acara baru** membacanya.
 
@@ -19,7 +19,7 @@ Tanggalnya di kertas? Tombol pindai di **Acara baru** membacanya.
 
 Jadwal kerja? Ketuk **Jadwal shift** dan ketik nama Anda persis seperti tertulis di sana. Hanya shift Anda yang dibaca, hingga dua bulan.
 
-Teks cetak paling bagus hasilnya, tulisan tangan kurang. Untuk PDF, foto halamannya.
+Teks cetak paling bagus hasilnya, tulisan tangan kurang. Untuk PDF, foto halamannya. Ini juga bisa di app.daili.app.
 
 > Note: AI untuk orang dewasa (18+). Foto dikirim ke AI Google untuk dibaca, lalu dihapus, tanpa data kamera seperti lokasi. **Pengaturan** → **AI** → **Fitur AI (Google Gemini)** mematikannya.
 

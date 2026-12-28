@@ -5,7 +5,7 @@ summary: Yemek kitabı sayfasının, el yazısı kartın ya da ekran görüntüs
 keywords: fotoğraf, kamera, yemek kitabı, el yazısı, ekran görüntüsü, tarif tara, yapay zekâ, tarif kaydet, resim, birkaç fotoğraf
 tipTitle: Büyükannenin tarif kartı saniyeler içinde
 tipBody: Bir yemek kitabı sayfasının ya da el yazısı kartın fotoğrafını çek, daili tarifi yazsın.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Tarifin kâğıtta ya da ekran görüntüsünde mi? daili onu senin için yazıya döker.
 
@@ -16,7 +16,7 @@ Tarifin kâğıtta ya da ekran görüntüsünde mi? daili onu senin için yazıy
 3. Galeri resimlerini kontrol et, sonra **Bu fotoğrafı oku** ya da **3 resmi oku** seçeneğine dokun.
 4. **Yeni tarif** formu doldurulmuş olarak açılır. Miktarları kontrol et, sonra **Oluştur** düğmesine dokun.
 
-Tarif, sayfanın dili ne olursa olsun daili'nin dilinde çıkar. Basılı ya da okunaklı metin en iyi sonucu verir.
+Tarif, sayfanın dili ne olursa olsun daili'nin dilinde çıkar. Basılı ya da okunaklı metin en iyi sonucu verir. Bu, app.daili.app'te de çalışır.
 
 > Note: Yapay zekâ yetişkinler içindir (18+); daili bir kez sorar. Resimler okunmak üzere Google'ın yapay zekâsına gider, sonra silinir; konum gibi kamera verileri gönderilmez. daili önce sana sorar; **Ayarlar** → **Yapay zekâ** → **Yapay zekâ özellikleri (Google Gemini)** bunu kapatır.
 

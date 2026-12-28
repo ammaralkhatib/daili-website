@@ -5,7 +5,7 @@ summary: Bir okul mektubunun, davetiyenin ya da broşürün fotoğrafını çek;
 keywords: fotoğraf, tarama, mektup, davetiye, broşür, tarihler, yapay zekâ, kamera, okul, vardiya listesi, vardiyalar
 tipTitle: Okul mektubunu etkinliğe çevir
 tipBody: Yeni etkinlik'te tarama simgesine dokun, mektubun fotoğrafını çek, daili tarihleri doldursun.
-translatedFrom: 2026-12-23
+translatedFrom: 2026-12-28
 ---
 Tarihler kâğıtta mı? **Yeni etkinlik** ekranındaki tarama düğmesi onları okur.
 
@@ -19,7 +19,7 @@ Tarihler kâğıtta mı? **Yeni etkinlik** ekranındaki tarama düğmesi onları
 
 İş çizelgesi mi? **Vardiya listesi** seçeneğine dokun ve adını orada yazdığı gibi yaz. Yalnızca senin vardiyaların okunur, en fazla iki ay.
 
-Basılı metin en iyi sonucu verir, el yazısı daha az. PDF için sayfanın fotoğrafını çek.
+Basılı metin en iyi sonucu verir, el yazısı daha az. PDF için sayfanın fotoğrafını çek. Bu, app.daili.app'te de çalışır.
 
 > Note: Yapay zekâ yetişkinler içindir (18+). Fotoğraf okunmak üzere Google'ın yapay zekâsına gider, sonra silinir; konum gibi kamera verileri gönderilmez. **Ayarlar** → **Yapay zekâ** → **Yapay zekâ özellikleri (Google Gemini)** bunu kapatır.
 
