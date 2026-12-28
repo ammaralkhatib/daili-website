@@ -5,7 +5,7 @@ summary: Plak de link van een kookvideo, en daili schrijft de ingrediënten en s
 keywords: youtube, video, receptvideo, kookvideo, video importeren, link, ai, recept bewaren, shorts
 tipTitle: Maak van een YouTube-video een recept
 tipBody: Plak de link van een kookvideo, en daili schrijft de ingrediënten en stappen voor je uit.
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-28
 ---
 Een gerecht gezien op YouTube? daili schrijft het recept uit.
 
@@ -18,6 +18,6 @@ Een gerecht gezien op YouTube? daili schrijft het recept uit.
 
 Het recept komt in de taal van daili. Zonder eigen foto staat de afbeelding van de video bovenaan. Tik op ▶ om hem op YouTube te bekijken. Wil je een afbeelding houden, voeg dan je eigen foto toe.
 
-Een video lezen met AI is voor volwassenen (18+); daili vraagt het één keer. Iedereen kan een video importeren waarvan de beschrijving naar een receptpagina linkt. Op app.daili.app werken alleen die video's.
+Een video lezen met AI is voor volwassenen (18+); daili vraagt het één keer. Iedereen kan een video importeren waarvan de beschrijving naar een receptpagina linkt. Het werkt ook op app.daili.app.
 
 > Note: Alleen openbare video's tot 25 minuten. Een videolezing met AI kost één AI-actie: 3 per maand zijn gratis, Daili Plus geeft er 50. Een recept via de link in de beschrijving is gratis.

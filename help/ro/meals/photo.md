@@ -5,7 +5,7 @@ summary: Fotografiază o pagină de carte de bucate, un cartonaș scris de mân�
 keywords: fotografie, cameră, carte de bucate, scris de mână, captură de ecran, scanează rețeta, ai, salvează rețeta, poză, mai multe poze
 tipTitle: Rețeta bunicii, salvată în câteva secunde
 tipBody: Fotografiază o pagină de carte de bucate sau un cartonaș scris de mână, iar daili scrie rețeta pentru tine.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Ai o rețetă pe hârtie sau într-o captură de ecran? daili o transcrie pentru tine.
 
@@ -16,7 +16,7 @@ Ai o rețetă pe hârtie sau într-o captură de ecran? daili o transcrie pentru
 3. Verifică imaginile din bibliotecă, apoi apasă pe **Citește această fotografie** sau **Citește 3 imagini**.
 4. Formularul **Rețetă nouă** se deschide deja completat. Verifică cantitățile, apoi apasă pe **Creează**.
 
-Rețeta iese în limba din daili, oricare ar fi limba paginii. Textul tipărit sau scris citeț merge cel mai bine.
+Rețeta iese în limba din daili, oricare ar fi limba paginii. Textul tipărit sau scris citeț merge cel mai bine. Merge și pe app.daili.app.
 
 > Note: AI-ul e pentru adulți (18+); daili te întreabă o dată. Imaginile ajung la AI-ul Google ca să fie citite, apoi sunt șterse, fără datele camerei, cum ar fi locația. daili te întreabă mai întâi, iar din **Setări** → **Funcții AI (Google Gemini)** le poți opri.
 

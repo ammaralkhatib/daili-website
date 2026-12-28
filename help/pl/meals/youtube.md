@@ -5,7 +5,7 @@ summary: Wklej link do filmu kulinarnego, a daili samo spisze składniki i kroki
 keywords: youtube, film, wideo, przepis wideo, film kulinarny, import filmu, link, ai, zapisz przepis, shorts
 tipTitle: Zrób przepis z filmu na YouTube
 tipBody: Wklej link do filmu kulinarnego, a daili samo spisze składniki i kroki.
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-28
 ---
 Danie z YouTube wpadło ci w oko? daili spisze przepis.
 
@@ -18,6 +18,6 @@ Danie z YouTube wpadło ci w oko? daili spisze przepis.
 
 Przepis powstaje w języku daili. Jeśli nie dodasz własnego zdjęcia, na górze widać obrazek z filmu. Dotknij ▶, żeby obejrzeć film na YouTube. Żeby zachować obrazek, dodaj własne zdjęcie.
 
-Odczyt filmu przez AI jest dla dorosłych (18+); daili pyta raz. Film, którego opis zawiera link do strony z przepisem, może zaimportować każdy. W app.daili.app działają tylko takie filmy.
+Odczyt filmu przez AI jest dla dorosłych (18+); daili pyta raz. Film, którego opis zawiera link do strony z przepisem, może zaimportować każdy. Działa to też w app.daili.app.
 
 > Note: Tylko publiczne filmy do 25 minut. Odczyt filmu przez AI zużywa jedną akcję AI: 3 miesięcznie są za darmo, a Daili Plus daje 50. Przepis z linku w opisie jest za darmo.

@@ -5,7 +5,7 @@ summary: Fota ett brev från skolan, en inbjudan eller en flyer – daili plocka
 keywords: foto, skanna, brev, inbjudan, flyer, datum, ai, kamera, skola, läs foto, arbetsschema, skift
 tipTitle: Gör ett skolbrev till händelser
 tipBody: Tryck på skanningsikonen i Ny händelse, fota brevet, så fyller daili i datumen.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Datum på papper? Skanningsknappen i **Ny händelse** läser dem.
 
@@ -19,7 +19,7 @@ Datum på papper? Skanningsknappen i **Ny händelse** läser dem.
 
 Ett arbetsschema? Tryck på **Arbetsschema** och skriv ditt namn som det står på schemat. Bara dina skift läses in, upp till två månader framåt.
 
-Tryckt text fungerar bäst, handskrift sämre. För en PDF, fota sidan.
+Tryckt text fungerar bäst, handskrift sämre. För en PDF, fota sidan. Det fungerar också på app.daili.app.
 
 > Note: AI är för vuxna (18+). Fotot skickas till Googles AI för att läsas och raderas sedan, utan kameradata som plats. **Inställningar** → **AI-funktioner (Google Gemini)** stänger av det.
 

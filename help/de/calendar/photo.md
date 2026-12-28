@@ -5,7 +5,7 @@ summary: Fotografiere einen Elternbrief, eine Einladung oder einen Flyer – dai
 keywords: foto, scannen, brief, einladung, flyer, termine, ki, kamera, schule, foto lesen, dienstplan, schichten
 tipTitle: Mach aus einem Elternbrief Termine
 tipBody: Tippe in Neuer Termin auf das Scan-Symbol, fotografiere den Brief, und daili trägt die Termine ein.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Termine auf Papier? Der Scan-Button in **Neuer Termin** liest sie.
 
@@ -19,7 +19,7 @@ Termine auf Papier? Der Scan-Button in **Neuer Termin** liest sie.
 
 Ein Dienstplan von der Arbeit? Tippe auf **Dienstplan** und gib deinen Namen so ein, wie er dort steht. Nur deine Schichten werden gelesen, für bis zu zwei Monate.
 
-Gedruckter Text klappt am besten, Handschrift weniger. Bei einem PDF fotografierst du die Seite.
+Gedruckter Text klappt am besten, Handschrift weniger. Bei einem PDF fotografierst du die Seite. Das geht auch auf app.daili.app.
 
 > Note: KI ist für Erwachsene (18+). Das Foto wird zum Lesen an die KI von Google geschickt und danach gelöscht, ohne Kameradaten wie den Ort. Unter **Einstellungen** → **KI-Funktionen (Google Gemini)** schaltest du das aus.
 

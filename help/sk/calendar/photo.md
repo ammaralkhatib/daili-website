@@ -5,7 +5,7 @@ summary: Odfoť list zo školy, pozvánku alebo leták — daili z nich vytiahne
 keywords: fotka, skenovať, list, pozvánka, leták, dátumy, ai, fotoaparát, škola, prečítať fotku, rozpis zmien, zmeny
 tipTitle: Urob z listu zo školy udalosti
 tipBody: Ťukni na ikonu skenovania v Nová udalosť, odfoť list a daili vyplní dátumy.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Dátumy na papieri? Tlačidlo skenovania v **Nová udalosť** ich prečíta.
 
@@ -19,7 +19,7 @@ Dátumy na papieri? Tlačidlo skenovania v **Nová udalosť** ich prečíta.
 
 Rozpis zmien z práce? Ťukni na **Rozpis zmien** a napíš svoje meno tak, ako je v ňom. Prečítajú sa len tvoje zmeny, najviac na dva mesiace.
 
-Najlepšie funguje tlačený text, rukopis horšie. Pri PDF odfoť stránku.
+Najlepšie funguje tlačený text, rukopis horšie. Pri PDF odfoť stránku. Funguje to aj na app.daili.app.
 
 > Note: AI je pre dospelých (18+). Fotka ide na prečítanie do AI od Googlu, bez údajov z fotoaparátu, napríklad polohy, a potom sa vymaže. **Nastavenia** → **Funkcie AI (Google Gemini)** to vypne.
 

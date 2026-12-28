@@ -5,7 +5,7 @@ summary: Prends en photo un mot de l’école, une invitation ou un flyer — da
 keywords: photo, scanner, lettre, invitation, flyer, dates, ia, appareil photo, école, lire photo, planning de travail, horaires
 tipTitle: Transforme un mot de l’école en événements
 tipBody: Touche l’icône de scan dans Nouvel événement, photographie la lettre, et daili remplit les dates.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Des dates sur papier ? Le bouton de scan dans **Nouvel événement** les lit pour toi.
 
@@ -19,7 +19,7 @@ Des dates sur papier ? Le bouton de scan dans **Nouvel événement** les lit pou
 
 Un planning de travail ? Touche **Planning de travail** et saisis ton nom tel qu’il est écrit dessus. Seuls tes horaires sont lus, sur deux mois au maximum.
 
-Le texte imprimé marche le mieux, l’écriture à la main moins bien. Pour un PDF, prends la page en photo.
+Le texte imprimé marche le mieux, l’écriture à la main moins bien. Pour un PDF, prends la page en photo. Ça marche aussi sur app.daili.app.
 
 > Note: L’IA est réservée aux adultes (18+). La photo est envoyée à l’IA de Google pour être lue, puis supprimée, sans les données de l’appareil photo comme le lieu. **Paramètres** → **Fonctions IA (Google Gemini)** la désactive.
 

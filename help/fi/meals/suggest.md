@@ -5,7 +5,7 @@ summary: Yksi napautus ehdottaa illallisen viikon jokaiselle vapaalle illalle �
 keywords: ruokalista, ehdotus, tekoäly, suunnittele viikko, tekoälysuunnitelma, illallisideat, mitä syödään, viikkomenu, nopeat illalliset, kasvis, lapset
 tipTitle: Illallisideat lopussa?
 tipBody: Napauta ruokalistan alareunassa Tekoäly, niin daili ehdottaa illallisen jokaiselle vapaalle illalle.
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-28
 ---
 ![Suunnitelma-välilehti. Alapalkin Tekoäly on ympyröity.](meals-suggest)
 
@@ -15,7 +15,7 @@ translatedFrom: 2026-12-20
 4. Poista näkymässä **Viikkosi, ehdotettuna** valinta päiviltä, jotka jätät väliin. **Vaihda** antaa toisen idean. **Yritä uudelleen** avaa suodattimet uudelleen (kuluttaa yhden ehdotuksen lisää).
 5. Napauta lisäyspainiketta, esimerkiksi **Lisää 3 illallista**. **Lisää ostoslistalle** lisää ainesosat.
 
-Vain vapaat illat tästä päivästä alkaen täytetään. Jos perheellä on toiveita, kytkin lisää ne ensin.
+Vain vapaat illat tästä päivästä alkaen täytetään. Jos perheellä on toiveita, kytkin lisää ne ensin. Tämä toimii myös osoitteessa app.daili.app.
 
 > Note: Tekoäly on aikuisille (18+). Harmaat tähdet? Olet kertonut olevasi alle 18. Reseptiesi nimet, viimeisimmät ateriat, toiveet ja kirjoittamasi teksti lähetetään Googlen tekoälylle, joka ei tallenna mitään. daili kysyy ensin, ja **Asetukset** → **Tekoälyominaisuudet (Google Gemini)** kytkee sen pois.
 

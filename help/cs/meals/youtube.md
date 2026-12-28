@@ -5,7 +5,7 @@ summary: Vlož odkaz na video s vařením a daili za tebe sepíše suroviny a po
 keywords: youtube, video, videorecept, video s vařením, import videa, odkaz, ai, uložit recept, shorts
 tipTitle: Udělej z videa na YouTube recept
 tipBody: Vlož odkaz na video s vařením a daili za tebe sepíše suroviny a postup.
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-28
 ---
 Na YouTube tě zaujalo jídlo? daili sepíše recept.
 
@@ -18,6 +18,6 @@ Na YouTube tě zaujalo jídlo? daili sepíše recept.
 
 Recept bude v jazyce daili. Bez vlastní fotky se nahoře ukáže obrázek z videa. Klepnutím na ▶ si video pustíš na YouTube. Chceš-li obrázek zachovat, přidej vlastní fotku.
 
-Čtení videa pomocí AI je pro dospělé (18+); daili se zeptá jednou. Video, jehož popis odkazuje na stránku s receptem, může importovat kdokoli. Na app.daili.app fungují jen taková videa.
+Čtení videa pomocí AI je pro dospělé (18+); daili se zeptá jednou. Video, jehož popis odkazuje na stránku s receptem, může importovat kdokoli. Funguje to i na app.daili.app.
 
 > Note: Jen veřejná videa do 25 minut. Čtení videa pomocí AI spotřebuje jednu akci AI: 3 měsíčně jsou zdarma, Daili Plus dává 50. Recept z odkazu v popisu je zdarma.

@@ -5,7 +5,7 @@ summary: Haz una foto a una página de un libro de cocina, una ficha escrita a m
 keywords: foto, cámara, libro de cocina, escrita a mano, captura de pantalla, escanear receta, ia, guardar receta, imagen, varias fotos
 tipTitle: La receta de la abuela, guardada en segundos
 tipBody: Haz una foto a una página de un libro de cocina o a una ficha escrita a mano y daili escribe la receta por ti.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 ¿Tienes una receta en papel o en una captura? daili la pasa a limpio por ti.
 
@@ -16,7 +16,7 @@ translatedFrom: 2026-11-23
 3. Revisa las imágenes de la fototeca y luego toca **Leer esta foto** o **Leer 3 imágenes**.
 4. El formulario **Receta nueva** se abre ya relleno. Revisa las cantidades y luego toca **Crear**.
 
-La receta sale en el idioma de daili, sea cual sea el idioma de la página. El texto impreso o escrito con claridad funciona mejor.
+La receta sale en el idioma de daili, sea cual sea el idioma de la página. El texto impreso o escrito con claridad funciona mejor. También funciona en app.daili.app.
 
 > Note: La IA es solo para adultos (18+); daili pregunta una vez. Las imágenes se envían a la IA de Google para leerlas y luego se borran, sin datos de la cámara como la ubicación. daili te pregunta antes, y **Ajustes** → **Funciones de IA (Google Gemini)** lo desactiva.
 

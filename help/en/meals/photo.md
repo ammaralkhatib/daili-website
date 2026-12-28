@@ -7,7 +7,7 @@ keywords: photo, camera, cookbook, handwritten, screenshot, scan recipe, ai, sav
 routes: /recipes
 tryIt: /recipes
 since: 1.7.0
-updated: 2026-11-23
+updated: 2026-12-28
 media: meals-photo
 order: 5
 related: meals-youtube, meals-instagram, meals-paste, meals-add-recipe, calendar-photo, account-plus
@@ -16,7 +16,7 @@ tipBody: Photograph a cookbook page or a handwritten card and daili writes the r
 tipSkipIf: hasRecipes
 tipPriority: 47
 ---
-Have a recipe on paper or in a screenshot? daili can type it up for you.
+Recipe on paper or in a screenshot? daili types it up for you.
 
 ![The Recipes screen with the + menu open. From a photo is circled.](meals-photo)
 
@@ -25,7 +25,7 @@ Have a recipe on paper or in a screenshot? daili can type it up for you.
 3. Check the library pictures, then tap **Read this photo** or **Read 3 pictures**.
 4. The **New recipe** form opens, already filled in. Check the amounts, then tap **Create**.
 
-The recipe comes out in daili's language, whatever language the page is in. Printed or clearly written text works best.
+The recipe comes out in daili's language, whatever language the page is in. Printed or clearly written text works best. Also on app.daili.app.
 
 > Note: AI is for adults (18+); daili asks once. The pictures go to Google's AI to be read, then are deleted, without camera data like location. daili asks you first, and **Settings** → **AI features (Google Gemini)** switches it off.
 

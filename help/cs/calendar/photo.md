@@ -5,7 +5,7 @@ summary: Vyfoť dopis ze školy, pozvánku nebo leták — daili z nich vytáhne
 keywords: fotka, skenovat, dopis, pozvánka, leták, data, ai, fotoaparát, škola, přečíst fotku, rozpis směn, směny
 tipTitle: Udělej z dopisu ze školy události
 tipBody: Klepni na ikonu skenování v Nová událost, vyfoť dopis a daili vyplní data.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Data na papíře? Tlačítko skenování v **Nová událost** je přečte.
 
@@ -19,7 +19,7 @@ Data na papíře? Tlačítko skenování v **Nová událost** je přečte.
 
 Rozpis směn z práce? Klepni na **Rozpis směn** a napiš své jméno tak, jak je v něm uvedené. Přečtou se jen tvoje směny, nejvýš na dva měsíce.
 
-Nejlíp funguje tištěný text, rukopis hůř. Máš PDF? Vyfoť stránku.
+Nejlíp funguje tištěný text, rukopis hůř. Máš PDF? Vyfoť stránku. Funguje to i na app.daili.app.
 
 > Note: AI je pro dospělé (18+). Fotka jde k přečtení do AI od Googlu a pak se smaže, bez dat z fotoaparátu, třeba polohy. **Nastavení** → **Funkce AI (Google Gemini)** to vypne.
 

@@ -5,7 +5,7 @@ summary: Eén tik stelt voor elke vrije avond van de week een avondeten voor —
 keywords: menuplanner, voorstellen, ai, plan mijn week, ai-plan, ideeën voor avondeten, wat eten we, weekmenu, snelle gerechten, vegetarisch, kinderen
 tipTitle: Geen ideeën voor het avondeten?
 tipBody: Tik onderaan de menuplanner op AI-plan, en daili stelt voor elke vrije avond een avondeten voor.
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-28
 ---
 ![Het tabblad Planning. AI-plan in de balk onderaan is omcirkeld.](meals-suggest)
 
@@ -15,7 +15,7 @@ translatedFrom: 2026-12-20
 4. Haal op **Je week, voorgesteld** het vinkje weg bij dagen die je overslaat. **Wisselen** geeft een ander idee. **Opnieuw** opent de filters weer (kost nog een voorstel).
 5. Tik op de knop om toe te voegen, zoals **3 avondmaaltijden toevoegen**. **Op boodschappenlijst zetten** voegt de ingrediënten toe.
 
-Alleen vrije avonden vanaf vandaag worden gevuld. Zijn er wensen van het gezin, dan zet een schakelaar die er eerst in.
+Alleen vrije avonden vanaf vandaag worden gevuld. Zijn er wensen van het gezin, dan zet een schakelaar die er eerst in. Het werkt ook op app.daili.app.
 
 > Note: AI is voor volwassenen (18+). Grijze sterretjes? Je hebt gezegd dat je onder de 18 bent. Je recepttitels, recente maaltijden, wensen en wat je typt gaan naar de AI van Google, die niets bewaart. daili vraagt het eerst, en via **Instellingen** → **AI-functies (Google Gemini)** zet je het uit.
 

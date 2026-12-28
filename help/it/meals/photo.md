@@ -5,7 +5,7 @@ summary: Fotografa una pagina di un libro di cucina, un biglietto scritto a mano
 keywords: foto, fotocamera, libro di cucina, scritto a mano, screenshot, scansiona ricetta, ia, salva ricetta, immagine, più foto
 tipTitle: Il biglietto della nonna, salvato in pochi secondi
 tipBody: Fotografa una pagina di un libro di cucina o un biglietto scritto a mano e daili scrive la ricetta per te.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Hai una ricetta su carta o in uno screenshot? daili la trascrive per te.
 
@@ -16,7 +16,7 @@ Hai una ricetta su carta o in uno screenshot? daili la trascrive per te.
 3. Controlla le immagini della libreria, poi tocca **Leggi questa foto** o **Leggi 3 immagini**.
 4. Il modulo **Nuova ricetta** si apre già compilato. Controlla le quantità, poi tocca **Crea**.
 
-La ricetta esce nella lingua di daili, in qualunque lingua sia la pagina. Il testo stampato o scritto con chiarezza funziona meglio.
+La ricetta esce nella lingua di daili, in qualunque lingua sia la pagina. Il testo stampato o scritto con chiarezza funziona meglio. Funziona anche su app.daili.app.
 
 > Note: L'IA è solo per adulti (18+); daili te lo chiede una volta. Le immagini vengono inviate all’IA di Google per essere lette e poi eliminate, senza i dati della fotocamera come il luogo. daili te lo chiede prima, e **Impostazioni** → **Funzioni IA (Google Gemini)** la disattiva.
 

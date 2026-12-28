@@ -5,7 +5,7 @@ summary: Tag et billede af en kogebogsside, et håndskrevet kort eller et skærm
 keywords: billede, kamera, kogebog, håndskrevet, skærmbillede, scan opskrift, ai, gem opskrift, foto, flere billeder
 tipTitle: Mormors opskriftskort, gemt på få sekunder
 tipBody: Tag et billede af en kogebogsside eller et håndskrevet kort, så skriver daili opskriften for dig.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Har du en opskrift på papir eller i et skærmbillede? daili skriver den ind for dig.
 
@@ -16,7 +16,7 @@ Har du en opskrift på papir eller i et skærmbillede? daili skriver den ind for
 3. Tjek billederne fra biblioteket, og tryk så på **Læs dette foto** eller **Læs 3 billeder**.
 4. Formularen **Ny opskrift** åbner allerede udfyldt. Tjek mængderne, og tryk så på **Opret**.
 
-Opskriften kommer ud på dailis sprog, uanset hvilket sprog siden er på. Trykt eller tydeligt skrevet tekst virker bedst.
+Opskriften kommer ud på dailis sprog, uanset hvilket sprog siden er på. Trykt eller tydeligt skrevet tekst virker bedst. Det virker også på app.daili.app.
 
 > Note: AI er for voksne (18+); daili spørger én gang. Billederne sendes til Googles AI for at blive læst og slettes derefter, uden kameradata som placering. daili spørger dig først, og **Indstillinger** → **AI-funktioner (Google Gemini)** slår det fra.
 

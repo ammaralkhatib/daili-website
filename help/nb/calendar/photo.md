@@ -5,7 +5,7 @@ summary: Ta bilde av et skolebrev, en invitasjon eller en flyer – daili finner
 keywords: bilde, foto, skann, brev, invitasjon, flyer, datoer, ai, kamera, skole, vaktliste, vakter
 tipTitle: Gjør et skolebrev om til hendelser
 tipBody: Trykk på skanneikonet i Ny hendelse, ta bilde av brevet, så fyller daili ut datoene.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Datoer på papir? Skanneknappen i **Ny hendelse** leser dem for deg.
 
@@ -19,7 +19,7 @@ Datoer på papir? Skanneknappen i **Ny hendelse** leser dem for deg.
 
 En vaktliste fra jobben? Trykk på **Vaktliste**, og skriv navnet ditt slik det står på listen. Bare vaktene dine blir lest, opptil to måneder.
 
-Trykt tekst fungerer best, håndskrift dårligere. Har du en PDF, tar du bilde av siden.
+Trykt tekst fungerer best, håndskrift dårligere. Har du en PDF, tar du bilde av siden. Det fungerer også på app.daili.app.
 
 > Note: KI er for voksne (18+). Bildet sendes til Googles KI for å bli lest og slettes etterpå, uten kameradata som posisjon. **Innstillinger** → **KI-funksjoner (Google Gemini)** slår det av.
 

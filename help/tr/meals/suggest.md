@@ -5,7 +5,7 @@ summary: Tek dokunuşla haftanın her boş akşamına bir akşam yemeği öneril
 keywords: yemek planı, öneri, yapay zekâ, haftamı planla, yz planı, akşam yemeği fikirleri, akşama ne pişirsem, haftalık menü, hızlı yemekler, vejetaryen, çocuklar
 tipTitle: Akşam yemeği fikrin mi kalmadı?
 tipBody: Yemek planının altındaki YZ planı düğmesine dokun, daili her boş akşam için bir akşam yemeği önersin.
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-28
 ---
 ![Plan sekmesi. Alttaki çubukta YZ planı daire içine alınmış.](meals-suggest)
 
@@ -15,7 +15,7 @@ translatedFrom: 2026-12-20
 4. **Haftan, öneriyle** ekranında atlayacağın günlerin işaretini kaldır. **Değiştir** başka bir fikir verir. **Tekrar dene** filtreleri yeniden açar (bir öneri hakkı daha harcar).
 5. Ekle düğmesine dokun, örneğin **3 akşam yemeği ekle**. **Alışveriş listesine ekle** malzemeleri ekler.
 
-Yalnızca bugünden itibaren boş olan akşamlar doldurulur. Aile istekleri varsa bir anahtar onları öne alır.
+Yalnızca bugünden itibaren boş olan akşamlar doldurulur. Aile istekleri varsa bir anahtar onları öne alır. Bu, app.daili.app'te de çalışır.
 
 > Note: Yapay zekâ yetişkinler içindir (18+). Yıldızlar gri mi? 18 yaşından küçük olduğunu söyledin. Tarif adların, son yemeklerin, istekler ve yazdıkların, hiçbir şey saklamayan Google'ın yapay zekâsına gönderilir. daili önce sorar; **Ayarlar** → **Yapay zekâ özellikleri (Google Gemini)** ile kapatabilirsin.
 

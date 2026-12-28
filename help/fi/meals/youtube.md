@@ -5,7 +5,7 @@ summary: Liitä ruokavideon linkki, niin daili kirjoittaa ainesosat ja vaiheet p
 keywords: youtube, video, reseptivideo, ruokavideo, tuo video, linkki, tekoäly, tallenna resepti, shorts
 tipTitle: Tee YouTube-videosta resepti
 tipBody: Liitä ruokavideon linkki, niin daili kirjoittaa ainesosat ja vaiheet puolestasi.
-translatedFrom: 2026-12-20
+translatedFrom: 2026-12-28
 ---
 Näitkö herkullisen ruoan YouTubessa? daili kirjoittaa reseptin.
 
@@ -18,6 +18,6 @@ Näitkö herkullisen ruoan YouTubessa? daili kirjoittaa reseptin.
 
 Resepti tulee dailin kielellä. Jos sinulla ei ole omaa kuvaa, ylhäällä näkyy videon kuva. Napauta ▶, niin voit katsoa videon YouTubessa. Jos haluat pitää kuvan, lisää oma kuvasi.
 
-Videon lukeminen tekoälyllä on aikuisille (18+); daili kysyy kerran. Kuka tahansa voi tuoda videon, jonka kuvauksessa on linkki reseptisivulle. Osoitteessa app.daili.app toimivat vain tällaiset videot.
+Videon lukeminen tekoälyllä on aikuisille (18+); daili kysyy kerran. Kuka tahansa voi tuoda videon, jonka kuvauksessa on linkki reseptisivulle. Tämä toimii myös osoitteessa app.daili.app.
 
 > Note: Vain julkiset, enintään 25 minuutin videot. Tekoälyllä luettu video käyttää yhden tekoälytoiminnon: 3 kuukaudessa on ilmaisia, Daili Plus antaa 50. Resepti kuvauksen linkistä on ilmainen.

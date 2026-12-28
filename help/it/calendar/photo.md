@@ -5,7 +5,7 @@ summary: Fotografa un avviso della scuola, un invito o un volantino — daili tr
 keywords: foto, scansiona, lettera, invito, volantino, date, ia, fotocamera, scuola, leggi foto, turni di lavoro, turni
 tipTitle: Trasforma un avviso della scuola in eventi
 tipBody: Tocca l’icona di scansione in Nuovo evento, fotografa l’avviso e daili compila le date.
-translatedFrom: 2026-11-23
+translatedFrom: 2026-12-28
 ---
 Date su carta? Il pulsante di scansione in **Nuovo evento** le legge per te.
 
@@ -19,7 +19,7 @@ Date su carta? Il pulsante di scansione in **Nuovo evento** le legge per te.
 
 Un foglio dei turni? Tocca **Turni di lavoro** e scrivi il tuo nome come è scritto lì. Vengono letti solo i tuoi turni, fino a due mesi.
 
-Il testo stampato funziona meglio, la scrittura a mano meno. Per un PDF, fotografa la pagina.
+Il testo stampato funziona meglio, la scrittura a mano meno. Per un PDF, fotografa la pagina. Funziona anche su app.daili.app.
 
 > Note: L’IA è solo per adulti (18+). La foto viene inviata all’IA di Google per essere letta e poi eliminata, senza i dati della fotocamera come il luogo. **Impostazioni** → **Funzioni IA (Google Gemini)** la disattiva.
 
