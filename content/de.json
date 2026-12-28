@@ -62,7 +62,7 @@
       "alt": "QR-Code, der daili.app öffnet"
     },
     "hero": {
-      "lead": "Ein ruhiger Ort für die Woche eurer Familie: Kalender, Listen, Aufgaben, Gewohnheiten und Notizen, die alle sehen. Auf jedem Handy, am Handgelenk und im Browser.",
+      "lead": "Ein ruhiger Ort für die Woche eurer Familie: Kalender, Listen, To-dos, Gewohnheiten und Notizen, die alle sehen. Auf jedem Handy, am Handgelenk und im Browser.",
       "rating": "{rating} bei Google Play",
       "ratingAlt": "Mit {rating} von 5 bei Google Play bewertet",
       "ratingApple": "{rating} im App Store",
@@ -112,7 +112,7 @@
           "id": "birthdays",
           "cards": [
             { "t": "Emma wird 12", "s": "In 3 Tagen" },
-            { "t": "Geschenk für Emma", "s": "Aufgabe · Marco" },
+            { "t": "Geschenk für Emma", "s": "To-do · Marco" },
             { "t": "Noah wird 8", "s": "In 11 Tagen" }
           ]
         },
@@ -162,7 +162,7 @@
       "cards": [
         { "slug": "calendar", "h3": "Kalender", "p": "Ein gemeinsamer Kalender für die ganze Familie, jede Person in ihrer eigenen Farbe.", "t": "Klavierstunde", "s": "Heute, 16:30 · Emma" },
         { "slug": "lists", "h3": "Listen", "p": "Äpfel in der Küche eintragen, im Laden abhaken. Alle sehen es sofort.", "t": "Brot", "s": "Von Marco abgehakt · gerade" },
-        { "slug": "todos", "h3": "Aufgaben", "p": "Haushalt und Erledigungen mit Namen dran, damit keiner denkt, der andere macht es.", "t": "Müll rausbringen", "s": "Noah · morgen, 08:00" },
+        { "slug": "todos", "h3": "To-dos", "p": "Haushalt und Erledigungen mit Namen dran, damit keiner denkt, der andere macht es.", "t": "Müll rausbringen", "s": "Noah · morgen, 08:00" },
         { "slug": "chat", "h3": "Chat", "p": "Schreibt der ganzen Familie oder nur ein paar von euch. Auch Fotos, Sprachnachrichten und Dateien, und lesen können sie nur die Leute im Chat.", "t": "Bin auf dem Heimweg", "s": "Marco · Familie" },
         { "slug": "family-map", "h3": "Familienkarte", "p": "Seht auf einer Karte, wer zu Hause ist und wer noch unterwegs ist. Jeder entscheidet selbst, was die anderen sehen.", "t": "Emma ist in der Schule", "s": "Gerade eben" },
         { "slug": "meal-plan", "h3": "Essensplan", "p": "Plant Frühstück, Mittag- und Abendessen für die ganze Woche, damit um sechs keiner fragt, was es heute gibt.", "t": "Gemüsecurry", "s": "Abendessen · Montag" },
@@ -221,7 +221,7 @@
         { "t": "Einfach sagen", "d": "Der Zahnarzt hat angerufen und hat eine neue Zeit? Sag es. Daili findet den Termin, fragt dich und verschiebt ihn." },
         { "t": "Gemeinsam einkaufen", "d": "Tragt die Äpfel ein, hakt das Brot ab. Alle sehen es sofort, damit es keiner doppelt kauft." },
         { "t": "Vom Essen auf die Liste", "d": "Heute Abend Linsensuppe? Schickt alle Zutaten auf einmal auf eure Einkaufsliste." },
-        { "t": "Aufgaben verteilen", "d": "Noah hilft Marco mit dem Müll, und die Wäsche ist erledigt. Die ganze Familie sieht, was noch offen ist." },
+        { "t": "To-dos verteilen", "d": "Noah hilft Marco mit dem Müll, und die Wäsche ist erledigt. Die ganze Familie sieht, was noch offen ist." },
         { "t": "Dranbleiben", "d": "Fünf Minuten dehnen, abhaken, und der Tag ist geschafft: ein Stern mehr für die Familienbelohnung." }
       ],
       "toasts": [
@@ -233,13 +233,13 @@
         { "t": "Dehnen erledigt", "s": "+1 Stern" }
       ]
     },
-    "alt": { "p_kitchen": "Mutter und Tochter packen in der Küche eine Brotdose", "p_market": "Ein Paar mit Fahrrädern auf dem Wochenmarkt", "p_teen": "Ein Teenager lächelt aufs Handy, neben ihm schläft eine Katze", "p_cake": "Oma und Enkel verzieren eine Geburtstagstorte", "p_football": "Ein Elternteil mit Orangenstücken beim Kinderfußballtraining", "p_super": "Vater und Kleinkind kaufen Gemüse ein", "p_desk": "Eine Jugendliche am Schreibtisch mit Handy und Hausaufgaben", "p_balcony": "Vater und Tochter gießen Pflanzen auf dem Balkon", "shot-home": "Der Startbildschirm der Daili-App", "shot-calendar": "Der gemeinsame Familienkalender in der Daili-App", "shot-shopping": "Eine gemeinsame Einkaufsliste in der Daili-App", "shot-habits": "Ein ganzes Jahr erledigter Tage bei jeder Gewohnheit in der Daili-App", "shot-notes": "Notizen der Familie in der Daili-App", "shot-recipes": "Gespeicherte Rezepte in der Daili-App", "shot-mealplan": "Der Essensplan der Woche in der Daili-App", "shot-birthdays": "Kommende Geburtstage in der Daili-App", "shot-todos": "Eine gemeinsame Aufgabenliste in der Daili-App", "shot-budget": "Ein Familienbudget in der Daili-App", "shot-cycle": "Der private Zykluskalender in der Daili-App", "shot-weather": "Die Wettervorhersage in der Daili-App", "shot-documents": "Der private Dokumententresor in der Daili-App", "shot-family": "Die Familienmitglieder in der Daili-App", "shot-budget-split": "Kosten teilen in der Daili-App: wer wem etwas schuldet, und „Als bezahlt markieren“", "shot-chat": "Der Familienchat in der Daili-App", "shot-map": "Die Familienkarte in der Daili-App", "shot-voice": "Ein Sprachbefehl in der Daili-App", "shot-shifts": "Der Dienstplan in der Daili-App", "shot-exercise": "Übungsabläufe in der Daili-App", "shot-focus": "Der Fokus-Timer in der Daili-App", "shot-contacts": "Die geteilten Familienkontakte in der Daili-App", "shot-cookwith": "Kochen mit dem, was da ist, in der Daili-App" },
+    "alt": { "p_kitchen": "Mutter und Tochter packen in der Küche eine Brotdose", "p_market": "Ein Paar mit Fahrrädern auf dem Wochenmarkt", "p_teen": "Ein Teenager lächelt aufs Handy, neben ihm schläft eine Katze", "p_cake": "Oma und Enkel verzieren eine Geburtstagstorte", "p_football": "Ein Elternteil mit Orangenstücken beim Kinderfußballtraining", "p_super": "Vater und Kleinkind kaufen Gemüse ein", "p_desk": "Eine Jugendliche am Schreibtisch mit Handy und Hausaufgaben", "p_balcony": "Vater und Tochter gießen Pflanzen auf dem Balkon", "shot-home": "Der Startbildschirm der Daili-App", "shot-calendar": "Der gemeinsame Familienkalender in der Daili-App", "shot-shopping": "Eine gemeinsame Einkaufsliste in der Daili-App", "shot-habits": "Ein ganzes Jahr erledigter Tage bei jeder Gewohnheit in der Daili-App", "shot-notes": "Notizen der Familie in der Daili-App", "shot-recipes": "Gespeicherte Rezepte in der Daili-App", "shot-mealplan": "Der Essensplan der Woche in der Daili-App", "shot-birthdays": "Kommende Geburtstage in der Daili-App", "shot-todos": "Eine gemeinsame To-do-Liste in der Daili-App", "shot-budget": "Ein Familienbudget in der Daili-App", "shot-cycle": "Der private Zykluskalender in der Daili-App", "shot-weather": "Die Wettervorhersage in der Daili-App", "shot-documents": "Der private Dokumententresor in der Daili-App", "shot-family": "Die Familienmitglieder in der Daili-App", "shot-budget-split": "Kosten teilen in der Daili-App: wer wem etwas schuldet, und „Als bezahlt markieren“", "shot-chat": "Der Familienchat in der Daili-App", "shot-map": "Die Familienkarte in der Daili-App", "shot-voice": "Ein Sprachbefehl in der Daili-App", "shot-shifts": "Der Dienstplan in der Daili-App", "shot-exercise": "Übungsabläufe in der Daili-App", "shot-focus": "Der Fokus-Timer in der Daili-App", "shot-contacts": "Die geteilten Familienkontakte in der Daili-App", "shot-cookwith": "Kochen mit dem, was da ist, in der Daili-App" },
     "screens": {
       "h2": "Auf jedem Bildschirm zu Hause",
       "sub": "Ein Blick aufs Handgelenk, auf den Startbildschirm oder an die Küchenwand. Derselbe Familienplan, überall.",
       "watch": {
         "h3": "Apple Watch",
-        "p": "Was als Nächstes ansteht, das Abendessen heute und deine Listen — hake Einkäufe, Aufgaben und Gewohnheiten direkt am Handgelenk ab."
+        "p": "Was als Nächstes ansteht, das Abendessen heute und deine Listen — hake Einkäufe, To-dos und Gewohnheiten direkt am Handgelenk ab."
       },
       "widgets": {
         "h3": "Widgets",
@@ -299,15 +299,15 @@
     "eyebrow": "FAQ",
     "h2": "Häufige Fragen",
     "items": [
-      { "q": "Was kostet Daili?", "a": "Daili ist kostenlos nutzbar — Kalender, Listen, Aufgaben, Gewohnheiten, Notizen, Rezepte und mehr, ohne Werbung und ohne Datenverkauf. Daili Plus ist freiwillig: ein Jahrespreis für die ganze Familie (€9.99 im Euroraum; die App zeigt den Preis in deiner Währung) bringt 50 KI-Aktionen im Monat und 5 GB Daili Cloud für Bilder und Aufnahmen in Notizen. Jede Familie bekommt 3 KI-Aktionen im Monat kostenlos." },
+      { "q": "Was kostet Daili?", "a": "Daili ist kostenlos nutzbar — Kalender, Listen, To-dos, Gewohnheiten, Notizen, Rezepte und mehr, ohne Werbung und ohne Datenverkauf. Daili Plus ist freiwillig: ein Jahrespreis für die ganze Familie (€9.99 im Euroraum; die App zeigt den Preis in deiner Währung) bringt 50 KI-Aktionen im Monat und 5 GB Daili Cloud für Bilder und Aufnahmen in Notizen. Jede Familie bekommt 3 KI-Aktionen im Monat kostenlos." },
       { "q": "Gibt es eine Web-Version?", "a": "Ja. Öffne <a href=\"https://app.daili.app\">app.daili.app</a> in einem beliebigen Browser am Computer und melde dich mit demselben Konto an. Kalender, Listen, Mahlzeiten, Geburtstage und Familie sind alle da; Fotos und Dokumente bleiben auf deinem Handy. Die Web-App gibt es auch in 25 Sprachen." },
       { "q": "Welche Sprachen spricht die App?", "a": "Die App spricht 25 Sprachen, vollständig — auch die Erinnerungen, die sie schickt: Deutsch, Englisch, Französisch, Spanisch, Italienisch, Niederländisch, Portugiesisch, Polnisch, Tschechisch, Slowakisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Türkisch, Rumänisch, Bulgarisch, Griechisch, Ukrainisch, Indonesisch, Thailändisch, Japanisch, Koreanisch und Chinesisch (vereinfacht und traditionell)." },
       { "q": "Auf welchen Handys läuft sie?", "a": "iPhone und Android, aus einem gemeinsamen Familienkonto. Alles synchronisiert zwischen beiden — und mit der Web-App. Auf beiden gibt es Widgets für den Startbildschirm, dazu eine App für die Apple Watch." },
-      { "q": "Gibt es eine App für die Apple Watch?", "a": "Ja. Sieh, was als Nächstes ansteht, was es heute zum Abendessen gibt und wer als Nächstes Geburtstag hat, hake Einkäufe, Aufgaben und Gewohnheiten ab und füg per Sprache einen Einkauf oder eine schnelle Notiz hinzu. Die Uhr braucht ein gekoppeltes iPhone mit Daili. <a {help:anywhere-watch}>Mehr in der Hilfe</a>" },
-      { "q": "Können meine Kinder sie nutzen?", "a": "Ja — genau dafür ist sie da. Kinder und Teenager bekommen einen eigenen Login und sehen ihre eigenen Aufgaben und Termine. Die Kleinen ohne E-Mail-Adresse bekommen ein verwaltetes Profil, das ein Elternteil steuert und später zu einem echten Login machen kann. Eltern sind Admins und können ein Profil samt Daten jederzeit löschen." },
+      { "q": "Gibt es eine App für die Apple Watch?", "a": "Ja. Sieh, was als Nächstes ansteht, was es heute zum Abendessen gibt und wer als Nächstes Geburtstag hat, hake Einkäufe, To-dos und Gewohnheiten ab und füg per Sprache einen Einkauf oder eine schnelle Notiz hinzu. Die Uhr braucht ein gekoppeltes iPhone mit Daili. <a {help:anywhere-watch}>Mehr in der Hilfe</a>" },
+      { "q": "Können meine Kinder sie nutzen?", "a": "Ja — genau dafür ist sie da. Kinder und Teenager bekommen einen eigenen Login und sehen ihre eigenen To-dos und Termine. Die Kleinen ohne E-Mail-Adresse bekommen ein verwaltetes Profil, das ein Elternteil steuert und später zu einem echten Login machen kann. Eltern sind Admins und können ein Profil samt Daten jederzeit löschen." },
       { "q": "Wie lade ich meine Familie ein?", "a": "Öffne Familie und tippe auf Mitglied einladen. Teile den 6-stelligen Code, den QR-Code oder den Link — mit jedem Code kann eine Person deiner Familie beitreten. Kinder ohne eigenes Handy müssen nicht beitreten: Füg sie stattdessen mit Kind hinzufügen hinzu. <a {help:family-invite}>Mehr in der Hilfe</a>" },
       { "q": "Kann ich in mehr als einer Familie sein?", "a": "Ja. Ein Konto kann in bis zu 5 Familien oder Gruppen sein — dein Zuhause, die Großeltern, der Sportverein oder die Schulklasse. Jede hat ihren eigenen Kalender und eigene Listen, und du wechselst mit einem Tipp. <a {help:family-groups}>Mehr in der Hilfe</a>" },
-      { "q": "Kann ich etwas privat halten?", "a": "Ja. Schalte Privater Termin für einen Termin ein, Nur ich für eine Liste oder Private Aufgabe für eine Aufgabe — dann siehst nur du sie. Private Einträge tauchen beim Rest der Familie nie auf — nicht im Kalender, nicht in den Listen und nicht in den Aktivitäten. <a {help:calendar-private}>Mehr in der Hilfe</a>" },
+      { "q": "Kann ich etwas privat halten?", "a": "Ja. Schalte Privater Termin für einen Termin ein, Nur ich für eine Liste, oder mach ein To-do privat — dann siehst nur du es. Private Einträge tauchen beim Rest der Familie nie auf — nicht im Kalender, nicht in den Listen und nicht in den Aktivitäten. <a {help:calendar-private}>Mehr in der Hilfe</a>" },
       { "q": "Wer kann den Familienchat lesen?", "a": "Nur die Leute im Chat. Nachrichten, Fotos und Dateien sind Ende-zu-Ende-verschlüsselt, nicht einmal wir können sie lesen. Eltern sehen nur die Chats, in denen sie selbst sind, und können den Chat für ein Kind ausschalten. <a {help:chat-basics}>Mehr in der Hilfe</a>" },
       { "q": "Kann jeder sehen, wo ich bin?", "a": "Nur, wenn du das willst. Die Familienkarte ist aus, bis du sie einschaltest, und nur wer den eigenen Standort teilt, sieht die anderen. Du wählst deinen genauen Ort oder nur den Ortsnamen und kannst jederzeit pausieren oder aufhören. Niemand kann sie für dich einschalten, und Daili kann deinen Standort nicht lesen. <a {help:family-location}>Mehr in der Hilfe</a>" },
       { "q": "Funktioniert sie offline?", "a": "Kalender, Listen und To-dos kannst du ohne Verbindung lesen; Änderungen synchronisieren, sobald du wieder online bist. Fotos und Dokumente im Tresor sind immer offline — sie liegen auf deinem Handy." },
@@ -372,11 +372,11 @@
         "faq": []
       },
       "todos": {
-        "lead": "Gib eine Aufgabe an eine Person oder an mehrere, füg eine Erinnerung hinzu und sieh, was erledigt ist.",
+        "lead": "Gib ein To-do an eine Person oder an mehrere, füg eine Erinnerung hinzu und sieh, was erledigt ist.",
         "benefits": [
           { "t": "Für jeden", "p": "Eine Person, ein paar oder ein Kind ohne eigenes Handy." },
           { "t": "Ein Stups zur richtigen Zeit", "p": "Eine Erinnerung am Tag selbst oder vorher." },
-          { "t": "Private Aufgaben", "p": "Manche Aufgaben siehst nur du." }
+          { "t": "Private To-dos", "p": "Manche To-dos siehst nur du." }
         ],
         "faq": []
       },
@@ -433,7 +433,7 @@
       "voice": {
         "lead": "Sag es, wenn du keine Hand frei hast. Daili trägt es für dich ein und fragt, bevor etwas geändert oder gelöscht wird.",
         "benefits": [
-          { "t": "Mit einem Satz eintragen", "p": "Termine, Aufgaben, Einkäufe, Notizen und Essen." },
+          { "t": "Mit einem Satz eintragen", "p": "Termine, To-dos, Einkäufe, Notizen und Essen." },
           { "t": "Auch ändern", "p": "„Verschieb den Zahnarzt auf Freitag um 15 Uhr.“ Daili zeigt dir die Änderung, und du sagst Ja." },
           { "t": "Keine Aufnahme wird gesendet", "p": "Google Gemini bekommt den Text und Namen wie die eurer Listen und eurer Familie, nie die Aufnahme deiner Stimme." }
         ],

@@ -17,7 +17,7 @@ Two to watch, because they are not the obvious cognate:
 | locale | Calendar   | Shopping     | To-dos    | Lists   | Meal plan   | Recipes     | Birthdays     | Documents  | Photos   | Family   |
 |--------|------------|--------------|-----------|---------|-------------|-------------|---------------|------------|----------|----------|
 | da     | Kalender   | Indkøb       | Opgaver   | Lister  | Madplan     | Opskrifter  | Fødselsdage   | Dokumenter | Billeder | Familie  |
-| de     | Kalender   | Einkaufen    | Aufgaben  | Listen  | Essensplan  | Rezepte     | Geburtstage   | Dokumente  | Fotos    | Familie  |
+| de     | Kalender   | Einkaufen    | To-dos  | Listen  | Essensplan  | Rezepte     | Geburtstage   | Dokumente  | Fotos    | Familie  |
 | en     | Calendar   | Shopping     | To-dos    | Lists   | Meal plan   | Recipes     | Birthdays     | Documents  | Photos   | Family   |
 | es     | Calendario | Compras      | Tareas    | Listas  | Menú        | Recetas     | Cumpleaños    | Documentos | Fotos    | Familia  |
 | fr     | Agenda     | Courses      | Tâches    | Listes  | Menus       | Recettes    | Anniversaires | Documents  | Photos   | Famille  |
