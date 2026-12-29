@@ -7,7 +7,7 @@ keywords: estimate, ai, accuracy, wrong, calories, range, how sure, portion, pho
 routes: /nutrition/scan, /nutrition/entry/:id
 since: 1.22.0
 updated: 2026-12-29
-mediaPending: pictures come with the release help sync
+mediaPending: text-only article, no screen to show
 order: 5
 related: nutrition-scan, nutrition-change, nutrition-support
 ---
@@ -21,6 +21,6 @@ You can bring it closer:
 2. Add a few words about what the photo can't show.
 3. Fix the result: change the portion, answer the quick question, or edit any amount.
 
-A barcode gives exact numbers from Open Food Facts, with no AI. A food you search has average values.
+A barcode gives numbers from Open Food Facts, with no AI. A food you search has average values.
 
 > Note: Estimates only — not medical advice. Daili cannot see allergens.

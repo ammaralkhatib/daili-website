@@ -15,6 +15,6 @@ So kommst du näher an die Wirklichkeit:
 2. Schreib ein paar Worte zu dem, was das Foto nicht zeigen kann.
 3. Korrigiere das Ergebnis: Ändere die Portion, beantworte die kurze Frage oder ändere eine Menge.
 
-Ein Barcode liefert genaue Zahlen von Open Food Facts, ohne KI. Ein gesuchtes Lebensmittel hat Durchschnittswerte.
+Ein Barcode liefert Zahlen von Open Food Facts, ohne KI. Ein gesuchtes Lebensmittel hat Durchschnittswerte.
 
 > Note: Nur Schätzungen – kein medizinischer Rat. Daili erkennt keine Allergene.

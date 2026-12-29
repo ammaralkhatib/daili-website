@@ -11,7 +11,7 @@ Tik op de pagina Voeding op de camera om te scannen, of op de plusknop voor alle
 
 1. **Maaltijd scannen**: maak een foto en de AI schat de maaltijd. De eerste keer vraagt Daili **AI-scannen toestaan?**
 2. **Foto's**, onder de camera, opent je eigen foto's. Voeg eventueel een paar woorden toe en tik dan op **Deze foto scannen**. Daarvoor wordt niets verstuurd.
-3. **Barcode**: exacte cijfers van Open Food Facts, zonder AI.
+3. **Barcode**: cijfers van Open Food Facts, zonder AI.
 4. **Voedingsmiddel zoeken**: typ een paar letters en kies het. De cijfers zijn gemiddelde waarden.
 5. **Uit de menuplanner**: voeg een geplande maaltijd toe.
 6. **Snel toevoegen**: typ de calorieën in.

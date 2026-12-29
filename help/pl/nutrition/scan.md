@@ -11,7 +11,7 @@ Na stronie Odżywianie dotknij aparatu, aby skanować, albo przycisku plus, aby 
 
 1. **Skanuj posiłek**: zrób zdjęcie, a AI oszacuje posiłek. Za pierwszym razem Daili zapyta: **Zezwolić na skanowanie AI?**
 2. Przycisk **Zdjęcia** pod aparatem otwiera twoje własne zdjęcia. Jeśli chcesz, dodaj kilka słów, a potem dotknij **Skanuj to zdjęcie**. Wcześniej nic nie jest wysyłane.
-3. **Kod kreskowy**: dokładne wartości z Open Food Facts, bez AI.
+3. **Kod kreskowy**: wartości z Open Food Facts, bez AI.
 4. **Szukaj produktu**: wpisz kilka liter i wybierz produkt. Wartości są średnie.
 5. **Z jadłospisu**: zapisz zaplanowany posiłek.
 6. **Szybkie dodawanie**: wpisz kalorie.

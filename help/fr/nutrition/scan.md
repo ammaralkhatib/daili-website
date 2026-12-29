@@ -11,7 +11,7 @@ Sur la page Nutrition, touche l'appareil photo pour scanner, ou le bouton plus p
 
 1. **Scanner un repas** : prends une photo et l'IA fait une estimation. La première fois, Daili demande **Autoriser le scan par IA ?**
 2. **Photos**, sous l'appareil photo, ouvre tes propres images. Ajoute quelques mots si tu veux, puis touche **Scanner cette photo**. Rien n'est envoyé avant.
-3. **Code-barres** : des chiffres exacts d'Open Food Facts, sans IA.
+3. **Code-barres** : des chiffres d'Open Food Facts, sans IA.
 4. **Chercher un aliment** : tape quelques lettres et choisis-le. Les chiffres sont des valeurs moyennes.
 5. **Depuis les menus** : note un repas prévu.
 6. **Ajout rapide** : tape les calories.

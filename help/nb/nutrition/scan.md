@@ -11,7 +11,7 @@ Trykk på kameraet på Kosthold-siden for å skanne, eller på plussknappen for 
 
 1. **Skann et måltid**: ta et bilde, så anslår KI-en måltidet. Første gang spør Daili **Tillate KI-skanning?**
 2. **Bilder**, under kameraet, åpner dine egne bilder. Legg gjerne til noen ord, og trykk så på **Skann dette bildet**. Ingenting sendes før det.
-3. **Strekkode**: nøyaktige tall fra Open Food Facts, uten KI.
+3. **Strekkode**: tall fra Open Food Facts, uten KI.
 4. **Søk etter en matvare**: skriv noen bokstaver og velg den. Tallene er gjennomsnittsverdier.
 5. **Fra matplanen**: før et planlagt måltid.
 6. **Rask registrering**: skriv inn kaloriene.

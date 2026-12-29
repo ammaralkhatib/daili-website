@@ -15,6 +15,6 @@ Odhad můžeš přiblížit skutečnosti:
 2. Přidej pár slov o tom, co fotka neukáže.
 3. Oprav výsledek: změň porci, odpověz na rychlou otázku nebo uprav jakékoli množství.
 
-Čárový kód dává přesná čísla z Open Food Facts, bez AI. Vyhledaná potravina má průměrné hodnoty.
+Čárový kód dává čísla z Open Food Facts, bez AI. Vyhledaná potravina má průměrné hodnoty.
 
 > Note: Jen odhady – nejde o lékařskou radu. Daili nerozpozná alergeny.

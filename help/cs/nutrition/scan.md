@@ -11,7 +11,7 @@ Na stránce Výživa klepni na fotoaparát a skenuj, nebo na plus, kde najdeš v
 
 1. **Naskenovat jídlo**: vyfoť jídlo a AI ho odhadne. Poprvé se Daili zeptá: **Povolit skenování s AI?**
 2. **Fotky** pod fotoaparátem otevřou tvoje vlastní obrázky. Když chceš, přidej pár slov a pak klepni na **Naskenovat tuto fotku**. Do té doby se nic neposílá.
-3. **Čárový kód**: přesná čísla z Open Food Facts, bez AI.
+3. **Čárový kód**: čísla z Open Food Facts, bez AI.
 4. **Hledat potravinu**: napiš pár písmen a vyber ji. Čísla jsou průměrné hodnoty.
 5. **Z jídelníčku**: zapiš naplánované jídlo.
 6. **Rychlé přidání**: zadej kalorie.

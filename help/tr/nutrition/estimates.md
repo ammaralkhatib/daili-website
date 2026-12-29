@@ -15,6 +15,6 @@ Tahmini gerçeğe yaklaştırabilirsin:
 2. Fotoğrafın gösteremediği şeyler hakkında birkaç kelime ekle.
 3. Sonucu düzelt: porsiyonu değiştir, kısa soruyu yanıtla veya herhangi bir miktarı düzenle.
 
-Barkod, Open Food Facts'ten yapay zekâ olmadan kesin değerler verir. Aradığın bir yiyeceğin değerleri ortalamadır.
+Barkod, Open Food Facts'ten yapay zekâ olmadan değerler verir. Aradığın bir yiyeceğin değerleri ortalamadır.
 
 > Note: Sadece tahminlerdir — tıbbi tavsiye değildir. Daili alerjenleri göremez.

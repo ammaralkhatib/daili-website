@@ -15,6 +15,6 @@ Puoi avvicinarla alla realtà:
 2. Aggiungi qualche parola su ciò che la foto non può mostrare.
 3. Correggi il risultato: cambia la porzione, rispondi alla domanda veloce o modifica qualsiasi quantità.
 
-Un codice a barre dà valori esatti da Open Food Facts, senza IA. Un alimento che cerchi ha valori medi.
+Un codice a barre dà valori da Open Food Facts, senza IA. Un alimento che cerchi ha valori medi.
 
 > Note: Solo stime, non consigli medici. Daili non riconosce gli allergeni.

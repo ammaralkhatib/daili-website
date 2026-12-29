@@ -15,6 +15,6 @@ Zo kom je dichter bij de werkelijkheid:
 2. Voeg een paar woorden toe over wat de foto niet laat zien.
 3. Verbeter het resultaat: pas de portie aan, beantwoord de korte vraag of pas een hoeveelheid aan.
 
-Een barcode geeft exacte cijfers van Open Food Facts, zonder AI. Een voedingsmiddel dat je zoekt, heeft gemiddelde waarden.
+Een barcode geeft cijfers van Open Food Facts, zonder AI. Een voedingsmiddel dat je zoekt, heeft gemiddelde waarden.
 
 > Note: Alleen schattingen – geen medisch advies. Daili kan geen allergenen zien.

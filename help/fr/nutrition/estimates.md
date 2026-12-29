@@ -15,6 +15,6 @@ Tu peux la rapprocher de la réalité :
 2. Ajoute quelques mots sur ce que la photo ne peut pas montrer.
 3. Corrige le résultat : change la portion, réponds à la petite question ou modifie n'importe quelle quantité.
 
-Un code-barres donne des chiffres exacts d'Open Food Facts, sans IA. Un aliment que tu cherches a des valeurs moyennes.
+Un code-barres donne des chiffres d'Open Food Facts, sans IA. Un aliment que tu cherches a des valeurs moyennes.
 
 > Note: Des estimations seulement – pas un avis médical. Daili ne peut pas repérer les allergènes.

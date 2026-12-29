@@ -15,6 +15,6 @@ O poți aduce mai aproape de realitate:
 2. Adaugă câteva cuvinte despre ce nu poate arăta fotografia.
 3. Corectează rezultatul: schimbă porția, răspunde la întrebarea scurtă sau modifică orice cantitate.
 
-Un cod de bare dă cifre exacte de la Open Food Facts, fără AI. Un aliment pe care îl cauți are valori medii.
+Un cod de bare dă cifre de la Open Food Facts, fără AI. Un aliment pe care îl cauți are valori medii.
 
 > Note: Doar estimări – nu sfaturi medicale. Daili nu poate vedea alergenii.

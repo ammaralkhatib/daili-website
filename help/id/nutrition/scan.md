@@ -11,7 +11,7 @@ Di halaman Nutrisi, ketuk kamera untuk memindai, atau tombol plus untuk melihat 
 
 1. **Pindai makanan**: ambil foto dan AI memperkirakannya. Pertama kali, Daili bertanya **Izinkan pemindaian AI?**
 2. **Foto**, di bawah kamera, membuka gambar Anda sendiri. Tambahkan beberapa kata jika mau, lalu ketuk **Pindai foto ini**. Tidak ada yang dikirim sebelum itu.
-3. **Barcode**: angka pasti dari Open Food Facts, tanpa AI.
+3. **Barcode**: angka dari Open Food Facts, tanpa AI.
 4. **Cari makanan**: ketik beberapa huruf, lalu pilih. Angkanya adalah nilai rata-rata.
 5. **Dari rencana makan**: catat makanan yang sudah direncanakan.
 6. **Tambah cepat**: ketik kalorinya.

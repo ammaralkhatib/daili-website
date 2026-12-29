@@ -17,7 +17,7 @@ On the Nutrition page, tap the camera to scan, or the plus button for every way 
 
 1. **Scan a meal**: take a photo and the AI estimates the meal. The first time, Daili asks **Allow AI scanning?**
 2. **Photos**, under the camera, opens your own pictures. Add a few words if you like, then tap **Scan this photo**. Nothing is sent before that.
-3. **Barcode**: exact numbers from Open Food Facts, no AI.
+3. **Barcode**: numbers from Open Food Facts, no AI.
 4. **Search a food**: type a few letters and pick it. The numbers are average values.
 5. **From meal plan**: log a planned meal.
 6. **Quick add**: type the calories.

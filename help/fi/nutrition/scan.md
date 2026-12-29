@@ -11,7 +11,7 @@ Napauta Ravinto-sivulla kameraa, jos haluat skannata, tai plus-painiketta, niin 
 
 1. **Skannaa ateria**: ota kuva, niin tekoäly arvioi aterian. Ensimmäisellä kerralla Daili kysyy **Sallitaanko tekoälyskannaus?**
 2. **Kuvat** kameran alla avaa omat kuvasi. Lisää halutessasi muutama sana ja napauta sitten **Skannaa tämä kuva**. Mitään ei lähetetä sitä ennen.
-3. **Viivakoodi**: tarkat luvut Open Food Factsista, ilman tekoälyä.
+3. **Viivakoodi**: luvut Open Food Factsista, ilman tekoälyä.
 4. **Hae ruokaa**: kirjoita muutama kirjain ja valitse. Luvut ovat keskiarvoja.
 5. **Ruokalistalta**: lisää suunniteltu ateria.
 6. **Pikalisäys**: kirjoita kalorit.

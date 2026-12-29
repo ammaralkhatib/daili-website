@@ -11,7 +11,7 @@ På sidan Kost trycker du på kameran för att skanna, eller på plusknappen fö
 
 1. **Skanna en måltid**: ta ett foto, så uppskattar AI:n måltiden. Första gången frågar Daili **Tillåta AI-skanning?**
 2. **Foton**, under kameran, öppnar dina egna bilder. Lägg till några ord om du vill och tryck sedan på **Skanna det här fotot**. Inget skickas innan dess.
-3. **Streckkod**: exakta siffror från Open Food Facts, utan AI.
+3. **Streckkod**: siffror från Open Food Facts, utan AI.
 4. **Sök livsmedel**: skriv några bokstäver och välj. Siffrorna är genomsnittsvärden.
 5. **Från matsedeln**: logga en planerad måltid.
 6. **Snabb inmatning**: skriv in kalorierna.

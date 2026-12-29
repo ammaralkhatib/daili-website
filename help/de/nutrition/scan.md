@@ -11,7 +11,7 @@ Tippe auf der Seite Ernährung auf die Kamera, um zu scannen, oder auf das Plus 
 
 1. **Essen scannen**: Mach ein Foto, und die KI schätzt es. Beim ersten Mal fragt Daili **KI-Scannen erlauben?**
 2. **Fotos** unter der Kamera öffnet deine eigenen Bilder. Schreib gern ein paar Worte dazu und tippe dann auf **Dieses Foto scannen**. Vorher wird nichts gesendet.
-3. **Barcode**: genaue Zahlen von Open Food Facts, ohne KI.
+3. **Barcode**: Zahlen von Open Food Facts, ohne KI.
 4. **Lebensmittel suchen**: Tipp ein paar Buchstaben ein und wähl es aus. Die Zahlen sind Durchschnittswerte.
 5. **Aus dem Essensplan**: Trag ein geplantes Essen ein.
 6. **Schnell eintragen**: Tipp die Kalorien ein.

@@ -15,6 +15,6 @@ Du kan komme nærmere:
 2. Legg til noen ord om det bildet ikke kan vise.
 3. Rett resultatet: endre porsjonen, svar på det raske spørsmålet, eller endre en hvilken som helst mengde.
 
-En strekkode gir nøyaktige tall fra Open Food Facts, uten KI. En matvare du søker opp, har gjennomsnittsverdier.
+En strekkode gir tall fra Open Food Facts, uten KI. En matvare du søker opp, har gjennomsnittsverdier.
 
 > Note: Bare anslag – ikke medisinske råd. Daili kan ikke se allergener.

@@ -15,6 +15,6 @@ Puedes afinarla:
 2. Añade unas palabras sobre lo que la foto no puede mostrar.
 3. Corrige el resultado: cambia la ración, responde la pregunta rápida o edita cualquier cantidad.
 
-Un código de barras da cifras exactas de Open Food Facts, sin IA. Un alimento que buscas tiene valores medios.
+Un código de barras da cifras de Open Food Facts, sin IA. Un alimento que buscas tiene valores medios.
 
 > Note: Solo estimaciones, no consejo médico. Daili no puede detectar alérgenos.

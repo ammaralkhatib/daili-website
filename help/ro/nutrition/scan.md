@@ -11,7 +11,7 @@ Pe pagina Nutriție, apasă pe cameră ca să scanezi sau pe butonul plus ca să
 
 1. **Scanează o masă**: fă o fotografie și AI-ul o estimează. Prima dată, Daili întreabă **Permiți scanarea AI?**
 2. **Poze**, sub cameră, îți deschide propriile poze. Dacă vrei, adaugă câteva cuvinte, apoi apasă pe **Scanează această fotografie**. Până atunci nu se trimite nimic.
-3. **Cod de bare**: cifre exacte de la Open Food Facts, fără AI.
+3. **Cod de bare**: cifre de la Open Food Facts, fără AI.
 4. **Caută un aliment**: scrie câteva litere și alege-l. Cifrele sunt valori medii.
 5. **Din meniu**: notează o masă planificată.
 6. **Adăugare rapidă**: scrie caloriile.

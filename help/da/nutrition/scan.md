@@ -11,7 +11,7 @@ Tryk på kameraet på siden Kost for at scanne, eller på plusknappen for alle m
 
 1. **Scan et måltid**: tag et billede, så skønner AI'en måltidet. Første gang spørger Daili **Tillad AI-scanning?**
 2. **Billeder**, under kameraet, åbner dine egne billeder. Tilføj et par ord, hvis du vil, og tryk så på **Scan dette foto**. Intet sendes før da.
-3. **Stregkode**: præcise tal fra Open Food Facts, uden AI.
+3. **Stregkode**: tal fra Open Food Facts, uden AI.
 4. **Søg efter en fødevare**: skriv et par bogstaver, og vælg den. Tallene er gennemsnitsværdier.
 5. **Fra madplanen**: tilføj et planlagt måltid.
 6. **Hurtig tilføjelse**: skriv kalorierne.

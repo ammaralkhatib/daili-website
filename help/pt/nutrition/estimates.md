@@ -15,6 +15,6 @@ Você pode deixá-la mais próxima:
 2. Adicione algumas palavras sobre o que a foto não consegue mostrar.
 3. Corrija o resultado: mude a porção, responda à pergunta rápida ou edite qualquer quantidade.
 
-Um código de barras dá números exatos do Open Food Facts, sem IA. Um alimento que você busca tem valores médios.
+Um código de barras dá números do Open Food Facts, sem IA. Um alimento que você busca tem valores médios.
 
 > Note: Apenas estimativas — não é conselho médico. O Daili não consegue ver alérgenos.

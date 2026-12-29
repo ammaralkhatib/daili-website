@@ -15,6 +15,6 @@ Anda bisa membuatnya lebih mendekati kenyataan:
 2. Tambahkan beberapa kata tentang apa yang tidak terlihat di foto.
 3. Perbaiki hasilnya: ubah porsi, jawab pertanyaan singkat, atau ubah jumlah apa pun.
 
-Barcode memberikan angka pasti dari Open Food Facts, tanpa AI. Makanan yang Anda cari memakai nilai rata-rata.
+Barcode memberikan angka dari Open Food Facts, tanpa AI. Makanan yang Anda cari memakai nilai rata-rata.
 
 > Note: Hanya perkiraan — bukan nasihat medis. Daili tidak bisa mengenali alergen.

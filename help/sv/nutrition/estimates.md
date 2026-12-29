@@ -15,6 +15,6 @@ Du kan komma närmare:
 2. Lägg till några ord om det som fotot inte kan visa.
 3. Rätta resultatet: ändra portionen, svara på den snabba frågan eller ändra valfri mängd.
 
-En streckkod ger exakta siffror från Open Food Facts, utan AI. Ett livsmedel du söker fram har genomsnittsvärden.
+En streckkod ger siffror från Open Food Facts, utan AI. Ett livsmedel du söker fram har genomsnittsvärden.
 
 > Note: Bara uppskattningar – inte medicinska råd. Daili kan inte se allergener.

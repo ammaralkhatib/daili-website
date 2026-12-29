@@ -11,7 +11,7 @@ Na página Nutrição, toque na câmera para escanear ou no botão de mais para 
 
 1. **Escanear refeição**: tire uma foto e a IA faz uma estimativa. Na primeira vez, o Daili pergunta **Permitir escaneamento com IA?**
 2. **Fotos**, abaixo da câmera, abre suas próprias imagens. Se quiser, adicione algumas palavras e toque em **Escanear esta foto**. Nada é enviado antes disso.
-3. **Código de barras**: números exatos do Open Food Facts, sem IA.
+3. **Código de barras**: números do Open Food Facts, sem IA.
 4. **Buscar um alimento**: digite algumas letras e escolha. Os números são valores médios.
 5. **Do cardápio**: registre uma refeição planejada.
 6. **Adição rápida**: digite as calorias.

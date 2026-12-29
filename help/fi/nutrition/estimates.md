@@ -15,6 +15,6 @@ Voit päästä lähemmäs:
 2. Lisää muutama sana siitä, mitä kuva ei näytä.
 3. Korjaa tulosta: muuta annosta, vastaa lyhyeen kysymykseen tai muokkaa mitä tahansa määrää.
 
-Viivakoodi antaa tarkat luvut Open Food Factsista, ilman tekoälyä. Haetulla ruoalla on keskiarvot.
+Viivakoodi antaa luvut Open Food Factsista, ilman tekoälyä. Haetulla ruoalla on keskiarvot.
 
 > Note: Vain arvioita – ei lääketieteellistä neuvontaa. Daili ei tunnista allergeeneja.

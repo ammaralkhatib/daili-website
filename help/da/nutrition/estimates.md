@@ -15,6 +15,6 @@ Du kan komme tættere på:
 2. Tilføj et par ord om det, billedet ikke kan vise.
 3. Ret resultatet: skift portionen, svar på det hurtige spørgsmål, eller ret en hvilken som helst mængde.
 
-En stregkode giver præcise tal fra Open Food Facts, uden AI. En fødevare, du søger efter, har gennemsnitsværdier.
+En stregkode giver tal fra Open Food Facts, uden AI. En fødevare, du søger efter, har gennemsnitsværdier.
 
 > Note: Kun skøn – ikke medicinsk rådgivning. Daili kan ikke se allergener.

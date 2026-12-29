@@ -15,6 +15,6 @@ Możesz zbliżyć wynik do rzeczywistości:
 2. Dodaj kilka słów o tym, czego zdjęcie nie pokazuje.
 3. Popraw wynik: zmień porcję, odpowiedz na krótkie pytanie albo popraw dowolną ilość.
 
-Kod kreskowy daje dokładne wartości z Open Food Facts, bez AI. Wyszukany produkt ma wartości średnie.
+Kod kreskowy daje wartości z Open Food Facts, bez AI. Wyszukany produkt ma wartości średnie.
 
 > Note: Tylko szacunki – nie porada medyczna. Daili nie rozpoznaje alergenów.

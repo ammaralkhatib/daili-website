@@ -11,7 +11,7 @@ Beslenme sayfasında taramak için kameraya, yiyecek eklemenin tüm yolları iç
 
 1. **Yemek tara**: fotoğraf çek, yapay zekâ tahmin etsin. İlk seferde Daili **Yapay zekâ ile taramaya izin verilsin mi?** diye sorar.
 2. Kameranın altındaki **Fotoğraflar** kendi resimlerini açar. İstersen birkaç kelime ekle, sonra **Bu fotoğrafı tara** düğmesine dokun. O ana kadar hiçbir şey gönderilmez.
-3. **Barkod**: Open Food Facts'ten kesin değerler, yapay zekâ yok.
+3. **Barkod**: Open Food Facts'ten değerler, yapay zekâ yok.
 4. **Yiyecek ara**: birkaç harf yaz ve yiyeceği seç. Değerler ortalamadır.
 5. **Yemek planından**: planladığın bir öğünü kaydet.
 6. **Hızlı ekleme**: kaloriyi yaz.

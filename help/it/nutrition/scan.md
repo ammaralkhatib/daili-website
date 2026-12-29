@@ -11,7 +11,7 @@ Nella pagina Nutrizione, tocca la fotocamera per scansionare, o il pulsante più
 
 1. **Scansiona un pasto**: scatta una foto e l'IA fa una stima. La prima volta, Daili chiede **Consentire la scansione con IA?**
 2. **Foto**, sotto la fotocamera, apre le tue immagini. Se vuoi, aggiungi qualche parola, poi tocca **Scansiona questa foto**. Prima non viene inviato nulla.
-3. **Codice a barre**: valori esatti da Open Food Facts, senza IA.
+3. **Codice a barre**: valori da Open Food Facts, senza IA.
 4. **Cerca un alimento**: scrivi qualche lettera e sceglilo. I valori sono medi.
 5. **Dal menu**: registra un pasto pianificato.
 6. **Aggiunta rapida**: scrivi le calorie.
