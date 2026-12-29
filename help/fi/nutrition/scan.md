@@ -1,19 +1,21 @@
 ---
 id: nutrition-scan
-title: Lisää ateria: kuva, viivakoodi, ruokalista tai käsin
-summary: Ota kuva tekoälyn arviota varten, skannaa viivakoodi tai lisää ateria ruokalistalta tai käsin.
-keywords: skannaus, kuva, kamera, viivakoodi, ruokalista, resepti, pikalisäys, arvio, annos, tekoälyskannaukset, ilmoita, väärin
-translatedFrom: 2026-12-07
+title: Lisää ateria: kuva, viivakoodi, haku tai ruokalista
+summary: Ota tai valitse kuva tekoälyn arviota varten, skannaa viivakoodi, hae ruokaa tai lisää ateria ruokalistalta.
+keywords: skannaus, kuva, kamera, viivakoodi, haku, ruokalista, resepti, pikalisäys, arvio, tekoälyskannaukset, beeta, ruoka
+translatedFrom: 2026-12-29
 ---
-Neljä tapaa lisätä ruokaa:
+![Lisää ruokaa -ikkuna, jossa on haku, skannaus, viivakoodi, ruokalista ja pikalisäys.](nutrition-scan)
 
-1. Kuva: tekoäly arvioi aterian. Lisää halutessasi sanoja: ”iso lautasellinen, oliiviöljyn kanssa”.
-2. Viivakoodi: tarkat luvut Open Food Factsista, ilman tekoälyä.
-3. Yhdellä napautuksella ruokalistalta tai reseptistä.
-4. Käsin, Pikalisäyksellä.
+Napauta Ravinto-sivulla kameraa, jos haluat skannata, tai plus-painiketta, niin näet kaikki tavat lisätä ruokaa:
 
-Kuvausvinkit: ylhäältä, koko lautanen, ja kokoa näyttämään haarukka, nyrkkisi tai keittiövaaka. Kerro, mitä kuva ei näytä. Vain ruokaa, ei ihmisiä. Pakattu ruoka? Käytä viivakoodia.
+1. **Skannaa ateria**: ota kuva, niin tekoäly arvioi aterian. Ensimmäisellä kerralla Daili kysyy **Sallitaanko tekoälyskannaus?**
+2. **Kuvat** kameran alla avaa omat kuvasi. Lisää halutessasi muutama sana ja napauta sitten **Skannaa tämä kuva**. Mitään ei lähetetä sitä ennen.
+3. **Viivakoodi**: tarkat luvut Open Food Factsista, ilman tekoälyä.
+4. **Hae ruokaa**: kirjoita muutama kirjain ja valitse. Luvut ovat keskiarvoja.
+5. **Ruokalistalta**: lisää suunniteltu ateria.
+6. **Pikalisäys**: kirjoita kalorit.
 
-Tekoälyn tulos näyttää ”≈”, vaihteluvälin ja kuinka varma tekoäly on. Tulos voi olla väärä. Muuta annosta, vastaa lyhyeen kysymykseen, vaihda ruoka, josta tekoäly ei ollut varma, lisää se, mikä usein unohtuu (öljy, voi, kastike, salaatinkastike, juoman sokeri) tai muokkaa mitä tahansa määrää. Tai napauta Ilmoita tuloksesta.
+Kuvausvinkit: ylhäältä, koko lautanen, ja kokoa näyttämään haarukka tai nyrkkisi. Kirjoita, mitä kuva ei näytä, kuten öljy. Ei ihmisiä.
 
 Tekoälyskannaukset lasketaan henkilöä kohden kuukaudessa: 30 ilmaiseksi, 300 Daili Plusilla. Kaikki muu on ilmaista.

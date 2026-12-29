@@ -1,19 +1,21 @@
 ---
 id: nutrition-scan
-title: Yemek ekle: fotoğraf, barkod, yemek planı veya elle
-summary: Yapay zekâ tahmini için fotoğraf çek, barkod tara ya da yemek planından veya elle yemek ekle.
-keywords: tarama, fotoğraf, kamera, barkod, yemek planı, tarif, hızlı ekleme, tahmin, porsiyon, yapay zeka, bildir, yanlış
-translatedFrom: 2026-12-07
+title: Yemek ekle: fotoğraf, barkod, arama veya yemek planı
+summary: Yapay zekâ tahmini için fotoğraf çek veya seç, barkod tara, yiyecek ara ya da yemek planından bir öğün kaydet.
+keywords: tarama, fotoğraf, kamera, barkod, arama, yemek planı, tarif, hızlı ekleme, tahmin, yapay zeka taramaları, beta, yiyecek
+translatedFrom: 2026-12-29
 ---
-Yiyecek eklemenin dört yolu:
+![Arama, tarama, barkod, yemek planı ve hızlı ekleme içeren Yiyecek ekle penceresi.](nutrition-scan)
 
-1. Fotoğraf: yapay zekâ yemeği tahmin eder. İstersen birkaç kelime ekle: "büyük tabak, zeytinyağlı".
-2. Barkod: Open Food Facts'ten kesin değerler, yapay zekâ yok.
-3. Yemek planından veya bir tariften tek dokunuşla.
-4. Elle, hızlı ekleme ile.
+Beslenme sayfasında taramak için kameraya, yiyecek eklemenin tüm yolları için artı düğmesine dokun:
 
-Fotoğraf ipuçları: yukarıdan, tabağın tamamı, boyutu göstermek için yanında bir çatal, yumruğun veya bir mutfak tartısı. Fotoğrafın gösteremediğini yaz. Sadece yemek, insan yok. Paketli yiyecek mi? Barkodu kullan.
+1. **Yemek tara**: fotoğraf çek, yapay zekâ tahmin etsin. İlk seferde Daili **Yapay zekâ ile taramaya izin verilsin mi?** diye sorar.
+2. Kameranın altındaki **Fotoğraflar** kendi resimlerini açar. İstersen birkaç kelime ekle, sonra **Bu fotoğrafı tara** düğmesine dokun. O ana kadar hiçbir şey gönderilmez.
+3. **Barkod**: Open Food Facts'ten kesin değerler, yapay zekâ yok.
+4. **Yiyecek ara**: birkaç harf yaz ve yiyeceği seç. Değerler ortalamadır.
+5. **Yemek planından**: planladığın bir öğünü kaydet.
+6. **Hızlı ekleme**: kaloriyi yaz.
 
-Yapay zekâ sonucu "≈", bir aralık ve yapay zekânın ne kadar emin olduğunu gösterir. Yanlış olabilir. Porsiyonu değiştir, kısa bir soruyu yanıtla, yapay zekânın emin olmadığı bir yiyeceği değiştir, sık unutulanları ekle (yağ, tereyağı, sos, salata sosu, içecekteki şeker) ya da herhangi bir miktarı düzenle. Ya da Bu sonucu bildir seçeneğine dokun.
+Fotoğraf ipuçları: yukarıdan, tabağın tamamı, boyutu göstermek için yanında bir çatal veya yumruğun. Fotoğrafın gösteremediğini yaz, örneğin yağı. İnsanlar olmasın.
 
 Yapay zekâ taramaları kişi başına aylık sayılır: 30 ücretsiz, Daili Plus ile 300. Geri kalan her şey ücretsiz.

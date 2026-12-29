@@ -1,19 +1,21 @@
 ---
 id: nutrition-scan
-title: Legg til et måltid: bilde, strekkode, matplan eller for hånd
-summary: Ta et bilde for et KI-anslag, skann en strekkode, eller legg til et måltid fra matplanen eller for hånd.
-keywords: skanne, bilde, kamera, strekkode, matplan, oppskrift, hurtigføring, anslag, porsjon, ki-skanninger, rapportere, feil
-translatedFrom: 2026-12-07
+title: Legg til et måltid: bilde, strekkode, søk eller matplan
+summary: Ta eller velg et bilde for et KI-anslag, skann en strekkode, søk etter en matvare, eller før et måltid fra matplanen.
+keywords: skanne, bilde, kamera, strekkode, søk, matplan, oppskrift, rask registrering, anslag, ki-skanninger, beta, mat
+translatedFrom: 2026-12-29
 ---
-Fire måter å legge til mat på:
+![Vinduet Legg til mat med søk, skanning, strekkode, matplan og rask registrering.](nutrition-scan)
 
-1. Et bilde: KI anslår måltidet. Legg gjerne til noen ord: «stor tallerken, med olivenolje».
-2. En strekkode: nøyaktige tall fra Open Food Facts, uten KI.
-3. Ett trykk fra matplanen eller en oppskrift.
-4. For hånd, med Hurtigføring.
+Trykk på kameraet på Kosthold-siden for å skanne, eller på plussknappen for alle måter å legge til mat på:
 
-Bildetips: ovenfra, hele tallerkenen, med en gaffel, knyttneven din eller en kjøkkenvekt som viser størrelsen. Si det et bilde ikke kan vise. Bare mat, ingen personer. Ferdigpakket mat? Bruk strekkoden.
+1. **Skann et måltid**: ta et bilde, så anslår KI-en måltidet. Første gang spør Daili **Tillate KI-skanning?**
+2. **Bilder**, under kameraet, åpner dine egne bilder. Legg gjerne til noen ord, og trykk så på **Skann dette bildet**. Ingenting sendes før det.
+3. **Strekkode**: nøyaktige tall fra Open Food Facts, uten KI.
+4. **Søk etter en matvare**: skriv noen bokstaver og velg den. Tallene er gjennomsnittsverdier.
+5. **Fra matplanen**: før et planlagt måltid.
+6. **Rask registrering**: skriv inn kaloriene.
 
-Et KI-resultat viser «≈», et spenn og hvor sikker KI-en er. Det kan være feil. Endre porsjonen, svar på et kort spørsmål, bytt ut en matvare KI-en var usikker på, legg til det som ofte glemmes (olje, smør, saus, dressing, sukker i drikke) eller endre en hvilken som helst mengde. Eller trykk på Rapporter dette resultatet.
+Bildetips: ovenfra, hele tallerkenen, med en gaffel eller knyttneven din som viser størrelsen. Skriv det et bilde ikke kan vise, som olje. Ingen personer.
 
 KI-skanninger telles per person per måned: 30 gratis, 300 med Daili Plus. Alt annet er gratis.

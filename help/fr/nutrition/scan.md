@@ -1,19 +1,21 @@
 ---
 id: nutrition-scan
-title: Ajouter un repas : photo, code-barres, menus ou à la main
-summary: Prends une photo pour une estimation par IA, scanne un code-barres, ou ajoute un repas depuis tes menus ou à la main.
-keywords: scanner, photo, appareil photo, code-barres, menus, recette, ajout rapide, estimation, portion, scans ia, signaler, erreur
-translatedFrom: 2026-12-07
+title: Ajouter un repas : photo, code-barres, recherche ou menus
+summary: Prends ou choisis une photo pour une estimation par IA, scanne un code-barres, cherche un aliment ou note un repas de tes menus.
+keywords: scanner, photo, appareil photo, code-barres, chercher, menus, recette, ajout rapide, estimation, scans ia, bêta, aliment
+translatedFrom: 2026-12-29
 ---
-Quatre façons d'ajouter un aliment :
+![La fenêtre Ajouter un aliment avec la recherche, le scan, le code-barres, les menus et l'ajout rapide.](nutrition-scan)
 
-1. Une photo : l'IA estime le repas. Ajoute quelques mots si tu veux : « grande assiette, avec de l'huile d'olive ».
-2. Un code-barres : des chiffres exacts d'Open Food Facts, sans IA.
-3. Une touche depuis les menus ou une recette.
-4. À la main, avec Ajout rapide.
+Sur la page Nutrition, touche l'appareil photo pour scanner, ou le bouton plus pour voir toutes les façons d'ajouter un aliment :
 
-Conseils photo : vue de dessus, l'assiette entière, avec une fourchette, ton poing ou une balance de cuisine pour montrer la taille. Dis ce qu'une photo ne peut pas montrer. Que des aliments, pas de personnes. Un produit emballé ? Utilise le code-barres.
+1. **Scanner un repas** : prends une photo et l'IA fait une estimation. La première fois, Daili demande **Autoriser le scan par IA ?**
+2. **Photos**, sous l'appareil photo, ouvre tes propres images. Ajoute quelques mots si tu veux, puis touche **Scanner cette photo**. Rien n'est envoyé avant.
+3. **Code-barres** : des chiffres exacts d'Open Food Facts, sans IA.
+4. **Chercher un aliment** : tape quelques lettres et choisis-le. Les chiffres sont des valeurs moyennes.
+5. **Depuis les menus** : note un repas prévu.
+6. **Ajout rapide** : tape les calories.
 
-Un résultat de l'IA affiche « ≈ », une plage de valeurs et le degré de certitude de l'IA. Il peut être faux. Change la portion, réponds à une petite question, remplace un aliment dont l'IA n'était pas sûre, ajoute ce qu'on oublie souvent (huile, beurre, sauce, vinaigrette, sucre dans une boisson) ou modifie n'importe quelle quantité. Ou touche Signaler ce résultat.
+Conseils photo : vue de dessus, l'assiette entière, avec une fourchette ou ton poing pour montrer la taille. Écris ce qu'une photo ne peut pas montrer, comme l'huile. Pas de personnes.
 
 Les scans IA sont comptés par personne et par mois : 30 gratuits, 300 avec Daili Plus. Tout le reste est gratuit.

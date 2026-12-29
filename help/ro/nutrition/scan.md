@@ -1,19 +1,21 @@
 ---
 id: nutrition-scan
-title: Adaugă o masă: fotografie, cod de bare, meniu sau manual
-summary: Fă o fotografie pentru o estimare AI, scanează un cod de bare sau adaugă o masă din meniu ori manual.
-keywords: scanare, fotografie, cameră, cod de bare, meniu, rețetă, adăugare rapidă, estimare, porție, scanări ai, raportare, greșit
-translatedFrom: 2026-12-07
+title: Adaugă o masă: fotografie, cod de bare, căutare sau meniu
+summary: Fă sau alege o fotografie pentru o estimare AI, scanează un cod de bare, caută un aliment sau notează o masă din meniu.
+keywords: scanare, fotografie, cameră, cod de bare, căutare, meniu, rețetă, adăugare rapidă, estimare, scanări ai, beta, mâncare
+translatedFrom: 2026-12-29
 ---
-Patru moduri de a adăuga mâncare:
+![Fereastra Adaugă mâncare, cu căutare, scanare, cod de bare, meniu și adăugare rapidă.](nutrition-scan)
 
-1. O fotografie: AI-ul estimează masa. Poți adăuga și cuvinte: „farfurie mare, cu ulei de măsline”.
-2. Un cod de bare: cifre exacte de la Open Food Facts, fără AI.
-3. O atingere din meniu sau dintr-o rețetă.
-4. Manual, cu adăugarea rapidă.
+Pe pagina Nutriție, apasă pe cameră ca să scanezi sau pe butonul plus ca să vezi toate modurile de a adăuga mâncare:
 
-Sfaturi pentru fotografie: de sus, toată farfuria, cu o furculiță, pumnul tău sau un cântar de bucătărie ca să se vadă mărimea. Spune ce nu poate arăta o fotografie. Doar mâncare, fără oameni. Mâncare ambalată? Folosește codul de bare.
+1. **Scanează o masă**: fă o fotografie și AI-ul o estimează. Prima dată, Daili întreabă **Permiți scanarea AI?**
+2. **Poze**, sub cameră, îți deschide propriile poze. Dacă vrei, adaugă câteva cuvinte, apoi apasă pe **Scanează această fotografie**. Până atunci nu se trimite nimic.
+3. **Cod de bare**: cifre exacte de la Open Food Facts, fără AI.
+4. **Caută un aliment**: scrie câteva litere și alege-l. Cifrele sunt valori medii.
+5. **Din meniu**: notează o masă planificată.
+6. **Adăugare rapidă**: scrie caloriile.
 
-Un rezultat AI arată „≈”, un interval și cât de sigur e AI-ul. Poate greși. Schimbă porția, răspunde la o întrebare scurtă, înlocuiește un aliment de care AI-ul nu era sigur, adaugă ce se uită des (ulei, unt, sos, dressing, zahăr dintr-o băutură) sau modifică orice cantitate. Sau apasă pe Raportează acest rezultat.
+Sfaturi pentru fotografie: de sus, toată farfuria, cu o furculiță sau pumnul tău ca să se vadă mărimea. Scrie ce nu poate arăta o fotografie, de exemplu uleiul. Fără oameni.
 
 Scanările AI se numără per persoană pe lună: 30 gratuite, 300 cu Daili Plus. Restul e gratuit.

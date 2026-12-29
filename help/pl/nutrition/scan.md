@@ -1,19 +1,21 @@
 ---
 id: nutrition-scan
-title: Dodaj posiłek: zdjęcie, kod kreskowy, jadłospis lub ręcznie
-summary: Zrób zdjęcie, by AI oszacowało posiłek, zeskanuj kod kreskowy albo dodaj posiłek z jadłospisu lub ręcznie.
-keywords: skanuj, zdjęcie, aparat, kod kreskowy, jadłospis, przepis, szybkie dodawanie, szacunek, porcja, skany ai, zgłoś, błąd
-translatedFrom: 2026-12-07
+title: Dodaj posiłek: zdjęcie, kod kreskowy, wyszukiwanie lub jadłospis
+summary: Zrób lub wybierz zdjęcie, by AI oszacowało posiłek, zeskanuj kod kreskowy, wyszukaj produkt albo dodaj posiłek z jadłospisu.
+keywords: skanuj, zdjęcie, aparat, kod kreskowy, szukaj, jadłospis, przepis, szybkie dodawanie, szacunek, skany ai, beta, jedzenie
+translatedFrom: 2026-12-29
 ---
-Cztery sposoby dodawania jedzenia:
+![Okno Dodaj jedzenie z wyszukiwaniem, skanowaniem, kodem kreskowym, jadłospisem i szybkim dodawaniem.](nutrition-scan)
 
-1. Zdjęcie: AI szacuje posiłek. Jeśli chcesz, dodaj kilka słów: „duży talerz, z oliwą”.
-2. Kod kreskowy: dokładne wartości z Open Food Facts, bez AI.
-3. Jedno dotknięcie z jadłospisu lub przepisu.
-4. Ręcznie, przez szybkie dodawanie.
+Na stronie Odżywianie dotknij aparatu, aby skanować, albo przycisku plus, aby zobaczyć wszystkie sposoby dodawania jedzenia:
 
-Wskazówki do zdjęć: z góry, cały talerz, z widelcem, pięścią albo wagą kuchenną, żeby pokazać wielkość. Napisz, czego zdjęcie nie pokaże. Tylko jedzenie, bez ludzi. Jedzenie w opakowaniu? Użyj kodu kreskowego.
+1. **Skanuj posiłek**: zrób zdjęcie, a AI oszacuje posiłek. Za pierwszym razem Daili zapyta: **Zezwolić na skanowanie AI?**
+2. Przycisk **Zdjęcia** pod aparatem otwiera twoje własne zdjęcia. Jeśli chcesz, dodaj kilka słów, a potem dotknij **Skanuj to zdjęcie**. Wcześniej nic nie jest wysyłane.
+3. **Kod kreskowy**: dokładne wartości z Open Food Facts, bez AI.
+4. **Szukaj produktu**: wpisz kilka liter i wybierz produkt. Wartości są średnie.
+5. **Z jadłospisu**: zapisz zaplanowany posiłek.
+6. **Szybkie dodawanie**: wpisz kalorie.
 
-Wynik AI pokazuje „≈”, zakres i to, jak pewne jest AI. Może być błędny. Zmień porcję, odpowiedz na krótkie pytanie, zamień produkt, którego AI nie było pewne, dodaj to, o czym często się zapomina (olej, masło, sos, dressing, cukier w napoju), albo popraw dowolną ilość. Możesz też dotknąć Zgłoś ten wynik.
+Wskazówki do zdjęć: z góry, cały talerz, z widelcem albo pięścią, żeby pokazać wielkość. Dopisz to, czego zdjęcie nie pokaże, na przykład olej. Bez ludzi.
 
 Skany AI liczą się na osobę i miesiąc: 30 za darmo, 300 z Daili Plus. Wszystko inne jest za darmo.

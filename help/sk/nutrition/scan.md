@@ -1,19 +1,21 @@
 ---
 id: nutrition-scan
-title: Pridaj jedlo: fotka, čiarový kód, jedálniček alebo ručne
-summary: Odfoť jedlo pre odhad s AI, naskenuj čiarový kód alebo pridaj jedlo z jedálnička či ručne.
-keywords: skenovať, fotka, fotoaparát, čiarový kód, jedálniček, recept, rýchle pridanie, odhad, porcia, skeny s ai, nahlásiť, chyba
-translatedFrom: 2026-12-07
+title: Pridaj jedlo: fotka, čiarový kód, hľadanie alebo jedálniček
+summary: Odfoť alebo vyber fotku pre odhad s AI, naskenuj čiarový kód, vyhľadaj potravinu alebo zapíš jedlo z jedálnička.
+keywords: skenovať, fotka, fotoaparát, čiarový kód, hľadať, jedálniček, recept, rýchle pridanie, odhad, skeny s ai, beta, jedlo
+translatedFrom: 2026-12-29
 ---
-Jedlo môžeš pridať štyrmi spôsobmi:
+![Okno Pridať jedlo s hľadaním, skenom, čiarovým kódom, jedálničkom a rýchlym pridaním.](nutrition-scan)
 
-1. Fotka: AI odhadne jedlo. Ak chceš, pridaj pár slov: „veľký tanier, s olivovým olejom“.
-2. Čiarový kód: presné čísla z Open Food Facts, bez AI.
-3. Jedným ťuknutím z jedálnička alebo receptu.
-4. Ručne, cez rýchle pridanie.
+Na stránke Výživa ťukni na fotoaparát a skenuj, alebo na plus, kde nájdeš všetky spôsoby, ako pridať jedlo:
 
-Tipy na fotky: zhora, celý tanier, s vidličkou, päsťou alebo kuchynskou váhou pre predstavu veľkosti. Napíš, čo fotka neukáže. Len jedlo, žiadni ľudia. Balené jedlo? Použi čiarový kód.
+1. **Naskenovať jedlo**: odfoť jedlo a AI ho odhadne. Prvýkrát sa Daili opýta: **Povoliť skenovanie s AI?**
+2. **Fotky** pod fotoaparátom otvoria tvoje vlastné obrázky. Ak chceš, pridaj pár slov a potom ťukni na **Naskenovať túto fotku**. Dovtedy sa nič neposiela.
+3. **Čiarový kód**: presné čísla z Open Food Facts, bez AI.
+4. **Hľadať potravinu**: napíš pár písmen a vyber ju. Čísla sú priemerné hodnoty.
+5. **Z jedálnička**: zapíš naplánované jedlo.
+6. **Rýchle pridanie**: zadaj kalórie.
 
-Výsledok AI ukazuje „≈“, rozsah a to, nakoľko si je AI istá. Môže sa mýliť. Zmeň porciu, odpovedz na rýchlu otázku, vymeň potravinu, ktorou si AI nebola istá, pridaj to, na čo sa často zabúda (olej, maslo, omáčka, dresing, cukor v nápoji), alebo uprav akékoľvek množstvo. Alebo ťukni na Nahlásiť tento výsledok.
+Tipy na fotky: zhora, celý tanier, s vidličkou alebo päsťou pre predstavu veľkosti. Napíš, čo fotka neukáže, napríklad olej. Žiadni ľudia.
 
 Skeny s AI sa rátajú na osobu a mesiac: 30 zadarmo, 300 s Daili Plus. Všetko ostatné je zadarmo.

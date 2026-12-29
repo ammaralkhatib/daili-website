@@ -6,15 +6,17 @@ summary: Snap your meals and see calories and nutrients. For adults only, and it
 keywords: nutrition, calories, food diary, kcal, meal photo, goal, lose weight, private, adults, setup, tile, turn on
 routes: /nutrition
 tryIt: /nutrition
-since: 99.0.0
-updated: 2026-12-07
-mediaPending: pictures come with the release help sync
+since: 1.22.0
+updated: 2026-12-23
+media: nutrition-start
 order: 1
 related: nutrition-scan, nutrition-settings, nutrition-support, start-edit-home
 ---
-Nutrition is a food diary for adults (18 and older), not for teens or children. It's off until you turn it on, each adult for themself.
+![The Nutrition screen. The day's calories, a ring, and the meals of the day with the plus and camera buttons.](nutrition-start)
 
-1. In **Settings** → **Home screen**, switch on **Nutrition**. The setup opens.
+Nutrition is a food diary for adults (18+), not teens or children. It's off until you turn it on, each adult for themself.
+
+1. In **Settings** → **Look and language** → **Home screen**, switch on **Nutrition**. Setup opens.
 2. Tick **I'm 18 or older**, enter the year you were **Born in** and tap **Get started**.
 3. Pick a goal: **Lose weight**, **Keep my weight**, **Gain weight** or **Just track what I eat**.
 4. Unless you just track: fill in **About you** and how active a normal day is.

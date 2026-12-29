@@ -1,19 +1,21 @@
 ---
 id: nutrition-scan
-title: Adicionar uma refeição: foto, código de barras, cardápio ou à mão
-summary: Tire uma foto para uma estimativa da IA, escaneie um código de barras ou adicione uma refeição do cardápio ou à mão.
-keywords: escanear, foto, câmera, código de barras, cardápio, receita, adição rápida, estimativa, porção, escaneamentos com ia, relatar, errado
-translatedFrom: 2026-12-07
+title: Adicionar uma refeição: foto, código de barras, busca ou cardápio
+summary: Tire ou escolha uma foto para uma estimativa da IA, escaneie um código de barras, busque um alimento ou registre uma refeição do cardápio.
+keywords: escanear, foto, câmera, código de barras, buscar, cardápio, receita, adição rápida, estimativa, escaneamentos com ia, beta, comida
+translatedFrom: 2026-12-29
 ---
-Quatro jeitos de adicionar comida:
+![A janela Adicionar alimento com busca, escaneamento, código de barras, cardápio e adição rápida.](nutrition-scan)
 
-1. Uma foto: a IA estima a refeição. Se quiser, adicione algumas palavras: "prato grande, com azeite".
-2. Um código de barras: números exatos do Open Food Facts, sem IA.
-3. Um toque a partir do cardápio ou de uma receita.
-4. À mão, com Adição rápida.
+Na página Nutrição, toque na câmera para escanear ou no botão de mais para ver todos os jeitos de adicionar comida:
 
-Dicas de foto: de cima, o prato inteiro, com um garfo, seu punho ou uma balança de cozinha para mostrar o tamanho. Diga o que uma foto não consegue mostrar. Só comida, sem pessoas. Comida embalada? Use o código de barras.
+1. **Escanear refeição**: tire uma foto e a IA faz uma estimativa. Na primeira vez, o Daili pergunta **Permitir escaneamento com IA?**
+2. **Fotos**, abaixo da câmera, abre suas próprias imagens. Se quiser, adicione algumas palavras e toque em **Escanear esta foto**. Nada é enviado antes disso.
+3. **Código de barras**: números exatos do Open Food Facts, sem IA.
+4. **Buscar um alimento**: digite algumas letras e escolha. Os números são valores médios.
+5. **Do cardápio**: registre uma refeição planejada.
+6. **Adição rápida**: digite as calorias.
 
-Um resultado da IA mostra "≈", uma faixa e o quanto a IA tem certeza. Ele pode estar errado. Mude a porção, responda a uma pergunta rápida, troque um alimento sobre o qual a IA não tinha certeza, adicione o que muitas vezes é esquecido (óleo, manteiga, molho, tempero de salada, açúcar numa bebida) ou edite qualquer quantidade. Ou toque em Relatar este resultado.
+Dicas de foto: de cima, o prato inteiro, com um garfo ou seu punho para mostrar o tamanho. Escreva o que uma foto não consegue mostrar, como o óleo. Sem pessoas.
 
 Os escaneamentos com IA contam por pessoa por mês: 30 grátis, 300 com o Daili Plus. Todo o resto é grátis.

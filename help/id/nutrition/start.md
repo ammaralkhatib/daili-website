@@ -1,20 +1,22 @@
 ---
 id: nutrition-start
-title: Mulai Nutrisi, buku harian makanan pribadi Anda
-summary: Foto makanan Anda dan lihat kalori serta zat gizinya. Hanya untuk orang dewasa, dan datanya tetap di ponsel Anda.
-keywords: nutrisi, kalori, buku harian makanan, kkal, foto makanan, tujuan, turun berat badan, pribadi, dewasa, kartu, aktifkan
-translatedFrom: 2026-12-07
+title: Mulai Nutrisi, catatan makan pribadi Anda
+summary: Foto makanan Anda dan lihat kalori serta gizinya. Hanya untuk orang dewasa, dan tetap di ponsel Anda.
+keywords: nutrisi, kalori, catatan makan, kkal, foto makanan, target, turun berat badan, pribadi, dewasa, pengaturan awal, kartu, nyalakan
+translatedFrom: 2026-12-23
 ---
-Nutrisi adalah buku harian makanan untuk orang dewasa (18 tahun ke atas), bukan untuk remaja atau anak-anak. Fitur ini nonaktif sampai Anda menyalakannya, masing-masing orang dewasa untuk dirinya sendiri.
+![Layar Nutrisi. Kalori hari ini, sebuah cincin, dan makanan hari ini dengan tombol plus dan kamera.](nutrition-start)
 
-1. Di **Pengaturan** → **Layar utama**, nyalakan **Nutrisi**. Penyiapan akan terbuka.
+Nutrisi adalah catatan makan untuk orang dewasa (18+), bukan untuk remaja atau anak. Nutrisi mati sampai Anda menyalakannya, tiap orang dewasa untuk dirinya sendiri.
+
+1. Di **Pengaturan** → **Tampilan dan bahasa** → **Layar utama**, nyalakan **Nutrisi**. Pengaturan awal terbuka.
 2. Centang **Saya berusia 18 tahun atau lebih**, isi **Tahun lahir**, lalu ketuk **Mulai**.
-3. Pilih tujuan: **Menurunkan berat badan**, **Menjaga berat badan**, **Menaikkan berat badan**, atau **Hanya mencatat yang saya makan**.
+3. Pilih target: **Menurunkan berat badan**, **Menjaga berat badan**, **Menaikkan berat badan**, atau **Hanya mencatat yang saya makan**.
 4. Kecuali Anda hanya mencatat: isi **Tentang Anda** dan seberapa aktif hari biasa Anda.
 5. **Rencana harian Anda** menyarankan angka kalori awal. Ketuk **Mulai mencatat**.
 
-Kartu **Nutrisi** di layar utama menampilkan **Foto makanan**. Angka Anda hanya muncul di sana jika **Angka di kartu layar utama** aktif.
+Kartu **Nutrisi** di Beranda bertuliskan **Foto makanan**. Angka Anda tampil di sana hanya jika **Angka di kartu layar utama** menyala.
 
-Buku harian, tujuan, data tubuh, dan foto makanan Anda tetap di ponsel ini dan di cadangannya sendiri. Server Daili tidak pernah menyimpannya. Tidak ada anggota keluarga yang melihatnya.
+Catatan makan, target, data tubuh, dan foto makanan Anda tetap di ponsel ini dan di cadangannya sendiri. Server Daili tidak pernah menyimpannya. Keluarga Anda tidak melihatnya.
 
-> Note: Hanya perkiraan — bukan nasihat medis.
+> Note: Hanya perkiraan, bukan saran medis.

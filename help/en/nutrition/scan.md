@@ -1,25 +1,27 @@
 ---
 id: nutrition-scan
 topic: nutrition
-title: Add a meal: photo, barcode, meal plan or by hand
-summary: Snap a photo for an AI estimate, scan a barcode, or add a meal from your meal plan or by hand.
-keywords: scan, photo, camera, barcode, meal plan, recipe, quick add, estimate, portion, ai scans, report, wrong
-routes: /nutrition/scan, /nutrition/entry/:id
-since: 99.0.0
-updated: 2026-12-07
-mediaPending: pictures come with the release help sync
+title: Add a meal: photo, barcode, search or meal plan
+summary: Snap or choose a photo for an AI estimate, scan a barcode, search a food, or log a meal from your meal plan.
+keywords: scan, photo, camera, barcode, search, meal plan, recipe, quick add, estimate, ai scans, beta, food
+routes: /nutrition/scan
+since: 1.22.0
+updated: 2026-12-29
+media: nutrition-scan
 order: 2
-related: nutrition-estimates, nutrition-settings, nutrition-start
+related: nutrition-change, nutrition-estimates, nutrition-settings, nutrition-start
 ---
-Four ways to add food:
+![The Add food window with search, scan, barcode, meal plan and quick add.](nutrition-scan)
 
-1. A photo: AI estimates the meal. Add words if you like: "big plate, with olive oil".
-2. A barcode: exact numbers from Open Food Facts, no AI.
-3. One tap from the meal plan or a recipe.
-4. By hand, with Quick add.
+On the Nutrition page, tap the camera to scan, or the plus button for every way to add food:
 
-Photo tips: from above, the whole plate, with a fork, your fist or a kitchen scale to show the size. Say what a photo can't show. Only food, no people. Packaged food? Use the barcode.
+1. **Scan a meal**: take a photo and the AI estimates the meal. The first time, Daili asks **Allow AI scanning?**
+2. **Photos**, under the camera, opens your own pictures. Add a few words if you like, then tap **Scan this photo**. Nothing is sent before that.
+3. **Barcode**: exact numbers from Open Food Facts, no AI.
+4. **Search a food**: type a few letters and pick it. The numbers are average values.
+5. **From meal plan**: log a planned meal.
+6. **Quick add**: type the calories.
 
-An AI result shows "≈", a range and how sure the AI is. It can be wrong. Change the portion, answer a quick question, swap a food the AI wasn't sure about, add what's often forgotten (oil, butter, sauce, dressing, sugar in a drink) or edit any amount. Or tap Report this result.
+Photo tips: from above, the whole plate, with a fork or your fist to show the size. Write down what a photo can't show, like oil. No people.
 
 AI scans count per person per month: 30 free, 300 with Daili Plus. Everything else is free.

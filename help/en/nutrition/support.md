@@ -5,10 +5,10 @@ title: Need support with food or eating?
 summary: If food, eating or your body feels hard, you don't have to face it alone. Support lines by country.
 keywords: support, eating disorder, helpline, hotline, body image, anorexia, bulimia, binge eating, talk, worried, phone, help
 routes: /nutrition/settings
-since: 99.0.0
+since: 1.22.0
 updated: 2026-12-07
 mediaPending: no pictures on this page
-order: 5
+order: 6
 related: nutrition-estimates, nutrition-settings
 ---
 If food, eating or how you see your body feels hard, you don't have to face it alone. These people know about it and listen.

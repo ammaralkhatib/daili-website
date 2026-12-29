@@ -177,5 +177,9 @@
   "lists-tidy-up": { "file": "lists-tidy-up.webp", "w": 720, "h": 1564, "kind": "image" },
   "lists-stock-quick": { "file": "lists-stock-quick.webp", "w": 720, "h": 1564, "kind": "image" },
   "lists-stock-places": { "file": "lists-stock-places.webp", "w": 720, "h": 1564, "kind": "image" },
-  "family-location-more": { "file": "family-location-more.webp", "w": 720, "h": 1564, "kind": "image" }
+  "family-location-more": { "file": "family-location-more.webp", "w": 720, "h": 1564, "kind": "image" },
+  "nutrition-start": { "file": "nutrition-start.webp", "w": 720, "h": 1564, "kind": "image" },
+  "nutrition-scan": { "file": "nutrition-scan.webp", "w": 720, "h": 1564, "kind": "image" },
+  "nutrition-change": { "file": "nutrition-change.webp", "w": 720, "h": 1564, "kind": "image" },
+  "nutrition-settings": { "file": "nutrition-settings.webp", "w": 720, "h": 1564, "kind": "image" }
 }

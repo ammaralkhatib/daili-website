@@ -1,19 +1,21 @@
 ---
 id: nutrition-scan
-title: Lägg till en måltid: foto, streckkod, matsedel eller för hand
-summary: Ta ett foto för en AI-uppskattning, skanna en streckkod eller lägg till en måltid från din matsedel eller för hand.
-keywords: skanna, foto, kamera, streckkod, matsedel, recept, snabbtillägg, uppskattning, portion, ai-skanningar, rapportera, fel
-translatedFrom: 2026-12-07
+title: Lägg till en måltid: foto, streckkod, sökning eller matsedel
+summary: Ta eller välj ett foto för en AI-uppskattning, skanna en streckkod, sök ett livsmedel eller logga en måltid från din matsedel.
+keywords: skanna, foto, kamera, streckkod, sök, matsedel, recept, snabb inmatning, uppskattning, ai-skanningar, beta, mat
+translatedFrom: 2026-12-29
 ---
-Fyra sätt att lägga till mat:
+![Fönstret Lägg till mat med sökning, skanning, streckkod, matsedel och snabb inmatning.](nutrition-scan)
 
-1. Ett foto: AI uppskattar måltiden. Lägg till ord om du vill: ”stor tallrik, med olivolja”.
-2. En streckkod: exakta siffror från Open Food Facts, utan AI.
-3. Ett tryck från matsedeln eller ett recept.
-4. För hand, med Snabbtillägg.
+På sidan Kost trycker du på kameran för att skanna, eller på plusknappen för alla sätt att lägga till mat:
 
-Fototips: uppifrån, hela tallriken, med en gaffel, din knytnäve eller en köksvåg som visar storleken. Säg det som ett foto inte kan visa. Bara mat, inga människor. Förpackad mat? Använd streckkoden.
+1. **Skanna en måltid**: ta ett foto, så uppskattar AI:n måltiden. Första gången frågar Daili **Tillåta AI-skanning?**
+2. **Foton**, under kameran, öppnar dina egna bilder. Lägg till några ord om du vill och tryck sedan på **Skanna det här fotot**. Inget skickas innan dess.
+3. **Streckkod**: exakta siffror från Open Food Facts, utan AI.
+4. **Sök livsmedel**: skriv några bokstäver och välj. Siffrorna är genomsnittsvärden.
+5. **Från matsedeln**: logga en planerad måltid.
+6. **Snabb inmatning**: skriv in kalorierna.
 
-Ett AI-resultat visar ”≈”, ett intervall och hur säker AI:n är. Det kan vara fel. Ändra portionen, svara på en snabb fråga, byt ut ett livsmedel som AI:n var osäker på, lägg till det som ofta glöms (olja, smör, sås, dressing, socker i en dryck) eller ändra valfri mängd. Eller tryck på Rapportera resultatet.
+Fototips: uppifrån, hela tallriken, med en gaffel eller din knytnäve som visar storleken. Skriv det som ett foto inte kan visa, som olja. Inga människor.
 
 AI-skanningar räknas per person och månad: 30 gratis, 300 med Daili Plus. Allt annat är gratis.

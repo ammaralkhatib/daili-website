@@ -1,20 +1,22 @@
 ---
 id: nutrition-start
-title: Začni s Výživou, svojím súkromným jedálnym denníkom
-summary: Odfoť jedlo a uvidíš kalórie a živiny. Len pre dospelých a všetko zostáva v tvojom telefóne.
-keywords: výživa, kalórie, jedálny denník, kcal, fotka jedla, cieľ, schudnúť, súkromné, dospelí, nastavenie, dlaždica, zapnúť
-translatedFrom: 2026-12-07
+title: Začni s Výživou, svojím súkromným denníkom jedál
+summary: Odfoť jedlo a uvidíš kalórie a živiny. Len pre dospelých a zostáva to v tvojom telefóne.
+keywords: výživa, kalórie, denník jedál, kcal, fotka jedla, cieľ, schudnúť, súkromné, dospelí, nastavenie, dlaždica, zapnúť
+translatedFrom: 2026-12-23
 ---
-Výživa je jedálny denník pre dospelých (od 18 rokov), nie pre tínedžerov ani deti. Je vypnutá, kým ju nezapneš, a to každý dospelý sám za seba.
+![Obrazovka Výživa. Kalórie za deň, kruh a jedlá dňa s tlačidlami plus a fotoaparát.](nutrition-start)
 
-1. V časti **Nastavenia** → **Domovská obrazovka** zapni prepínač **Výživa**. Otvorí sa úvodné nastavenie.
-2. Zaškrtni **Mám 18 alebo viac rokov**, zadaj **Rok narodenia** a ťukni na **Začať**.
-3. Vyber si cieľ: **Schudnúť**, **Udržať váhu**, **Pribrať** alebo **Len zapisovať, čo jem**.
-4. Ak nechceš len zapisovať: vyplň **O tebe** a zadaj, aký aktívny je tvoj bežný deň.
+Výživa je denník jedál pre dospelých (18+), nie pre tínedžerov ani deti. Je vypnutá, kým si ju nezapneš, každý dospelý sám pre seba.
+
+1. V **Nastavenia** → **Vzhľad a jazyk** → **Domovská obrazovka** zapni **Výživa**. Otvorí sa nastavenie.
+2. Zaškrtni **Mám 18 alebo viac**, zadaj **Rok narodenia** a ťukni na **Začať**.
+3. Vyber cieľ: **Schudnúť**, **Udržať váhu**, **Pribrať** alebo **Len zapisovať, čo jem**.
+4. Ak nechceš len zapisovať, vyplň **O tebe** a ako aktívny je bežný deň.
 5. **Tvoj denný plán** navrhne počiatočný počet kalórií. Ťukni na **Začať zapisovať**.
 
-Dlaždica **Výživa** na domovskej obrazovke ukazuje **Odfoť jedlo**. Tvoje čísla sa tam zobrazia, len keď je zapnutá voľba **Čísla na dlaždici na domovskej obrazovke**.
+Dlaždica **Výživa** na domovskej obrazovke ukazuje **Odfoť jedlo**. Tvoje čísla sa tam zobrazia, len keď je zapnuté **Čísla na dlaždici na domovskej obrazovke**.
 
-Tvoj denník, cieľ, telesné údaje a fotky jedál zostávajú v tomto telefóne a v jeho vlastnej zálohe. Server Daili ich nikdy neukladá. Nikto z tvojej rodiny ich nevidí.
+Tvoj denník, cieľ, údaje o tele a fotky jedál zostávajú v tomto telefóne a v jeho vlastnej zálohe. Server Daili ich nikdy neukladá. Nikto z rodiny ich nevidí.
 
-> Note: Len odhady – nejde o lekársku radu.
+> Note: Len odhady, nie lekárska rada.
