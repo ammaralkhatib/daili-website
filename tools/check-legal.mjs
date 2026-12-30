@@ -129,6 +129,14 @@ const V111_MUST_CONTAIN = { terms: [], privacy: ['id="activity"', 'id="web-place
 const V111_WHY = 'the daily activity count and web place search (app 1.11.0) are in every locale — see claude-prompts/2026-10-16/001';
 
 /**
+ * The server counts sign-ups and sign-ins that work or fail, and the app and
+ * the web app report a failed Google or Apple window (app 1.22.0). The anchor
+ * is on a <p>, invisible to the <h2> id comparison below.
+ */
+const SIGN_IN_MUST_CONTAIN = { terms: [], privacy: ['id="sign-in-counts"'] };
+const SIGN_IN_WHY = 'the sign-in counts (app 1.22.0, chat 306) are in every locale';
+
+/**
  * AI apps connected over MCP (api.daili.app/mcp): what they can read and add,
  * what never reaches them, what we store — and, for Google's reviewer, that
  * Google Calendar data never reaches them. Both anchors are on <p> tags,
@@ -434,6 +442,9 @@ for (const id of LEGAL_IDS) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${V110_WHY}`);
     }
 
+    for (const must of SIGN_IN_MUST_CONTAIN[id]) {
+      if (!src.includes(must)) fail(rel, `does not contain ${must} — ${SIGN_IN_WHY}`);
+    }
     for (const must of V111_MUST_CONTAIN[id]) {
       if (!src.includes(must)) fail(rel, `does not contain ${must} — ${V111_WHY}`);
     }
