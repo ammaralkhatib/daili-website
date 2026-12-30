@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Aggiungere un pasto: foto, codice a barre, ricerca o menu
 summary: Scatta o scegli una foto per una stima dell'IA, scansiona un codice a barre, cerca un alimento o registra un pasto dal menu.
 keywords: scansione, foto, fotocamera, codice a barre, cerca, menu, ricetta, aggiunta rapida, stima, scansioni ia, beta, cibo
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![La finestra Aggiungi cibo con ricerca, scansione, codice a barre, menu e aggiunta rapida.](nutrition-scan)
 
@@ -18,4 +18,4 @@ Nella pagina Nutrizione, tocca la fotocamera per scansionare, o il pulsante più
 
 Consigli per la foto: dall'alto, tutto il piatto, con una forchetta o il tuo pugno per mostrare le dimensioni. Scrivi ciò che una foto non può mostrare, come l'olio. Niente persone.
 
-Le scansioni con IA si contano per persona al mese: 30 gratis, 300 con Daili Plus. Tutto il resto è gratis.
+Le scansioni con IA si contano per persona al mese: 10 gratis, 100 con Daili Plus. Tutto il resto è gratis.

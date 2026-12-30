@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Tilføj et måltid: billede, stregkode, søgning eller madplan
 summary: Tag eller vælg et billede for et AI-skøn, scan en stregkode, søg efter en fødevare, eller tilføj et måltid fra din madplan.
 keywords: scan, billede, kamera, stregkode, søg, madplan, opskrift, hurtig tilføjelse, skøn, ai-scanninger, beta, mad
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![Vinduet Tilføj mad med søgning, scanning, stregkode, madplan og hurtig tilføjelse.](nutrition-scan)
 
@@ -18,4 +18,4 @@ Tryk på kameraet på siden Kost for at scanne, eller på plusknappen for alle m
 
 Billedtips: oppefra, hele tallerkenen, med en gaffel eller din knytnæve, så størrelsen ses. Skriv det, et billede ikke kan vise, fx olie. Ingen personer.
 
-AI-scanninger tæller pr. person pr. måned: 30 gratis, 300 med Daili Plus. Alt andet er gratis.
+AI-scanninger tæller pr. person pr. måned: 10 gratis, 100 med Daili Plus. Alt andet er gratis.

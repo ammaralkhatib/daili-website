@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Lisää ateria: kuva, viivakoodi, haku tai ruokalista
 summary: Ota tai valitse kuva tekoälyn arviota varten, skannaa viivakoodi, hae ruokaa tai lisää ateria ruokalistalta.
 keywords: skannaus, kuva, kamera, viivakoodi, haku, ruokalista, resepti, pikalisäys, arvio, tekoälyskannaukset, beeta, ruoka
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![Lisää ruokaa -ikkuna, jossa on haku, skannaus, viivakoodi, ruokalista ja pikalisäys.](nutrition-scan)
 
@@ -18,4 +18,4 @@ Napauta Ravinto-sivulla kameraa, jos haluat skannata, tai plus-painiketta, niin 
 
 Kuvausvinkit: ylhäältä, koko lautanen, ja kokoa näyttämään haarukka tai nyrkkisi. Kirjoita, mitä kuva ei näytä, kuten öljy. Ei ihmisiä.
 
-Tekoälyskannaukset lasketaan henkilöä kohden kuukaudessa: 30 ilmaiseksi, 300 Daili Plusilla. Kaikki muu on ilmaista.
+Tekoälyskannaukset lasketaan henkilöä kohden kuukaudessa: 10 ilmaiseksi, 100 Daili Plusilla. Kaikki muu on ilmaista.

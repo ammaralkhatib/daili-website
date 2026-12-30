@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Añadir una comida: foto, código de barras, búsqueda o menú
 summary: Haz o elige una foto para una estimación con IA, escanea un código de barras, busca un alimento o anota una comida del menú.
 keywords: escanear, foto, cámara, código de barras, buscar, menú, receta, entrada rápida, estimación, escaneos con ia, beta, comida
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![La ventana Añadir comida con búsqueda, escaneo, código de barras, menú y entrada rápida.](nutrition-scan)
 
@@ -18,4 +18,4 @@ En la página Nutrición, toca la cámara para escanear, o el botón de más par
 
 Consejos para la foto: desde arriba, el plato entero, con un tenedor o tu puño para mostrar el tamaño. Escribe lo que una foto no puede mostrar, como el aceite. Sin personas.
 
-Los escaneos con IA se cuentan por persona y mes: 30 gratis, 300 con Daili Plus. Todo lo demás es gratis.
+Los escaneos con IA se cuentan por persona y mes: 10 gratis, 100 con Daili Plus. Todo lo demás es gratis.

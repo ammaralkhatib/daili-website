@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Lägg till en måltid: foto, streckkod, sökning eller matsedel
 summary: Ta eller välj ett foto för en AI-uppskattning, skanna en streckkod, sök ett livsmedel eller logga en måltid från din matsedel.
 keywords: skanna, foto, kamera, streckkod, sök, matsedel, recept, snabb inmatning, uppskattning, ai-skanningar, beta, mat
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![Fönstret Lägg till mat med sökning, skanning, streckkod, matsedel och snabb inmatning.](nutrition-scan)
 
@@ -18,4 +18,4 @@ På sidan Kost trycker du på kameran för att skanna, eller på plusknappen fö
 
 Fototips: uppifrån, hela tallriken, med en gaffel eller din knytnäve som visar storleken. Skriv det som ett foto inte kan visa, som olja. Inga människor.
 
-AI-skanningar räknas per person och månad: 30 gratis, 300 med Daili Plus. Allt annat är gratis.
+AI-skanningar räknas per person och månad: 10 gratis, 100 med Daili Plus. Allt annat är gratis.

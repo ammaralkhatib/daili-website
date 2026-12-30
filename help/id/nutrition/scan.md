@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Tambah makanan: foto, barcode, pencarian, atau rencana makan
 summary: Ambil atau pilih foto untuk perkiraan AI, pindai barcode, cari makanan, atau catat makanan dari rencana makan Anda.
 keywords: pindai, foto, kamera, barcode, cari, rencana makan, resep, tambah cepat, perkiraan, pemindaian ai, beta, makanan
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![Jendela Tambah makanan dengan pencarian, pindai, barcode, rencana makan, dan tambah cepat.](nutrition-scan)
 
@@ -18,4 +18,4 @@ Di halaman Nutrisi, ketuk kamera untuk memindai, atau tombol plus untuk melihat 
 
 Tips foto: dari atas, seluruh piring, dengan garpu atau kepalan tangan Anda untuk menunjukkan ukurannya. Tulis apa yang tidak terlihat di foto, seperti minyak. Tanpa orang.
 
-Pemindaian AI dihitung per orang per bulan: 30 gratis, 300 dengan Daili Plus. Semua yang lain gratis.
+Pemindaian AI dihitung per orang per bulan: 10 gratis, 100 dengan Daili Plus. Semua yang lain gratis.

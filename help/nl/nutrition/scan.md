@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Een maaltijd toevoegen: foto, barcode, zoeken of menuplanner
 summary: Maak of kies een foto voor een AI-schatting, scan een barcode, zoek een voedingsmiddel of voeg een maaltijd toe uit je menuplanner.
 keywords: scannen, foto, camera, barcode, zoeken, menuplanner, recept, snel toevoegen, schatting, ai-scans, bèta, eten
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![Het venster Eten toevoegen met zoeken, scannen, barcode, menuplanner en snel toevoegen.](nutrition-scan)
 
@@ -18,4 +18,4 @@ Tik op de pagina Voeding op de camera om te scannen, of op de plusknop voor alle
 
 Fototips: van bovenaf, het hele bord, met een vork of je vuist erbij voor de grootte. Schrijf op wat een foto niet kan laten zien, zoals olie. Geen mensen.
 
-AI-scans tellen per persoon per maand: 30 gratis, 300 met Daili Plus. Al het andere is gratis.
+AI-scans tellen per persoon per maand: 10 gratis, 100 met Daili Plus. Al het andere is gratis.

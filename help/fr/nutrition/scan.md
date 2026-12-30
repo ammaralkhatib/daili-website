@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Ajouter un repas : photo, code-barres, recherche ou menus
 summary: Prends ou choisis une photo pour une estimation par IA, scanne un code-barres, cherche un aliment ou note un repas de tes menus.
 keywords: scanner, photo, appareil photo, code-barres, chercher, menus, recette, ajout rapide, estimation, scans ia, bêta, aliment
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![La fenêtre Ajouter un aliment avec la recherche, le scan, le code-barres, les menus et l'ajout rapide.](nutrition-scan)
 
@@ -18,4 +18,4 @@ Sur la page Nutrition, touche l'appareil photo pour scanner, ou le bouton plus p
 
 Conseils photo : vue de dessus, l'assiette entière, avec une fourchette ou ton poing pour montrer la taille. Écris ce qu'une photo ne peut pas montrer, comme l'huile. Pas de personnes.
 
-Les scans IA sont comptés par personne et par mois : 30 gratuits, 300 avec Daili Plus. Tout le reste est gratuit.
+Les scans IA sont comptés par personne et par mois : 10 gratuits, 100 avec Daili Plus. Tout le reste est gratuit.

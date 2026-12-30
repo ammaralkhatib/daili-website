@@ -6,7 +6,7 @@ summary: Snap or choose a photo for an AI estimate, scan a barcode, search a foo
 keywords: scan, photo, camera, barcode, search, meal plan, recipe, quick add, estimate, ai scans, beta, food
 routes: /nutrition/scan
 since: 1.22.0
-updated: 2026-12-29
+updated: 2026-12-30
 media: nutrition-scan
 order: 2
 related: nutrition-change, nutrition-estimates, nutrition-settings, nutrition-start
@@ -24,4 +24,4 @@ On the Nutrition page, tap the camera to scan, or the plus button for every way 
 
 Photo tips: from above, the whole plate, with a fork or your fist to show the size. Write down what a photo can't show, like oil. No people.
 
-AI scans count per person per month: 30 free, 300 with Daili Plus. Everything else is free.
+AI scans count per person per month: 10 free, 100 with Daili Plus. Everything else is free.

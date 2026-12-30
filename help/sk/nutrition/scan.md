@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Pridaj jedlo: fotka, čiarový kód, hľadanie alebo jedálniček
 summary: Odfoť alebo vyber fotku pre odhad s AI, naskenuj čiarový kód, vyhľadaj potravinu alebo zapíš jedlo z jedálnička.
 keywords: skenovať, fotka, fotoaparát, čiarový kód, hľadať, jedálniček, recept, rýchle pridanie, odhad, skeny s ai, beta, jedlo
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![Okno Pridať jedlo s hľadaním, skenom, čiarovým kódom, jedálničkom a rýchlym pridaním.](nutrition-scan)
 
@@ -18,4 +18,4 @@ Na stránke Výživa ťukni na fotoaparát a skenuj, alebo na plus, kde nájdeš
 
 Tipy na fotky: zhora, celý tanier, s vidličkou alebo päsťou pre predstavu veľkosti. Napíš, čo fotka neukáže, napríklad olej. Žiadni ľudia.
 
-Skeny s AI sa rátajú na osobu a mesiac: 30 zadarmo, 300 s Daili Plus. Všetko ostatné je zadarmo.
+Skeny s AI sa rátajú na osobu a mesiac: 10 zadarmo, 100 s Daili Plus. Všetko ostatné je zadarmo.

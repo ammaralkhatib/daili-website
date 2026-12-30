@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Dodaj posiłek: zdjęcie, kod kreskowy, wyszukiwanie lub jadłospis
 summary: Zrób lub wybierz zdjęcie, by AI oszacowało posiłek, zeskanuj kod kreskowy, wyszukaj produkt albo dodaj posiłek z jadłospisu.
 keywords: skanuj, zdjęcie, aparat, kod kreskowy, szukaj, jadłospis, przepis, szybkie dodawanie, szacunek, skany ai, beta, jedzenie
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![Okno Dodaj jedzenie z wyszukiwaniem, skanowaniem, kodem kreskowym, jadłospisem i szybkim dodawaniem.](nutrition-scan)
 
@@ -18,4 +18,4 @@ Na stronie Odżywianie dotknij aparatu, aby skanować, albo przycisku plus, aby 
 
 Wskazówki do zdjęć: z góry, cały talerz, z widelcem albo pięścią, żeby pokazać wielkość. Dopisz to, czego zdjęcie nie pokaże, na przykład olej. Bez ludzi.
 
-Skany AI liczą się na osobę i miesiąc: 30 za darmo, 300 z Daili Plus. Wszystko inne jest za darmo.
+Skany AI liczą się na osobę i miesiąc: 10 za darmo, 100 z Daili Plus. Wszystko inne jest za darmo.

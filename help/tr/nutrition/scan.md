@@ -3,7 +3,7 @@ id: nutrition-scan
 title: Yemek ekle: fotoğraf, barkod, arama veya yemek planı
 summary: Yapay zekâ tahmini için fotoğraf çek veya seç, barkod tara, yiyecek ara ya da yemek planından bir öğün kaydet.
 keywords: tarama, fotoğraf, kamera, barkod, arama, yemek planı, tarif, hızlı ekleme, tahmin, yapay zeka taramaları, beta, yiyecek
-translatedFrom: 2026-12-29
+translatedFrom: 2026-12-30
 ---
 ![Arama, tarama, barkod, yemek planı ve hızlı ekleme içeren Yiyecek ekle penceresi.](nutrition-scan)
 
@@ -18,4 +18,4 @@ Beslenme sayfasında taramak için kameraya, yiyecek eklemenin tüm yolları iç
 
 Fotoğraf ipuçları: yukarıdan, tabağın tamamı, boyutu göstermek için yanında bir çatal veya yumruğun. Fotoğrafın gösteremediğini yaz, örneğin yağı. İnsanlar olmasın.
 
-Yapay zekâ taramaları kişi başına aylık sayılır: 30 ücretsiz, Daili Plus ile 300. Geri kalan her şey ücretsiz.
+Yapay zekâ taramaları kişi başına aylık sayılır: 10 ücretsiz, Daili Plus ile 100. Geri kalan her şey ücretsiz.
