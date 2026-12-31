@@ -1,6 +1,6 @@
 {
   "title": "FamilyWall-Alternative: Was kostenlos ist und was extra kostet",
-  "description": "Du vergleichst FamilyWall mit anderen Familien-Apps? Was der kostenlose Tarif enthält, was Premium dazubringt, was daili anders macht und was daili gar nicht kann.",
+  "description": "Du vergleichst FamilyWall mit anderen Familien-Apps? Was der kostenlose Tarif enthält, was Premium dazubringt und was Chat und Familienkarte in daili können.",
   "h1": "Auf der Suche nach einer FamilyWall-Alternative? Ein ehrlicher Vergleich",
   "imageAlt": "Ein Vater und sein kleiner Sohn kommen durch die Eingangstür ihrer Wohnung",
   "faq": [
@@ -14,7 +14,7 @@
     },
     {
       "q": "Gibt es eine FamilyWall-Alternative mit Chat und Standortfreigabe?",
-      "a": "daili nicht — es hat keins von beidem. Wenn diese zwei Funktionen der Grund sind, warum du FamilyWall nutzt, behalte sie und such dir eine andere App nur für die Teile, für die du sonst bezahlen würdest."
+      "a": "Ja. daili hat beides in der kostenlosen App für iPhone und Android: einen Familienchat mit Fotos, Sprachnachrichten und Dateien und eine Familienkarte, die nur die Leute zeigt, die ihren Standort selbst teilen. Videonachrichten gibt es nicht, und Chat und Karte sind nicht in der Web-App. Bei FamilyWall ist der Messenger kostenlos, und die Familienortung gehört zu Premium (geprüft am 3. Dezember 2026)."
     },
     {
       "q": "Kann ich in einer anderen App Google Kalender kostenlos verbinden?",
@@ -23,6 +23,6 @@
   ],
   "cta": {
     "h2": "Was daili daraus macht",
-    "html": "<p>Wir machen einen Familienplaner, das hier ist also die Sicht von Beteiligten. Was wir klar sagen können: daili hat keine Werbung, in keinem Tarif, und die Kalenderverbindungen, der Essensplan und das Budget brauchen kein Abo.</p>\n<p>Und was es nicht hat: Chat und Standortfreigabe. Wenn du die brauchst, behalte die App, die sie anbietet.</p>"
+    "html": "<p>Wir machen einen Familienplaner, das hier ist also die Sicht von Beteiligten. Was wir klar sagen können: daili hat keine Werbung, in keinem Tarif, und die Kalenderverbindungen, der Essensplan und das Budget brauchen kein Abo.</p>\n<p>Ein Familienchat und eine Familienkarte sind auch in der kostenlosen App. Was es nicht hat: Videonachrichten. Wenn du die brauchst, behalte die App, die sie anbietet.</p>"
   }
 }

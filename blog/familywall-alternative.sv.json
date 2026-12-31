@@ -1,6 +1,6 @@
 {
   "title": "Alternativ till FamilyWall: vad som är gratis och vad som kostar extra",
-  "description": "Jämför du FamilyWall med andra familjeappar? Vad gratisplanen innehåller, vad Premium lägger till, vad daili gör annorlunda och vad daili inte gör alls.",
+  "description": "Jämför du FamilyWall med andra familjeappar? Vad gratisplanen innehåller, vad Premium lägger till och vad chatten och familjekartan i daili kan göra.",
   "h1": "Letar du efter ett alternativ till FamilyWall? En ärlig jämförelse",
   "imageAlt": "En pappa och hans lille son som kommer in genom ytterdörren till sin lägenhet",
   "faq": [
@@ -14,7 +14,7 @@
     },
     {
       "q": "Finns det ett alternativ till FamilyWall med chatt och platsdelning?",
-      "a": "Inte daili — den har ingetdera. Om de två funktionerna är skälet till att du använder FamilyWall, behåll dem, och leta bara efter en annan app för de delar du annars skulle betala för."
+      "a": "Ja. daili har båda i gratisappen för iPhone och Android: en familjechatt med foton, röstmeddelanden och filer, och en familjekarta som bara visar dem som själva har valt att dela sin plats. Den har inga videomeddelanden, och chatten och kartan finns inte i webbappen. I FamilyWall är meddelandefunktionen gratis, medan familjelokaliseringen ingår i Premium (kontrollerat den 3 december 2026)."
     },
     {
       "q": "Kan jag koppla Google Kalender gratis i en annan app?",
@@ -23,6 +23,6 @@
   ],
   "cta": {
     "h2": "Vad daili gör med det här",
-    "html": "<p>Vi gör en familjekalender, så det här är en partsinlaga. Det vi kan säga rakt ut: daili har ingen reklam i någon plan, och kalenderkopplingarna, matsedeln och budgeten kräver ingen prenumeration.</p>\n<p>Och det den inte har: chatt och platsdelning. Om du behöver dem, behåll appen som gör det.</p>"
+    "html": "<p>Vi gör en familjekalender, så det här är en partsinlaga. Det vi kan säga rakt ut: daili har ingen reklam i någon plan, och kalenderkopplingarna, matsedeln och budgeten kräver ingen prenumeration.</p>\n<p>En familjechatt och en familjekarta ingår också i gratisappen. Det den inte har: videomeddelanden. Om du behöver dem, behåll appen som har dem.</p>"
   }
 }

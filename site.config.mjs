@@ -1360,10 +1360,10 @@ export const BLOG_POSTS = [
     cluster: 'cozi',
     features: ['family', 'calendar'],
     title: 'FamilyWall Alternative: What Is Free and What Costs Extra',
-    description: 'Comparing FamilyWall with other family apps? What its free plan includes, what Premium adds, what daili does differently, and what daili does not do at all.',
+    description: 'Comparing FamilyWall with other family apps? What its free plan includes, what Premium adds, and what the chat and the family map in daili can do.',
     h1: 'Looking for a FamilyWall Alternative? An Honest Comparison',
     published: '2026-12-07',
-    updated: '2026-12-07',
+    updated: '2026-12-31',
     body: 'familywall-alternative.en.html',
     image: '/assets/img/blog/familywall-alternative.webp',
     imageAlt: 'A father and his young son coming through the front door of their flat',
@@ -1381,7 +1381,7 @@ export const BLOG_POSTS = [
       },
       {
         q: 'Is there a FamilyWall alternative with chat and location sharing?',
-        a: 'Not daili — it has neither. If those two features are why you use FamilyWall, keep them, and only look for another app for the parts you would otherwise pay for.',
+        a: 'Yes. daili has both in its free app for iPhone and Android: a family chat with photos, voice messages and files, and a family map that shows only the people who chose to share their location. It has no video messages, and chat and map are not in the web app. In FamilyWall, the messenger is free and the family locator is part of Premium (checked on 3 December 2026).',
       },
       {
         q: 'Can I connect Google Calendar for free in another app?',
@@ -1391,7 +1391,7 @@ export const BLOG_POSTS = [
     cta: {
       h2: 'What daili does with this',
       html: `<p>We make a family planner, so this is an interested view. What we can say plainly: daili has no ads on any plan, and the calendar connections, the meal plan and the budget do not need a subscription.</p>
-<p>And what it does not have: chat and location sharing. If you need those, keep the app that does them.</p>`,
+<p>A family chat and a family map are in the free app too. What it does not have: video messages. If you need those, keep the app that has them.</p>`,
     },
   },
   {
@@ -1402,7 +1402,7 @@ export const BLOG_POSTS = [
     description: 'Seven family calendar apps that work on iPhone and Android, compared on the same five points: price, ads, lists and meals, and who can add events.',
     h1: 'The Best Family Calendar Apps for iPhone and Android',
     published: '2026-12-21',
-    updated: '2026-12-21',
+    updated: '2026-12-31',
     body: 'best-family-calendar-apps-iphone-android.en.html',
     image: '/assets/img/blog/best-family-calendar-apps-iphone-android.webp',
     imageAlt: 'A father with a mug looking at his phone in a kitchen while two children eat breakfast at the table',
@@ -1430,7 +1430,7 @@ export const BLOG_POSTS = [
     cta: {
       h2: 'What daili does with this',
       html: `<p>We make daili, so weigh our view with that in mind. It runs on iPhone and Android as the same app, everyone can add events, and the lists, the meal plan and the chores come with it. No ads on any plan.</p>
-<p>What it does not have: chat and location sharing. If you need those, pick one of the apps above that has them.</p>`,
+<p>A family chat and a family map come with it too. What it does not have: a separate chat in each event. If you need that, pick one of the apps above that has it.</p>`,
     },
   },
 ];
