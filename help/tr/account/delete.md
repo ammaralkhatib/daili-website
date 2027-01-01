@@ -21,7 +21,7 @@ Başka üyeleri olan bir ailenin sahibi misin? Önce **Yeni sahibi seç** seçen
 
 app.daili.app'te: adına, sonra **Hesabı sil** seçeneğine tıkla.
 
-Bazı yanıtlar **Bu düzeldiğinde bana bir kez e-posta atın** seçeneğini sunar.
+Bazı yanıtlarda, bu düzeldiğinde sana bir kez e-posta gönderip gönderemeyeceğimizi de sorarız.
 
 Silmek Daili Plus'ı iptal etmez: önce App Store'da, Google Play'de ya da app.daili.app'te **Faturalandırmayı yönet** bölümünde iptal et.
 

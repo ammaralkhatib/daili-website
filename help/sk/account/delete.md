@@ -21,7 +21,7 @@ Vlastníš rodinu s ďalšími členmi? Najprv ťukni na **Vybrať nového vlast
 
 Na app.daili.app: klikni na svoje meno a potom na **Vymazať účet**.
 
-Niektoré odpovede ponúkajú **Napíšte mi raz, keď to bude lepšie**.
+Pri niektorých odpovediach sa pýtame aj to, či ti môžeme raz napísať, keď to bude lepšie.
 
 Vymazanie nezruší Daili Plus: najprv ho zruš v App Store, Google Play alebo na app.daili.app cez **Spravovať fakturáciu**.
 

@@ -317,7 +317,7 @@ const WALL_EXERCISE_WHY = 'the wall screen\'s Exercise part loads the Move video
 
 /**
  * Deleting the account: the optional "why are you leaving?" answers and the
- * "Email me once when this gets better" yes that outlives the account. The
+ * "May we email you once when this gets better?" yes that outlives the account. The
  * anchor is on a <p>, invisible to the <h2> id comparison below.
  */
 const LEAVING_MUST_CONTAIN = { terms: [], privacy: ['id="leaving"', 'href="#leaving"'] };

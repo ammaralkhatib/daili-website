@@ -21,7 +21,7 @@ Du bist Eigentümer einer Familie mit weiteren Mitgliedern? Tippe zuerst auf **N
 
 Auf app.daili.app: Klick auf deinen Namen und dann auf **Konto löschen**.
 
-Bei manchen Antworten gibt es **Schreibt mir einmal, wenn das besser ist**.
+Bei manchen Antworten fragen wir auch, ob wir dir einmal schreiben dürfen, wenn das besser ist.
 
 Löschen kündigt Daili Plus nicht: Kündige es zuerst im App Store, bei Google Play oder auf app.daili.app unter **Abrechnung verwalten**.
 

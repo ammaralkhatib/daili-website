@@ -21,7 +21,7 @@ Jesteś właścicielem rodziny z innymi członkami? Najpierw dotknij **Wybierz n
 
 Na app.daili.app: kliknij swoje imię, a potem **Usuń konto**.
 
-Niektóre odpowiedzi oferują **Napiszcie do mnie raz, gdy to się poprawi**.
+Przy niektórych odpowiedziach pytamy też, czy możemy napisać do ciebie raz, gdy to się poprawi.
 
 Usunięcie konta nie anuluje Daili Plus: najpierw anuluj go w App Store, Google Play albo, na app.daili.app, w **Zarządzaj płatnościami**.
 

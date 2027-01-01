@@ -21,7 +21,7 @@ translatedFrom: 2026-12-10
 
 在 app.daili.app 上：点击你的名字，然后点击**删除账户**。
 
-某些回答会提供**有改进时给我发一次邮件**。
+选择某些回答时，我们还会问：有改进时，可不可以给你发一次邮件。
 
 删除账户不会取消 Daili Plus：请先在 App Store、Google Play，或在 app.daili.app 的**管理账单**中取消。
 

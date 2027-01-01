@@ -21,7 +21,7 @@ Deții o familie cu alți membri? Mai întâi apasă pe **Alege noul proprietar*
 
 Pe app.daili.app: dă clic pe numele tău, apoi pe **Șterge contul**.
 
-Unele răspunsuri oferă **Scrieți-mi o dată când se îmbunătățește**.
+La unele răspunsuri întrebăm și dacă îți putem scrie o dată când se îmbunătățește.
 
 Ștergerea nu anulează Daili Plus: anulează-l mai întâi din App Store, Google Play sau, pe app.daili.app, din **Gestionează facturarea**.
 

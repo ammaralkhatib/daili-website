@@ -21,7 +21,7 @@ Você é proprietário de uma família com outros membros? Primeiro toque em **E
 
 No app.daili.app: clique no seu nome e depois em **Excluir a conta**.
 
-Algumas respostas oferecem **Quero um e-mail, uma única vez, quando isso melhorar**.
+Em algumas respostas, também perguntamos se podemos enviar a você um único e-mail quando isso melhorar.
 
 Excluir não cancela o Daili Plus: cancele antes na App Store, no Google Play ou, no app.daili.app, em **Gerenciar cobrança**.
 

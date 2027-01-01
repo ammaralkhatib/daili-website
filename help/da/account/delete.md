@@ -21,7 +21,7 @@ Ejer du en familie med andre medlemmer? Tryk først på **Vælg den nye ejer**, 
 
 På app.daili.app: klik på dit navn og derefter på **Slet konto**.
 
-Nogle svar giver dig valget **Skriv til mig én gang, når det bliver bedre**.
+Ved nogle svar spørger vi også, om vi må skrive til dig én gang, når det bliver bedre.
 
 Sletning opsiger ikke Daili Plus: opsig det først i App Store, Google Play eller, på app.daili.app, under **Administrer betaling**.
 

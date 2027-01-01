@@ -7,7 +7,7 @@ keywords: delete account, remove account, close account, cancel deletion, restor
 routes: /settings/profile
 tryIt: /settings/profile
 since: 1.0.0
-updated: 2026-12-10
+updated: 2027-01-01
 order: 6
 media: account-delete
 related: account-download-data, family-roles, vault-where, account-safety
@@ -28,7 +28,7 @@ Own a family with other members? First tap **Choose the new owner**, or delete t
 
 On app.daili.app: click your name, then **Delete account**.
 
-Some answers offer **Email me once when this gets better**.
+Some answers also ask if we may email you once.
 
 Deleting doesn't cancel Daili Plus: cancel it first in the App Store, Google Play or, on app.daili.app, **Manage billing**.
 

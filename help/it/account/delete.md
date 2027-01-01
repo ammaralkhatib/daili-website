@@ -21,7 +21,7 @@ Sei proprietario di una famiglia con altri membri? Prima tocca **Scegli il nuovo
 
 Su app.daili.app: fai clic sul tuo nome, poi su **Elimina l'account**.
 
-Alcune risposte offrono **Scrivetemi una volta quando migliora**.
+Per alcune risposte chiediamo anche se possiamo scriverti una volta quando migliora.
 
 Eliminare l'account non disdice Daili Plus: disdicilo prima nell'App Store, su Google Play o, su app.daili.app, in **Gestisci fatturazione**.
 

@@ -21,7 +21,7 @@ Omistatko perheen, jossa on muitakin jäseniä? Napauta ensin **Valitse uusi omi
 
 Osoitteessa app.daili.app: napsauta nimeäsi ja sitten **Poista tili**.
 
-Joidenkin vastausten kohdalla voit valita **Lähettäkää minulle kerran sähköpostia, kun tämä paranee**.
+Joidenkin vastausten kohdalla kysymme myös, saammeko lähettää sinulle kerran sähköpostia, kun tämä paranee.
 
 Poistaminen ei peru Daili Plus -tilausta: peru se ensin App Storessa, Google Playssa tai osoitteessa app.daili.app kohdassa **Hallitse laskutusta**.
 

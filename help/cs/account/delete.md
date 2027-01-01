@@ -21,7 +21,7 @@ Jsi vlastníkem rodiny s dalšími členy? Nejdřív klepni na **Vybrat nového 
 
 Na app.daili.app: klikni na své jméno a pak na **Smazat účet**.
 
-Některé odpovědi nabízejí **Napište mi jednou, až to bude lepší**.
+U některých odpovědí se také ptáme, jestli ti můžeme jednou napsat, až to bude lepší.
 
 Smazáním se Daili Plus nezruší: nejdřív ho zruš v App Store, Google Play nebo na app.daili.app přes **Spravovat fakturaci**.
 

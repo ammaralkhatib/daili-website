@@ -21,7 +21,7 @@ En avskedsskärm visar datumen. Ångrat dig? I 30 dagar kan du logga in och tryc
 
 På app.daili.app: klicka på ditt namn och sedan på **Radera konto**.
 
-Vissa svar erbjuder **Mejla mig en gång när det här blir bättre**.
+Vid vissa svar frågar vi också om vi får mejla dig en gång när det här blir bättre.
 
 Att radera kontot säger inte upp Daili Plus: säg upp det först i App Store, Google Play eller, på app.daili.app, under **Hantera fakturering**.
 

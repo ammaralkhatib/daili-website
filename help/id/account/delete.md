@@ -21,7 +21,7 @@ Anda pemilik keluarga yang punya anggota lain? Ketuk dulu **Pilih pemilik baru**
 
 Di app.daili.app: klik nama Anda, lalu **Hapus akun**.
 
-Beberapa jawaban menawarkan **Kirimi saya email sekali saat ini membaik**.
+Pada beberapa jawaban, kami juga bertanya apakah kami boleh mengirim Anda satu email saat hal ini membaik.
 
 Menghapus akun tidak membatalkan Daili Plus: batalkan dulu di App Store, Google Play, atau di app.daili.app lewat **Kelola tagihan**.
 

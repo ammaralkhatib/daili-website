@@ -21,7 +21,7 @@ Una pantalla de despedida muestra las fechas. ¿Cambiaste de opinión? Durante 3
 
 En app.daili.app: haz clic en tu nombre y luego en **Eliminar la cuenta**.
 
-Algunas respuestas ofrecen **Quiero un correo, una sola vez, cuando esto mejore**.
+En algunas respuestas también preguntamos si podemos enviarte un solo correo cuando esto mejore.
 
 Eliminar la cuenta no cancela Daili Plus: cancélalo antes en el App Store, en Google Play o, en app.daili.app, en **Gestionar facturación**.
 

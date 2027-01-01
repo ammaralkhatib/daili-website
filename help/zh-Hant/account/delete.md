@@ -21,7 +21,7 @@ translatedFrom: 2026-12-10
 
 在 app.daili.app 上：按一下你的名字，再按一下**刪除帳號**。
 
-某些回答會提供**有改善時寄一次電子郵件給我**。
+選擇某些回答時，我們還會問：有改善時，可不可以寄一次電子郵件給你。
 
 刪除帳號不會取消 Daili Plus：請先在 App Store、Google Play，或在 app.daili.app 的**管理帳單**中取消。
 

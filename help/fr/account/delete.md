@@ -21,7 +21,7 @@ Tu es propriétaire d'une famille avec d'autres membres ? Touche d'abord **Chois
 
 Sur app.daili.app : clique sur ton nom, puis sur **Supprimer le compte**.
 
-Certaines réponses proposent **Écrivez-moi une fois quand ce sera amélioré**.
+Pour certaines réponses, nous demandons aussi si nous pouvons t'écrire une fois quand ce sera amélioré.
 
 Supprimer le compte n'annule pas Daili Plus : annule-le d'abord dans l'App Store, Google Play ou, sur app.daili.app, dans **Gérer la facturation**.
 

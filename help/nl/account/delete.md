@@ -21,7 +21,7 @@ Ben je eigenaar van een gezin met andere leden? Tik eerst op **Nieuwe eigenaar k
 
 Op app.daili.app: klik op je naam en dan op **Account verwijderen**.
 
-Bij sommige antwoorden kun je **Mail me één keer als dit beter wordt** kiezen.
+Bij sommige antwoorden vragen we ook of we je één keer mogen mailen als dit beter wordt.
 
 Verwijderen zegt Daili Plus niet op: zeg het eerst op in de App Store, Google Play of, op app.daili.app, via **Facturering beheren**.
 
