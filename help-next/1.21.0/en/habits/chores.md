@@ -36,4 +36,4 @@ Only admins add and change chores.
 
 Tap a chore: **This month** shows who did it. Its pencil opens **Edit chore**, with **Archive** and **Delete**.
 
-> Note: Everyone ticks their own; with **Take turns**, whoever's turn it is. A parent takes back a child's tick with **Not done** or the minus; the stars go back.
+> Note: Everyone ticks their own; with **Take turns**, whoever's turn it is. An admin takes back a child's tick with **Not done** or the minus; the stars go back.

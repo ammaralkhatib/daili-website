@@ -16,7 +16,7 @@ You pick colours for people, families, categories, lists, tags, customer cards, 
 
 1. Open **Settings** and tap your name at the top. Under **Your color**, you see one line of colours.
 2. Tap a colour. Or tap **All** at the end of the line to see every colour.
-3. Want a colour that isn't there? Tap **Your own color** under the colours.
+3. Want a colour that isn't there? Tap **All**, then **Your own color** under the colours.
 4. Move the two sliders, **Color** and **Dark to light**. You see at once how it looks in light and dark mode. Tap **Done**.
 5. Tap **Save**.
 

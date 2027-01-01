@@ -24,9 +24,9 @@ At the last reminder, the phone rings, also on silent, until you tap **Stop** or
 
 On iPhones with iOS 25 or older, it is a longer sound instead, and silent mode mutes it.
 
-A child can't switch off an alarm a parent set. Only for you: open the event and tap its reminder.
+A child can't switch off an alarm a parent set. Just for you? Open the event and tap its reminder.
 
-You can also switch on your own alarm on app.daili.app.
+app.daili.app can switch on your own alarm too.
 
 > Note: **The alarm is off on this phone**? Tap **Turn on**.
 

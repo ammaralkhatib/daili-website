@@ -24,6 +24,6 @@ Swipe the card to see your other tasks. That never ticks anything.
 
 All done today? daili says **That's all for today.** **One more** shows the next task.
 
-To turn it off, switch off **Calm mode** in **Settings**. Nothing gets lost. **How it works** under it shows the intro again.
+**How it works** in **Settings** shows the intro again. To turn it off, switch off **Calm mode** there. Nothing gets lost.
 
 > Note: Only for you, on this phone. It shows to-dos for you or for nobody in particular.

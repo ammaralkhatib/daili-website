@@ -22,6 +22,6 @@ related: lists-who-can-see, lists-shopping, lists-categories, lists-archive-temp
 
 ![Groceries with its ⋯ menu open. Edit is the first row and is circled.](lists-edit-in-list)
 
-Under **Who can see it**, pick **Everyone in the family**, **Chosen people** or **Only me**. Only the maker can change it. Lists not for everyone have a lock by the name, notify nobody else and stay out of the activity feed, typing suggestions, morning summary and TRMNL screen.
+Under **Who can see it**, pick **Everyone in the family**, **Chosen people** or **Only me**. Only the maker can change it. Lists not for everyone have a lock by the name, notify nobody else and stay out of the activity feed, typing suggestions, morning summary and TRMNL screen. Only their maker deletes them.
 
 > Note: A deleted list is gone for everyone, with all its items. Others' private tasks in it are kept: each of them gets a private list with the same name.

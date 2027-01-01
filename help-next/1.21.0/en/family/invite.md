@@ -16,7 +16,7 @@ tipBody: Invite your partner. You both see the same calendar and lists.
 tipSkipIf: hasOtherLoginMember
 tipPriority: 90
 ---
-1. On Home, tap **Family**. Your code shows under **Invite member**.
+1. On Home, tap **Family**. Only admins see **Invite member**.
 2. Tap **Invite member**.
 3. Share the code under **Share this code**, show the QR code, or tap **Share link**.
 4. They open daili, tap **Join a family or group**, then type the code, paste the link or tap **Scan QR code**. New? After installing, they tap the link again.

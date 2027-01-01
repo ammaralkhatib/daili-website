@@ -12,7 +12,7 @@ order: 11
 mediaPending: the voice sheet with I found this and three found events
 related: start-voice-commands, calendar-search, lists-steps
 ---
-Instead of searching, just ask.
+Don't search, just ask.
 
 1. On Home, tap the microphone next to **+**.
 2. Ask, like "When is the dentist?", "What is on Saturday?" or "Search for the plumber".
@@ -25,4 +25,4 @@ Could it be an event or a to-do, like "Tyre change on Friday"? daili asks **Even
 
 Name the steps, and they go into one to-do: "Plan the party with the steps invitations, decoration and music".
 
-> Note: A question that finds something counts as one of your voice commands for the day. One that finds nothing does not.
+> Note: The microphone is for adults. A question that finds something counts as one of your voice commands for the day. One that finds nothing does not.

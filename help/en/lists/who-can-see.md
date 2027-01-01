@@ -20,10 +20,10 @@ A to-do or shopping list can be for the whole family, for some people, or just f
 4. For **Chosen people**, tick the people, then tap **Done**.
 5. Tap **Create**.
 
-Later: tap **⋯** on the list, then **Edit**, change **Who can see it** and tap **Save**. Only the person who made the list can change this or delete the list.
+Later: tap **⋯** on the list, then **Edit**, change **Who can see it** and tap **Save**. Only its maker can change this. If the list is not for everyone, only they can delete it.
 
 Nobody else sees the list, not even its name. Tasks given to people who can't see it any more lose their person; daili asks first.
 
-Children without a login can't be ticked (**No account yet**), but you can still give them tasks.
+Children without a login can't be ticked (**No account yet**), but can get tasks.
 
 > Note: Stock lists only have the **Only me** switch. A wish list is set under **For whom?**

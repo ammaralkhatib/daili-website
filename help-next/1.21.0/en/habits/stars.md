@@ -12,7 +12,7 @@ media: habits-buddy
 order: 6
 related: habits-rewards, habits-take-stars, habits-chores, habits-tick
 ---
-A finished habit day or chore earns the stars a parent set.
+A finished habit day or chore earns the stars set for it.
 
 1. Stars count from up to 5 finished habits a day per person. More still count, without stars. Chores come on top.
 2. Rest days and private habits: none.
@@ -28,4 +28,4 @@ With **Game look** on, your buddy hops at the bottom of the screen when you tick
 
 ![The All done for today! card with the bunny, 4 done · +2 stars today and Yay!](habits-all-done)
 
-> Note: Everyone picks their own buddy; a parent picks for a child without a login and can switch anyone's game look.
+> Note: Everyone picks their own buddy; an admin picks for a child without a login and can switch anyone's game look.

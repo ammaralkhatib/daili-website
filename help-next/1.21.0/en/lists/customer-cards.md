@@ -13,7 +13,7 @@ order: 13
 related: lists-shopping, lists-stock, lists-customer-card-look
 ---
 1. On Home, tap **Shopping**. Your cards are above the lists. Tap **All** next to **Customer cards**, then **+**. No card yet? Tap **Add a customer card**.
-2. Tap **Scan**, **Photo** or **Type number**. Daili reads the code from a photo and keeps the photo with the card.
+2. Tap **Scan**, **Photo** or **Type number**. daili reads the code from a photo and keeps the photo with the card.
 3. Type the **Shop name** and tap **Save**.
 
 The card button at the top of every shopping and stock list opens them too.

@@ -23,6 +23,6 @@ First time: tap **Continue**, allow the microphone, hold again.
 
 **Find them:** tap the chat's name, then **Photos and files**. Voice messages are not in there.
 
-**Make room:** under **Files**, tap **Newest**, pick **Biggest**. A file's **⋯** has **Delete for everyone** (your own; parents: any).
+**Make room:** under **Files**, tap **Newest**, pick **Biggest**. A file's **⋯** has **Delete for everyone** (your own; admins: any).
 
 > Note: Both are locked like messages and stay until deleted. Files: 100 MB a day to send, 2 GB kept per family.
