@@ -5,7 +5,7 @@ summary: Katso sää sijainnissasi tai valitsemassasi kaupungissa, ja lisää se
 keywords: sää, sääennuste, sade, lämpötila, sijainti, kaupunki, tuuli, uv, auringonnousu, auringonlasku, päivän kooste, tunneittain
 tipTitle: Sää näkyy Tänään-näkymässä
 tipBody: Katso päivän sää ja milloin sade alkaa, sijainnissasi tai valitsemassasi kaupungissa.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Napauta aloitusnäytöllä yläreunan säätä tai kohtaa **Sää**. Valitse ensimmäisellä kerralla **Käytä sijaintiani** tai **Valitse kaupunki**.
 

@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Google 색상과 카테고리
 summary: Google에서 색을 지정한 일정은 daili에서도 그 색을 유지해요. Google 색상에 내 카테고리를 붙일 수 있어요.
 keywords: google 색상, 구글 색상, 일정 색상, 색상, 색, 카테고리, 라벤더, 세이지, 토마토, 구글 캘린더, google
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Google 캘린더에서 색을 지정한 일정은 daili에서도 그 색을 유지해요. 자체 색이 없는 일정은 캘린더 색을 그대로 유지해요.
 
@@ -18,4 +18,4 @@ Google 캘린더에서 색을 지정한 일정은 daili에서도 그 색을 유�
 
 Google에서 색을 바꾸면 다음 동기화 때 daili도 따라 바뀌어요. daili는 Google의 색을 절대 바꾸지 않아요. 카테고리를 삭제하면 그 일정은 다시 Google 색상으로 돌아가요.
 
-app.daili.app에서는 색과 카테고리를 볼 수 있어요. 연결은 휴대폰 앱에서 해요.
+app.daili.app에서도 보고 연결할 수 있어요.

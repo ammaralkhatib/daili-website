@@ -1,9 +1,9 @@
 ---
 id: lists-stock
-title: Daftar stok: yang selalu ada di rumah
-summary: Ketuk yang hampir habis dan barangnya masuk ke daftar belanja. Centang di sana dan barangnya tersedia lagi.
-keywords: stok, daftar stok, lemari dapur, persediaan, hampir habis, habis, di rumah, isi ulang, simpan di stok, tempel
-translatedFrom: 2026-12-23
+title: Daftar stok: persediaan di rumah
+summary: Ketuk yang hampir habis dan itu masuk ke daftar belanja. Centang di sana dan stoknya tersedia lagi.
+keywords: stok, daftar stok, dapur, persediaan, hampir habis, habis, di rumah, isi ulang, simpan di stok, tempel
+translatedFrom: 2027-01-02
 ---
 Daftar stok berisi barang yang selalu Anda simpan di rumah.
 
@@ -18,6 +18,6 @@ Dari daftar belanja: ketuk barang dan nyalakan **Simpan di stok**.
 
 Semua orang yang bisa melihat daftar stok melihat barangnya dan apa yang ditambahkannya ke daftar belanja. **Hanya saya** membuat daftar stok hanya untuk Anda.
 
-Tanpa internet, Anda tetap bisa mengetuk dan menambah barang.
+Tanpa internet, Anda tetap bisa mengetuk, menambah, dan mengubah barang.
 
 > Note: Orang dengan versi daili yang lebih lama perlu memperbarui untuk melihat daftar stok.

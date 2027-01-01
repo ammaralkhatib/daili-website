@@ -3,7 +3,7 @@ id: account-delete
 title: Hapus akun Anda (dan berubah pikiran dalam 30 hari)
 summary: Akun Anda dihapus permanen setelah 30 hari. Sebelum itu, masuk lagi atau tautan di email kami bisa memulihkannya.
 keywords: hapus akun, buang akun, tutup akun, batalkan penghapusan, pulihkan akun, 30 hari, berhenti pakai daili, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Ingin data Anda? Unduh dulu.
 

@@ -3,7 +3,7 @@ id: lists-stock
 title: Liste de stoc: ce ții acasă
 summary: Apasă pe ce se termină și ajunge pe lista de cumpărături. Bifează-l acolo și e din nou în stoc.
 keywords: stoc, listă de stoc, cămară, provizii, se termină, epuizat, acasă, reaprovizionare, ține în stoc, lipește
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 O listă de stoc ține ce ai mereu acasă.
 
@@ -18,6 +18,6 @@ Dintr-o listă de cumpărături: apasă pe un articol și pornește **Ține în 
 
 Oricine vede o listă de stoc îi vede articolele și ce adaugă pe lista de cumpărături. Cu **Doar eu**, păstrezi lista de stoc doar pentru tine.
 
-Fără internet poți încă să apeși și să adaugi articole.
+Fără internet poți încă să apeși, să adaugi și să modifici articole.
 
 > Note: Cine are o versiune mai veche de daili trebuie s-o actualizeze ca să vadă listele de stoc.

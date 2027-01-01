@@ -3,7 +3,7 @@ id: lists-stock
 title: Listes de stock : ce que tu as à la maison
 summary: Touche ce qui s'épuise : ça passe sur ta liste de courses. Coche-le là-bas et il est de nouveau en stock.
 keywords: stock, liste de stock, garde-manger, provisions, bientôt épuisé, épuisé, à la maison, racheter, garder en stock, coller
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Une liste de stock contient ce que tu as toujours à la maison.
 
@@ -18,6 +18,6 @@ Depuis une liste de courses : touche un article et active **Garder en stock**.
 
 Tous ceux qui voient une liste de stock voient ses articles et ce qu'elle ajoute à la liste de courses. **Moi seul** la garde pour toi.
 
-Sans Internet, tu peux quand même toucher et ajouter des articles.
+Sans Internet, tu peux quand même toucher, ajouter et modifier des articles.
 
 > Note: Avec une version plus ancienne de daili, il faut mettre l'app à jour pour voir les listes de stock.

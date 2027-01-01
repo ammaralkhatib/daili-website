@@ -5,7 +5,7 @@ summary: Se vädret där du är eller för en stad du väljer, och lägg till de
 keywords: väder, väderprognos, prognos, regn, temperatur, plats, stad, vind, uv, soluppgång, daglig sammanfattning, timme för timme
 tipTitle: Vädret finns på I dag
 tipBody: Se dagens väder och när regnet kommer, där du är eller för en stad du väljer.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Tryck på vädret högst upp på startskärmen eller på **Väder**. Första gången trycker du på **Använd min plats** eller **Välj en stad**.
 

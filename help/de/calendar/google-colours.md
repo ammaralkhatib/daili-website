@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Google-Farben und Kategorien
 summary: Termine, die du in Google eingefärbt hast, behalten ihre Farbe in daili. Du kannst einer Google-Farbe eine deiner Kategorien geben.
 keywords: google farbe, google color, terminfarbe, farbe, color, kategorie, lavendel, salbei, tomate, google kalender
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Termine, die du in Google Kalender eingefärbt hast, behalten diese Farbe in daili. Termine ohne eigene Farbe behalten die Farbe ihres Kalenders.
 
@@ -18,4 +18,4 @@ Das gilt für die ganze Familie, und alle in der Familie können es ändern.
 
 Änderst du eine Farbe in Google, folgt daili bei der nächsten Synchronisierung. daili ändert nie Farben in Google. Löschst du eine Kategorie, bekommen ihre Termine wieder ihre Google-Farbe.
 
-Auf app.daili.app siehst du die Farben und Kategorien. Zuordnen kannst du sie in der Handy-App.
+Auf app.daili.app kannst du sie auch ansehen und zuordnen.

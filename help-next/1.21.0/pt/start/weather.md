@@ -5,7 +5,7 @@ summary: Veja o tempo onde você está ou em uma cidade que escolher, e adicione
 keywords: tempo, previsão do tempo, chuva, temperatura, localização, cidade, vento, uv, nascer do sol, pôr do sol, resumo do dia, por hora
 tipTitle: O tempo está em Hoje
 tipBody: Veja o tempo de hoje e quando vai chover, onde você está ou em uma cidade que você escolher.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Na tela inicial, toque no tempo no alto ou em **Tempo**. Na primeira vez, toque em **Usar minha localização** ou **Escolher uma cidade**.
 

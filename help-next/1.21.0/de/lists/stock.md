@@ -3,7 +3,7 @@ id: lists-stock
 title: Vorratslisten: was du zu Hause hast
 summary: Tippe an, was knapp wird, und es kommt auf die Einkaufsliste. Hakst du es dort ab, ist es wieder vorrätig.
 keywords: vorrat, vorratsliste, vorratsschrank, wird knapp, leer, zu hause, nachkaufen, im vorrat behalten, einfügen
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Eine Vorratsliste enthält, was du immer zu Hause hast.
 
@@ -18,6 +18,6 @@ Aus einer Einkaufsliste: Tippe auf einen Eintrag und schalte **Im Vorrat behalte
 
 Alle, die eine Vorratsliste sehen können, sehen ihre Einträge und was sie auf die Einkaufsliste setzt. Mit **Nur ich** behältst du sie für dich.
 
-Ohne Internet kannst du trotzdem antippen und Einträge hinzufügen.
+Ohne Internet kannst du trotzdem antippen, Einträge hinzufügen und ändern.
 
 > Note: Wer eine ältere Version von daili hat, muss die App aktualisieren, um Vorratslisten zu sehen.

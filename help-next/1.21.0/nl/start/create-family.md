@@ -3,7 +3,7 @@ id: start-create-family
 title: Je gezin of groep aanmaken
 summary: Begin een nieuw gezin of een nieuwe groep, zodat iedereen één agenda en dezelfde lijsten deelt.
 keywords: gezin aanmaken, nieuw gezin, beginnen, instellen, groep, huishouden, gezinsnaam, kleur, familie, foto
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 Na het inloggen vraagt daili of je een gezin of groep wilt aanmaken, of je bij een bestaande wilt aansluiten.
 
@@ -15,11 +15,11 @@ Na het inloggen vraagt daili of je een gezin of groep wilt aanmaken, of je bij e
 
 Je eerste gezin? Dan vraagt daili: **Waarvoor wil je Daili gebruiken?** Kies wat het startscherm toont en tik op **Doorgaan**, of op **Overslaan**.
 
-Jij bent nu de eigenaar. Het uitnodigingsscherm opent één keer, zodat je de anderen kunt uitnodigen of op **Later** kunt tikken.
+Jij bent nu de eigenaar. daili kiest de kleur van het gezin; wijzig die in **Gezin bewerken**. Het uitnodigingsscherm opent één keer, zodat je anderen kunt uitnodigen of op **Later** kunt tikken.
 
-De week begint op de gebruikelijke dag van je land en toont de feestdagen daar. Je wijzigt beide in **Agenda** → tandwiel → **Week begint op** en **Feestdagen**.
+Het begin van de week en de feestdagen volgen je land. Wijzig ze in **Agenda** → tandwiel.
 
-Nieuw account? Dan komt er eerst één stap: **Hoi! Wie ben jij?** Kies je foto en controleer je naam. Tik op **Doorgaan**, of op **Overslaan**.
+Nieuw account? Dan komt er eerst één stap: **Hoi! Wie ben jij?** Controleer je naam en kies onder **Jouw kleur** een kleur en een foto. Tik op **Doorgaan**, of op **Overslaan**.
 
 ![De stap Hoi! Wie ben jij?, met een gekozen foto en de naam ingevuld.](start-you-step)
 

@@ -5,7 +5,7 @@ summary: Vois la météo là où tu es ou pour une ville de ton choix, et ajoute
 keywords: météo, prévisions, pluie, température, position, ville, vent, uv, lever du soleil, coucher du soleil, résumé quotidien, heure par heure
 tipTitle: La météo est sur Aujourd'hui
 tipBody: Vois la météo du jour et quand la pluie arrive, là où tu es ou pour une ville de ton choix.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Sur l'écran d'accueil, touche la météo en haut ou **Météo**. La première fois, touche **Utiliser ma position** ou **Choisir une ville**.
 

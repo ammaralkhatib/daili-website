@@ -3,7 +3,7 @@ id: lists-stock
 title: Seznamy zásob: co máš doma
 summary: Klepni na to, co dochází, a skočí to na nákupní seznam. Tam to odškrtni a je to zase doma.
 keywords: zásoby, seznam zásob, spíž, dochází, došlo, doma, doplnit, držet v zásobách, vložit
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Seznam zásob drží to, co máš doma vždycky.
 
@@ -18,6 +18,6 @@ Z nákupního seznamu: klepni na položku a zapni **Držet v zásobách**.
 
 Každý, kdo seznam zásob vidí, vidí jeho položky i to, co přidává na nákupní seznam. S **Jen já** si seznam necháš pro sebe.
 
-Bez internetu můžeš pořád klepat a přidávat položky.
+Bez internetu můžeš pořád klepat, přidávat a měnit položky.
 
 > Note: Kdo má starší verzi daili, musí ji aktualizovat, aby seznamy zásob viděl.

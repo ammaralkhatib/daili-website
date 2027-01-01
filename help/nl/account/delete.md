@@ -3,7 +3,7 @@ id: account-delete
 title: Je account verwijderen (en binnen 30 dagen van gedachten veranderen)
 summary: Je account wordt na 30 dagen definitief verwijderd. Tot dan haal je het terug door in te loggen of via de link in onze e-mail.
 keywords: account verwijderen, account opheffen, account sluiten, verwijdering annuleren, account herstellen, 30 dagen, daili verlaten, avg
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Wil je je gegevens? Download ze eerst.
 

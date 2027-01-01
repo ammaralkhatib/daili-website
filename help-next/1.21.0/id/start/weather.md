@@ -1,11 +1,11 @@
 ---
 id: start-weather
 title: Cuaca di Hari ini, Beranda, dan layar Cuaca
-summary: Lihat cuaca di tempat Anda atau di kota pilihan, dan tambahkan ke ringkasan harian Anda.
+summary: Lihat cuaca di tempat Anda atau kota pilihan, dan tambahkan ke ringkasan harian.
 keywords: cuaca, prakiraan, hujan, suhu, lokasi, kota, angin, uv, matahari terbit, matahari terbenam, ringkasan harian, per jam
 tipTitle: Cuaca ada di Hari ini
-tipBody: Lihat cuaca hari ini dan kapan hujan datang, di tempat Anda atau di kota pilihan.
-translatedFrom: 2026-12-23
+tipBody: Lihat cuaca hari ini dan kapan hujan, di tempat Anda atau kota pilihan.
+translatedFrom: 2027-01-02
 ---
 Di Beranda, ketuk cuaca di bagian atas atau **Cuaca**. Pertama kali, ketuk **Gunakan lokasiku** atau **Pilih kota**.
 

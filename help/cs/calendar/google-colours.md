@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Barvy Google a kategorie
 summary: Události, kterým dáš barvu v Googlu, si ji v daili nechají. Barvě Google můžeš přiřadit jednu ze svých kategorií.
 keywords: barva google, google color, barva události, barva, kategorie, levandule, šalvěj, rajče, google kalendář, google
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Události, kterým dáš barvu v Google Kalendáři, si tu barvu v daili nechají. Události bez vlastní barvy si nechají barvu svého kalendáře.
 
@@ -18,4 +18,4 @@ Platí to pro celou rodinu a změnit to může kdokoli z rodiny.
 
 Když změníš barvu v Googlu, daili ji při další synchronizaci převezme. daili v Googlu nikdy barvy nemění. Když smažeš kategorii, její události dostanou zpátky svou barvu Google.
 
-Na app.daili.app vidíš barvy a kategorie. Přiřadit je můžeš v aplikaci v telefonu.
+Na app.daili.app je taky uvidíš a můžeš přiřadit.

@@ -3,7 +3,7 @@ id: account-delete
 title: Dein Konto löschen (und es dir innerhalb von 30 Tagen anders überlegen)
 summary: Dein Konto wird nach 30 Tagen endgültig gelöscht. Bis dahin holst du es per Anmeldung oder mit dem Link in unserer E-Mail zurück.
 keywords: konto löschen, konto entfernen, konto schließen, löschung abbrechen, konto wiederherstellen, 30 tage, daili verlassen, dsgvo
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Du willst deine Daten? Lade sie vorher herunter.
 

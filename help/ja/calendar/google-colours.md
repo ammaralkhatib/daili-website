@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Googleの色とカテゴリ
 summary: Googleで色を付けた予定は、dailiでもその色のままです。Googleの色に自分のカテゴリを付けることもできます。
 keywords: googleの色, google 色, 予定の色, 色, カラー, カテゴリ, ラベンダー, セージ, トマト, googleカレンダー, google
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Googleカレンダーで色を付けた予定は、dailiでもその色のままです。独自の色がない予定は、カレンダーの色のままです。
 
@@ -18,4 +18,4 @@ Googleカレンダーで色を付けた予定は、dailiでもその色のまま
 
 Googleで色を変えると、次の同期でdailiにも反映されます。dailiがGoogleの色を変えることはありません。カテゴリを削除すると、その予定はGoogleの色に戻ります。
 
-app.daili.appでは色とカテゴリを見られます。割り当てはスマホのアプリで行います。
+app.daili.appでも、色を見て割り当てることができます。

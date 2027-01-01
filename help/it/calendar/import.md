@@ -3,7 +3,7 @@ id: calendar-import
 title: Importare un file di calendario (.ics)
 summary: Copia eventi e attività da un file .ics nel calendario della famiglia. Scegli tu quali.
 keywords: importare, ics, ical, file calendario, calendario scolastico, club, associazione, copiare eventi, allegato, file
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Hai ricevuto un file di calendario (.ics) dalla scuola o da un club? daili ne copia gli eventi una volta nel calendario della famiglia.
 
@@ -16,4 +16,4 @@ Oppure condividi il file con daili da Mail o File, oppure su Android aprilo con 
 
 Gli eventi passati e le attività completate restano fuori. Le voci che hai già partono senza spunta. Le attività finiscono nella lista che scegli sotto **Aggiungi a**.
 
-> Note: Il file viene letto su questo telefono e non viene caricato. L'importazione funziona nell'app del telefono, non sul web.
+> Note: Il file viene letto sul tuo telefono, o nel browser su app.daili.app, e non viene caricato.

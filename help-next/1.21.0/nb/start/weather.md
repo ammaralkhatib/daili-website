@@ -5,7 +5,7 @@ summary: Se været der du er eller for en by du velger, og legg det til i den da
 keywords: vær, værmelding, regn, temperatur, posisjon, by, vind, uv, soloppgang, solnedgang, daglig oppsummering, time for time
 tipTitle: Været står på I dag
 tipBody: Se dagens vær og når regnet kommer, der du er eller for en by du velger.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Trykk på været øverst på startskjermen eller på **Vær**. Første gang trykker du på **Bruk posisjonen min** eller **Velg en by**.
 

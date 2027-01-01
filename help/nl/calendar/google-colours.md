@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Google-kleuren en categorieën
 summary: Afspraken die je in Google een kleur hebt gegeven, houden die kleur in daili. Je kunt een Google-kleur een van je categorieën geven.
 keywords: google kleur, google color, afspraakkleur, kleur, color, categorie, lavendel, salie, tomaat, google agenda
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Afspraken die je in Google Agenda een kleur hebt gegeven, houden die kleur in daili. Afspraken zonder eigen kleur houden de kleur van hun agenda.
 
@@ -18,4 +18,4 @@ Dit geldt voor het hele gezin, en iedereen in het gezin kan het wijzigen.
 
 Wijzig je een kleur in Google, dan volgt daili bij de volgende synchronisatie. daili wijzigt nooit kleuren in Google. Verwijder je een categorie, dan krijgen de afspraken ervan hun Google-kleur terug.
 
-Op app.daili.app zie je de kleuren en categorieën. Koppelen doe je in de app op je telefoon.
+Op app.daili.app kun je ze ook zien en koppelen.

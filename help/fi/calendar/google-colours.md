@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Google-värit ja luokat
 summary: Googlessa väritetyt tapahtumat säilyttävät värinsä dailissa. Voit antaa Google-värille yhden luokistasi.
 keywords: google-väri, google color, tapahtuman väri, väri, color, luokka, kategoria, laventeli, salvia, tomaatti, google-kalenteri
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Tapahtumat, jotka väritit Google Kalenterissa, säilyttävät värinsä dailissa. Tapahtumat, joilla ei ole omaa väriä, säilyttävät kalenterinsa värin.
 
@@ -18,4 +18,4 @@ Tämä koskee koko perhettä, ja kuka tahansa perheessä voi muuttaa sitä.
 
 Kun muutat väriä Googlessa, daili päivittyy seuraavassa synkronoinnissa. daili ei koskaan muuta värejä Googlessa. Kun poistat luokan, sen tapahtumat saavat Google-värinsä takaisin.
 
-app.daili.app-sivulla näet värit ja luokat. Yhdistät ne puhelimen sovelluksessa.
+app.daili.app-sivulla voit myös nähdä ja yhdistää ne.

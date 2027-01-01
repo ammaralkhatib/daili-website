@@ -3,7 +3,7 @@ id: account-delete
 title: Excluir sua conta (e mudar de ideia em até 30 dias)
 summary: Sua conta é excluída para sempre depois de 30 dias. Até lá, entrar de novo ou o link do nosso e-mail traz ela de volta.
 keywords: excluir conta, apagar conta, encerrar conta, cancelar exclusão, recuperar conta, 30 dias, sair do daili, lgpd
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Quer seus dados? Baixe eles primeiro.
 

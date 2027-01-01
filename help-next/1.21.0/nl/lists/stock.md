@@ -3,7 +3,7 @@ id: lists-stock
 title: Voorraadlijsten: wat je in huis hebt
 summary: Tik op wat bijna op is en het komt op je boodschappenlijst. Vink het daar af en het is weer op voorraad.
 keywords: voorraad, voorraadlijst, bijna op, op, in huis, bijkopen, op voorraad houden, provisiekast, plakken
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Op een voorraadlijst staat wat je altijd in huis hebt.
 
@@ -18,6 +18,6 @@ Vanuit een boodschappenlijst: tik op een item en zet **Op voorraad houden** aan.
 
 Iedereen die een voorraadlijst kan zien, ziet de items en wat de lijst op de boodschappenlijst zet. Met **Alleen ik** houd je hem voor jezelf.
 
-Zonder internet kun je nog steeds tikken en items toevoegen.
+Zonder internet kun je nog steeds tikken en items toevoegen en wijzigen.
 
 > Note: Wie een oudere versie van daili heeft, moet de app bijwerken om voorraadlijsten te zien.

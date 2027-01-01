@@ -3,7 +3,7 @@ id: lists-stock
 title: Liste delle scorte: quello che hai in casa
 summary: Tocca ciò che sta finendo e va sulla lista della spesa. Spuntalo lì e torna disponibile.
 keywords: scorte, lista delle scorte, dispensa, sta finendo, finito, in casa, ricomprare, tieni nelle scorte, incollare
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Una lista delle scorte contiene quello che tieni sempre in casa.
 
@@ -18,6 +18,6 @@ Da una lista della spesa: tocca un elemento e attiva **Tieni nelle scorte**.
 
 Chi può vedere una lista delle scorte vede i suoi elementi e ciò che aggiunge alla lista della spesa. **Solo io** la tiene per te.
 
-Senza internet puoi comunque toccare e aggiungere elementi.
+Senza internet puoi comunque toccare, aggiungere e modificare elementi.
 
 > Note: Chi ha una versione più vecchia di daili deve aggiornarla per vedere le liste delle scorte.

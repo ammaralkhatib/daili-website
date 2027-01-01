@@ -3,13 +3,13 @@ id: start-features
 title: Vælg, hvad du ser på startskærmen
 summary: Vælg de funktioner, din familie bruger. Du kan ændre dit valg når som helst.
 keywords: funktioner, vælg, startskærm, felter, opsætning, første trin, slå fra, cyklus, hvad skal jeg bruge
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
-Lige efter du har oprettet eller tilmeldt dig din første familie, spørger daili **Hvad vil du bruge Daili til?** Alle kort har flueben fra start.
+Lige efter du har oprettet eller tilmeldt dig din første familie, spørger daili **Hvad vil du bruge Daili til?** Alle kort har flueben fra start, undtagen **Rolig tilstand**. Sæt flueben ved det, så viser startskærmen én opgave ad gangen.
 
 1. Tryk på et kort for at læse om det.
 2. Tryk på et korts boks for at slå det fra, eller til igen.
-3. Tryk på **Fortsæt**. Eller tryk på **Spring over** for at beholde alt.
+3. Tryk på **Fortsæt**. Eller tryk på **Spring over** for at beholde alt; rolig tilstand forbliver slået fra.
 
 Kalender og Familie er ikke på listen; de bliver på startskærmen. Du kan ændre dit valg når som helst i **Indstillinger** → **Udseende og sprog** → **Startskærm**.
 

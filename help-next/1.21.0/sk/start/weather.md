@@ -5,7 +5,7 @@ summary: Pozri si počasie tam, kde si, alebo pre mesto, ktoré si vyberieš, a 
 keywords: počasie, predpoveď, dážď, teplota, poloha, mesto, vietor, uv, východ slnka, západ slnka, denný prehľad, po hodinách
 tipTitle: Počasie nájdeš v Dnes
 tipBody: Pozri si dnešné počasie a kedy príde dážď, tam, kde si, alebo pre mesto, ktoré si vyberieš.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Na domovskej obrazovke ťukni na počasie navrchu alebo na **Počasie**. Prvýkrát ťukni na **Použiť moju polohu** alebo **Vybrať mesto**.
 

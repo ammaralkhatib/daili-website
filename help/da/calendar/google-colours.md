@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Google-farver og kategorier
 summary: Begivenheder, du har farvet i Google, beholder farven i daili. Du kan give en Google-farve en af dine kategorier.
 keywords: google farve, google color, begivenhedsfarve, farve, color, kategori, lavendel, salvie, tomat, google kalender
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Begivenheder, du har farvet i Google Kalender, beholder farven i daili. Begivenheder uden egen farve beholder kalenderens farve.
 
@@ -18,4 +18,4 @@ Det gælder for hele familien, og alle i familien kan ændre det.
 
 Ændrer du en farve i Google, følger daili med ved næste synkronisering. daili ændrer aldrig farver i Google. Sletter du en kategori, får dens begivenheder deres Google-farve tilbage.
 
-På app.daili.app ser du farverne og kategorierne. Du tilknytter dem i telefonappen.
+På app.daili.app kan du også se og tilknytte dem.

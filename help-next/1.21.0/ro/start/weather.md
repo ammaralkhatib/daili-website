@@ -5,7 +5,7 @@ summary: Vezi vremea acolo unde ești sau pentru un oraș ales de tine și adaug
 keywords: vremea, prognoză, ploaie, temperatură, locație, oraș, vânt, uv, răsărit, apus, rezumat zilnic, pe ore
 tipTitle: Vremea e pe Azi
 tipBody: Vezi vremea de azi și când vine ploaia, acolo unde ești sau pentru un oraș ales de tine.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Pe ecranul principal, apasă pe vremea din partea de sus sau pe **Vremea**. Prima dată, apasă pe **Folosește locația mea** sau pe **Alege un oraș**.
 

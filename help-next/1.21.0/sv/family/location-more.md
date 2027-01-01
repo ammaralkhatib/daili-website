@@ -3,11 +3,11 @@ id: family-location-more
 title: Ändra platser och regler, och välj vem som ser dig
 summary: Redigera eller ta bort platser och regler för ”Inte där senast”, välj vilka familjer som ser dig och spara batteri.
 keywords: ändra plats, ta bort plats, ta bort regel, inte där senast, dela med, vilken familj, spara batteri, platsdelning
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 ![Skärmen Platser. De sparade platserna är inringade.](family-location-more)
 
-1. Tryck på **Familjekarta** på startskärmen och sedan på nålen högst upp till höger.
+1. Tryck på **Familjekarta** på startskärmen och sedan på nålen med ett plus högst upp.
 2. Tryck på en plats, ändra den och tryck på **Spara**, eller tryck på **Ta bort plats**.
 3. Tryck på **Inte där senast …** och sedan på en regel. Ändra den eller tryck på **Ta bort regel**.
 4. Under **Inställningar** → **Platsdelning** använder du reglagen under **Dela med**.

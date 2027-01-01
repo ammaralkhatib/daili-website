@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Warna Google dan kategori
 summary: Acara yang Anda beri warna di Google tetap memakai warna itu di daili. Anda bisa memberi sebuah warna Google salah satu kategori Anda.
 keywords: warna google, google, warna acara, warna, kategori, lavender, sage, tomat, google calendar, kalender google
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Acara yang Anda beri warna di Google Calendar tetap memakai warna itu di daili. Acara tanpa warna sendiri tetap memakai warna kalendernya.
 
@@ -18,4 +18,4 @@ Ini berlaku untuk seluruh keluarga, dan siapa pun di keluarga bisa mengubahnya.
 
 Ubah warna di Google, dan daili mengikutinya pada sinkronisasi berikutnya. daili tidak pernah mengubah warna di Google. Hapus sebuah kategori, dan acaranya kembali ke warna Google-nya.
 
-Di app.daili.app Anda bisa melihat warna dan kategori. Mencocokkannya dilakukan di aplikasi ponsel.
+Di app.daili.app Anda juga bisa melihat dan mencocokkannya.

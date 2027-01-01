@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Kolory Google i kategorie
 summary: Wydarzenia, którym nadasz kolor w Google, zachowują go w daili. Możesz przypisać kolorowi Google jedną ze swoich kategorii.
 keywords: kolor google, google color, kolor wydarzenia, kolor, kategoria, lawenda, szałwia, pomidor, kalendarz google, google
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Wydarzenia, którym nadasz kolor w Kalendarzu Google, zachowują ten kolor w daili. Wydarzenia bez własnego koloru zachowują kolor swojego kalendarza.
 
@@ -18,4 +18,4 @@ To dotyczy całej rodziny i każdy w rodzinie może to zmienić.
 
 Gdy zmienisz kolor w Google, daili dostosuje się przy następnej synchronizacji. daili nigdy nie zmienia kolorów w Google. Gdy usuniesz kategorię, jej wydarzenia odzyskają swój kolor Google.
 
-Na app.daili.app widzisz kolory i kategorie. Przypisujesz je w aplikacji na telefonie.
+Na app.daili.app też możesz je zobaczyć i przypisać.

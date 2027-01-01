@@ -5,7 +5,7 @@ summary: Guarda il meteo dove sei o per una città che scegli, e aggiungilo al t
 keywords: meteo, previsioni, pioggia, temperatura, posizione, città, vento, uv, alba, tramonto, riepilogo giornaliero, ora per ora
 tipTitle: Il meteo è su Oggi
 tipBody: Guarda il meteo di oggi e quando arriva la pioggia, dove sei o per una città che scegli.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Nella schermata iniziale, tocca il meteo in alto o **Meteo**. La prima volta, tocca **Usa la mia posizione** o **Scegli una città**.
 

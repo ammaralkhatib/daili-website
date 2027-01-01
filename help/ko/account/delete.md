@@ -3,7 +3,7 @@ id: account-delete
 title: 계정 삭제하기 (30일 안에는 취소할 수 있어요)
 summary: 계정은 30일 뒤에 완전히 삭제돼요. 그때까지는 로그인하거나 이메일의 링크로 되살릴 수 있어요.
 keywords: 계정 삭제, 계정 지우기, 탈퇴, 회원 탈퇴, 삭제 취소, 계정 복구, 30일, daili 그만두기, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 데이터가 필요한가요? 먼저 내려받으세요.
 

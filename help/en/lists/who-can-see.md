@@ -24,6 +24,6 @@ Later: tap **⋯** on the list, then **Edit**, change **Who can see it** and tap
 
 Nobody else sees the list, not even its name. Tasks given to people who can't see it any more lose their person; daili asks first.
 
-Children without a login can't be ticked (**No account yet**), but can get tasks.
+Children without a login can't be chosen (**No account yet**), but can get tasks.
 
 > Note: Stock lists only have the **Only me** switch. A wish list is set under **For whom?**

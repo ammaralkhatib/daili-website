@@ -3,7 +3,7 @@ id: account-delete
 title: Radera ditt konto (och ångra dig inom 30 dagar)
 summary: Ditt konto raderas för gott efter 30 dagar. Fram till dess får du tillbaka det genom att logga in eller via länken i vårt mejl.
 keywords: radera konto, ta bort konto, stänga konto, avbryta radering, återställa konto, 30 dagar, lämna daili, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Vill du ha dina uppgifter? Ladda ner dem först.
 

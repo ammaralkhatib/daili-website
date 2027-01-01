@@ -3,7 +3,7 @@ id: calendar-import
 title: Takvim dosyası (.ics) içe aktar
 summary: Bir .ics dosyasındaki etkinlikleri ve görevleri aile takvimine kopyala. Hangilerini alacağını sen seçersin.
 keywords: içe aktar, ics, ical, takvim dosyası, okul takvimi, kulüp, etkinlikleri kopyala, ek, dosya
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Okuldan ya da bir kulüpten takvim dosyası (.ics) mı geldi? daili içindeki etkinlikleri aile takvimine bir kez kopyalar.
 
@@ -16,4 +16,4 @@ Ya da dosyayı Mail'den veya Dosyalar'dan daili ile paylaş ya da Android'de dai
 
 Geçmiş etkinlikler ve tamamlanmış görevler alınmaz. Zaten sahip olduğun kayıtlar işaretsiz başlar. Görevler, **Şuraya ekle** altında seçtiğin listeye gider.
 
-> Note: Dosya bu telefonda okunur ve hiçbir yere yüklenmez. İçe aktarma telefon uygulamasında çalışır, web'de çalışmaz.
+> Note: Dosya telefonunda ya da app.daili.app'teki tarayıcında okunur ve hiçbir yere yüklenmez.

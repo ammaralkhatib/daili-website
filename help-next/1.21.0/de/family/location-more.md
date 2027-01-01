@@ -3,11 +3,11 @@ id: family-location-more
 title: Orte und Regeln ändern und wählen, wer dich sieht
 summary: Bearbeite oder lösche Orte und „Nicht da bis“-Regeln, wähle, welche Familien dich sehen, und spare Akku.
 keywords: ort ändern, ort löschen, regel löschen, nicht da bis, teilen mit, welche familie, akku sparen, standort
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 ![Der Bildschirm Orte. Die gespeicherten Orte sind eingekreist.](family-location-more)
 
-1. Tippe auf dem Startbildschirm auf **Familienkarte** und dann oben rechts auf die Stecknadel.
+1. Tippe auf dem Startbildschirm auf **Familienkarte** und dann oben auf die Stecknadel mit dem Plus.
 2. Tippe auf einen Ort, ändere ihn und tippe auf **Speichern**, oder tippe auf **Ort löschen**.
 3. Tippe auf **Nicht da bis …** und dann auf eine Regel. Ändere sie oder tippe auf **Regel löschen**.
 4. Nutze in **Einstellungen** → **Standort teilen** die Schalter unter **Teilen mit**.

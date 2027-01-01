@@ -3,7 +3,7 @@ id: account-delete
 title: Șterge-ți contul (și răzgândește-te în 30 de zile)
 summary: Contul tău se șterge definitiv după 30 de zile. Până atunci, îl aduci înapoi conectându-te sau cu linkul din e-mailul nostru.
 keywords: șterge contul, elimină contul, închide contul, anulează ștergerea, restaurează contul, 30 de zile, părăsește daili, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Vrei datele tale? Descarcă-le mai întâi.
 

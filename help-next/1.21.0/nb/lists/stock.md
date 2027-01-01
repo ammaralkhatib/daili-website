@@ -3,7 +3,7 @@ id: lists-stock
 title: Lagerlister: det dere har hjemme
 summary: Trykk på det som går tomt, så havner det på handlelisten. Hak det av der, så er det på lager igjen.
 keywords: lager, lagerliste, matskap, forråd, snart tomt, utsolgt, hjemme, fylle på, hold på lager, lim inn
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 En lagerliste inneholder det dere alltid har hjemme.
 
@@ -18,6 +18,6 @@ Fra en handleliste: trykk på en ting, og slå på **Hold på lager**.
 
 Alle som kan se en lagerliste, ser tingene på den og det den legger til på handlelisten. **Bare meg** holder en lagerliste for deg selv.
 
-Uten nett kan du fortsatt trykke på og legge til ting.
+Uten nett kan du fortsatt trykke på, legge til og endre ting.
 
 > Note: Folk med en eldre versjon av daili må oppdatere for å se lagerlister.

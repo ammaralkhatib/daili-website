@@ -3,13 +3,13 @@ id: start-features
 title: Ana ekranda ne göreceğini seç
 summary: Ailenin kullandığı özellikleri seç. Seçimini istediğin zaman değiştirebilirsin.
 keywords: özellikler, seç, ana ekran, kutucuklar, kurulum, ilk adımlar, kapat, döngü, ne kullanılır
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
-İlk aileni oluşturduktan ya da bir aileye katıldıktan hemen sonra daili **Daili'yi ne için kullanmak istiyorsun?** diye sorar. Her kart işaretli başlar.
+İlk aileni oluşturduktan ya da bir aileye katıldıktan hemen sonra daili **Daili'yi ne için kullanmak istiyorsun?** diye sorar. **Sakin mod** dışında her kart işaretli başlar. Onu işaretlersen ana ekran her seferinde tek bir görev gösterir.
 
 1. Hakkında okumak için bir karta dokun.
 2. Kapatmak ya da yeniden açmak için kartın kutusuna dokun.
-3. **Devam** seçeneğine dokun. Ya da her şey açık kalsın diye **Atla** seçeneğine dokun.
+3. **Devam** seçeneğine dokun. Ya da her şey açık kalsın diye **Atla** seçeneğine dokun; sakin mod kapalı kalır.
 
 Takvim ve Aile listede yoktur; ana ekranda kalırlar. Seçimini istediğin zaman **Ayarlar** → **Görünüm ve dil** → **Ana ekran** içinde değiştirebilirsin.
 

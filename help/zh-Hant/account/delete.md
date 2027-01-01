@@ -3,7 +3,7 @@ id: account-delete
 title: 刪除你的帳號（30 天內還能反悔）
 summary: 帳號會在 30 天後永久刪除。在那之前，重新登入或用我們郵件裡的連結就能救回來。
 keywords: 刪除帳號, 移除帳號, 關閉帳號, 取消刪除, 恢復帳號, 30天, 離開 daili, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 想要你的資料？先下載。
 

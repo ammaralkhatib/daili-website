@@ -2,21 +2,21 @@
 id: cycle-start
 title: Śledź swój okres w Cyklu
 summary: Zapisuj okres i zobacz, kiedy może przyjść następny. Prywatnie: nikt z rodziny tego nie widzi bez twojej zgody.
-keywords: cykl, okres, menstruacja, zapis, prognoza, następny okres, okres się zaczął, krwawienie, prywatne, ukryj, kafelek, nie dla mnie
-translatedFrom: 2026-12-23
+keywords: cykl, okres, menstruacja, kwiat, zapis, prognoza, następny okres, okres się zaczął, krwawienie, prywatne, ukryj, nie dla mnie
+translatedFrom: 2027-01-02
 ---
-Cykl jest za darmo i wyłączony, dopóki go nie włączysz. Nikt z rodziny nie widzi twojego Cyklu, chyba że udostępnisz go bliskiej osobie.
+Cykl jest za darmo i wyłączony, dopóki go nie włączysz. Nikt z rodziny nie widzi twojego Cyklu, chyba że go udostępnisz.
 
 1. Dotknij **Cykl** na ekranie głównym albo w **Ustawienia**, a potem **Zaczynamy**.
-2. Wybierz dzień, w którym zaczął się ostatni okres, i swoje zwykłe długości.
+2. Dotknij dnia, w którym zaczął się ostatni okres, a potem **Dalej**. Ustaw zwykłe długości przyciskami − i + i dotknij **Włącz**.
 3. Gdy zaczyna się okres, dotknij **Okres się zaczął**. **Zaczął się wcześniej?** pozwala zaznaczyć wcześniejsze dni.
-4. W trakcie okresu dotknij **Lekkie**, **Średnie** albo **Obfite**. **Objawy i nastrój** otwiera dzień.
-5. Koniec? Dotknij **Skończył się** i wybierz ostatni dzień. Dni pomiędzy też się liczą.
+4. W trakcie okresu dotknij **Lekkie**, **Średnie** albo **Obfite**. W dowolny dzień dotknij poniżej, jak się czujesz.
+5. Koniec? Dotknij **Skończył się** i wybierz ostatni dzień.
 
-![Karta Cyklu w dniu 18, z pierścieniem kropek, „Następny okres około 23 lis – 27 lis” i przyciskiem Okres się zaczął. W miesiącu poniżej zakreślony jest dzisiejszy dzień.](cycle-start)
+![Strona Cyklu w dniu 18: kwiat z jednym płatkiem na każdy dzień, „Następny okres za 5–9 dni” i przycisk Okres się zaczął.](cycle-start)
 
-Dopóki nie dotkniesz **Skończył się**, Cykl liczy twoją zwykłą długość okresu. Następny okres jest pokazany jako zakres dat, nie jako jeden dzień.
+Przewiń w dół, żeby zobaczyć miesiąc i **Twoje ostatnie cykle**. Okrągły przycisk otwiera wtedy dzisiejszy dzień. Następny okres to zakres dni, nigdy jeden dzień.
 
 Nie dla ciebie? Dotknij **Nie dla mnie — ukryj Cykl** pod przyciskiem **Zaczynamy**. Kafelek wróci przez **Ustawienia** → **Wygląd i język** → **Ekran główny**.
 
-> Note: To tylko szacunki. Cykl nie jest wyrobem medycznym ani metodą antykoncepcji. Więcej w warunkach na daili.app.
+> Note: To tylko szacunki. Cykl nie jest wyrobem medycznym ani metodą antykoncepcji.

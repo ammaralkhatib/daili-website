@@ -1,13 +1,13 @@
 ---
 id: family-location-more
 title: Yerleri ve kuralları değiştir, seni kimin göreceğini seç
-summary: Yerleri ve "gelmedi" kurallarını düzenle ya da sil, hangi ailelerin seni göreceğini seç ve pil tasarrufu yap.
+summary: Yerleri ve "Saatinde orada değil" kurallarını düzenle ya da sil, hangi ailelerin seni göreceğini seç ve pil tasarrufu yap.
 keywords: yer değiştir, yer sil, kural sil, saatinde orada değil, kiminle paylaş, hangi aile, pil tasarrufu, konum
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 ![Yerler ekranı. Kayıtlı yerler daire içine alınmış.](family-location-more)
 
-1. Ana ekranda **Aile haritası** kutucuğuna, sonra sağ üstteki iğneye dokun.
+1. Ana ekranda **Aile haritası** kutucuğuna, sonra en üstteki artılı iğneye dokun.
 2. Bir yere dokun, değiştir ve **Kaydet** düğmesine dokun ya da **Yeri sil** seçeneğine dokun.
 3. **Saatinde orada değil** seçeneğine, sonra bir kurala dokun. Değiştir ya da **Kuralı sil** seçeneğine dokun.
 4. **Ayarlar** → **Konum paylaşımı** içinde **Kiminle paylaş** altındaki anahtarları kullan.

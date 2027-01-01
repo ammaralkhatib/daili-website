@@ -3,7 +3,7 @@ id: account-delete
 title: Slett kontoen din (og ombestem deg innen 30 dager)
 summary: Kontoen din slettes for godt etter 30 dager. Fram til da får du den tilbake ved å logge inn eller via lenken i e-posten vår.
 keywords: slett konto, fjern konto, avslutt konto, avbryt sletting, gjenopprett konto, 30 dager, forlat daili, gdpr, personvern
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Vil du ha dataene dine? Last dem ned først.
 

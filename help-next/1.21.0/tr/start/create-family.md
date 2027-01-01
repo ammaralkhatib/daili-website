@@ -3,7 +3,7 @@ id: start-create-family
 title: Aileni ya da grubunu oluştur
 summary: Yeni bir aile ya da grup kur, böylece herkes tek bir takvimi ve aynı listeleri paylaşsın.
 keywords: aile oluştur, yeni aile, başla, kurulum, grup, hane, aile adı, renk, resim
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 Giriş yaptıktan sonra daili senden bir aile ya da grup oluşturmanı veya birine katılmanı ister.
 
@@ -15,11 +15,11 @@ Giriş yaptıktan sonra daili senden bir aile ya da grup oluşturmanı veya biri
 
 İlk ailen mi? daili sorar: **Daili'yi ne için kullanmak istiyorsun?** Ana ekranın ne göstereceğini seç ve **Devam** ya da **Atla** düğmesine dokun.
 
-Artık ailenin sahibisin. Davet ekranı bir kez açılır; diğerlerini davet edebilir ya da **Daha sonra** düğmesine dokunabilirsin.
+Artık ailenin sahibisin. daili ailenin rengini seçer; **Aileyi düzenle** içinden değiştirebilirsin. Davet ekranı bir kez açılır; başkalarını davet edebilir ya da **Daha sonra** düğmesine dokunabilirsin.
 
-Hafta, ülkende alışılmış günde başlar ve oranın resmî tatillerini gösterir. İkisini de **Takvim** → dişli → **Hafta başlangıcı** ve **Tatiller** altından değiştirebilirsin.
+Hafta başlangıcı ve resmî tatiller ülkene göre belirlenir. **Takvim** → dişli altından değiştirebilirsin.
 
-Yeni hesap mı? Önce bir adım gelir: **Merhaba! Sen kimsin?** Resmini seç ve adını kontrol et. **Devam** ya da **Atla** düğmesine dokun.
+Yeni hesap mı? Önce bir adım gelir: **Merhaba! Sen kimsin?** Adını kontrol et, **Rengin** altında bir renk ve bir resim seç. **Devam** ya da **Atla** düğmesine dokun.
 
 ![Merhaba! Sen kimsin? adımı; bir resim seçilmiş ve ad doldurulmuş.](start-you-step)
 

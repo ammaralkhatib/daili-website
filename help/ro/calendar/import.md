@@ -3,7 +3,7 @@ id: calendar-import
 title: Importă un fișier de calendar (.ics)
 summary: Copiază evenimente și sarcini dintr-un fișier .ics în calendarul familiei. Tu alegi care.
 keywords: import, ics, ical, fișier calendar, calendar școlar, club, copiere evenimente, atașament, fișier
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Ai primit un fișier de calendar (.ics) de la școală sau de la un club? daili îi copiază o dată evenimentele în calendarul familiei tale.
 
@@ -16,4 +16,4 @@ Sau partajează fișierul cu daili din Mail sau Fișiere ori, pe Android, deschi
 
 Evenimentele trecute și sarcinile terminate sunt lăsate deoparte. Intrările pe care le ai deja pornesc debifate. Sarcinile ajung în lista pe care o alegi la **Adaugă în**.
 
-> Note: Fișierul e citit pe acest telefon și nu e încărcat nicăieri. Importul merge în aplicația de pe telefon, nu pe web.
+> Note: Fișierul e citit pe telefonul tău sau în browser, pe app.daili.app, și nu e încărcat nicăieri.

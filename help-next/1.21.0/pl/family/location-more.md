@@ -3,11 +3,11 @@ id: family-location-more
 title: Zmień miejsca i reguły i wybierz, kto cię widzi
 summary: Edytuj lub usuwaj miejsca i reguły „Brak na miejscu o czasie”, wybierz rodziny, które cię widzą, i oszczędzaj baterię.
 keywords: zmień miejsce, usuń miejsce, usuń regułę, brak na miejscu o czasie, komu udostępniasz, która rodzina, oszczędzaj baterię, lokalizacja
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 ![Ekran Miejsca. Zakreślone są zapisane miejsca.](family-location-more)
 
-1. Na ekranie głównym dotknij **Mapa rodziny**, a potem pinezki w prawym górnym rogu.
+1. Na ekranie głównym dotknij **Mapa rodziny**, a potem pinezki z plusem na górze.
 2. Dotknij miejsca, zmień je i dotknij **Zapisz** albo dotknij **Usuń miejsce**.
 3. Dotknij **Brak na miejscu o czasie**, a potem reguły. Zmień ją albo dotknij **Usuń regułę**.
 4. W **Ustawienia** → **Udostępnianie lokalizacji** użyj przełączników w sekcji **Komu udostępniasz**.

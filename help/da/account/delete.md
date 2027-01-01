@@ -3,7 +3,7 @@ id: account-delete
 title: Slet din konto (og fortryd inden for 30 dage)
 summary: Din konto bliver slettet for altid efter 30 dage. Indtil da får du den tilbage ved at logge ind eller via linket i vores e-mail.
 keywords: slet konto, fjern konto, luk konto, annullér sletning, gendan konto, 30 dage, forlad daili, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Vil du have dine data? Download dem først.
 

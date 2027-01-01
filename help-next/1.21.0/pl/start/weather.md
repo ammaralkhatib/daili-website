@@ -5,7 +5,7 @@ summary: Sprawdź pogodę tam, gdzie jesteś, albo w wybranym mieście i dodaj j
 keywords: pogoda, prognoza, deszcz, temperatura, lokalizacja, miasto, wiatr, uv, wschód słońca, zachód słońca, codzienne podsumowanie, godzinowa
 tipTitle: Pogoda jest na ekranie Dziś
 tipBody: Sprawdź dzisiejszą pogodę i kiedy będzie padać, tam gdzie jesteś albo w wybranym mieście.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Na ekranie głównym dotknij pogody na górze albo **Pogoda**. Za pierwszym razem dotknij **Użyj mojej lokalizacji** albo **Wybierz miasto**.
 

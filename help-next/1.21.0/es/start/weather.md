@@ -5,7 +5,7 @@ summary: Mira el tiempo donde estás o en una ciudad que elijas, y añádelo a t
 keywords: tiempo, pronóstico, lluvia, temperatura, ubicación, ciudad, viento, uv, amanecer, atardecer, resumen diario, por horas
 tipTitle: El tiempo está en Hoy
 tipBody: Mira el tiempo de hoy y cuándo va a llover, donde estás o en la ciudad que elijas.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 En la pantalla de inicio, toca el tiempo de arriba o **Tiempo**. La primera vez, toca **Usar mi ubicación** o **Elegir una ciudad**.
 

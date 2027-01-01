@@ -3,7 +3,7 @@ id: start-create-family
 title: Luo perhe tai ryhmä
 summary: Aloita uusi perhe tai ryhmä, niin kaikilla on yhteinen kalenteri ja samat listat.
 keywords: luo perhe, uusi perhe, aloita, perusta, ryhmä, kotitalous, perheen nimi, väri, kuva
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 Kun olet kirjautunut sisään, daili pyytää sinua luomaan perheen tai ryhmän tai liittymään sellaiseen.
 
@@ -15,11 +15,11 @@ Kun olet kirjautunut sisään, daili pyytää sinua luomaan perheen tai ryhmän 
 
 Onko tämä ensimmäinen perheesi? daili kysyy **Mihin haluat käyttää Dailia?** Valitse, mitä aloitusnäytöllä näkyy, ja napauta **Jatka** tai **Ohita**.
 
-Nyt olet omistaja. Kutsunäkymä avautuu kerran, joten voit kutsua muut tai napauttaa **Myöhemmin**.
+Nyt olet omistaja. daili valitsee perheen värin; vaihda se kohdassa **Muokkaa perhettä**. Kutsunäkymä avautuu kerran, joten voit kutsua muut tai napauttaa **Myöhemmin**.
 
-Viikko alkaa maassasi tavallisena päivänä, ja kalenterissa näkyvät maasi pyhäpäivät. Voit muuttaa molempia kohdassa **Kalenteri** → ratas → **Viikon alku** ja **Pyhäpäivät**.
+Viikon alku ja pyhäpäivät määräytyvät maasi mukaan. Voit muuttaa ne kohdassa **Kalenteri** → ratas.
 
-Uusi tili? Ensin tulee yksi vaihe: **Hei! Kuka sinä olet?** Valitse kuvasi ja tarkista nimesi. Napauta **Jatka** tai **Ohita**.
+Uusi tili? Ensin tulee yksi vaihe: **Hei! Kuka sinä olet?** Tarkista nimesi ja valitse väri kohdassa **Värisi** sekä kuva. Napauta **Jatka** tai **Ohita**.
 
 ![Vaihe Hei! Kuka sinä olet?, jossa kuva on valittu ja nimi täytetty.](start-you-step)
 

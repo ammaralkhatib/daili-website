@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Culori Google și categorii
 summary: Evenimentele pe care le-ai colorat în Google își păstrează culoarea în daili. Poți da unei culori Google una dintre categoriile tale.
 keywords: culoare google, google color, culoarea evenimentului, culoare, color, categorie, lavandă, salvie, roșie, google calendar
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Evenimentele pe care le-ai colorat în Google Calendar își păstrează culoarea în daili. Evenimentele fără culoare proprie își păstrează culoarea calendarului.
 
@@ -18,4 +18,4 @@ Asta se aplică întregii familii și oricine din familie o poate schimba.
 
 Schimbi o culoare în Google? daili o preia la următoarea sincronizare. daili nu schimbă niciodată culorile în Google. Dacă ștergi o categorie, evenimentele ei primesc înapoi culoarea Google.
 
-Pe app.daili.app vezi culorile și categoriile. Le asociezi în aplicația de pe telefon.
+Și pe app.daili.app le poți vedea și asocia.

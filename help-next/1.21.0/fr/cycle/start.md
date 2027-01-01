@@ -2,21 +2,21 @@
 id: cycle-start
 title: Suis tes règles avec Cycle
 summary: Note tes règles et vois quand les prochaines pourraient arriver. Privé : personne dans ta famille ne le voit, sauf si tu le partages.
-keywords: cycle, règles, menstruations, noter, prévision, prochaines règles, règles commencées, flux, privé, masquer, tuile, pas pour moi
-translatedFrom: 2026-12-23
+keywords: cycle, règles, menstruations, fleur, noter, prévision, prochaines règles, règles commencées, flux, privé, masquer, pas pour moi
+translatedFrom: 2027-01-02
 ---
-Cycle est gratuit et désactivé tant que tu ne l'as pas commencé. Ta famille ne voit pas ton Cycle, sauf si tu le partages avec ton ou ta partenaire.
+Cycle est gratuit et reste désactivé tant que tu ne le démarres pas. Personne dans ta famille ne le voit, sauf si tu le partages.
 
 1. Touche **Cycle** sur l'écran d'accueil ou dans les **Paramètres**, puis **Commencer**.
-2. Choisis le jour où tes dernières règles ont commencé et tes durées habituelles.
+2. Touche le jour où tes dernières règles ont commencé, puis **Suivant**. Règle tes durées habituelles avec − et +, puis touche **Activer**.
 3. Quand tes règles commencent, touche **Règles commencées**. Avec **Commencées plus tôt ?**, tu peux marquer des jours antérieurs.
-4. Pendant tes règles, touche **Léger**, **Moyen** ou **Abondant**. **Symptômes & humeur** ouvre la journée.
-5. C'est terminé ? Touche **C'est fini** et choisis le dernier jour. Les jours entre les deux comptent aussi.
+4. Pendant tes règles, touche **Léger**, **Moyen** ou **Abondant**. N'importe quel jour, touche en dessous comment tu te sens.
+5. C'est terminé ? Touche **C'est fini** et choisis le dernier jour.
 
-![La carte Cycle au jour 18, avec un anneau de points, « Prochaines règles vers le 23 nov. – 27 nov. » et le bouton Règles commencées. Aujourd'hui est entouré dans le mois en dessous.](cycle-start)
+![La page Cycle au jour 18 : la fleur avec un pétale par jour, « Prochaines règles dans 5–9 jours » et le bouton Règles commencées.](cycle-start)
 
-Tant que tu n'as pas touché **C'est fini**, Cycle compte ta durée de règles habituelle. Les prochaines règles s'affichent sous forme de plage de dates, pas d'un seul jour.
+Fais défiler pour voir le mois et **Tes derniers cycles**. Le bouton rond ouvre alors aujourd'hui. Les prochaines règles sont une plage de jours, jamais un seul jour.
 
-Ce n'est pas pour toi ? Touche **Pas pour moi — masquer Cycle** sous **Commencer**. Dans **Paramètres** → **Apparence et langue** → **Écran d'accueil**, tu peux faire revenir la tuile.
+Ce n'est pas pour toi ? Touche **Pas pour moi — masquer Cycle** sous **Commencer**. **Paramètres** → **Apparence et langue** → **Écran d'accueil** fait revenir la tuile.
 
-> Note: Estimations uniquement. Cycle n'est ni un dispositif médical ni un moyen de contraception. Plus d'infos dans les conditions sur daili.app.
+> Note: Estimations uniquement. Cycle n'est ni un dispositif médical ni un moyen de contraception.

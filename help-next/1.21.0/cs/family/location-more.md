@@ -3,11 +3,11 @@ id: family-location-more
 title: Upravit místa a pravidla a vybrat, kdo tě vidí
 summary: Uprav nebo smaž místa a pravidla „Není na místě včas“, vyber, které rodiny tě vidí, a šetři baterii.
 keywords: změnit místo, smazat místo, smazat pravidlo, není na místě včas, sdílet s, která rodina, šetřit baterii, poloha
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 ![Obrazovka Místa. Uložená místa jsou zakroužkovaná.](family-location-more)
 
-1. Na domovské obrazovce klepni na **Rodinná mapa** a pak na špendlík vpravo nahoře.
+1. Na domovské obrazovce klepni na **Rodinná mapa** a pak nahoře na špendlík s plusem.
 2. Klepni na místo, uprav ho a klepni na **Uložit**, nebo klepni na **Smazat místo**.
 3. Klepni na **Není na místě včas** a pak na pravidlo. Uprav ho, nebo klepni na **Smazat pravidlo**.
 4. V **Nastavení** → **Sdílení polohy** použij přepínače v části **Sdílet s**.

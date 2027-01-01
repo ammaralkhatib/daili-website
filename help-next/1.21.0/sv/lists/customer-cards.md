@@ -1,0 +1,21 @@
+---
+id: lists-customer-cards
+title: Kundkort: visa dem i kassan
+summary: Spara kundkorten från dina butiker i Daili och visa streckkoden i kassan, även utan internet.
+keywords: kundkort, medlemskort, bonuskort, stamkundskort, streckkod, qr-kod, skanna, kassa, payback, plånbok, wallet
+translatedFrom: 2027-01-02
+---
+
+1. Tryck på **Inköp** på startskärmen. Dina kort ligger ovanför listorna. Tryck på **Alla** bredvid **Kundkort** och sedan på **+**. Inga kort än? Tryck på **Lägg till ett kundkort**.
+2. Tryck på **Skanna**, **Foto** eller **Skriv in nummer**. daili läser koden från ett foto och sparar fotot med kortet.
+3. Fyll i **Butikens namn** och tryck på **Spara**.
+
+Kortknappen högst upp i varje inköps- och förrådslista öppnar dem också.
+
+Tryck på ett kort i kassan. Det öppnas stort med streckkoden och numret, och skärmen blir ljus. Det fungerar även utan internet. Att lägga till, ändra och ta bort kräver en anslutning.
+
+Alla i familjen ser ett kort och kan ändra det. Med **Bara jag** behåller du ett kort för dig själv. Bara den som lade till kortet kan slå av och på det.
+
+För att ändra eller ta bort ett kort öppnar du det och trycker på **⋯**. Borttagning går inte att ångra.
+
+> Note: Kundkort finns bara på telefoner och surfplattor.

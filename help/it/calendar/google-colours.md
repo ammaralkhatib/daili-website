@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Colori Google e categorie
 summary: Gli eventi che hai colorato in Google mantengono il loro colore in daili. Puoi dare a un colore Google una delle tue categorie.
 keywords: colore google, google color, colore evento, colore, categoria, lavanda, salvia, pomodoro, google calendar, google
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Gli eventi che hai colorato in Google Calendar mantengono quel colore in daili. Gli eventi senza un colore proprio mantengono il colore del loro calendario.
 
@@ -18,4 +18,4 @@ Vale per tutta la famiglia, e chiunque nella famiglia può cambiarlo.
 
 Se cambi un colore in Google, daili lo segue alla prossima sincronizzazione. daili non cambia mai i colori in Google. Se elimini una categoria, i suoi eventi riprendono il loro colore Google.
 
-Su app.daili.app vedi i colori e le categorie. Li abbini nell'app del telefono.
+Anche su app.daili.app puoi vederli e abbinarli.

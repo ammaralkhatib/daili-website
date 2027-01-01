@@ -3,7 +3,7 @@ id: start-create-family
 title: Skapa din familj eller grupp
 summary: Starta en ny familj eller grupp så att alla delar en kalender och samma listor.
 keywords: skapa familj, ny familj, starta, ställa in, grupp, hushåll, familjenamn, färg, bild
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 När du har loggat in ber daili dig att skapa en familj eller grupp, eller gå med i en.
 
@@ -15,11 +15,11 @@ När du har loggat in ber daili dig att skapa en familj eller grupp, eller gå m
 
 Din första familj? Då frågar daili: **Vad vill du använda Daili till?** Välj vad startskärmen ska visa och tryck på **Fortsätt**, eller **Hoppa över**.
 
-Nu är du ägare. Inbjudningsskärmen öppnas en gång, så att du kan bjuda in de andra eller trycka på **Senare**.
+Nu är du ägare. daili väljer familjens färg; ändra den i **Redigera familj**. Inbjudningsskärmen öppnas en gång, så att du kan bjuda in andra eller trycka på **Senare**.
 
-Veckan börjar på den dag som är vanlig i ditt land och visar landets helgdagar. Ändra båda i **Kalender** → kugghjulet → **Veckan börjar på** och **Helgdagar**.
+Veckans start och helgdagarna följer ditt land. Ändra dem i **Kalender** → kugghjulet.
 
-Nytt konto? Då kommer ett steg först: **Hej! Vem är du?** Välj din bild och kontrollera ditt namn. Tryck på **Fortsätt**, eller **Hoppa över**.
+Nytt konto? Då kommer ett steg först: **Hej! Vem är du?** Kontrollera ditt namn och välj en färg under **Din färg** och en bild. Tryck på **Fortsätt**, eller **Hoppa över**.
 
 ![Steget Hej! Vem är du? med en vald bild och namnet ifyllt.](start-you-step)
 

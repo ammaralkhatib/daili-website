@@ -3,7 +3,7 @@ id: account-delete
 title: Supprimer ton compte (et changer d'avis dans les 30 jours)
 summary: Ton compte est supprimé pour de bon après 30 jours. D'ici là, te reconnecter ou le lien de notre e-mail le fait revenir.
 keywords: supprimer compte, effacer compte, fermer compte, annuler suppression, restaurer compte, 30 jours, quitter daili, rgpd
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Tu veux tes données ? Télécharge-les d'abord.
 

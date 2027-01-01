@@ -3,7 +3,7 @@ id: account-delete
 title: Poista tilisi (ja peru 30 päivän sisällä)
 summary: Tilisi poistetaan lopullisesti 30 päivän kuluttua. Siihen asti kirjautuminen tai sähköpostimme linkki palauttaa sen.
 keywords: poista tili, tilin poisto, sulje tili, peru poisto, palauta tili, 30 päivää, lopeta daili, gdpr, tietosuoja
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Haluatko tietosi? Lataa ne ensin.
 

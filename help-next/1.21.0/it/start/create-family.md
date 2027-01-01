@@ -3,7 +3,7 @@ id: start-create-family
 title: Creare la tua famiglia o il tuo gruppo
 summary: Crea una nuova famiglia o un nuovo gruppo, così tutti condividono un calendario e le stesse liste.
 keywords: creare famiglia, nuova famiglia, iniziare, configurare, gruppo, nucleo familiare, nome della famiglia, colore, foto
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 Dopo l'accesso, daili ti chiede di creare una famiglia o un gruppo, o di entrare in uno.
 
@@ -15,11 +15,11 @@ Dopo l'accesso, daili ti chiede di creare una famiglia o un gruppo, o di entrare
 
 È la tua prima famiglia? daili ti chiede **Per cosa vuoi usare Daili?** Scegli cosa mostra la schermata iniziale e tocca **Continua**, oppure **Salta**.
 
-Ora sei il proprietario. La schermata degli inviti si apre una volta: puoi invitare gli altri o toccare **Più tardi**.
+Ora sei il proprietario. daili sceglie il colore della famiglia; puoi cambiarlo in **Modifica la famiglia**. La schermata degli inviti si apre una volta: puoi invitare gli altri o toccare **Più tardi**.
 
-La settimana inizia nel giorno abituale del tuo paese e mostra le sue festività. Puoi cambiare entrambe le cose in **Calendario** → ingranaggio, sotto **La settimana inizia di** e **Festività**.
+L'inizio della settimana e le festività seguono il tuo paese. Cambiali in **Calendario** → ingranaggio.
 
-Account nuovo? Prima c'è un passaggio: **Ciao! Chi sei?** Scegli la tua foto e controlla il tuo nome. Tocca **Continua**, oppure **Salta**.
+Account nuovo? Prima c'è un passaggio: **Ciao! Chi sei?** Controlla il tuo nome, scegli un colore sotto **Il tuo colore** e una foto. Tocca **Continua**, oppure **Salta**.
 
 ![Il passaggio Ciao! Chi sei?, con una foto scelta e il nome inserito.](start-you-step)
 

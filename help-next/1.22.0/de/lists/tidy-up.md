@@ -1,9 +1,9 @@
 ---
 id: lists-tidy-up
 title: Eine Liste aufräumen oder eine leere schnell füllen
-summary: Blende abgehakte To-dos aus, wähle sie ab oder lösch sie, und fülle eine leere Liste mit einem Tipp auf Vorschläge.
-keywords: erledigte ausblenden, alle abwählen, haken entfernen, erledigte löschen, leeren, erledigte aufgaben, vorschläge, schnell hinzufügen, leere liste, to-do, to-dos
-translatedFrom: 2026-12-23
+summary: Blende abgehakte To-dos aus, wähle sie ab oder lösch sie, und fülle eine leere Liste mit einem Tipp auf eine Idee.
+keywords: erledigte ausblenden, alle abwählen, haken entfernen, erledigte löschen, leeren, erledigte aufgaben, vorschläge, ideen, leere liste, to-do, to-dos
+translatedFrom: 2027-01-02
 ---
 ![Das Menü ⋯ einer To-do-Liste. Erledigte ausblenden ist eingekreist, weiter unten stehen Alle abwählen und Erledigte löschen.](lists-tidy-up)
 
@@ -14,6 +14,6 @@ translatedFrom: 2026-12-23
 
 Bei einer Einkaufsliste heißen dieselben **Alle wieder hinzufügen** und **Zuletzt Gekauftes löschen**.
 
-Eine neue, leere To-do- oder Einkaufsliste zeigt **Schnell hinzufügen**. Tippe auf ein Wort, um es hinzuzufügen. Tippe auf das X, um diese Wörter für diese Liste auszublenden.
+Eine neue, leere To-do- oder Einkaufsliste zeigt **Noch keine Einträge** und ein paar Ideen. Tippe auf eine, um sie hinzuzufügen.
 
 > Note: Gelöschte To-dos kommen nicht zurück. **Alle abwählen** und **Erledigte löschen** brauchen Internet. **Erledigte ausblenden** gilt nur für dein Handy.

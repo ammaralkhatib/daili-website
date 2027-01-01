@@ -3,7 +3,7 @@ id: calendar-import
 title: Importuj plik kalendarza (.ics)
 summary: Skopiuj wydarzenia i zadania z pliku .ics do kalendarza rodziny. Ty wybierasz które.
 keywords: import, importuj, ics, ical, plik kalendarza, kalendarz szkolny, szkoła, klub, kopiuj wydarzenia, załącznik, plik
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Masz plik kalendarza (.ics) ze szkoły albo z klubu? daili jednorazowo skopiuje jego wydarzenia do kalendarza rodziny.
 
@@ -16,4 +16,4 @@ Możesz też udostępnić plik do daili z Maila albo z Plików, albo na Androidz
 
 Minione wydarzenia i ukończone zadania są pomijane. Wpisy, które już masz, są na start odznaczone. Zadania trafiają na listę, którą wybierzesz w polu **Dodaj do**.
 
-> Note: Plik jest czytany na tym telefonie i nie jest nigdzie wysyłany. Import działa w aplikacji na telefonie, nie w przeglądarce.
+> Note: Plik jest czytany na twoim telefonie, a na app.daili.app w twojej przeglądarce, i nie jest nigdzie wysyłany.

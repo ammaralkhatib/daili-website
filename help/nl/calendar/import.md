@@ -3,7 +3,7 @@ id: calendar-import
 title: Een agendabestand (.ics) importeren
 summary: Kopieer afspraken en taken uit een .ics-bestand naar je gezinsagenda. Jij kiest welke.
 keywords: importeren, ics, ical, agendabestand, schoolagenda, vereniging, club, afspraken kopiëren, bijlage, bestand
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Een agendabestand (.ics) gekregen van school of de club? daili kopieert de afspraken eenmalig naar je gezinsagenda.
 
@@ -16,4 +16,4 @@ Of deel het bestand met daili vanuit Mail of Bestanden, of open het op Android m
 
 Afspraken uit het verleden en afgeronde taken worden overgeslagen. Wat je al hebt, staat eerst uitgevinkt. Taken komen in de lijst die je kiest onder **Toevoegen aan**.
 
-> Note: Het bestand wordt op deze telefoon gelezen en niet geüpload. Importeren werkt in de app op je telefoon, niet op het web.
+> Note: Het bestand wordt op je telefoon gelezen, op app.daili.app in je browser, en niet geüpload.

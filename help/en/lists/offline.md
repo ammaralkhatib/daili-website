@@ -20,6 +20,6 @@ No signal in the shop? Your lists still open. At the top it says **You're offlin
 4. Back online, open daili. It sends everything by itself.
 5. **Couldn't save this list**? Tap **Try again**, or **Delete**.
 
-Some things need internet: wish lists, supplies, **Keep in stock**, templates, places, categories, list settings, archive, sorting, **Urgent**, moving items, changing to-dos and ticking repeating ones.
+Some things need internet: wish lists, **Supplies**, **Keep in stock**, templates, places, categories, list settings, archive, sorting, **Urgent**, moving items, changing to-dos and ticking repeating ones.
 
 > Note: A list made on another phone while yours was offline opens when you're online again.

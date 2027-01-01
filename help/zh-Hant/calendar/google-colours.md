@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Google 顏色和分類
 summary: 你在 Google 裡設定了顏色的行程，在 daili 中會保留這個顏色。你可以為某個 Google 顏色指定一個你的分類。
 keywords: google 顏色, google, 行程顏色, 顏色, 分類, 薰衣草紫, 鼠尾草綠, 番茄紅, google 日曆, 行程分類
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 你在 Google 日曆裡設定了顏色的行程，在 daili 中會保留這個顏色。沒有自己顏色的行程會保留所屬行事曆的顏色。
 
@@ -18,4 +18,4 @@ translatedFrom: 2026-11-26
 
 在 Google 裡改了顏色，daili 會在下次同步時跟著改。daili 絕不會更改 Google 裡的顏色。刪除一個分類後，它的行程會恢復原本的 Google 顏色。
 
-在 app.daili.app 上可以看到顏色和分類。配對要在手機 App 裡進行。
+在 app.daili.app 上也能查看和配對。

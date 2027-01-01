@@ -3,7 +3,7 @@ id: calendar-google-colours
 title: Google renkleri ve kategoriler
 summary: Google'da renklendirdiğin etkinlikler daili'de bu rengi korur. Bir Google rengine kategorilerinden birini verebilirsin.
 keywords: google rengi, google color, etkinlik rengi, renk, color, kategori, lavanta, adaçayı, domates, google takvim
-translatedFrom: 2026-11-26
+translatedFrom: 2027-01-02
 ---
 Google Takvim'de renklendirdiğin etkinlikler daili'de bu rengi korur. Kendi rengi olmayan etkinlikler takviminin rengini korur.
 
@@ -18,4 +18,4 @@ Bu, tüm aile için geçerlidir ve ailedeki herkes bunu değiştirebilir.
 
 Google'da bir rengi değiştirirsen daili bir sonraki senkronizasyonda buna uyar. daili, Google'daki renkleri asla değiştirmez. Bir kategoriyi silersen etkinlikleri Google rengini geri alır.
 
-app.daili.app'te renkleri ve kategorileri görürsün. Eşleştirmeyi telefon uygulamasında yaparsın.
+app.daili.app'te de onları görüp eşleştirebilirsin.

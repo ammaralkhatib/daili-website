@@ -3,7 +3,7 @@ id: lists-stock
 title: Förrådslistor: det ni har hemma
 summary: Tryck på det som börjar ta slut så hamnar det på inköpslistan. Bocka av det där så finns det i lager igen.
 keywords: förråd, förrådslista, skafferi, förnödenheter, snart slut, slut i lager, hemma, fylla på, håll i förråd, klistra in
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 En förrådslista innehåller det ni alltid har hemma.
 
@@ -18,6 +18,6 @@ Från en inköpslista: tryck på en post och slå på **Håll i förråd**.
 
 Alla som kan se en förrådslista ser sakerna i den och vad den lägger på inköpslistan. Med **Bara jag** behåller du en förrådslista för dig själv.
 
-Utan internet kan du fortfarande trycka och lägga till saker.
+Utan internet kan du fortfarande trycka, lägga till och ändra saker.
 
 > Note: De som har en äldre version av daili måste uppdatera för att se förrådslistor.

@@ -3,7 +3,7 @@ id: calendar-import
 title: Importer un fichier de calendrier (.ics)
 summary: Copie les événements et les tâches d'un fichier .ics dans l'agenda de ta famille. Tu choisis lesquels.
 keywords: importer, ics, ical, fichier calendrier, calendrier scolaire, club, copier des événements, pièce jointe, fichier, agenda
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Tu as reçu un fichier de calendrier (.ics) de l'école ou d'un club ? daili copie ses événements une fois dans l'agenda de ta famille.
 
@@ -16,4 +16,4 @@ Ou partage le fichier avec daili depuis Mail ou Fichiers, ou sur Android, ouvre-
 
 Les événements passés et les tâches terminées sont laissés de côté. Ce que tu as déjà est décoché au départ. Les tâches vont dans la liste que tu choisis sous **Ajouter à**.
 
-> Note: Le fichier est lu sur ce téléphone et n'est pas envoyé en ligne. L'import marche dans l'appli du téléphone, pas sur le web.
+> Note: Le fichier est lu sur ton téléphone, ou dans ton navigateur sur app.daili.app, et n'est pas envoyé en ligne.

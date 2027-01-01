@@ -1,0 +1,22 @@
+---
+id: start-calm-mode
+title: Ruhiger Modus: eine Sache nach der anderen
+summary: Ein ruhiger Startbildschirm mit einer oder drei To-dos, deinem nächsten Termin und sonst nichts. Alles andere ist einen Tipp entfernt.
+keywords: ruhiger modus, ruhig, eine aufgabe, ein to-do, eins nach dem anderen, adhs, voller tag, nicht jetzt, womit fange ich an, alles zeigen
+translatedFrom: 2027-01-02
+---
+Der Ruhige Modus macht den Startbildschirm ruhig: deine To-dos eines nach dem anderen und dein nächster Termin.
+
+1. Öffne die **Einstellungen** und schalte **Ruhiger Modus** ein.
+2. Der Startbildschirm zeigt jetzt ein To-do. Tippe oben auf **3**, um drei zu sehen. Du kannst dich nicht entscheiden? Tippe auf **Womit fange ich an?**
+3. Tippe auf **Erledigt**, wenn es geschafft ist. Oder auf **Nicht jetzt** und dann auf **Später heute** oder **Morgen**.
+4. Tippe auf **+**, um ein **To-do**, einen **Termin** oder etwas zum **Einkaufen** hinzuzufügen, eine Frage pro Seite.
+5. Tippe auf **Alles zeigen** für den ganzen Startbildschirm. Die Kachel **Ruhiger Modus** bringt dich zurück.
+
+Wische über die Karte, um deine anderen To-dos zu sehen. Dabei wird nie etwas abgehakt.
+
+Alles für heute geschafft? daili sagt **Das war alles für heute.** **Noch eins** zeigt das nächste To-do.
+
+**So funktioniert es** in den **Einstellungen** zeigt die Einführung noch einmal. Zum Ausschalten schalte dort **Ruhiger Modus** aus. Nichts geht verloren.
+
+> Note: Nur für dich, auf diesem Handy. Er zeigt To-dos für dich oder für niemand Bestimmtes.

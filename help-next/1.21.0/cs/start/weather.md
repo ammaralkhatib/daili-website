@@ -5,7 +5,7 @@ summary: Podívej se na počasí tam, kde jsi, nebo ve městě, které si vybere
 keywords: počasí, předpověď, déšť, teplota, poloha, město, vítr, uv, východ slunce, západ slunce, denní přehled, po hodinách
 tipTitle: Počasí najdeš na obrazovce Dnes
 tipBody: Podívej se na dnešní počasí a kdy přijde déšť, tam kde jsi, nebo ve městě, které si vybereš.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Na domovské obrazovce klepni na počasí nahoře nebo na **Počasí**. Poprvé klepni na **Použít moji polohu** nebo **Vybrat město**.
 

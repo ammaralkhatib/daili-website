@@ -3,11 +3,11 @@ id: family-location-more
 title: Plekken en regels wijzigen en kiezen wie je ziet
 summary: Bewerk of verwijder plekken en ‘Nog niet daar om’-regels, kies welke gezinnen je zien en spaar de batterij.
 keywords: plek wijzigen, plek verwijderen, regel verwijderen, nog niet daar om, delen met, welk gezin, batterij sparen, locatie
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 ![Het scherm Plekken. De bewaarde plekken zijn omcirkeld.](family-location-more)
 
-1. Tik op het startscherm op **Familiekaart** en dan rechtsboven op de punaise.
+1. Tik op het startscherm op **Familiekaart** en dan bovenaan op de speld met een plus.
 2. Tik op een plek, wijzig hem en tik op **Opslaan**, of tik op **Plek verwijderen**.
 3. Tik op **Nog niet daar om …** en dan op een regel. Wijzig hem of tik op **Regel verwijderen**.
 4. Gebruik in **Instellingen** → **Locatie delen** de schakelaars onder **Delen met**.

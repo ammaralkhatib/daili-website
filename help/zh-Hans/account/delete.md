@@ -3,7 +3,7 @@ id: account-delete
 title: 删除账户（30 天内可以反悔）
 summary: 账户会在 30 天后彻底删除。在那之前，重新登录或用我们邮件里的链接就能找回来。
 keywords: 删除账户, 注销, 注销账户, 关闭账户, 取消删除, 恢复账户, 30天, 不用daili了, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 想要你的数据？先下载。
 

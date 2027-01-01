@@ -3,7 +3,7 @@ id: calendar-import
 title: Impor file kalender (.ics)
 summary: Salin acara dan tugas dari file .ics ke kalender keluarga Anda. Anda yang memilih mana saja.
 keywords: impor, ics, ical, file kalender, kalender sekolah, klub, ekskul, salin acara, lampiran, file
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Dapat file kalender (.ics) dari sekolah atau klub? daili menyalin acaranya ke kalender keluarga Anda satu kali.
 
@@ -16,4 +16,4 @@ Atau bagikan file ke daili dari Mail atau File, atau di Android buka dengan dail
 
 Acara yang sudah lewat dan tugas yang sudah selesai tidak diambil. Entri yang sudah Anda punya awalnya tidak dicentang. Tugas masuk ke daftar yang Anda pilih di **Tambahkan ke**.
 
-> Note: File dibaca di ponsel ini dan tidak diunggah. Impor berfungsi di aplikasi ponsel, tidak di web.
+> Note: File dibaca di ponsel Anda, atau di browser pada app.daili.app, dan tidak diunggah.

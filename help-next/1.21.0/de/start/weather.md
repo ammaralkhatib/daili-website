@@ -5,7 +5,7 @@ summary: Sieh das Wetter, wo du bist, oder für eine Stadt deiner Wahl, und füg
 keywords: wetter, wettervorhersage, regen, temperatur, standort, stadt, wind, uv, sonnenaufgang, sonnenuntergang, tageszusammenfassung, stündlich
 tipTitle: Das Wetter steht auf Heute
 tipBody: Sieh das Wetter von heute und wann Regen kommt, wo du bist oder für eine Stadt deiner Wahl.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Tippe auf dem Startbildschirm oben auf das Wetter oder auf **Wetter**. Beim ersten Mal tippst du auf **Meinen Standort nutzen** oder **Stadt wählen**.
 
@@ -17,7 +17,7 @@ Tippe auf dem Startbildschirm oben auf das Wetter oder auf **Wetter**. Beim erst
 
 Eine andere Stadt? Tippe auf den Ortsnamen. Wieder zu Hause? **⋯** → **Meinen Standort nutzen**.
 
-Die Stunden auf **Heute** öffnen ihn auch. Um das Wetter auf Heute auszublenden: hier **⋯** → **Wetter auf Heute ausblenden**, oder **Wetter auf Heute** unter **Einstellungen** → **Zeit und Wetter**.
+Die Stunden auf **Heute** öffnen den Bildschirm **Wetter** auch. Um das Wetter auf Heute auszublenden: hier **⋯** → **Wetter auf Heute ausblenden**, oder **Wetter auf Heute** unter **Einstellungen** → **Zeit und Wetter**.
 
 Im **Kalender** zeigt das Fenster eines Tages (Tablet: die Tagesspalte) das Wetter Stunde für Stunde unter dem Datum, heute ab **Jetzt**. Auf dem Startbildschirm tippst du dafür in der Wochenkarte auf die Termine.
 

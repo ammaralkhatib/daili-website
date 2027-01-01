@@ -1,22 +1,22 @@
 ---
 id: cycle-start
-title: Pantau haid dengan Siklus
-summary: Catat haid Anda dan lihat kapan haid berikutnya mungkin datang. Pribadi: keluarga tidak melihatnya, kecuali Anda bagikan.
-keywords: siklus, haid, menstruasi, catat, perkiraan, haid berikutnya, haid dimulai, banyak sedikit, pribadi, sembunyikan, kartu, bukan untuk saya
-translatedFrom: 2026-12-23
+title: Catat haid Anda dengan Siklus
+summary: Catat haid Anda dan lihat kapan berikutnya mungkin datang. Pribadi: keluarga tidak melihatnya kecuali Anda bagikan.
+keywords: siklus, haid, menstruasi, datang bulan, bunga, catat, perkiraan, haid berikutnya, haid dimulai, pribadi, sembunyikan
+translatedFrom: 2027-01-02
 ---
-Siklus gratis dan nonaktif sampai Anda memulainya. Keluarga Anda tidak bisa melihat Siklus Anda, kecuali Anda membagikannya ke pasangan.
+Siklus gratis dan nonaktif sampai Anda memulainya. Keluarga Anda tidak melihatnya, kecuali Anda bagikan.
 
 1. Ketuk **Siklus** di Beranda atau di **Pengaturan**, lalu **Mulai**.
-2. Pilih hari haid terakhir Anda dimulai, dan lama siklus serta haid Anda biasanya.
+2. Ketuk hari haid terakhir Anda dimulai, lalu **Lanjut**. Atur lama yang biasa dengan − dan +, lalu ketuk **Aktifkan**.
 3. Saat haid dimulai, ketuk **Haid dimulai**. Dengan **Mulai lebih awal?** Anda bisa menandai hari-hari sebelumnya.
-4. Selama haid, ketuk **Sedikit**, **Sedang**, atau **Banyak**. **Gejala & suasana hati** membuka hari itu.
-5. Sudah selesai? Ketuk **Sudah selesai** dan pilih hari terakhirnya. Hari-hari di antaranya ikut dihitung.
+4. Selama haid, ketuk **Sedikit**, **Sedang**, atau **Banyak**. Hari apa pun, ketuk perasaan Anda di bawahnya.
+5. Sudah selesai? Ketuk **Sudah selesai** dan pilih hari terakhirnya.
 
-![Kartu Siklus di hari ke-18, dengan lingkaran titik, "Haid berikutnya sekitar 23 Nov – 27 Nov" dan tombol Haid dimulai. Hari ini dilingkari di kalender bulan di bawahnya.](cycle-start)
+![Halaman Siklus di hari ke-18: bunga dengan satu kelopak per hari, "Haid berikutnya dalam 5–9 hari" dan tombol Haid dimulai.](cycle-start)
 
-Sampai Anda mengetuk **Sudah selesai**, Siklus menghitung haid Anda selama lama biasanya. Haid berikutnya ditampilkan sebagai rentang tanggal, bukan satu hari pasti.
+Gulir ke bawah untuk kalender bulan dan **Siklus terakhir Anda**. Tombol bulat lalu membuka hari ini. Haid berikutnya adalah rentang tanggal, tidak pernah satu hari.
 
 Bukan untuk Anda? Ketuk **Bukan untuk saya — sembunyikan Siklus** di bawah **Mulai**. **Pengaturan** → **Tampilan dan bahasa** → **Layar utama** memunculkan lagi kartunya.
 
-> Note: Hanya perkiraan. Siklus bukan alat medis dan bukan alat kontrasepsi. Selengkapnya di ketentuan penggunaan di daili.app.
+> Note: Hanya perkiraan. Siklus bukan alat medis dan bukan alat kontrasepsi.

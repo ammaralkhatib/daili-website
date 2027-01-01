@@ -3,11 +3,11 @@ id: family-location-more
 title: Ændr steder og regler, og vælg, hvem der ser dig
 summary: Rediger eller slet steder og reglerne »Ikke fremme senest«, vælg, hvilke familier der ser dig, og spar batteri.
 keywords: skift sted, slet sted, slet regel, ikke fremme senest, del med, hvilken familie, spar batteri, placering
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 ![Skærmen med steder. De gemte steder er markeret med en cirkel.](family-location-more)
 
-1. Tryk på **Familiekort** på startskærmen og så på nålen øverst til højre.
+1. Tryk på **Familiekort** på startskærmen og så på nålen med et plus øverst.
 2. Tryk på et sted, ret det, og tryk på **Gem**, eller tryk på **Slet sted**.
 3. Tryk på **Ikke fremme senest …** og så på en regel. Ret den, eller tryk på **Slet regel**.
 4. I **Indstillinger** → **Placeringsdeling** bruger du kontakterne under **Del med**.

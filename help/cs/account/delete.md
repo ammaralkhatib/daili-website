@@ -3,7 +3,7 @@ id: account-delete
 title: Smazat účet (a do 30 dnů si to rozmyslet)
 summary: Po 30 dnech se tvůj účet smaže natrvalo. Do té doby ho přihlášení nebo odkaz z našeho e-mailu vrátí zpátky.
 keywords: smazat účet, zrušit účet, odstranit účet, zrušit smazání, obnovit účet, 30 dní, odejít z daili, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Chceš svá data? Nejdřív si je stáhni.
 

@@ -3,7 +3,7 @@ id: calendar-import
 title: Tuo kalenteritiedosto (.ics)
 summary: Kopioi tapahtumat ja tehtävät .ics-tiedostosta perheen kalenteriin. Sinä valitset, mitkä.
 keywords: tuo, ics, ical, kalenteritiedosto, koulun kalenteri, kerho, seura, kopioi tapahtumat, liite, tiedosto
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Saitko kalenteritiedoston (.ics) koulusta tai seurasta? daili kopioi sen tapahtumat perheen kalenteriin kerran.
 
@@ -16,4 +16,4 @@ Voit myös jakaa tiedoston dailiin Mailista tai Tiedostot-apista, tai Androidiss
 
 Menneet tapahtumat ja tehdyt tehtävät jätetään pois. Merkinnöistä, jotka sinulla jo on, valinta on aluksi pois. Tehtävät menevät listaan, jonka valitset kohdassa **Lisää listaan**.
 
-> Note: Tiedosto luetaan tässä puhelimessa, eikä sitä lähetetä minnekään. Tuonti toimii puhelimen sovelluksessa, ei verkossa.
+> Note: Tiedosto luetaan puhelimessasi tai selaimessasi app.daili.app-sivulla, eikä sitä lähetetä minnekään.

@@ -3,7 +3,7 @@ id: start-create-family
 title: Vytvor svoju rodinu alebo skupinu
 summary: Založ novú rodinu alebo skupinu, aby všetci zdieľali jeden kalendár a rovnaké zoznamy.
 keywords: vytvoriť rodinu, nová rodina, začať, nastaviť, skupina, domácnosť, názov rodiny, farba, obrázok
-translatedFrom: 2026-12-24
+translatedFrom: 2027-01-02
 ---
 Po prihlásení ti daili ponúkne vytvoriť rodinu alebo skupinu, alebo sa k nejakej pripojiť.
 
@@ -15,11 +15,11 @@ Po prihlásení ti daili ponúkne vytvoriť rodinu alebo skupinu, alebo sa k nej
 
 Tvoja prvá rodina? daili sa opýta **Na čo chceš Daili používať?** Vyber, čo bude domovská obrazovka ukazovať, a ťukni na **Pokračovať** alebo na **Preskočiť**.
 
-Teraz si vlastník. Raz sa otvorí obrazovka pozvánok, takže môžeš pozvať ostatných alebo ťuknúť na **Neskôr**.
+Teraz si vlastník. Farbu rodiny vyberie daili; zmeníš ju v **Upraviť rodinu**. Raz sa otvorí obrazovka pozvánok, takže môžeš pozvať ostatných alebo ťuknúť na **Neskôr**.
 
-Týždeň začína v deň zvyčajný v tvojej krajine a ukazuje jej štátne sviatky. Oboje zmeníš v **Kalendár** → ozubené koliesko → **Začiatok týždňa** a **Sviatky**.
+Začiatok týždňa a sviatky sa riadia tvojou krajinou. Zmeníš ich v **Kalendár** → ozubené koliesko.
 
-Nový účet? Najprv príde jeden krok: **Ahoj! Kto si?** Vyber si obrázok a skontroluj svoje meno. Ťukni na **Pokračovať** alebo na **Preskočiť**.
+Nový účet? Najprv príde jeden krok: **Ahoj! Kto si?** Skontroluj svoje meno, vyber farbu v časti **Tvoja farba** a obrázok. Ťukni na **Pokračovať** alebo na **Preskočiť**.
 
 ![Krok Ahoj! Kto si? s vybraným obrázkom a vyplneným menom.](start-you-step)
 

@@ -3,7 +3,7 @@ id: calendar-import
 title: Importovat soubor kalendáře (.ics)
 summary: Zkopíruj události a úkoly ze souboru .ics do rodinného kalendáře. Vybereš si, které.
 keywords: import, importovat, ics, ical, soubor kalendáře, školní kalendář, škola, kroužek, zkopírovat události, příloha, soubor
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Přišel ti soubor kalendáře (.ics) ze školy nebo z kroužku? daili jednou zkopíruje jeho události do rodinného kalendáře.
 
@@ -16,4 +16,4 @@ Nebo soubor sdílej do daili z Mailu nebo Souborů, nebo ho na Androidu otevři 
 
 Minulé události a hotové úkoly se vynechají. Položky, které už máš, jsou na začátku nezaškrtnuté. Úkoly půjdou do seznamu, který vybereš v poli **Přidat do**.
 
-> Note: Soubor se čte v tomto telefonu a nikam se nenahrává. Import funguje v aplikaci v telefonu, ne na webu.
+> Note: Soubor se čte v tvém telefonu, na app.daili.app v tvém prohlížeči, a nikam se nenahrává.

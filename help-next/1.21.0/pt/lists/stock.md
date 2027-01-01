@@ -3,7 +3,7 @@ id: lists-stock
 title: Listas de despensa: o que você tem em casa
 summary: Toque no que está acabando e ele vai para a lista de compras. Marque lá e ele volta à despensa.
 keywords: despensa, lista de despensa, mantimentos, estoque, acabando, em falta, em casa, repor, manter na despensa, colar
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Uma lista de despensa guarda o que você sempre tem em casa.
 
@@ -18,6 +18,6 @@ A partir de uma lista de compras: toque em um item e ligue **Manter na despensa*
 
 Todos que veem uma lista de despensa veem os itens e o que ela adiciona à lista de compras. **Só eu** deixa a lista só para você.
 
-Sem internet, você ainda pode tocar e adicionar itens.
+Sem internet, você ainda pode tocar, adicionar e mudar itens.
 
 > Note: Quem usa uma versão antiga do daili precisa atualizar para ver as listas de despensa.

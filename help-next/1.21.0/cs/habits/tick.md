@@ -2,22 +2,20 @@
 id: habits-tick
 title: Odškrtnout návyk: vlastní, společný, dětský
 summary: Odškrtni návyk, když ho splníš. Odškrtávat můžeš i společné návyky a správci můžou odškrtávat za dítě.
-keywords: odškrtnout, zaškrtnout, hotovo, splnit návyk, počítadlo, dítě, děti, společně, zpět, včera, seznam
-translatedFrom: 2026-12-21
+keywords: odškrtnout, zaškrtnout, hotovo, splnit návyk, počítadlo, dítě, společně, zpět, včera, po půlnoci, offline, seznam
+translatedFrom: 2027-01-02
 ---
 ![Obrazovka Návyky. Zakroužkované je kulaté tlačítko pro odškrtnutí vedle návyku Protažení.](habits-tick)
 
-1. Na domovské obrazovce klepni na **Návyky** a pak na kulaté tlačítko na kartě návyku. Stránka návyku ho má nahoře. Omylem zrušené odškrtnutí? Klepni na **Zpět**.
+1. Na domovské obrazovce klepni na **Návyky** a pak na kulaté tlačítko na kartě návyku. Stránka návyku ho má taky. Omylem zrušené odškrtnutí? Klepni na **Zpět**.
 2. Počítadlo se každým klepnutím o kousek naplní. Pokud chceš opravit chybu, podrž na něm prst a klepni na minus.
-3. Včerejšek vypadl z hlavy? Podrž prst na návyku typu ano/ne, nebo ho otevři a klepni na ⋯, a pak na **Doplnit včerejšek**. V aplikaci se můžeš vrátit až o 14 dní: otevři návyk a klepni na ten den. ‹ ukáže předchozí týden.
-4. V zobrazení **Seznam** klepni na čtvereček a odškrtni jeden z posledních 5 dní.
+3. Včerejšek vypadl z hlavy? Podrž prst na návyku typu ano/ne, nebo ho otevři a klepni na ⋯, a pak na **Doplnit včerejšek**. Až 14 dní zpátky: otevři návyk a klepni na ten den; ‹ posune o týden zpět.
+4. V zobrazení **Seznam** klepni na jeden z posledních 5 dní.
 
-V zobrazení **Karty** čekají návyky, které dnes nejsou na řadě, v části **Brzy**.
+V zobrazení **Karty** čekají návyky, které dnes nejsou na řadě, v části **Brzy**. Ty na později dnes čekají v „Dnes později: 2“ (**Zobrazit**).
 
-Odškrtáváš svoje návyky a návyky **Společně**. Správci odškrtávají za dítě bez vlastního přihlášení přes **Změnit osobu** nahoře.
+Odškrtáváš svoje návyky a návyky **Společně**; se **Střídat se** ve svůj den. Správci odškrtávají za dítě bez přihlášení přes **Změnit osobu**.
 
-Návyky s denní dobou čekají v „Dnes později: 2“, dokud nezačne jejich část dne: **Zobrazit** je rozbalí a můžeš je odškrtnout dřív.
+Po půlnoci, do 4:00, se odškrtnutí v části **Zbývá ze včerejška** počítá za včerejšek.
 
-Se **Střídat se** odškrtáváš jen ve svůj den.
-
-> Note: Za jiného dospělého nemůže odškrtávat nikdo.
+> Note: Za jiného dospělého nemůže odškrtávat nikdo. Bez internetu? Odškrtávání funguje; hvězdy přijdou později.

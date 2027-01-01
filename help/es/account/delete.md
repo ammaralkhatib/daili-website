@@ -3,7 +3,7 @@ id: account-delete
 title: Eliminar tu cuenta (y cambiar de opinión en 30 días)
 summary: Tu cuenta se elimina para siempre después de 30 días. Hasta entonces, iniciar sesión o el enlace de nuestro correo la recupera.
 keywords: eliminar cuenta, borrar cuenta, cerrar cuenta, cancelar eliminación, recuperar cuenta, 30 días, dejar daili, rgpd
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 ¿Quieres tus datos? Descárgalos antes.
 

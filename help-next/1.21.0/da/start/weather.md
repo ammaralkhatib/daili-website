@@ -5,7 +5,7 @@ summary: Se vejret, hvor du er, eller for en by, du vælger, og føj det til din
 keywords: vejr, vejrudsigt, regn, temperatur, placering, by, vind, uv, solopgang, solnedgang, daglig oversigt, time for time
 tipTitle: Vejret er på I dag
 tipBody: Se dagens vejr, og hvornår regnen kommer, hvor du er, eller for en by, du vælger.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Tryk på vejret øverst på startskærmen eller på **Vejr**. Første gang trykker du på **Brug min placering** eller **Vælg en by**.
 

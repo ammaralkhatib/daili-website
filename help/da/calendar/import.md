@@ -3,7 +3,7 @@ id: calendar-import
 title: Importér en kalenderfil (.ics)
 summary: Kopiér begivenheder og opgaver fra en .ics-fil til familiens kalender. Du vælger hvilke.
 keywords: importér, importere, ics, ical, kalenderfil, skolekalender, klub, forening, kopiér begivenheder, vedhæftet fil, fil
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-02
 ---
 Har du fået en kalenderfil (.ics) fra skolen eller klubben? daili kopierer dens begivenheder til familiens kalender én gang.
 
@@ -16,4 +16,4 @@ Eller del filen med daili fra Mail eller Filer, eller åbn den med daili på And
 
 Tidligere begivenheder og færdige opgaver kommer ikke med. Ting, du allerede har, er fravalgt fra start. Opgaver havner på den liste, du vælger under **Tilføj til**.
 
-> Note: Filen læses på denne telefon og bliver ikke uploadet. Import virker i appen på telefonen, ikke på nettet.
+> Note: Filen læses på din telefon, eller i din browser på app.daili.app, og bliver ikke uploadet.

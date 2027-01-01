@@ -3,7 +3,7 @@ id: account-delete
 title: Vymaž svoj účet (a rozmysli si to do 30 dní)
 summary: Tvoj účet sa natrvalo vymaže po 30 dňoch. Dovtedy ho vráti späť prihlásenie alebo odkaz v našom e-maile.
 keywords: vymazať účet, odstrániť účet, zrušiť účet, zrušiť vymazanie, obnoviť účet, 30 dní, opustiť daili, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Chceš svoje údaje? Najprv si ich stiahni.
 

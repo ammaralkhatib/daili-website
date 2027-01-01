@@ -3,7 +3,7 @@ id: lists-stock
 title: Listy zapasów: co zawsze masz w domu
 summary: Dotknij tego, co się kończy, a trafi na listę zakupów. Odhacz tam, a znów będzie w zapasach.
 keywords: zapasy, lista zapasów, spiżarnia, zaopatrzenie, kończy się, brak, w domu, uzupełnić, trzymaj w zapasach, wklej
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Lista zapasów trzyma to, co zawsze masz w domu.
 
@@ -18,6 +18,6 @@ Z listy zakupów: dotknij pozycji i włącz **Trzymaj w zapasach**.
 
 Każdy, kto widzi listę zapasów, widzi jej rzeczy i to, co dodaje do listy zakupów. **Tylko ja** zostawia listę zapasów tylko dla ciebie.
 
-Bez internetu nadal możesz dotykać i dodawać rzeczy.
+Bez internetu nadal możesz dotykać, dodawać i zmieniać rzeczy.
 
 > Note: Osoby ze starszą wersją daili muszą ją zaktualizować, żeby widzieć listy zapasów.

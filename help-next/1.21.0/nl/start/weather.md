@@ -5,7 +5,7 @@ summary: Zie het weer waar je bent of voor een stad die je kiest, en zet het in 
 keywords: weer, weerbericht, regen, temperatuur, locatie, stad, wind, uv, zonsopkomst, zonsondergang, dagoverzicht, per uur
 tipTitle: Het weer staat op Vandaag
 tipBody: Zie het weer van vandaag en wanneer er regen komt, waar je bent of voor een stad die je kiest.
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Tik op het startscherm bovenaan op het weer of op **Weer**. De eerste keer tik je op **Mijn locatie gebruiken** of **Kies een stad**.
 

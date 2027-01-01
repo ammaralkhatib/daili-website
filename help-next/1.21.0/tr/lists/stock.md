@@ -3,7 +3,7 @@ id: lists-stock
 title: Stok listeleri: evde bulundurdukların
 summary: Azalana dokun, alışveriş listene düşsün. Orada işaretle, yeniden stokta olsun.
 keywords: stok, stok listesi, kiler, malzemeler, azalıyor, tükendi, evde, yenile, stokta tut, yapıştır
-translatedFrom: 2026-12-23
+translatedFrom: 2027-01-02
 ---
 Stok listesi evde her zaman bulundurduklarını tutar.
 
@@ -18,6 +18,6 @@ Alışveriş listesinden: bir öğeye dokun ve **Stokta tut** seçeneğini aç.
 
 Bir stok listesini gören herkes öğelerini ve alışveriş listesine eklediklerini görür. **Yalnızca ben** stok listesini yalnızca sana bırakır.
 
-İnternet olmadan da öğelere dokunabilir ve ekleyebilirsin.
+İnternet olmadan da öğelere dokunabilir, ekleyebilir ve değiştirebilirsin.
 
 > Note: daili'nin eski sürümünü kullananlar stok listelerini görmek için güncellemeli.

@@ -3,7 +3,7 @@ id: account-delete
 title: Hesabını sil (ve 30 gün içinde fikrini değiştir)
 summary: Hesabın 30 gün sonra kalıcı olarak silinir. O zamana kadar giriş yapmak ya da e-postamızdaki bağlantı onu geri getirir.
 keywords: hesabı sil, hesabı kaldır, hesabı kapat, silmeyi iptal et, hesabı geri yükle, 30 gün, daili'den ayrıl, kvkk, gdpr
-translatedFrom: 2026-12-10
+translatedFrom: 2027-01-01
 ---
 Verilerini mi istiyorsun? Önce indir.
 

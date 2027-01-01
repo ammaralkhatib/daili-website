@@ -1,23 +1,21 @@
 ---
 id: habits-tick
-title: Centang kebiasaan: milik Anda, bersama, milik anak
-summary: Centang kebiasaan setelah Anda melakukannya. Anda juga bisa mencentang kebiasaan bersama, dan admin bisa mencentang untuk anak.
-keywords: centang, tandai, selesai, kebiasaan selesai, penghitung, anak, bersama, urungkan, kemarin, daftar centang
-translatedFrom: 2026-12-21
+title: Centang kebiasaan: milik Anda, bersama, anak
+summary: Centang kebiasaan yang sudah dikerjakan. Bisa juga kebiasaan bersama, dan admin bisa mencentang untuk anak.
+keywords: centang, selesai, selesaikan kebiasaan, penghitung, anak, bersama, urungkan, kemarin, lewat tengah malam, offline, daftar
+translatedFrom: 2027-01-02
 ---
 ![Layar Kebiasaan. Tombol centang bulat di sebelah Peregangan dilingkari.](habits-tick)
 
-1. Di Beranda, ketuk **Kebiasaan**, lalu tombol bulat di kartu kebiasaan. Halaman kebiasaannya juga punya satu di bagian atas. Tidak sengaja menghapus centang? Ketuk **Urungkan**.
-2. Penghitung mengisi satu bagian setiap kali diketuk. Untuk membetulkan kesalahan, tekan lama lalu ketuk tanda minus.
-3. Lupa kemarin? Tekan lama kebiasaan ya/tidak, atau buka kebiasaannya dan ketuk ⋯, lalu **Isi kemarin**. Di aplikasi, Anda bisa mundur hingga 14 hari: buka kebiasaannya dan ketuk harinya. ‹ menampilkan minggu sebelumnya.
-4. Di **Daftar**, ketuk sebuah kotak untuk mencentang salah satu dari 5 hari terakhir.
+1. Di Beranda, ketuk **Kebiasaan**, lalu tombol bulat di kartu kebiasaan. Halamannya juga punya satu. Tidak sengaja menghapus centang? Ketuk **Urungkan**.
+2. Penghitung mengisi satu bagian setiap diketuk. Salah? Tekan lama lalu ketuk tanda minus.
+3. Lupa kemarin? Tekan lama kebiasaan ya/tidak, atau buka dan ketuk ⋯, lalu **Isi kemarin**. Bisa mundur hingga 14 hari: buka kebiasaannya dan ketuk harinya; ‹ mundur seminggu.
+4. Di **Daftar**, ketuk salah satu dari 5 hari terakhir.
 
-Di **Kartu**, kebiasaan yang tidak jatuh hari ini menunggu di bawah **Akan datang**.
+Di **Kartu**, kebiasaan yang tidak jatuh hari ini menunggu di bawah **Akan datang**. Yang untuk nanti hari ini ada di "2 lagi nanti hari ini" (**Tampilkan**).
 
-Anda mencentang kebiasaan Anda sendiri dan kebiasaan **Bersama**. Admin mencentang untuk anak tanpa login dengan **Ganti orang** di atas.
+Anda mencentang kebiasaan sendiri dan kebiasaan **Bersama**; dengan **Bergiliran**, di hari Anda. Admin mencentang untuk anak tanpa login lewat **Ganti orang**.
 
-Kebiasaan dengan waktu dalam sehari menunggu di "2 lagi nanti hari ini" sampai bagian harinya dimulai: **Tampilkan** membukanya agar bisa dicentang lebih awal.
+Lewat tengah malam, sampai pukul 4:00, centang di bawah **Belum selesai dari kemarin** dihitung untuk kemarin.
 
-Dengan **Bergiliran**, Anda hanya mencentang di hari Anda.
-
-> Note: Tidak ada yang bisa mencentang untuk orang dewasa lain.
+> Note: Tidak ada yang bisa mencentang untuk orang dewasa lain. Tanpa internet? Centang tetap jalan; bintang menyusul.

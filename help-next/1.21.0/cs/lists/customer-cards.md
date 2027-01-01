@@ -1,0 +1,20 @@
+---
+id: lists-customer-cards
+title: Zákaznické karty: ukaž je u pokladny
+summary: Měj zákaznické karty svých obchodů v Daili a ukaž čárový kód u pokladny, i bez internetu.
+keywords: zákaznická karta, věrnostní karta, členská karta, čárový kód, qr kód, naskenovat, skenovat, pokladna, payback, peněženka
+translatedFrom: 2027-01-02
+---
+1. Na domovské obrazovce klepni na **Nákupy**. Tvoje karty jsou nad seznamy. Klepni na **Vše** u **Zákaznické karty** a pak na **+**. Ještě nemáš žádnou kartu? Klepni na **Přidat zákaznickou kartu**.
+2. Klepni na **Naskenovat**, **Fotka** nebo **Zadat číslo**. daili přečte kód z fotky a fotku si ponechá u karty.
+3. Vyplň **Název obchodu** a klepni na **Uložit**.
+
+Tlačítko s kartou nahoře v každém nákupním seznamu a seznamu zásob je otevře taky.
+
+U pokladny klepni na kartu. Otevře se ve velkém s čárovým kódem a číslem a obrazovka se rozjasní. Funguje to i bez internetu. Přidávání, změny a mazání potřebují připojení.
+
+Všichni v tvé rodině vidí kartu a můžou ji měnit. S **Jen já** si kartu necháš pro sebe. Přepnout to může jen ten, kdo ji přidal.
+
+Když chceš kartu změnit nebo smazat, otevři ji a klepni na **⋯**. Smazání nejde vrátit zpět.
+
+> Note: Zákaznické karty jsou jen na telefonech a tabletech.
