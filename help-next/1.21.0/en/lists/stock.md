@@ -7,7 +7,7 @@ keywords: stock, stock list, pantry, supplies, running low, out of stock, at hom
 routes: /lists/shopping, /lists/new, /lists/:id
 tryIt: /lists/shopping
 since: 1.16.0
-updated: 2026-12-23
+updated: 2027-01-02
 order: 12
 media: lists-stock
 related: lists-stock-scan, lists-shopping, lists-categories, meals-to-shopping
@@ -25,6 +25,6 @@ From a shopping list: tap an item and turn on **Keep in stock**.
 
 Everyone who can see a stock list sees its items and what it adds to the shopping list. **Only me** keeps a stock list to yourself.
 
-Without internet, you can still tap and add items.
+Without internet, you can still tap, add and change items.
 
 > Note: People on an older version of daili need to update to see stock lists.

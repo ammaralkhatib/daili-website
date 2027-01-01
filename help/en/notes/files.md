@@ -4,7 +4,7 @@ topic: notes
 title: Where note pictures and recordings are kept
 summary: Keep note pictures and recordings on this phone for free, or in Daili cloud with Daili Plus.
 keywords: daili cloud, storage, backup, pictures, recordings, files, phone, upload, plus
-routes: /settings
+routes: /notes
 tryIt: /settings
 since: 1.9.0
 updated: 2026-12-23

@@ -8,10 +8,5 @@
     "/onboarding/you": "One-time step shown to a new user right after sign-up (avatar + name); nobody opens it on purpose.",
     "/onboarding/features": "One-time step shown to a new user during sign-up (pick features); nobody opens it on purpose."
   },
-  "pending": {
-    "/timetable": "The school timetable (#1071) is not in a store version yet; its article is still to be written.",
-    "/settings/whats-new": "The What's new page (#856) is not in a store version yet; its article is still to be written.",
-    "/calendar/connect": "The page that connects other calendars is not in a store version yet; its article is still to be written.",
-    "/calm/add": "Adding an own calm sound is not in a store version yet; its article is still to be written."
-  }
+  "pending": {}
 }

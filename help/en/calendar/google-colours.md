@@ -7,7 +7,7 @@ keywords: google colour, google color, event colour, colour, color, category, la
 routes: /family/event-categories/google-colors
 tryIt: /family/event-categories/google-colors
 since: 1.18.0
-updated: 2026-11-26
+updated: 2027-01-02
 mediaPending: the Google colors screen with two matched colours
 order: 8
 related: calendar-categories, calendar-two-way
@@ -25,4 +25,4 @@ This counts for the whole family, and anyone in the family can change it.
 
 Change a colour in Google, and daili follows on the next sync. daili never changes colours in Google. Delete a category, and its events get their Google colour back.
 
-On app.daili.app you see the colours and categories. You match them in the phone app.
+On app.daili.app you can see and match them too.

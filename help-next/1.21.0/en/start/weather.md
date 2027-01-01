@@ -7,7 +7,7 @@ keywords: weather, forecast, rain, temperature, location, city, wind, uv, sunris
 routes: /weather
 tryIt: /weather
 since: 1.10.0
-updated: 2026-12-23
+updated: 2027-01-02
 media: start-weather
 order: 8
 related: start-today, start-home, notifications-choose
@@ -27,7 +27,7 @@ Another city? Tap the place name. Back home? **⋯** → **Use my location**.
 
 The hours on **Today** open it too. To hide the weather on Today: **⋯** → **Hide weather on Today** here, or **Weather on Today** in **Settings** → **Time and weather**.
 
-In **Calendar**, a day's sheet (tablet: the day panel) shows hourly weather under the date, today from **Now**. On Home, tap the week card's events.
+In **Calendar**, a day's sheet (tablet: the day panel) shows hourly weather under the date, today from **Now**. On Home, tap the events in the week card.
 
 ![Today's day sheet with the weather hour by hour under the date, starting with Now. The hours row is circled.](calendar-day-weather)
 

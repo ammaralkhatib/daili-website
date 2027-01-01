@@ -6,7 +6,7 @@ summary: Copy events and to-dos from an .ics file into your family calendar. You
 keywords: import, ics, ical, calendar file, school calendar, club, copy events, attachment, file
 routes: /calendar/settings
 since: 1.10.0
-updated: 2026-12-10
+updated: 2027-01-02
 media: calendar-other-calendars
 order: 10
 related: calendar-phone-calendars
@@ -22,4 +22,4 @@ Or share the file to daili from Mail or Files, or on Android open it with daili.
 
 Past events and finished to-dos are left out. Entries you already have start unticked. To-dos go into the list you pick under **Add to**.
 
-> Note: The file is read on this phone and not uploaded. Importing works in the phone app, not on the web.
+> Note: The file is read on your phone, or in your browser on app.daili.app, and is not uploaded.

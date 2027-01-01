@@ -6,7 +6,7 @@ summary: Start a new family or group so everyone can share one calendar and the 
 keywords: create family, new family, start, set up, group, household, family name, colour, color, picture
 routes: /onboarding, /onboarding/create
 since: 1.0.0
-updated: 2026-12-24
+updated: 2027-01-02
 media: start-create-family
 order: 3
 related: family-invite, start-join, family-groups, start-features
@@ -21,11 +21,11 @@ After you sign in, daili asks you to create a family or group, or join one.
 
 Your first family? daili asks **What do you want to use Daili for?** Pick what Home shows and tap **Continue**, or **Skip**.
 
-You are now the owner. The invite screen opens once, so you can invite the others or tap **Later**.
+You are now the owner. daili picks the family's colour; change it in **Edit family**. The invite screen opens once, so you can invite others or tap **Later**.
 
-The week starts on your country's usual day and shows its public holidays. Change both in **Calendar** → gear → **Week starts on** and **Holidays**.
+Week start and public holidays follow your country. Change them in **Calendar** → gear.
 
-New account? One step comes first: **Hi! Who are you?** Pick your picture and check your name. Tap **Continue**, or **Skip** it.
+New account? One step comes first: **Hi! Who are you?** Check your name, pick a colour under **Your color** and a picture. Tap **Continue**, or **Skip** it.
 
 ![The Hi! Who are you? step, with a picture picked and the name filled in.](start-you-step)
 

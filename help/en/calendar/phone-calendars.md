@@ -4,7 +4,7 @@ topic: calendar
 title: Add other calendars: your phone, Google, Outlook, links and files
 summary: Show your phone's calendars, Google, Outlook or Apple next to family events, follow a school calendar, or import a file.
 keywords: phone calendar, google calendar, outlook, add calendar, subscribe, link, school calendar, work calendar, only me, edit in daili, linked, colour
-routes: /calendar/settings
+routes: /calendar/settings, /calendar/connect
 tryIt: /calendar/settings
 since: 1.3.0
 updated: 2026-12-10
