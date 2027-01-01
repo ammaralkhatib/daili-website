@@ -19,7 +19,7 @@ Want your data? Download it first.
 1. Open **Settings** and tap your name. No family yet? Tap the person icon.
 2. Under **Account**, tap **Delete account**.
 3. Tap why you're leaving, or **Skip this question**.
-4. Tell us more on the next screen if you like, then tap **Continue**.
+4. If you like, tell us more, then tap **Continue**.
 5. Type **DELETE** and tap **Delete my account**.
 
 A goodbye screen shows the dates. Changed your mind? For 30 days, sign in and tap **Restore my account**, or use the link in our email.
@@ -28,7 +28,7 @@ Own a family with other members? First tap **Choose the new owner**, or delete t
 
 On app.daili.app: click your name, then **Delete account**.
 
-Some answers also ask if we may email you once.
+Some answers ask if we may email you once when this gets better.
 
 Deleting doesn't cancel Daili Plus: cancel it first in the App Store, Google Play or, on app.daili.app, **Manage billing**.
 
