@@ -13,6 +13,8 @@ Scegli colori per persone, famiglie, categorie, liste, etichette, carte fedeltà
 4. Sposta i due cursori, **Colore** e **Da scuro a chiaro**. Vedi subito come sta in modalità chiara e scura. Tocca **Fatto**.
 5. Tocca **Salva**.
 
+![Il tuo colore: l'anteprima chiara e quella scura e i due cursori Colore e Da scuro a chiaro. La finestra è cerchiata.](account-colours)
+
 Il tuo colore assomiglia molto a quello di un altro? daili lo dice sotto, come «Questo colore è molto simile a quello di Mia.». Puoi tenerlo lo stesso.
 
 > Note: Un colore che ha già qualcun altro nella tua famiglia è barrato.

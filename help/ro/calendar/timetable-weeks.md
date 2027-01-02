@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Nu se ține o oră? Apasă pe ea în orar, apoi pe **Ora nu se ține în această zi**.
 5. Vacanță? Apasă pe **⋯** → **Zile fără școală**. Completează **De la**, **Până la** și un **Nume**, apoi apasă pe **Adaugă zile libere**.
 
+![Ore și zile cu două săptămâni alternative. Alegerea Săptămâna A sau Săptămâna B este încercuită.](calendar-timetable-weeks)
+
 Mai mulți copii? **Pentru toate orarele** adaugă zilele libere pentru toți. Sărbătorile legale se iau în calcul singure.
 
 Pagina **Azi** arată ziua de școală a fiecărui copil, de exemplu „Școală până la 12:30”. Apasă acolo ca să deschizi săptămâna copilului.

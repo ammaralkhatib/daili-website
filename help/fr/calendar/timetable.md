@@ -13,6 +13,8 @@ Chaque enfant a sa propre semaine d'école. Les cours ne vont jamais dans l'agen
 4. Mauvais horaires ? Touche l'horloge en haut, change **Début** et **Fin**, touche **Terminé**.
 5. Touche **Enregistrer**.
 
+![La semaine d'école d'un enfant, avec une matière dans chaque case. La semaine est entourée.](calendar-timetable)
+
 Une photo remplit la semaine pour toi. Vérifie, puis enregistre. Ensuite, touche un cours pour voir sa salle et son prof.
 
 Toute la famille voit chaque emploi du temps. Un admin peut tous les modifier, les autres seulement le leur.

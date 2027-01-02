@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Dotknij **Co nowego**. Najnowsza wersja jest na górze, z datą.
 3. Przeczytaj, co przyniosła, w sekcjach **Nowe**, **Zmienione** i **Naprawione**.
 
+![Co nowego z wersją 1.21.0 na górze, jej datą i pierwszymi pozycjami w grupie Nowe.](account-whats-new)
+
 Wszystko jest w twoim języku, a po pierwszym obejrzeniu otwiera się też bez internetu. Wersje sprzed 1.21.0 mają jedną listę.
 
 Gdy pierwszy raz otwierasz obszar, na przykład **Zakupy**, **Kalendarz** albo **Nawyki**, daili w kilku krótkich krokach pokazuje, jak działa. Żeby zobaczyć to znowu, dotknij **Jak to działa** w menu **⋮** albo pod **?**.

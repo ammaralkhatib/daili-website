@@ -13,6 +13,8 @@ Für Dinge, die niemand verpassen darf, wie den Zahnarzt.
 4. Du bist Mutter oder Vater? Tippe auf **Klingelt bei** und wähle die Kinder, die ihn auch hören sollen.
 5. Tippe auf **Speichern**.
 
+![Ein neuer Termin mit eingeschaltetem Schalter Lauter Alarm und Klingelt bei darunter. Beides ist eingekreist.](calendar-loud-alarm)
+
 Bei der letzten Erinnerung klingelt das Handy, auch stumm, bis du auf **Stopp** oder **15 Min. später** tippst.
 
 Auf iPhones mit iOS 25 oder älter ist es stattdessen ein längerer Ton, und der Stumm-Modus schaltet ihn aus.

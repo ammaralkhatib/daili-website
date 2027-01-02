@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Klepni na **Co je nového**. Nejnovější verze je nahoře i s datem.
 3. Přečti si, co přinesla, v částech **Nové**, **Změněno** a **Opraveno**.
 
+![Co je nového s verzí 1.21.0 nahoře, jejím datem a prvními řádky pod Nové.](account-whats-new)
+
 Je to ve tvém jazyce, a jakmile to jednou uvidíš, otevře se i bez internetu. Verze před 1.21.0 mají jeden seznam.
 
 Když nějakou oblast otevřeš poprvé, třeba **Nákupy**, **Kalendář** nebo **Návyky**, ukáže ti daili v několika krátkých krocích, jak funguje. Znovu ji uvidíš, když klepneš na **Jak to funguje** v nabídce **⋮** nebo pod **?**.

@@ -12,6 +12,8 @@ Lad være med at lede, bare spørg.
 3. daili viser **Det her fandt jeg** med op til fem ting. Tryk på en for at åbne den.
 4. Passer ingen? daili siger **Det fandt jeg ikke**. Prøv med andre ord.
 
+![Det her fandt jeg, med tre tandlægetider. Svaret er markeret med en cirkel.](start-voice-ask)
+
 daili leder i begivenheder (også fra kalendere, du har forbundet), åbne opgaver og indkøb, noter og madplanen. Den finder kun det, du selv kan se i appen.
 
 Kunne det være en begivenhed eller en opgave, fx "Dækskifte på fredag"? daili spørger **Begivenhed eller opgave?** Tryk på **Begivenhed** eller **Opgave**.

@@ -15,6 +15,8 @@ Sterne abziehen ist zuerst ausgeschaltet. So nutzt du es:
 4. Wähle mit − und +, wie viele. Tippe unter **Warum?** auf einen Grund oder auf **Eigener Grund …**.
 5. Tippe auf **3 Sterne abziehen**.
 
+![Sterne abziehen: 3 Sterne und der Grund Nicht geholfen. Die Gründe sind eingekreist.](habits-take-stars)
+
 Das Kind, die Eltern und euer Wandbildschirm sehen den Grund. Andere sehen nur **Abgezogen**.
 
 Anders überlegt? Tippe in dieser Zeile auf **Rückgängig** und dann noch einmal auf **Rückgängig**. Die Sterne kommen zurück.

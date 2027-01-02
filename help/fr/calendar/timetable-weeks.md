@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Un cours saute ? Touche-le dans l'emploi du temps, puis **Pas de cours ce jour-là**.
 5. Les vacances ? Touche **⋯** → **Jours sans école**. Règle **Du**, **Au** et un **Nom**, puis touche **Ajouter des jours**.
 
+![Horaires et jours avec deux semaines en alternance. Le choix Semaine A ou Semaine B est entouré.](calendar-timetable-weeks)
+
 Plus d'un enfant ? **Pour tous les emplois du temps** ajoute les jours pour tous. Les jours fériés comptent tout seuls.
 
 La page **Aujourd'hui** montre la journée d'école de chaque enfant, comme « École jusqu'à 12:30 ». Touche-la pour ouvrir la semaine de cet enfant.

@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Är en lektion inställd? Tryck på den i schemat och sedan på **Inställd den här dagen**.
 5. Lov? Tryck på **⋯** → **Skolfria dagar**. Ställ in **Från**, **Till** och ett **Namn** och tryck på **Lägg till lediga dagar**.
 
+![Tider och dagar med två veckor som turas om. Valet Vecka A eller Vecka B är inringat.](calendar-timetable-weeks)
+
 Fler än ett barn? **För alla skolscheman** lägger in de lediga dagarna för alla. Helgdagar räknas av sig själva.
 
 Sidan **I dag** visar varje barns skoldag, till exempel ”Skola till 12:30”. Tryck på den för att öppna det barnets vecka.

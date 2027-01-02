@@ -9,9 +9,11 @@ W sklepie nie ma zasięgu? Twoje listy i tak się otworzą. Na górze widać **J
 
 1. Na ekranie głównym dotknij **Zakupy** albo **Zadania**. Dotknij **+**, żeby utworzyć nową listę, i wypełnij ją.
 2. Na liście dodawaj rzeczy i je odhaczaj. Na liście zapasów dotykaj tego, co się kończy, dodawaj i zmieniaj rzeczy.
-3. Mała chmurka oznacza to, co nie zostało jeszcze wysłane.
+3. Mała strzałka w górę oznacza to, co nie zostało jeszcze wysłane.
 4. Gdy internet wróci, otwórz daili. Samo wszystko wyśle.
 5. **Nie udało się zapisać tej listy**? Dotknij **Spróbuj ponownie** albo **Usuń**.
+
+![Lista zakupów bez internetu. Mała strzałka w górę przy nowej pozycji jest zakreślona.](lists-offline)
 
 Niektóre rzeczy wymagają internetu: listy życzeń, zaopatrzenie, **Trzymaj w zapasach**, szablony, miejsca, kategorie, ustawienia list, archiwum, sortowanie, **Pilne**, przenoszenie pozycji, zmienianie zadań i odhaczanie powtarzających się.
 

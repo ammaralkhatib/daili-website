@@ -13,6 +13,8 @@ Hvert barn får sin egen skoleuge. Timerne kommer aldrig i kalenderen.
 4. Forkerte tider? Tryk på uret øverst, ret **Start** og **Slut**, og tryk på **Færdig**.
 5. Tryk på **Gem**.
 
+![Et barns skoleuge med et fag i hvert felt. Ugen er markeret med en cirkel.](calendar-timetable)
+
 Et foto udfylder ugen for dig. Tjek den, og gem så. Bagefter kan du trykke på en time for at se lokale og lærer.
 
 Alle i familien ser alle skoleskemaer. En admin kan ændre dem alle, andre kun deres eget.

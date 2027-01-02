@@ -13,6 +13,8 @@ Pokojný režim stíši domovskú obrazovku: tvoje úlohy po jednej a tvoja ďal
 4. Ťukni na **+** a vyber, čo pridať: **Úloha**, **Udalosť** alebo **Nákupy**, na každej stránke jedna otázka.
 5. Ťukni na **Zobraziť všetko** a uvidíš celú domovskú obrazovku. Späť ťa dostane dlaždica **Pokojný režim**.
 
+![Pokojná domovská obrazovka s jednou úlohou a tlačidlami Hotovo a Teraz nie. Karta je zakrúžkovaná.](start-calm-mode)
+
 Potiahni po karte a uvidíš ďalšie úlohy. Nič sa tým neodškrtne.
 
 Na dnes hotovo? daili povie **Na dnes je to všetko.** **Ešte jedna** ukáže ďalšiu úlohu.

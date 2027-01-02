@@ -13,6 +13,8 @@ Rolig tilstand gør startskærmen stille: dine opgaver én ad gangen og din næs
 4. Tryk på **+** for at tilføje en **Opgave**, en **Begivenhed** eller **Indkøb**, ét spørgsmål pr. side.
 5. Tryk på **Vis alt** for den fulde startskærm. Feltet **Rolig tilstand** bringer dig tilbage.
 
+![Den rolige startskærm med én opgave og knapperne Færdig og Ikke nu. Kortet er markeret med en cirkel.](start-calm-mode)
+
 Stryg på kortet for at se dine andre opgaver. Det sætter aldrig flueben ved noget.
 
 Klaret det hele i dag? daili siger **Det var alt for i dag.** **En til** viser den næste opgave.

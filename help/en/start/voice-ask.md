@@ -9,7 +9,7 @@ tryIt: /
 since: 1.21.0
 updated: 2027-01-02
 order: 11
-mediaPending: the voice sheet with I found this and three found events
+media: start-voice-ask
 related: start-voice-commands, calendar-search, lists-steps
 ---
 Don't search, just ask.
@@ -18,6 +18,8 @@ Don't search, just ask.
 2. Ask, like "When is the dentist?", "What is on Saturday?" or "Search for the plumber".
 3. daili shows **I found this** with up to five things. Tap one to open it.
 4. Nothing fits? daili says **I did not find that**. Try other words.
+
+![I found this, with three dentist appointments. The answer is circled.](start-voice-ask)
 
 daili looks in events (also from calendars you connected), open to-dos and shopping items, notes and the meal plan. It finds only what you can see in the app.
 

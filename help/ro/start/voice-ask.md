@@ -12,6 +12,8 @@ Nu căuta, întreabă.
 3. daili arată **Am găsit asta** cu până la cinci lucruri. Apasă pe unul ca să-l deschizi.
 4. Nu se potrivește nimic? daili spune **N-am găsit asta**. Încearcă alte cuvinte.
 
+![Am găsit asta: trei programări la dentist. Răspunsul este încercuit.](start-voice-ask)
+
 daili caută în evenimente (și din calendarele pe care le-ai conectat), în sarcinile și articolele de cumpărături rămase, în notițe și în meniu. Găsește doar ce poți vedea în aplicație.
 
 Ar putea fi eveniment sau sarcină, de exemplu „Schimbat cauciucurile vineri”? daili întreabă **Eveniment sau sarcină?** Apasă pe **Eveniment** sau pe **Sarcină**.

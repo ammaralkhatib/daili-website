@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Tocca **Novità**. La versione più recente è in alto, con la sua data.
 3. Leggi cosa porta sotto **Nuovo**, **Modificato** e **Corretto**.
 
+![Novità con la versione 1.21.0 in alto, la data e le prime righe sotto Nuovo.](account-whats-new)
+
 È nella tua lingua e, una volta visto, si apre anche senza internet. Le versioni prima della 1.21.0 hanno un solo elenco.
 
 La prima volta che apri un'area, come **Spesa**, **Calendario** o **Abitudini**, daili mostra in pochi passaggi come funziona. Per rivederlo, tocca **Come funziona** nel menu **⋮** o dietro il **?**.

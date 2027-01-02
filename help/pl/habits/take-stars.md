@@ -15,6 +15,8 @@ Odejmowanie gwiazdek jest na początku wyłączone. Żeby z niego korzystać:
 4. Wybierz liczbę przyciskami − i +. W sekcji **Dlaczego?** dotknij powodu albo **Własny powód…**.
 5. Dotknij **Odejmij 3 gwiazdki**.
 
+![Odejmij gwiazdki: 3 gwiazdki i powód Brak pomocy. Powody są zakreślone.](habits-take-stars)
+
 Dziecko, rodzice i ekran ścienny widzą powód. Inni widzą tylko **Odjęte**.
 
 Zmiana zdania? Dotknij **Cofnij** przy tej pozycji, a potem jeszcze raz **Cofnij**. Gwiazdki wracają.

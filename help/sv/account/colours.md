@@ -13,6 +13,8 @@ Du väljer färger för personer, familjer, kategorier, listor, taggar, kundkort
 4. Dra i de två reglagen, **Färg** och **Mörk till ljus**. Du ser direkt hur den ser ut i ljust och mörkt läge. Tryck på **Klar**.
 5. Tryck på **Spara**.
 
+![Din egen färg: den ljusa och mörka förhandsvisningen och de två reglagen Färg och Mörk till ljus. Rutan är inringad.](account-colours)
+
 Liknar din färg någon annans väldigt mycket? daili säger det under den, till exempel ”Färgen är väldigt lik den Mia har.” Du kan ändå behålla den.
 
 > Note: En färg som någon annan i din familj redan har är överstruken.

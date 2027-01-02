@@ -13,6 +13,8 @@ Una lista di attività o della spesa può essere per tutta la famiglia, per alcu
 4. Per **Persone scelte**, spunta le persone, poi tocca **Fatto**.
 5. Tocca **Crea**.
 
+![Chi può vederla con Persone scelte e due persone spuntate. Le persone sono cerchiate.](lists-who-can-see)
+
 Più tardi: tocca **⋯** sulla lista, poi **Modifica**, cambia **Chi può vederla** e tocca **Salva**. Solo chi l'ha creata può cambiarlo. Se la lista non è per tutti, solo quella persona può eliminarla.
 
 Nessun altro vede la lista, nemmeno il nome. Le attività date a chi non può più vederla perdono la persona; daili chiede prima.

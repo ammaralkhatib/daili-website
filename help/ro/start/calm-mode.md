@@ -13,6 +13,8 @@ Modul calm face ecranul principal liniștit: sarcinile tale, una câte una, și 
 4. Apasă pe **+** ca să adaugi o **Sarcină**, un **Eveniment** sau **Cumpărături**, câte o întrebare pe pagină.
 5. Apasă pe **Arată tot** pentru ecranul principal complet. Dala **Mod calm** te aduce înapoi.
 
+![Ecranul principal liniștit cu o singură sarcină și butoanele Gata și Nu acum. Cardul este încercuit.](start-calm-mode)
+
 Glisează cardul ca să vezi celelalte sarcini. Așa nu se bifează nimic.
 
 Ai terminat tot pentru azi? daili spune **Asta e tot pentru azi.** **Încă una** arată următoarea sarcină.

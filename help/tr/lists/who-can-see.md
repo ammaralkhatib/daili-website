@@ -13,6 +13,8 @@ Bir görev ya da alışveriş listesi tüm aile için, bazı kişiler için ya d
 4. **Seçilen kişiler** için kişileri işaretle, sonra **Bitti** düğmesine dokun.
 5. **Oluştur** düğmesine dokun.
 
+![Kimler görebilir: Seçilen kişiler seçili ve iki kişi işaretli. Kişiler daire içine alınmış.](lists-who-can-see)
+
 Sonradan: listede **⋯** simgesine, sonra **Düzenle** seçeneğine dokun, **Kimler görebilir** ayarını değiştir ve **Kaydet** düğmesine dokun. Bunu yalnızca listeyi oluşturan değiştirebilir. Liste herkes için değilse yalnızca o silebilir.
 
 Başka kimse listeyi, adını bile görmez. Artık göremeyen kişilere verilmiş görevler kişisiz kalır; daili önce sorar.

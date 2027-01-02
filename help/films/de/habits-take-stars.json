@@ -1,0 +1,22 @@
+{
+  "w": 640,
+  "h": 1391,
+  "scenes": [
+    {"step": 1, "act": "start", "file": "00.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 1, "act": "tap", "at": [0.0818, 0.1036], "hold": 0.8, "file": "01.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 1, "act": "scroll", "hold": 0.3, "file": "02.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 1, "act": "tap", "at": [0.5, 0.6104], "hold": 0.8, "file": "03.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 1, "act": "tap", "at": [0.5, 0.1606], "hold": 1.0, "file": "04.webp", "box": [506, 194, 89, 60], "enter": "fade"},
+    {"step": 2, "act": "cut", "hold": 0.6, "file": "05.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 2, "act": "tap", "at": [0.6114, 0.9174], "hold": 0.8, "file": "06.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 2, "act": "tap", "at": [0.5318, 0.3776], "hold": 0.6, "file": "07.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.4205},
+    {"step": 2, "act": "tap", "at": [0.5, 0.7061], "hold": 0.8, "file": "08.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 3, "act": "tap", "at": [0.9, 0.4012], "hold": 1.0, "file": "09.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.0649},
+    {"step": 3, "act": "tap", "at": [0.2367, 0.5], "hold": 0.8, "file": "10.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.4174},
+    {"step": 4, "act": "tap", "at": [0.7182, 0.569], "hold": 0.4, "file": "11.webp", "box": [134, 748, 354, 576], "enter": "fade"},
+    {"step": 4, "act": "tap", "at": [0.7182, 0.569], "hold": 0.5, "file": "12.webp", "box": [280, 770, 134, 553], "enter": "fade"},
+    {"step": 4, "act": "tap", "at": [0.5198, 0.7448], "hold": 0.8, "file": "13.webp", "box": [228, 1002, 390, 324], "enter": "fade"},
+    {"step": 5, "act": "tap", "at": [0.7624, 0.9205], "hold": 1.0, "file": "14.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 5, "act": "scroll", "hold": 1.6, "file": "15.webp", "box": [0, 0, 640, 1391], "enter": "fade"}
+  ]
+}

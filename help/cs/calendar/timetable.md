@@ -13,6 +13,8 @@ Každé dítě má vlastní školní týden. Hodiny se nikdy nedostanou do kalen
 4. Špatné časy? Klepni nahoře na hodiny, změň **Začátek** a **Konec** a klepni na **Hotovo**.
 5. Klepni na **Uložit**.
 
+![Školní týden dítěte, v každém políčku jeden předmět. Týden je zakroužkovaný.](calendar-timetable)
+
 Fotka vyplní týden za tebe. Zkontroluj ho a ulož. Později klepni na hodinu a uvidíš učebnu a učitele.
 
 Každý v rodině vidí všechny rozvrhy. Správce může měnit všechny, ostatní jen svůj.

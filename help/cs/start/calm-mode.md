@@ -13,6 +13,8 @@ Klidný režim ztiší domovskou obrazovku: tvoje úkoly po jednom a tvoje dalš
 4. Klepnutím na **+** přidáš **Úkol**, **Událost** nebo **Nákupy**, na každé stránce jedna otázka.
 5. Klepnutím na **Zobrazit vše** uvidíš celou domovskou obrazovku. Zpátky tě dostane dlaždice **Klidný režim**.
 
+![Klidná domovská obrazovka s jedním úkolem a tlačítky Hotovo a Teď ne. Karta je zakroužkovaná.](start-calm-mode)
+
 Přejetím po kartě uvidíš další úkoly. Nic se tím neodškrtne.
 
 Pro dnešek hotovo? daili řekne **Pro dnešek je to všechno.** **Ještě jeden** ukáže další úkol.

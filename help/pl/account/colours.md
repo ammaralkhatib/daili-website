@@ -13,6 +13,8 @@ Wybierasz kolory dla osób, rodzin, kategorii, list, tagów, kart klienta, budż
 4. Przesuwaj dwa suwaki, **Kolor** i **Od ciemnego do jasnego**. Od razu widzisz, jak wygląda w trybie jasnym i ciemnym. Dotknij **Gotowe**.
 5. Dotknij **Zapisz**.
 
+![Własny kolor: jasny i ciemny podgląd oraz dwa suwaki Kolor i Od ciemnego do jasnego. Okno jest zakreślone.](account-colours)
+
 Twój kolor jest bardzo podobny do czyjegoś? daili napisze o tym pod spodem, na przykład „Ten kolor jest bardzo podobny do koloru, który ma Mia.”. Możesz go mimo to zostawić.
 
 > Note: Kolor, który ma już ktoś inny w twojej rodzinie, jest przekreślony.

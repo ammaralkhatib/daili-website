@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Apasă pe **Noutăți**. Cea mai nouă versiune e sus, cu data ei.
 3. Citește ce a adus la **Nou**, **Modificat** și **Corectat**.
 
+![Noutăți cu versiunea 1.21.0 sus, data ei și primele rânduri de la Nou.](account-whats-new)
+
 Textul e în limba ta și, după ce l-ai văzut o dată, se deschide și fără internet. Versiunile dinainte de 1.21.0 au o singură listă.
 
 Prima dată când deschizi o zonă, ca **Cumpărături**, **Calendar** sau **Obiceiuri**, daili îți arată în câțiva pași scurți cum funcționează. Ca să vezi din nou, apasă pe **Cum funcționează** în meniul **⋮** sau la **?**.

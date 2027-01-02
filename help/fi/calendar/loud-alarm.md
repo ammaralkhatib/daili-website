@@ -13,6 +13,8 @@ Asioille, joita kukaan ei saa unohtaa, kuten hammaslääkäri.
 4. Oletko vanhempi? Napauta **Soi laitteella** ja valitse lapset, joiden pitää myös kuulla se.
 5. Napauta **Tallenna**.
 
+![Uusi tapahtuma, jossa Kova hälytys on päällä ja sen alla Soi laitteella. Molemmat on ympyröity.](calendar-loud-alarm)
+
 Viimeisen muistutuksen kohdalla puhelin soi, myös äänettömällä, kunnes napautat **Pysäytä** tai **Torkku 15 min**.
 
 iPhoneissa, joissa on iOS 25 tai vanhempi, kuuluu sen sijaan pidempi ääni, ja äänetön tila mykistää sen.

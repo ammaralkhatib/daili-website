@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Napauta **Uutta**. Uusin versio on ylimpänä päivämääränsä kanssa.
 3. Lue, mitä se toi, kohdista **Uutta**, **Muuttunut** ja **Korjattu**.
 
+![Uutta: versio 1.21.0 ylimpänä, sen päivämäärä ja ensimmäiset rivit kohdassa Uutta.](account-whats-new)
+
 Teksti on omalla kielelläsi, ja kun olet nähnyt sen, se avautuu myös ilman internetiä. Ennen versiota 1.21.0 julkaistuissa versioissa on yksi luettelo.
 
 Kun avaat ensimmäisen kerran jonkin osa-alueen, kuten **Ostokset**, **Kalenteri** tai **Tavat**, daili näyttää muutamalla lyhyellä vaiheella, miten se toimii. Jos haluat nähdä sen uudelleen, napauta **Näin se toimii** **⋮**-valikossa tai **?**-merkin takana.

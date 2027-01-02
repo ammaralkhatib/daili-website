@@ -13,6 +13,8 @@ En oppgaveliste eller handleliste kan være for hele familien, for noen personer
 4. Ved **Utvalgte personer** haker du av personene og trykker på **Ferdig**.
 5. Trykk på **Opprett**.
 
+![Hvem kan se den med Utvalgte personer og to avkryssede personer. Personene er ringet inn.](lists-who-can-see)
+
 Senere: trykk på **⋯** på listen, så på **Rediger**, endre **Hvem kan se den**, og trykk på **Lagre**. Bare den som laget listen, kan endre dette. Er listen ikke for alle, kan bare den personen slette den.
 
 Ingen andre ser listen, ikke engang navnet. Oppgaver som er gitt til noen som ikke lenger kan se den, mister personen; daili spør først.

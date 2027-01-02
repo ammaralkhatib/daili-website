@@ -12,6 +12,8 @@ No busques, pregunta.
 3. daili muestra **He encontrado esto** con hasta cinco cosas. Toca una para abrirla.
 4. ¿Nada encaja? daili dice **No lo he encontrado**. Prueba con otras palabras.
 
+![He encontrado esto, con tres citas con el dentista. La respuesta está marcada con un círculo.](start-voice-ask)
+
 daili busca en eventos (también de calendarios conectados), tareas pendientes y artículos de la compra, notas y el menú. Solo encuentra lo que puedes ver en la app.
 
 ¿Puede ser un evento o una tarea, como «Cambio de neumáticos el viernes»? daili pregunta **¿Evento o tarea?** Toca **Evento** o **Tarea**.

@@ -12,6 +12,8 @@ Tidak usah mencari, tanya saja.
 3. daili menampilkan **Ini yang saya temukan** dengan paling banyak lima hal. Ketuk salah satu untuk membukanya.
 4. Tidak ada yang pas? daili berkata **Saya tidak menemukannya**. Coba kata lain.
 
+![Ini yang saya temukan, dengan tiga janji dokter gigi. Jawabannya dilingkari.](start-voice-ask)
+
 daili mencari di acara (juga dari kalender yang Anda hubungkan), tugas dan barang belanja yang belum selesai, catatan, dan rencana makan. Hanya yang bisa Anda lihat di aplikasi.
 
 Bisa acara atau tugas, seperti "Ganti ban hari Jumat"? daili bertanya **Acara atau tugas?** Ketuk **Acara** atau **Tugas**.

@@ -13,6 +13,8 @@ El modo tranquilo deja Inicio en calma: tus tareas de una en una y tu próximo e
 4. Toca **+** para añadir una **Tarea**, un **Evento** o **Compras**, una pregunta por página.
 5. Toca **Mostrar todo** para ver el Inicio completo. El mosaico **Modo tranquilo** te trae de vuelta.
 
+![La pantalla de inicio tranquila con una sola tarea y los botones Listo y Ahora no. La tarjeta está marcada con un círculo.](start-calm-mode)
+
 Desliza la tarjeta para ver tus otras tareas. Eso nunca marca nada.
 
 ¿Todo hecho por hoy? daili dice **Eso es todo por hoy.** **Una más** muestra la siguiente tarea.

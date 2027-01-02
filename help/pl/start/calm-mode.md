@@ -13,6 +13,8 @@ Tryb spokojny wycisza ekran główny: twoje zadania po jednym i najbliższe wyda
 4. Dotknij **+**, żeby dodać **Zadanie**, **Wydarzenie** albo **Zakupy**, po jednym pytaniu na stronie.
 5. Dotknij **Pokaż wszystko**, żeby zobaczyć pełny ekran główny. Kafelek **Tryb spokojny** prowadzi z powrotem.
 
+![Spokojny ekran główny z jednym zadaniem i przyciskami Gotowe i Nie teraz. Karta jest zakreślona.](start-calm-mode)
+
 Przesuń kartę, żeby zobaczyć inne zadania. To niczego nie odhacza.
 
 Wszystko na dziś zrobione? daili mówi **To wszystko na dziś.** **Jeszcze jedno** pokazuje następne zadanie.

@@ -15,6 +15,8 @@ Tähtien vähentäminen on aluksi pois päältä. Näin otat sen käyttöön:
 4. Valitse määrä painikkeilla − ja +. Napauta kohdassa **Miksi?** syytä tai **Oma syy…**.
 5. Napauta **Vähennä 3 tähteä**.
 
+![Vähennä tähtiä: 3 tähteä ja syy Ei auttanut. Syyt on ympyröity.](habits-take-stars)
+
 Lapsi, vanhemmat ja seinänäyttönne näkevät syyn. Muut näkevät vain **Vähennetty**.
 
 Muutitko mielesi? Napauta sillä rivillä **Peru** ja sitten uudelleen **Peru**. Tähdet palaavat.

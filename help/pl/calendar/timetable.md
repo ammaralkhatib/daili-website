@@ -13,6 +13,8 @@ Każde dziecko ma własny tydzień szkolny. Lekcje nigdy nie trafiają do kalend
 4. Złe godziny? Dotknij zegara na górze, zmień **Początek** i **Koniec**, dotknij **Gotowe**.
 5. Dotknij **Zapisz**.
 
+![Tydzień szkolny dziecka, w każdym polu jeden przedmiot. Tydzień jest zakreślony.](calendar-timetable)
+
 Zdjęcie samo wypełnia tydzień. Sprawdź go i zapisz. Później dotknij lekcji, żeby zobaczyć salę i nauczyciela.
 
 Każdy w rodzinie widzi wszystkie plany. Admin może zmieniać wszystkie, inni tylko swój.

@@ -13,6 +13,8 @@ O modo calmo deixa a tela inicial tranquila: suas tarefas, uma de cada vez, e se
 4. Toque em **+** para adicionar uma **Tarefa**, um **Evento** ou **Compras**, uma pergunta por página.
 5. Toque em **Mostrar tudo** para a tela inicial completa. O bloco **Modo calmo** traz você de volta.
 
+![A tela inicial calma com uma só tarefa e os botões Concluído e Agora não. O cartão está circulado.](start-calm-mode)
+
 Deslize o cartão para ver suas outras tarefas. Isso nunca marca nada.
 
 Tudo feito por hoje? O daili diz **Isso é tudo por hoje.** **Mais uma** mostra a próxima tarefa.

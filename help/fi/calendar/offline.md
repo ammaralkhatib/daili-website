@@ -9,7 +9,7 @@ Eikö junassa ole kenttää? Kalenterisi avautuu silti. daili pitää tämän ku
 
 1. Napauta **+** aloitusnäytöllä tai näkymässä **Kalenteri**. Täytä tapahtuma ja napauta **Tallenna**.
 2. Voit myös muuttaa, siirtää ja poistaa dailin tapahtumia, myös toistuvan tapahtuman yhden päivän tai sen päivän ja kaikki seuraavat.
-3. Pieni pilvi merkitsee sen, mitä ei ole vielä lähetetty. Kun avaat tapahtuman, siinä lukee **Odottaa lähettämistä**.
+3. Pieni nuoli ylöspäin merkitsee sen, mitä ei ole vielä lähetetty. Kun avaat tapahtuman, siinä lukee **Odottaa lähettämistä**.
 4. Kun olet taas verkossa, avaa daili. Se lähettää kaiken itsestään.
 5. **Tallennus epäonnistui – korjaa napauttamalla**? Napauta sitä, tarkista tapahtuma ja tallenna uudelleen. Jos se oli muutos, **Hylkää** poistaa muutoksen.
 

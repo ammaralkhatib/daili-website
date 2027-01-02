@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Er en time aflyst? Tryk på den i skemaet og så på **Aflyst denne dag**.
 5. Ferie? Tryk på **⋯** → **Skolefridage**. Vælg **Fra**, **Til** og et **Navn**, og tryk så på **Tilføj fridage**.
 
+![Tider og dage med to uger på skift. Valget Uge A eller Uge B er markeret med en cirkel.](calendar-timetable-weeks)
+
 Mere end ét barn? **For alle skoleskemaer** tilføjer fridagene for alle. Helligdage tæller af sig selv.
 
 Siden **I dag** viser hvert barns skoledag, fx "Skole indtil 12.30". Tryk på den for at åbne barnets uge.

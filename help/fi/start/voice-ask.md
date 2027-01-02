@@ -12,6 +12,8 @@ translatedFrom: 2027-01-02
 3. daili näyttää kohdan **Tämän löysin**, jossa on enintään viisi asiaa. Avaa asia napauttamalla sitä.
 4. Eikö mikään sovi? daili sanoo **En löytänyt sitä**. Kokeile muita sanoja.
 
+![Tämän löysin: kolme hammaslääkäriaikaa. Vastaus on ympyröity.](start-voice-ask)
+
 daili etsii tapahtumista (myös yhdistämistäsi kalentereista), avoimista tehtävistä ja ostoksista, muistiinpanoista ja ruokalistasta. Se löytää vain sen, minkä näet sovelluksessa.
 
 Voisiko se olla tapahtuma tai tehtävä, kuten ”Renkaanvaihto perjantaina”? daili kysyy **Tapahtuma vai tehtävä?** Napauta **Tapahtuma** tai **Tehtävä**.

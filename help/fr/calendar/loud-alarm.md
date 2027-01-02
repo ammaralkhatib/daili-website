@@ -13,6 +13,8 @@ Pour ce que personne ne doit rater, comme le dentiste.
 4. Parents : touche **Sonne chez** et choisis les enfants qui doivent l'entendre aussi.
 5. Touche **Enregistrer**.
 
+![Un nouvel événement avec Alarme sonore activé et Sonne chez en dessous. Les deux sont entourés.](calendar-loud-alarm)
+
 Au dernier rappel, le téléphone sonne, même en silencieux, jusqu'à ce que tu touches **Arrêter** ou **Reporter de 15 min**.
 
 Sur les iPhone avec iOS 25 ou plus ancien, c'est un son plus long, et le mode silencieux le coupe.

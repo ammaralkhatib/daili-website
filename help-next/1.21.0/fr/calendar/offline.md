@@ -9,7 +9,7 @@ Pas de réseau dans le train ? Ton agenda s'ouvre quand même. daili garde ce mo
 
 1. Sur l'écran d'accueil ou dans l'**Agenda**, touche **+**. Remplis l'événement et touche **Enregistrer**.
 2. Tu peux aussi modifier, déplacer et supprimer des événements daili, même un seul jour d'un événement récurrent, ou ce jour et tous les suivants.
-3. Un petit nuage marque ce qui n'est pas encore envoyé. Ouvre l'événement : il indique **En attente d'envoi**.
+3. Une petite flèche vers le haut marque ce qui n'est pas encore envoyé. Ouvre l'événement : il indique **En attente d'envoi**.
 4. De nouveau en ligne, ouvre daili. Tout part tout seul.
 5. **Échec de l'enregistrement – touche pour corriger** ? Touche ce message, vérifie l'événement et enregistre à nouveau. Si c'était une modification, **Abandonner** l'annule.
 

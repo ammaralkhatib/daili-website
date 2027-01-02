@@ -13,6 +13,8 @@ Eine Aufgaben- oder Einkaufsliste kann für die ganze Familie sein, für einige 
 4. Bei **Ausgewählte Personen** hakst du die Personen an und tippst auf **Fertig**.
 5. Tippe auf **Erstellen**.
 
+![Wer kann sie sehen mit Ausgewählte Personen und zwei angehakten Personen. Die Personen sind eingekreist.](lists-who-can-see)
+
 Später: Tippe auf der Liste auf **⋯**, dann auf **Bearbeiten**, ändere **Wer kann sie sehen** und tippe auf **Speichern**. Ändern kann das nur, wer die Liste erstellt hat. Ist die Liste nicht für alle, kann nur diese Person sie löschen.
 
 Sonst sieht niemand die Liste, nicht einmal ihren Namen. Aufgaben von Personen, die sie nicht mehr sehen, verlieren ihre Person; daili fragt vorher.

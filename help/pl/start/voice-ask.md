@@ -12,6 +12,8 @@ Nie szukaj, po prostu zapytaj.
 3. daili pokazuje **Oto, co udało się znaleźć** z maksymalnie pięcioma rzeczami. Dotknij jednej, żeby ją otworzyć.
 4. Nic nie pasuje? daili mówi **Nie znaleziono tego**. Spróbuj innych słów.
 
+![Oto, co udało się znaleźć: trzy wizyty u dentysty. Odpowiedź jest zakreślona.](start-voice-ask)
+
 daili szuka w wydarzeniach (także z połączonych kalendarzy), otwartych zadaniach i zakupach, notatkach i jadłospisie. Znajduje tylko to, co widzisz w aplikacji.
 
 Może to być wydarzenie albo zadanie, jak „Wymiana opon w piątek”? daili pyta **Wydarzenie czy zadanie?** Dotknij **Wydarzenie** albo **Zadanie**.

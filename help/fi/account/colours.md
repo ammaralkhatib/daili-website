@@ -13,6 +13,8 @@ Valitset värejä henkilöille, perheille, luokille, listoille, tunnisteille, ka
 4. Siirrä kahta liukusäädintä, **Väri** ja **Tummasta vaaleaan**. Näet heti, miltä väri näyttää vaaleassa ja tummassa ulkoasussa. Napauta **Valmis**.
 5. Napauta **Tallenna**.
 
+![Oma väri: vaalea ja tumma esikatselu sekä kaksi liukusäädintä, Väri ja Tummasta vaaleaan. Ikkuna on ympyröity.](account-colours)
+
 Onko värisi hyvin lähellä jonkun toisen väriä? daili kertoo sen värin alla, esimerkiksi ”Tämä väri on hyvin lähellä väriä, joka on käyttäjällä Mia.” Voit silti pitää sen.
 
 > Note: Väri, joka jollakulla toisella perheessäsi jo on, on viivattu yli.

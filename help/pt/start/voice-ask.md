@@ -12,6 +12,8 @@ Não procure, pergunte.
 3. O daili mostra **Encontrei isto** com até cinco coisas. Toque em uma para abrir.
 4. Nada serve? O daili diz **Não encontrei isso**. Tente outras palavras.
 
+![Encontrei isto, com três consultas no dentista. A resposta está circulada.](start-voice-ask)
+
 O daili procura em eventos (também dos calendários que você conectou), tarefas e itens de compras em aberto, notas e no cardápio. Ele só encontra o que você pode ver no app.
 
 Pode ser um evento ou uma tarefa, como "Troca de pneus na sexta"? O daili pergunta **Evento ou tarefa?** Toque em **Evento** ou em **Tarefa**.

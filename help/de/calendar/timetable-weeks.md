@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Eine Stunde fällt aus? Tippe im Stundenplan darauf und dann auf **Fällt an diesem Tag aus**.
 5. Ferien? Tippe auf **⋯** → **Schulfreie Tage**. Stell **Von** und **Bis** ein, gib unter **Name** einen Namen ein und tippe auf **Freie Tage hinzufügen**.
 
+![Zeiten und Tage mit zwei Wochen im Wechsel. Die Auswahl A-Woche oder B-Woche ist eingekreist.](calendar-timetable-weeks)
+
 Mehr als ein Kind? **Für alle Stundenpläne** trägt die freien Tage bei allen ein. Feiertage zählen von selbst.
 
 Die Seite **Heute** zeigt den Schultag jedes Kindes, zum Beispiel „Schule bis 12:30“. Tippe darauf, um die Woche dieses Kindes zu öffnen.

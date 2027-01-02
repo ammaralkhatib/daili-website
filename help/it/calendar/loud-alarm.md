@@ -13,6 +13,8 @@ Per le cose che nessuno deve perdere, come il dentista.
 4. Genitori: tocca **Suona per** e scegli i bambini che devono sentirlo anche loro.
 5. Tocca **Salva**.
 
+![Un nuovo evento con Allarme forte attivo e Suona per sotto. Entrambi sono cerchiati.](calendar-loud-alarm)
+
 All'ultimo promemoria il telefono suona, anche in silenzioso, finché non tocchi **Ferma** o **Posticipa di 15 min**.
 
 Sugli iPhone con iOS 25 o precedente è un suono più lungo, e la modalità silenziosa lo zittisce.

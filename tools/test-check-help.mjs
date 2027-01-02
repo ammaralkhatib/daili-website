@@ -343,6 +343,23 @@ expectFail('film without a scene for a step', /family-invite\.json:1 +tells step
   expectFail('an old film without "until"', /tells step 1, 2, but the article has 3 step/, (st) => { st.liveVersion = '2.0.0'; OLD(st); });
   expectFail('a film with a bad "until"', /"until" must be a version/, (st) => { st.liveVersion = '1.9.0'; OLD(st, '2'); });
 }
+{
+  // The old film until app 2.0.0, its "next" film from then on.
+  const NEXT = (st, next = {}) => {
+    st.tr = {}; st.ui = { en: st.ui.en };
+    st.next['2.0.0/en/family/invite.md'] = article(st.fm.invite, st.body.invite.replace('**Invite member**.', '**Invite member**.\n3. Send it.'));
+    const scenes = [{ step: 1, act: 'start', file: 'n00.webp' }, { step: 2, act: 'tap', file: 'n01.webp' }, { step: 3, act: 'point' }];
+    st.extra.push(['help/films/en/family-invite.json', JSON.stringify({ w: 640, h: 1391, scenes: SCENES, next: { version: '2.0.0', w: 640, h: 1391, scenes, ...next } })]);
+    for (const f of ['00.webp', '01.webp', 'n00.webp', 'n01.webp']) st.mediaFiles.push(`films/family-invite/${f}`);
+  };
+  for (const v of ['1.9.0', '2.0.0', '2.1.0']) {
+    const errors = run((st) => { st.liveVersion = v; NEXT(st); });
+    if (errors.length) failures.push(`a film with a next film, app ${v}: ${errors.join('; ')}`);
+  }
+  expectFail('a next film without a step', /tells step 1, 2, but the article has 3 step/, (st) => { st.liveVersion = '2.0.0'; NEXT(st, { scenes: [{ step: 1, act: 'start', file: 'n00.webp' }, { step: 2, act: 'tap', file: 'n01.webp' }] }); });
+  expectFail('a next film with a bad version', /"next" needs a "version"/, (st) => { st.liveVersion = '1.9.0'; NEXT(st, { version: '2' }); });
+  expectFail('a next film picture left over', /does not use .*n01\.webp/, (st) => { st.liveVersion = '1.9.0'; NEXT(st, { scenes: [{ step: 1, act: 'start', file: 'n00.webp' }] }); });
+}
 expectFail('a later film scene in the middle', /scenes with "since" must come last/, (st) => film(st, [{ ...SCENES[0] }, { ...SCENES[1], since: '1.0.0' }, SCENES[2]], ['00.webp', '01.webp']));
 expectFail('film picture missing', /names 01\.webp, which is not in/, (st) => film(st, SCENES, ['00.webp']));
 expectFail('film picture left over', /does not use .*02\.webp/, (st) => film(st, SCENES, ['00.webp', '01.webp', '02.webp']));

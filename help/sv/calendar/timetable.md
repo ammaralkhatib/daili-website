@@ -13,6 +13,8 @@ Varje barn får sin egen skolvecka. Lektioner hamnar aldrig i kalendern.
 4. Fel tider? Tryck på klockan högst upp, ändra **Start** och **Slut** och tryck på **Klar**.
 5. Tryck på **Spara**.
 
+![Ett barns skolvecka med ett ämne i varje ruta. Veckan är inringad.](calendar-timetable)
+
 Ett foto fyller i veckan åt dig. Kontrollera den och spara sedan. Senare trycker du på en lektion för att se sal och lärare.
 
 Alla i familjen ser alla skolscheman. En admin kan ändra alla, andra bara sitt eget.

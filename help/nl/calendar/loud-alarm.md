@@ -13,6 +13,8 @@ Voor dingen die niemand mag missen, zoals de tandarts.
 4. Ben je een ouder? Tik op **Gaat af bij** en kies de kinderen die het ook moeten horen.
 5. Tik op **Opslaan**.
 
+![Een nieuwe afspraak met de schakelaar Luid alarm aan en Gaat af bij eronder. Beide zijn omcirkeld.](calendar-loud-alarm)
+
 Bij de laatste herinnering gaat de telefoon af, ook op stil, tot je op **Stop** of **15 min uitstellen** tikt.
 
 Op iPhones met iOS 25 of ouder is het in plaats daarvan een langer geluid, en de stille modus dempt het.

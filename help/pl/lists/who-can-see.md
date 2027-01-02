@@ -13,6 +13,8 @@ Lista zadań albo zakupów może być dla całej rodziny, dla kilku osób albo t
 4. Przy **Wybrane osoby** zaznacz osoby i dotknij **Gotowe**.
 5. Dotknij **Utwórz**.
 
+![Kto może ją zobaczyć z opcją Wybrane osoby i dwiema zaznaczonymi osobami. Osoby są zakreślone.](lists-who-can-see)
+
 Później: dotknij **⋯** na liście, potem **Edytuj**, zmień **Kto może ją zobaczyć** i dotknij **Zapisz**. Może to zmienić tylko osoba, która utworzyła listę. Jeśli lista nie jest dla wszystkich, tylko ta osoba może ją usunąć.
 
 Nikt inny nie widzi listy, nawet jej nazwy. Zadania przypisane osobom, które nie mogą już jej widzieć, tracą przypisanie; daili najpierw zapyta.

@@ -13,6 +13,8 @@ Cada criança tem a própria semana de escola. As aulas nunca entram no calendá
 4. Horários errados? Toque no relógio lá em cima, mude o **Início** e o **Fim** e toque em **Concluído**.
 5. Toque em **Salvar**.
 
+![A semana de aulas de uma criança, com uma matéria em cada quadro. A semana está circulada.](calendar-timetable)
+
 Uma foto preenche a semana para você. Confira e depois salve. Mais tarde, toque em uma aula para ver a sala e o professor.
 
 Todos na família veem todos os horários. Um admin pode mudar todos; os outros, só o próprio.

@@ -13,6 +13,8 @@ Seznam úkolů nebo nákupní seznam může být pro celou rodinu, pro pár lid�
 4. U volby **Vybraní lidé** zaškrtni lidi a klepni na **Hotovo**.
 5. Klepni na **Vytvořit**.
 
+![Kdo ho uvidí s volbou Vybraní lidé a dvěma zaškrtnutými lidmi. Lidé jsou zakroužkovaní.](lists-who-can-see)
+
 Později: klepni v seznamu na **⋯**, pak na **Upravit**, změň **Kdo ho uvidí** a klepni na **Uložit**. Měnit to může jen ten, kdo seznam vytvořil. Pokud seznam není pro všechny, smazat ho může jen tato osoba.
 
 Nikdo jiný seznam nevidí, ani jeho název. Úkoly přiřazené lidem, kteří ho už neuvidí, o přiřazení přijdou; daili se nejdřív zeptá.

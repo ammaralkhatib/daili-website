@@ -9,9 +9,11 @@ Intet signal i butikken? Dine lister åbner alligevel. Øverst står der **Du er
 
 1. Tryk på **Indkøb** eller **Opgaver** på startskærmen. Tryk på **+** for at lave en ny liste, og fyld den.
 2. I en liste kan du tilføje punkter og sætte flueben. I en lagerliste trykker du på det, der er ved at slippe op, tilføjer ting og ændrer dem.
-3. En lille sky markerer det, der ikke er sendt endnu.
+3. En lille pil op markerer det, der ikke er sendt endnu.
 4. Åbn daili, når du er online igen. Den sender det hele af sig selv.
 5. **Listen kunne ikke gemmes**? Tryk på **Prøv igen** eller **Slet**.
+
+![En indkøbsliste uden internet. Den lille pil op ved en ny vare er markeret med en cirkel.](lists-offline)
 
 Noget kræver internet: ønskelister, forsyninger, **Hold på lager**, skabeloner, steder, kategorier, listeindstillinger, arkivering, sortering, **Haster**, flytning af punkter, ændring af opgaver og flueben ved gentagne opgaver.
 

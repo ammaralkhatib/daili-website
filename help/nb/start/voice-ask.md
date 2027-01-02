@@ -12,6 +12,8 @@ Du trenger ikke lete, bare spør.
 3. daili viser **Dette fant jeg**, med opptil fem ting. Trykk på en for å åpne den.
 4. Passer ingenting? daili sier **Det fant jeg ikke**. Prøv andre ord.
 
+![Dette fant jeg, med tre tannlegetimer. Svaret er ringet inn.](start-voice-ask)
+
 daili leter i hendelser (også fra kalendere du har koblet til), åpne oppgaver og innkjøp, notater og matplanen. Den finner bare det du kan se i appen.
 
 Kan det være en hendelse eller en oppgave, som «Dekkskift på fredag»? daili spør **Hendelse eller oppgave?** Trykk på **Hendelse** eller **Oppgave**.

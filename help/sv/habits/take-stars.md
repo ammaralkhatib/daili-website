@@ -15,6 +15,8 @@ Att ta bort stjärnor är avstängt från början. Så använder du det:
 4. Välj hur många med − och +. Under **Varför?** trycker du på ett skäl eller på **Eget skäl …**.
 5. Tryck på **Ta bort 3 stjärnor**.
 
+![Ta bort stjärnor: 3 stjärnor och orsaken Hjälpte inte till. Orsakerna är inringade.](habits-take-stars)
+
 Barnet, föräldrarna och er väggskärm ser skälet. Andra ser bara **Borttagna**.
 
 Ångrat dig? Tryck på **Ångra** på den raden och sedan på **Ångra** igen. Stjärnorna kommer tillbaka.

@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Hodina odpadá? Klepni na ni v rozvrhu a pak na **Tento den hodina odpadá**.
 5. Prázdniny? Klepni na **⋯** → **Dny bez školy**. Nastav **Od**, **Do** a **Název** a klepni na **Přidat dny volna**.
 
+![Časy a dny se dvěma střídavými týdny. Volba Týden A nebo Týden B je zakroužkovaná.](calendar-timetable-weeks)
+
 Víc dětí? **Pro všechny rozvrhy** přidá dny volna všem. Státní svátky se počítají samy.
 
 Stránka **Dnes** ukazuje školní den každého dítěte, třeba „Škola do 12:30“. Klepnutím otevřeš týden toho dítěte.

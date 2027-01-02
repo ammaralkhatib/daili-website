@@ -9,7 +9,7 @@ translatedFrom: 2027-01-02
 
 1. En la pantalla de inicio o en **Calendario**, toca **+**. Rellena el evento y toca **Guardar**.
 2. También puedes cambiar, mover y eliminar eventos de daili, incluso un solo día de un evento que se repite, o ese día y todos los siguientes.
-3. Una nube pequeña marca lo que aún no se ha enviado. Abre el evento y verás **Pendiente de enviar**.
+3. Una flecha pequeña hacia arriba marca lo que aún no se ha enviado. Abre el evento y verás **Pendiente de enviar**.
 4. Cuando vuelvas a tener conexión, abre daili. Lo envía todo por su cuenta.
 5. ¿Ves **No se pudo guardar – toca para corregir**? Tócalo, revisa el evento y guarda otra vez. Si era un cambio, **Descartar** lo elimina.
 

@@ -13,6 +13,8 @@ Her çocuğun kendi okul haftası vardır. Dersler takvime hiç eklenmez.
 4. Saatler yanlış mı? En üstteki saate dokun, **Başlangıç** ve **Bitiş** değerlerini değiştir, **Bitti** düğmesine dokun.
 5. **Kaydet** düğmesine dokun.
 
+![Bir çocuğun okul haftası, her kutuda bir ders. Hafta daire içine alınmış.](calendar-timetable)
+
 Fotoğraf haftayı senin için doldurur. Kontrol et, sonra kaydet. Daha sonra dersliği ve öğretmeni görmek için bir derse dokun.
 
 Ailedeki herkes tüm ders programlarını görür. Yönetici hepsini, diğerleri yalnızca kendininkini değiştirebilir.

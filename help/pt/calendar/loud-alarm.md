@@ -13,6 +13,8 @@ Para coisas que ninguém pode perder, como o dentista.
 4. É pai ou mãe? Toque em **Toca para** e escolha as crianças que também devem ouvir.
 5. Toque em **Salvar**.
 
+![Um evento novo com Alarme alto ligado e Toca para embaixo. Os dois estão circulados.](calendar-loud-alarm)
+
 No último lembrete, o celular toca, mesmo no silencioso, até você tocar em **Parar** ou **Adiar 15 min**.
 
 Em iPhones com iOS 25 ou mais antigo, é um som mais longo, e o modo silencioso o silencia.

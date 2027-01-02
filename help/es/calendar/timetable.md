@@ -13,6 +13,8 @@ Cada niño tiene su propia semana de cole. Las clases nunca van al calendario.
 4. ¿Horas mal? Toca el reloj de arriba, cambia **Inicio** y **Fin**, toca **Listo**.
 5. Toca **Guardar**.
 
+![La semana de clase de un niño, con una asignatura en cada casilla. La semana está marcada con un círculo.](calendar-timetable)
+
 Una foto rellena la semana por ti. Revísala y guarda. Después, toca una clase para ver su aula y su profe.
 
 Todos en la familia ven todos los horarios. Un admin puede cambiarlos todos, los demás solo el suyo.

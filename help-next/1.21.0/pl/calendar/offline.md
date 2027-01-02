@@ -9,7 +9,7 @@ Brak zasięgu w pociągu? Twój kalendarz i tak się otworzy. daili trzyma w tel
 
 1. Na ekranie głównym albo na ekranie **Kalendarz** dotknij **+**. Wypełnij wydarzenie i dotknij **Zapisz**.
 2. Możesz też zmieniać, przenosić i usuwać wydarzenia daili, nawet jeden dzień powtarzającego się wydarzenia albo ten dzień i wszystkie następne.
-3. Mała chmurka oznacza to, co nie zostało jeszcze wysłane. Otwórz wydarzenie, a zobaczysz **Czeka na wysłanie**.
+3. Mała strzałka w górę oznacza to, co nie zostało jeszcze wysłane. Otwórz wydarzenie, a zobaczysz **Czeka na wysłanie**.
 4. Gdy internet wróci, otwórz daili. Samo wszystko wyśle.
 5. **Nie zapisano – dotknij, aby poprawić**? Dotknij, sprawdź wydarzenie i zapisz jeszcze raz. Jeśli to była zmiana, **Odrzuć** ją usuwa.
 

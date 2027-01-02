@@ -13,6 +13,8 @@ Til det, ingen må glemme, fx tandlægen.
 4. Er du forælder? Tryk på **Ringer hos**, og vælg de børn, der også skal høre den.
 5. Tryk på **Gem**.
 
+![En ny begivenhed med Høj alarm slået til og Ringer hos nedenunder. Begge er markeret med en cirkel.](calendar-loud-alarm)
+
 Ved den sidste påmindelse ringer telefonen, også på lydløs, til du trykker på **Stop** eller **Udsæt 15 min.**
 
 På iPhones med iOS 25 eller ældre er det i stedet en længere lyd, og lydløs tilstand slår den fra.

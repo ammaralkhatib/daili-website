@@ -13,6 +13,8 @@ De Rustige modus maakt het startscherm rustig: je taken een voor een, en je volg
 4. Tik op **+** om een **Taak**, een **Afspraak** of **Boodschappen** toe te voegen, één vraag per pagina.
 5. Tik op **Alles tonen** voor het volledige startscherm. De tegel **Rustige modus** brengt je terug.
 
+![Het rustige startscherm met één taak en de knoppen Klaar en Niet nu. De kaart is omcirkeld.](start-calm-mode)
+
 Veeg over de kaart om je andere taken te zien. Daarmee wordt nooit iets afgevinkt.
 
 Alles voor vandaag gedaan? daili zegt **Dat was alles voor vandaag.** **Nog eentje** toont de volgende taak.

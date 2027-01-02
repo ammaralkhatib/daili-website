@@ -9,7 +9,7 @@ Ingen dekning på toget? Kalenderen åpnes likevel. daili har denne måneden og 
 
 1. Trykk på **+** på startskjermen eller i **Kalender**. Fyll ut hendelsen, og trykk på **Lagre**.
 2. Du kan også endre, flytte og slette daili-hendelser, også én dag av en gjentakende hendelse, eller den dagen og alle etter den.
-3. En liten sky viser det som ikke er sendt ennå. Åpne hendelsen, så står det **Venter på å bli sendt**.
+3. En liten pil opp viser det som ikke er sendt ennå. Åpne hendelsen, så står det **Venter på å bli sendt**.
 4. Åpne daili når du er på nett igjen. Den sender alt av seg selv.
 5. **Kunne ikke lagres – trykk for å rette**? Trykk på det, sjekk hendelsen og lagre igjen. Var det en endring, dropper **Forkast** den.
 

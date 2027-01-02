@@ -15,6 +15,8 @@ Det å ta bort stjerner er av fra start. Slik bruker du det:
 4. Velg antallet med − og +. Under **Hvorfor?** trykker du på en grunn eller **Egen grunn …**.
 5. Trykk på **Ta bort 3 stjerner**.
 
+![Ta bort stjerner: 3 stjerner og grunnen Hjalp ikke til. Grunnene er ringet inn.](habits-take-stars)
+
 Barnet, foreldrene og veggskjermen deres ser grunnen. Andre ser bare **Tatt bort**.
 
 Ombestemt deg? Trykk på **Angre** på den linjen, og så på **Angre** igjen. Stjernene kommer tilbake.

@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. ¿Se suspende una clase? Tócala en el horario y luego **No hay clase este día**.
 5. ¿Vacaciones? Toca **⋯** → **Días sin colegio**. Pon **Desde**, **Hasta** y un **Nombre** y toca **Añadir días**.
 
+![Horas y días con dos semanas que se alternan. La opción Semana A o Semana B está marcada con un círculo.](calendar-timetable-weeks)
+
 ¿Más de un niño? **Para todos los horarios** añade los días a todos. Los días festivos cuentan solos.
 
 La página **Hoy** muestra el día de cole de cada niño, como «Colegio hasta las 12:30». Tócalo para abrir la semana de ese niño.

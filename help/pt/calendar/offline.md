@@ -9,7 +9,7 @@ Sem sinal no trem? Seu calendário abre mesmo assim. O daili guarda este mês e 
 
 1. Na tela inicial ou no **Calendário**, toque em **+**. Preencha o evento e toque em **Salvar**.
 2. Você também pode mudar, mover e excluir eventos do daili, até um único dia de um evento que se repete, ou esse dia e todos os seguintes.
-3. Uma pequena nuvem marca o que ainda não foi enviado. Abra o evento, e aparece **Aguardando envio**.
+3. Uma pequena seta para cima marca o que ainda não foi enviado. Abra o evento, e aparece **Aguardando envio**.
 4. Quando a internet voltar, abra o daili. Ele envia tudo sozinho.
 5. **Não foi possível salvar – toque para corrigir**? Toque, confira o evento e salve de novo. Se era uma mudança, **Descartar** a cancela.
 

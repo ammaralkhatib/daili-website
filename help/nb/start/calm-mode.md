@@ -13,6 +13,8 @@ Rolig modus gjør startskjermen stille: oppgavene dine én om gangen, og den nes
 4. Trykk på **+** for å legge til en **Oppgave**, en **Hendelse** eller **Innkjøp**, ett spørsmål per side.
 5. Trykk på **Vis alt** for hele startskjermen. Flisen **Rolig modus** tar deg tilbake.
 
+![Den rolige startskjermen med én oppgave og knappene Ferdig og Ikke nå. Kortet er ringet inn.](start-calm-mode)
+
 Sveip på kortet for å se de andre oppgavene. Det haker aldri av noe.
 
 Alt gjort i dag? daili sier **Det var alt for i dag.** **Én til** viser neste oppgave.

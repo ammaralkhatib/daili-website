@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Valt een les uit? Tik erop in het lesrooster en dan op **Valt uit op deze dag**.
 5. Vakantie? Tik op **⋯** → **Dagen zonder school**. Stel **Van**, **Tot en met** en een **Naam** in en tik op **Vrije dagen toevoegen**.
 
+![Tijden en dagen met twee weken om en om. De keuze Week A of Week B is omcirkeld.](calendar-timetable-weeks)
+
 Meer dan één kind? **Voor alle lesroosters** zet de vrije dagen bij allemaal. Feestdagen tellen vanzelf.
 
 De pagina **Vandaag** toont de schooldag van elk kind, zoals „School tot 12:30”. Tik erop om de week van dat kind te openen.

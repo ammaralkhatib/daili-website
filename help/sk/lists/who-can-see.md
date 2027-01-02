@@ -13,6 +13,8 @@ Zoznam úloh alebo nákupný zoznam môže byť pre celú rodinu, pre pár ľud�
 4. Pri **Vybraní ľudia** zaškrtni ľudí a ťukni na **Hotovo**.
 5. Ťukni na **Vytvoriť**.
 
+![Kto ho uvidí s voľbou Vybraní ľudia a dvoma označenými ľuďmi. Ľudia sú zakrúžkovaní.](lists-who-can-see)
+
 Neskôr: ťukni v zozname na **⋯**, potom na **Upraviť**, zmeň **Kto ho uvidí** a ťukni na **Uložiť**. Meniť to môže len ten, kto zoznam vytvoril. Ak zoznam nie je pre všetkých, vymazať ho môže len táto osoba.
 
 Nikto iný zoznam nevidí, ani jeho názov. Úlohy priradené ľuďom, ktorí ho už neuvidia, o priradenie prídu; daili sa najprv opýta.

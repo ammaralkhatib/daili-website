@@ -13,6 +13,8 @@ Jokainen lapsi saa oman kouluviikkonsa. Oppitunnit eivät koskaan mene kalenteri
 4. Väärät ajat? Napauta yläreunan kelloa, muuta **Alkaa** ja **Päättyy** ja napauta **Valmis**.
 5. Napauta **Tallenna**.
 
+![Lapsen kouluviikko, jokaisessa ruudussa yksi aine. Viikko on ympyröity.](calendar-timetable)
+
 Kuva täyttää viikon puolestasi. Tarkista se ja tallenna. Myöhemmin näet tunnin luokkahuoneen ja opettajan napauttamalla sitä.
 
 Kaikki perheessä näkevät kaikki lukujärjestykset. Ylläpitäjä voi muuttaa niitä kaikkia, muut vain omaansa.

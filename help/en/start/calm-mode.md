@@ -9,7 +9,7 @@ tryIt: /settings
 since: 1.21.0
 updated: 2027-01-02
 order: 6
-mediaPending: the calm Home with one task card, Done and Not now, and the next event above it
+media: start-calm-mode
 related: start-home, start-edit-home, lists-todos
 ---
 Calm mode makes Home quiet: your to-dos one at a time, and your next event.
@@ -19,6 +19,8 @@ Calm mode makes Home quiet: your to-dos one at a time, and your next event.
 3. Tap **Done** when it's done. Or tap **Not now**, then **Later today** or **Tomorrow**.
 4. Tap **+** to add a **To-do**, an **Event** or **Shopping**, one question per page.
 5. Tap **Show everything** for the full Home. The **Calm mode** tile brings you back.
+
+![Calm Home with one to-do card, and Done and Not now on it. The card is circled.](start-calm-mode)
 
 Swipe the card to see your other tasks. That never ticks anything.
 

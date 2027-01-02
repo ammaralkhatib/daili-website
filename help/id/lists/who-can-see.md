@@ -13,6 +13,8 @@ Daftar tugas atau belanja bisa untuk seluruh keluarga, untuk beberapa orang, ata
 4. Untuk **Orang terpilih**, centang orangnya, lalu ketuk **Selesai**.
 5. Ketuk **Buat**.
 
+![Siapa yang bisa melihat dengan Orang terpilih dan dua orang dicentang. Orang-orangnya dilingkari.](lists-who-can-see)
+
 Nanti: ketuk **⋯** di daftar, lalu **Ubah**, ganti **Siapa yang bisa melihat**, dan ketuk **Simpan**. Hanya pembuatnya yang bisa mengubah ini. Jika daftar bukan untuk semua orang, hanya dia yang bisa menghapusnya.
 
 Orang lain tidak melihat daftar itu, bahkan namanya pun tidak. Tugas yang diberikan kepada orang yang tidak bisa melihatnya lagi kehilangan penanggung jawabnya; daili bertanya dulu.

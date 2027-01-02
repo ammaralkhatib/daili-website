@@ -13,6 +13,8 @@ Dişçi gibi kimsenin kaçırmaması gereken şeyler için.
 4. Ebeveyn misin? **Kimde çalar** satırına dokun ve alarmı duyması gereken çocukları seç.
 5. **Kaydet** düğmesine dokun.
 
+![Yüksek sesli alarm açık olan yeni bir etkinlik, altında Kimde çalar. İkisi de daire içine alınmış.](calendar-loud-alarm)
+
 Son hatırlatıcıda telefon, sessizdeyken bile, **Durdur** ya da **15 dk. ertele** seçeneğine dokunana kadar çalar.
 
 iOS 25 ya da daha eski iPhone'larda bunun yerine daha uzun bir ses çalar ve sessiz mod onu kapatır.

@@ -13,6 +13,8 @@ Para cosas que nadie puede perderse, como el dentista.
 4. ¿Eres padre o madre? Toca **Suena para** y elige a los niños que también deben oírla.
 5. Toca **Guardar**.
 
+![Un evento nuevo con Alarma fuerte activada y Suena para debajo. Ambos están marcados con un círculo.](calendar-loud-alarm)
+
 En el último recordatorio, el teléfono suena, también en silencio, hasta que tocas **Parar** o **Posponer 15 min**.
 
 En iPhones con iOS 25 o anterior es un sonido más largo, y el modo silencio lo deja sin sonido.

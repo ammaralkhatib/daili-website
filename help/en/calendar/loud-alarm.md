@@ -8,7 +8,7 @@ routes: /calendar/new, /calendar/edit
 tryIt: /calendar/new
 since: 1.21.0
 updated: 2027-01-02
-mediaPending: the event form with the Loud alarm switch and Rings for under Reminder
+media: calendar-loud-alarm
 order: 20
 related: calendar-reminders, calendar-add-event, notifications-choose
 ---
@@ -19,6 +19,8 @@ For things nobody may miss, like the dentist.
 3. The first time, daili says why. Tap **Continue** and allow it on your phone.
 4. Parents: tap **Rings for** and pick the children who should hear it too.
 5. Tap **Save**.
+
+![A new event with the Loud alarm switch on and Rings for under it. Both are circled.](calendar-loud-alarm)
 
 At the last reminder, the phone rings, also on silent, until you tap **Stop** or **Snooze 15 min**.
 

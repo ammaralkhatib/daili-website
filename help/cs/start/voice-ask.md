@@ -12,6 +12,8 @@ Nehledej, prostě se zeptej.
 3. daili ukáže **Tohle se našlo** s nejvýš pěti věcmi. Klepnutím některou otevřeš.
 4. Nic se nehodí? daili řekne **Nic takového se nenašlo**. Zkus jiná slova.
 
+![Tohle se našlo: tři návštěvy zubaře. Odpověď je zakroužkovaná.](start-voice-ask)
+
 daili hledá v událostech (i z připojených kalendářů), v otevřených úkolech a nákupech, v poznámkách a v jídelníčku. Najde jen to, co vidíš v aplikaci.
 
 Může to být událost i úkol, třeba „Přezutí pneumatik v pátek“? daili se zeptá **Událost, nebo úkol?** Klepni na **Událost** nebo **Úkol**.

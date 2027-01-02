@@ -13,6 +13,8 @@ Lugnt läge gör startskärmen lugn: dina uppgifter en i taget och din nästa h�
 4. Tryck på **+** för att lägga till en **Uppgift**, en **Händelse** eller **Inköp**, en fråga per sida.
 5. Tryck på **Visa allt** för hela startskärmen. Rutan **Lugnt läge** tar dig tillbaka.
 
+![Den lugna startskärmen med en uppgift och knapparna Klar och Inte nu. Kortet är inringat.](start-calm-mode)
+
 Svep kortet för att se dina andra uppgifter. Det bockar aldrig av något.
 
 Allt klart för i dag? daili säger **Det var allt för i dag.** **En till** visar nästa uppgift.

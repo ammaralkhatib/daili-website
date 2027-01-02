@@ -9,7 +9,7 @@ tryIt: /settings/profile
 since: 1.21.0
 updated: 2027-01-02
 order: 3
-mediaPending: the Your own color sheet with its two sliders and the light and dark preview
+media: account-colours
 related: account-profile, calendar-categories, account-preferences
 ---
 You pick colours for people, families, categories, lists, tags, customer cards, budgets and more. Every colour picker works the same way.
@@ -19,6 +19,8 @@ You pick colours for people, families, categories, lists, tags, customer cards, 
 3. Want a colour that isn't there? Tap **All**, then **Your own color** under the colours.
 4. Move the two sliders, **Color** and **Dark to light**. You see at once how it looks in light and dark mode. Tap **Done**.
 5. Tap **Save**.
+
+![Your own color: the light and dark preview and the two sliders, Color and Dark to light. The sheet is circled.](account-colours)
 
 Does your colour look a lot like someone else's? daili says so under it, like "This looks a lot like Mia's color." You can still keep it.
 

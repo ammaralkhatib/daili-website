@@ -12,6 +12,8 @@ Leta inte, fråga bara.
 3. daili visar **Det här hittade jag** med upp till fem saker. Tryck på en för att öppna den.
 4. Stämmer inget? daili säger **Det hittade jag inte**. Prova andra ord.
 
+![Det här hittade jag, med tre tandläkartider. Svaret är inringat.](start-voice-ask)
+
 daili letar i händelser (även från anslutna kalendrar), öppna uppgifter och inköp, anteckningar och matsedeln. Den hittar bara det du kan se i appen.
 
 Kan det vara en händelse eller en uppgift, som ”Däckbyte på fredag”? daili frågar **Händelse eller uppgift?** Tryck på **Händelse** eller **Uppgift**.

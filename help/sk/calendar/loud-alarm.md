@@ -13,6 +13,8 @@ Na veci, ktoré nikto nesmie zmeškať, napríklad zubára.
 4. Si rodič? Ťukni na **Zvoní u** a vyber deti, ktoré ho majú tiež počuť.
 5. Ťukni na **Uložiť**.
 
+![Nová udalosť so zapnutým prepínačom Hlasný budík a pod ním Zvoní u. Oboje je zakrúžkované.](calendar-loud-alarm)
+
 Pri poslednej pripomienke telefón zvoní, aj v tichom režime, kým neťukneš na **Zastaviť** alebo **Odložiť o 15 min**.
 
 Na iPhonoch s iOS 25 alebo starším je to namiesto toho dlhší zvuk a tichý režim ho stlmí.

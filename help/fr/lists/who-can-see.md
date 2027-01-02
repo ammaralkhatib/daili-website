@@ -13,6 +13,8 @@ Une liste de tâches ou de courses peut être pour toute la famille, pour certai
 4. Pour **Personnes choisies**, coche les personnes, puis touche **Terminé**.
 5. Touche **Créer**.
 
+![Qui peut la voir avec Personnes choisies et deux personnes cochées. Les personnes sont entourées.](lists-who-can-see)
+
 Plus tard : touche **⋯** sur la liste, puis **Modifier**, change **Qui peut la voir** et touche **Enregistrer**. Seule la personne qui l'a créée peut changer ça. Si la liste n'est pas pour tout le monde, elle seule peut la supprimer.
 
 Personne d'autre ne voit la liste, même pas son nom. Les tâches données à des gens qui ne peuvent plus la voir perdent leur personne ; daili demande d'abord.

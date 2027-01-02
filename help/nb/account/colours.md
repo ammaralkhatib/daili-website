@@ -13,6 +13,8 @@ Du velger farger til personer, familier, kategorier, lister, tagger, kundekort, 
 4. Flytt de to glidebryterne, **Farge** og **Mørk til lys**. Du ser med en gang hvordan den ser ut i lyst og mørkt utseende. Trykk på **Ferdig**.
 5. Trykk på **Lagre**.
 
+![Din egen farge: den lyse og den mørke forhåndsvisningen og de to glidebryterne Farge og Mørk til lys. Vinduet er ringet inn.](account-colours)
+
 Ligner fargen din mye på en annens? Det sier daili fra om under den, for eksempel «Fargen ligner mye på den Mia har.» Du kan likevel beholde den.
 
 > Note: En farge som noen andre i familien allerede har, er krysset ut.

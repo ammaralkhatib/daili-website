@@ -9,7 +9,7 @@ Trende sinyal yok mu? Takvimin yine de açılır. daili bu ayı ve sonraki üç 
 
 1. Ana ekranda ya da **Takvim** ekranında **+** düğmesine dokun. Etkinliği doldur ve **Kaydet** düğmesine dokun.
 2. daili etkinliklerini değiştirebilir, taşıyabilir ve silebilirsin; yinelenen bir etkinliğin tek bir gününü ya da o günü ve sonrasını bile.
-3. Küçük bir bulut, henüz gönderilmeyenleri gösterir. Etkinliği açınca **Gönderilmeyi bekliyor** yazar.
+3. Yukarı bakan küçük bir ok, henüz gönderilmeyenleri gösterir. Etkinliği açınca **Gönderilmeyi bekliyor** yazar.
 4. Yeniden çevrimiçi olunca daili'yi aç. Her şeyi kendiliğinden gönderir.
 5. **Kaydedilemedi – düzeltmek için dokun** mu yazıyor? Ona dokun, etkinliği kontrol et ve yeniden kaydet. Bu bir değişiklikse **Sil** onu iptal eder.
 

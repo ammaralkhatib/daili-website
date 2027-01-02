@@ -13,6 +13,8 @@ Dla spraw, których nikt nie może przegapić, na przykład dentysty.
 4. Jeśli jesteś rodzicem, dotknij **Dzwoni u** i wybierz dzieci, które też mają go słyszeć.
 5. Dotknij **Zapisz**.
 
+![Nowe wydarzenie z włączonym przełącznikiem Głośny alarm i Dzwoni u pod nim. Oba są zakreślone.](calendar-loud-alarm)
+
 Przy ostatnim przypomnieniu telefon dzwoni, także w trybie cichym, aż dotkniesz **Zatrzymaj** albo **Odłóż o 15 min**.
 
 Na iPhone'ach z iOS 25 lub starszym jest to zamiast tego dłuższy dźwięk, a tryb cichy go wycisza.

@@ -15,6 +15,8 @@ Retragerea stelelor e oprită la început. Ca să o folosești:
 4. Alege câte, cu − și +. La **De ce?**, apasă pe un motiv sau pe **Alt motiv…**.
 5. Apasă pe **Retrage 3 stele**.
 
+![Retrage stele: 3 stele și motivul Nu a ajutat. Motivele sunt încercuite.](habits-take-stars)
+
 Copilul, părinții și ecranul vostru de perete văd motivul. Ceilalți văd doar **Stele retrase**.
 
 Te-ai răzgândit? Apasă pe **Anulează** pe acel rând, apoi încă o dată pe **Anulează**. Stelele se întorc.

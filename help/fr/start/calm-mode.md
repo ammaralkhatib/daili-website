@@ -13,6 +13,8 @@ Le mode calme rend l'accueil tranquille : tes tâches une par une et ton prochai
 4. Touche **+** pour ajouter une **Tâche**, un **Événement** ou des **Courses**, une question par page.
 5. Touche **Tout afficher** pour l'accueil complet. La tuile **Mode calme** t'y ramène.
 
+![L'écran d'accueil calme avec une seule tâche et les boutons Terminé et Pas maintenant. La carte est entourée.](start-calm-mode)
+
 Balaie la carte pour voir tes autres tâches. Ça ne coche jamais rien.
 
 Tout est fait aujourd'hui ? daili dit **C'est tout pour aujourd'hui.** **Encore une** montre la tâche suivante.

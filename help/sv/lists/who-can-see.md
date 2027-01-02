@@ -13,6 +13,8 @@ En uppgifts- eller inköpslista kan vara för hela familjen, för några persone
 4. Vid **Valda personer** bockar du för personerna och trycker på **Klar**.
 5. Tryck på **Skapa**.
 
+![Vem kan se den med Valda personer och två ikryssade personer. Personerna är inringade.](lists-who-can-see)
+
 Senare: tryck på **⋯** på listan, sedan på **Redigera**, ändra **Vem kan se den** och tryck på **Spara**. Bara den som skapade listan kan ändra det. Är listan inte för alla kan bara den personen ta bort den.
 
 Ingen annan ser listan, inte ens namnet. Uppgifter hos personer som inte längre kan se den blir utan person; daili frågar först.

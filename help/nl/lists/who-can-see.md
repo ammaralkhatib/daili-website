@@ -13,6 +13,8 @@ Een taken- of boodschappenlijst kan voor het hele gezin zijn, voor een paar mens
 4. Bij **Gekozen personen** vink je de mensen aan en tik je op **Klaar**.
 5. Tik op **Maken**.
 
+![Wie kan hem zien met Gekozen personen en twee aangevinkte personen. De personen zijn omcirkeld.](lists-who-can-see)
+
 Later: tik op de lijst op **⋯**, dan op **Bewerken**, wijzig **Wie kan hem zien** en tik op **Opslaan**. Alleen de maker kan dit wijzigen. Is de lijst niet voor iedereen, dan kan alleen de maker hem verwijderen.
 
 Niemand anders ziet de lijst, zelfs niet de naam. Taken van mensen die de lijst niet meer kunnen zien, raken die persoon kwijt; daili vraagt het eerst.

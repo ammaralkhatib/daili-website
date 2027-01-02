@@ -13,6 +13,8 @@ Mode tenang membuat Beranda sepi: tugas Anda satu per satu, dan acara berikutnya
 4. Ketuk **+** untuk menambah **Tugas**, **Acara**, atau **Belanja**, satu pertanyaan per halaman.
 5. Ketuk **Tampilkan semua** untuk Beranda lengkap. Kartu **Mode tenang** membawa Anda kembali.
 
+![Beranda tenang dengan satu tugas serta tombol Selesai dan Nanti saja. Kartunya dilingkari.](start-calm-mode)
+
 Geser kartunya untuk melihat tugas lain. Itu tidak pernah mencentang apa pun.
 
 Semua beres hari ini? daili berkata **Itu saja untuk hari ini.** **Tambah satu** menampilkan tugas berikutnya.

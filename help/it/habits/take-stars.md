@@ -15,6 +15,8 @@ Togliere stelle è disattivato all'inizio. Per usarlo:
 4. Scegli quante con − e +. Sotto **Perché?**, tocca un motivo o **Altro motivo…**.
 5. Tocca **Togli 3 stelle**.
 
+![Togli stelle: 3 stelle e il motivo Non ha aiutato. I motivi sono cerchiati.](habits-take-stars)
+
 Il bambino, i genitori e lo schermo a parete vedono il motivo. Gli altri vedono solo **Stelle tolte**.
 
 Hai cambiato idea? Tocca **Annulla** su quella riga, poi di nuovo **Annulla**. Le stelle tornano.

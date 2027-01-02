@@ -15,6 +15,8 @@ Odoberanie hviezd je na začiatku vypnuté. Ak ho chceš používať:
 4. Vyber počet pomocou − a +. V časti **Prečo?** ťukni na dôvod alebo na **Vlastný dôvod…**.
 5. Ťukni na **Odobrať 3 hviezdy**.
 
+![Odobrať hviezdy: 3 hviezdy a dôvod Chýbala pomoc. Dôvody sú zakrúžkované.](habits-take-stars)
+
 Dôvod vidí dieťa, rodičia a nástenný displej. Ostatní vidia len **Odobraté**.
 
 Rozmyslel si sa? Ťukni pri tom riadku na **Späť** a potom ešte raz na **Späť**. Hviezdy sa vrátia.

@@ -13,6 +13,8 @@ Você escolhe cores para pessoas, famílias, categorias, listas, tags, cartões 
 4. Mova os dois controles, **Cor** e **Do escuro ao claro**. Você vê na hora como fica no modo claro e no escuro. Toque em **Concluído**.
 5. Toque em **Salvar**.
 
+![Sua própria cor: a prévia clara e a escura e os dois controles Cor e Do escuro ao claro. A janela está circulada.](account-colours)
+
 Sua cor é muito parecida com a de outra pessoa? O daili avisa logo abaixo, como "Esta cor é muito parecida com a de Mia." Você ainda pode ficar com ela.
 
 > Note: Uma cor que outra pessoa da sua família já tem aparece riscada.

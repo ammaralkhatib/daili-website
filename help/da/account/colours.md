@@ -13,6 +13,8 @@ Du vælger farver til personer, familier, kategorier, lister, tags, kundekort, b
 4. Træk i de to skydere, **Farve** og **Mørk til lys**. Du ser med det samme, hvordan den ser ud i lyst og mørkt udseende. Tryk på **Færdig**.
 5. Tryk på **Gem**.
 
+![Din egen farve: den lyse og den mørke forhåndsvisning og de to skydere Farve og Mørk til lys. Vinduet er markeret med en cirkel.](account-colours)
+
 Ligner din farve meget en andens? Det skriver daili under den, fx "Farven minder meget om den, Mia har." Du kan stadig beholde den.
 
 > Note: En farve, som en anden i familien allerede har, er streget over.

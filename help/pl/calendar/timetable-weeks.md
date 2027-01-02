@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Lekcja odpada? Dotknij jej w planie, a potem **Tego dnia lekcja odpada**.
 5. Ferie? Dotknij **⋯** → **Dni wolne od szkoły**. Ustaw **Od**, **Do** i **Nazwa**, a potem dotknij **Dodaj dni wolne**.
 
+![Godziny i dni z dwoma tygodniami na zmianę. Wybór Tydzień A lub Tydzień B jest zakreślony.](calendar-timetable-weeks)
+
 Więcej niż jedno dziecko? **Dla wszystkich planów lekcji** dodaje dni wolne wszystkim. Dni ustawowo wolne liczą się same.
 
 Strona **Dziś** pokazuje dzień szkolny każdego dziecka, na przykład „Szkoła do 12:30”. Dotknij go, żeby otworzyć tydzień tego dziecka.

@@ -13,6 +13,8 @@ La modalità calma rende tranquilla la schermata iniziale: le tue attività una 
 4. Tocca **+** per aggiungere **Attività**, **Evento** o **Spesa**, una domanda per pagina.
 5. Tocca **Mostra tutto** per la schermata completa. Il riquadro **Modalità calma** ti riporta.
 
+![La schermata iniziale calma con una sola attività e i pulsanti Fatto e Non ora. La scheda è cerchiata.](start-calm-mode)
+
 Scorri la scheda per vedere le altre attività. Non spunta mai niente.
 
 Tutto fatto per oggi? daili dice **Per oggi è tutto.** **Ancora una** mostra la prossima attività.

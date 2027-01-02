@@ -13,6 +13,8 @@ För saker som ingen får missa, som tandläkaren.
 4. Är du förälder? Tryck på **Ringer hos** och välj de barn som också ska höra det.
 5. Tryck på **Spara**.
 
+![En ny händelse med Högt alarm på och Ringer hos under. Båda är inringade.](calendar-loud-alarm)
+
 Vid den sista påminnelsen ringer telefonen, även i tyst läge, tills du trycker på **Stopp** eller **Skjut upp 15 min**.
 
 På iPhone med iOS 25 eller äldre är det i stället ett längre ljud, och tyst läge stänger av det.

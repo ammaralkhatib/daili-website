@@ -15,6 +15,8 @@ Le retrait d'étoiles est désactivé au départ. Pour l'utiliser :
 4. Choisis combien avec − et +. Sous **Pourquoi ?**, touche une raison ou **Autre raison…**.
 5. Touche **Retirer 3 étoiles**.
 
+![Retirer des étoiles : 3 étoiles et la raison N'a pas aidé. Les raisons sont entourées.](habits-take-stars)
+
 L'enfant, les parents et ton écran mural voient la raison. Les autres voient seulement **Étoiles retirées**.
 
 Tu as changé d'avis ? Touche **Annuler** sur cette ligne, puis encore **Annuler**. Les étoiles reviennent.

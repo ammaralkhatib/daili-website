@@ -13,6 +13,8 @@ Setiap anak punya pekan sekolahnya sendiri. Pelajaran tidak pernah masuk ke kale
 4. Jamnya salah? Ketuk ikon jam di atas, ubah **Mulai** dan **Selesai**, ketuk **Selesai**.
 5. Ketuk **Simpan**.
 
+![Pekan sekolah seorang anak, satu pelajaran di tiap kotak. Pekannya dilingkari.](calendar-timetable)
+
 Foto mengisi pekan itu untuk Anda. Periksa, lalu simpan. Nanti, ketuk sebuah pelajaran untuk melihat ruang dan gurunya.
 
 Semua di keluarga melihat setiap jadwal. Admin bisa mengubah semuanya, yang lain hanya miliknya sendiri.

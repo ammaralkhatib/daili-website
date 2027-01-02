@@ -12,6 +12,8 @@ Nehľadaj, jednoducho sa opýtaj.
 3. daili ukáže **Toto sa našlo** s najviac piatimi vecami. Ťukni na jednu a otvorí sa.
 4. Nič sa nehodí? daili povie **Nič také sa nenašlo**. Skús iné slová.
 
+![Toto sa našlo: tri návštevy zubára. Odpoveď je zakrúžkovaná.](start-voice-ask)
+
 daili hľadá v udalostiach (aj z pripojených kalendárov), v otvorených úlohách a nákupoch, v poznámkach a v jedálničku. Nájde len to, čo vidíš v aplikácii.
 
 Môže to byť udalosť aj úloha, napríklad „Prezutie pneumatík v piatok“? daili sa opýta **Udalosť alebo úloha?** Ťukni na **Udalosť** alebo **Úloha**.

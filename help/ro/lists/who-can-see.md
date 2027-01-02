@@ -13,6 +13,8 @@ O listă de sarcini sau de cumpărături poate fi pentru toată familia, pentru 
 4. La **Persoane alese**, bifează persoanele, apoi apasă pe **Gata**.
 5. Apasă pe **Creează**.
 
+![Cine o poate vedea cu Persoane alese și două persoane bifate. Persoanele sunt încercuite.](lists-who-can-see)
+
 Mai târziu: apasă pe **⋯** pe listă, apoi pe **Editează**, schimbă **Cine o poate vedea** și apasă pe **Salvează**. Doar cel care a creat-o poate schimba asta. Dacă lista nu e pentru toți, doar el o poate șterge.
 
 Nimeni altcineva nu vede lista, nici măcar numele. Sarcinile date unor persoane care nu o mai pot vedea rămân fără responsabil; daili te întreabă mai întâi.

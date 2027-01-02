@@ -9,7 +9,7 @@ Intet signal i toget? Din kalender åbner alligevel. daili gemmer denne måned o
 
 1. Tryk på **+** på startskærmen eller i **Kalender**. Udfyld begivenheden, og tryk på **Gem**.
 2. Du kan også ændre, flytte og slette daili-begivenheder, også én dag af en gentaget begivenhed, eller den dag og alle efter den.
-3. En lille sky markerer det, der ikke er sendt endnu. Åbn begivenheden, så står der **Venter på at blive sendt**.
+3. En lille pil op markerer det, der ikke er sendt endnu. Åbn begivenheden, så står der **Venter på at blive sendt**.
 4. Åbn daili, når du er online igen. Den sender det hele af sig selv.
 5. **Kunne ikke gemmes – tryk for at rette**? Tryk på det, tjek begivenheden, og gem igen. Var det en ændring, dropper **Kassér** den.
 

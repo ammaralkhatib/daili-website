@@ -12,6 +12,8 @@ Arama, sadece sor.
 3. daili en fazla beş sonuçla **Bunu buldum** gösterir. Açmak için birine dokun.
 4. Uyan yok mu? daili **Bunu bulamadım** der. Başka sözcükler dene.
 
+![Bunu buldum: üç diş hekimi randevusu. Yanıt daire içine alınmış.](start-voice-ask)
+
 daili etkinliklerde (bağladığın takvimlerden de), açık görev ve alışveriş öğelerinde, notlarda ve yemek planında arar. Yalnızca uygulamada görebildiklerini bulur.
 
 “Cuma lastik değişimi” gibi hem etkinlik hem görev olabilir mi? daili **Etkinlik mi, görev mi?** diye sorar. **Etkinlik** ya da **Görev** seçeneğine dokun.

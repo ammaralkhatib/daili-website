@@ -13,6 +13,8 @@ Alegi culori pentru persoane, familii, categorii, liste, etichete, carduri de cl
 4. Mișcă cele două glisoare, **Culoare** și **De la închis la deschis**. Vezi pe loc cum arată în modul luminos și în cel întunecat. Apasă pe **Gata**.
 5. Apasă pe **Salvează**.
 
+![Culoarea ta: previzualizarea deschisă și cea închisă și cele două glisoare Culoare și De la închis la deschis. Fereastra este încercuită.](account-colours)
+
 Culoarea ta seamănă mult cu a altcuiva? daili îți spune dedesubt, de exemplu „Această culoare seamănă mult cu cea aleasă de Mia.” O poți păstra oricum.
 
 > Note: O culoare pe care o are deja altcineva din familie e tăiată cu o linie.

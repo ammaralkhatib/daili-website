@@ -13,6 +13,8 @@ Du wählst Farben für Personen, Familien, Kategorien, Listen, Tags, Kundenkarte
 4. Verschiebe die zwei Regler, **Farbe** und **Dunkel bis hell**. Du siehst sofort, wie sie im hellen und im dunklen Modus aussieht. Tippe auf **Fertig**.
 5. Tippe auf **Speichern**.
 
+![Eigene Farbe: die helle und die dunkle Vorschau und die zwei Regler Farbe und Dunkel bis hell. Das Fenster ist eingekreist.](account-colours)
+
 Sieht deine Farbe der einer anderen Person sehr ähnlich? daili sagt es dir darunter, zum Beispiel „Diese Farbe ist der von Mia sehr ähnlich.“ Du kannst sie trotzdem behalten.
 
 > Note: Eine Farbe, die schon jemand anderes in deiner Familie hat, ist durchgestrichen.

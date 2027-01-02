@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Trykk på **Nyheter**. Den nyeste versjonen står øverst, med datoen.
 3. Les hva som kom med den under **Nytt**, **Endret** og **Rettet**.
 
+![Nyheter med versjon 1.21.0 øverst, datoen og de første linjene under Nytt.](account-whats-new)
+
 Det står på språket ditt, og når du har sett det, kan det også åpnes uten internett. Versjoner før 1.21.0 har én samlet liste.
 
 Første gang du åpner et område, som **Innkjøp**, **Kalender** eller **Vaner**, viser daili i noen få korte steg hvordan det virker. Vil du se det igjen, trykker du på **Slik virker det** i menyen **⋮** eller bak **?**.

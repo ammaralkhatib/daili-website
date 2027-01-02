@@ -180,5 +180,14 @@
   "nutrition-start": { "file": "nutrition-start.webp", "w": 720, "h": 1564, "kind": "image" },
   "nutrition-scan": { "file": "nutrition-scan.webp", "w": 720, "h": 1564, "kind": "image" },
   "nutrition-change": { "file": "nutrition-change.webp", "w": 720, "h": 1564, "kind": "image" },
-  "nutrition-settings": { "file": "nutrition-settings.webp", "w": 720, "h": 1564, "kind": "image" }
+  "nutrition-settings": { "file": "nutrition-settings.webp", "w": 720, "h": 1564, "kind": "image" },
+  "start-calm-mode": { "file": "start-calm-mode.webp", "w": 720, "h": 1564, "kind": "image" },
+  "calendar-timetable": { "file": "calendar-timetable.webp", "w": 720, "h": 1564, "kind": "image" },
+  "calendar-timetable-weeks": { "file": "calendar-timetable-weeks.webp", "w": 720, "h": 1564, "kind": "image" },
+  "calendar-loud-alarm": { "file": "calendar-loud-alarm.webp", "w": 720, "h": 1564, "kind": "image" },
+  "account-colours": { "file": "account-colours.webp", "w": 720, "h": 1564, "kind": "image" },
+  "account-whats-new": { "file": "account-whats-new.webp", "w": 720, "h": 1564, "kind": "image" },
+  "lists-who-can-see": { "file": "lists-who-can-see.webp", "w": 720, "h": 1564, "kind": "image" },
+  "lists-offline": { "file": "lists-offline.webp", "w": 720, "h": 1564, "kind": "image" },
+  "habits-take-stars": { "file": "habits-take-stars.webp", "w": 720, "h": 1564, "kind": "image" }
 }

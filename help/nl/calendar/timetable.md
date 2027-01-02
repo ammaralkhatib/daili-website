@@ -13,6 +13,8 @@ Elk kind krijgt een eigen schoolweek. Lessen komen nooit in de agenda.
 4. Kloppen de tijden niet? Tik bovenaan op de klok, wijzig **Begin** en **Einde** en tik op **Klaar**.
 5. Tik op **Opslaan**.
 
+![De schoolweek van een kind, met een vak in elk vakje. De week is omcirkeld.](calendar-timetable)
+
 Een foto vult de week voor je in. Controleer die en sla dan op. Later tik je op een les om het lokaal en de docent te zien.
 
 Iedereen in het gezin ziet elk lesrooster. Een beheerder kan ze allemaal wijzigen, anderen alleen hun eigen.

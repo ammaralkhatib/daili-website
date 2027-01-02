@@ -12,6 +12,8 @@ Nicht suchen, einfach fragen.
 3. daili zeigt **Das habe ich gefunden** mit bis zu fünf Treffern. Tippe auf einen, um ihn zu öffnen.
 4. Nichts passt? daili sagt **Das habe ich nicht gefunden**. Versuch es mit anderen Wörtern.
 
+![Das habe ich gefunden, mit drei Zahnarztterminen. Die Antwort ist eingekreist.](start-voice-ask)
+
 daili sucht in Terminen (auch aus verbundenen Kalendern), offenen To-dos und Einkaufsartikeln, Notizen und im Essensplan. Es findet nur, was du in der App sehen kannst.
 
 Könnte es ein Termin oder ein To-do sein, wie „Reifenwechsel am Freitag“? daili fragt **Termin oder To-do?** Tippe auf **Termin** oder **To-do**.

@@ -13,6 +13,8 @@ Untuk hal yang tidak boleh terlewat, seperti ke dokter gigi.
 4. Orang tua: ketuk **Berbunyi untuk** dan pilih anak yang juga harus mendengarnya.
 5. Ketuk **Simpan**.
 
+![Acara baru dengan Alarm keras menyala dan Berbunyi untuk di bawahnya. Keduanya dilingkari.](calendar-loud-alarm)
+
 Pada pengingat terakhir, ponsel berbunyi, juga saat senyap, sampai Anda ketuk **Berhenti** atau **Tunda 15 mnt**.
 
 Di iPhone dengan iOS 25 atau lebih lama, yang terdengar hanya bunyi lebih panjang, dan mode senyap mematikannya.

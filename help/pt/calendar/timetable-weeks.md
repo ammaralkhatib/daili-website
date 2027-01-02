@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Uma aula não vai acontecer? Toque nela no horário e depois em **Não tem aula neste dia**.
 5. Férias? Toque em **⋯** → **Dias sem aula**. Preencha **De**, **Até** e um **Nome** e toque em **Adicionar dias**.
 
+![Horários e dias com duas semanas alternadas. A escolha Semana A ou Semana B está circulada.](calendar-timetable-weeks)
+
 Mais de uma criança? **Para todos os horários** adiciona os dias sem aula para todas. Os feriados já contam sozinhos.
 
 A página **Hoje** mostra o dia de escola de cada criança, como "Aula até às 12:30". Toque ali para abrir a semana dela.

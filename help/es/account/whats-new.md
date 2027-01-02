@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Toca **Novedades**. La versión más nueva está arriba, con su fecha.
 3. Lee lo que trae en **Nuevo**, **Modificado** y **Corregido**.
 
+![Novedades con la versión 1.21.0 arriba, su fecha y las primeras líneas de Nuevo.](account-whats-new)
+
 Está en tu idioma y, una vez visto, también se abre sin internet. Las versiones anteriores a la 1.21.0 tienen una sola lista.
 
 La primera vez que abres un área, como **Compras**, **Calendario** o **Hábitos**, daili muestra en pocos pasos cómo funciona. Para verlo otra vez, toca **Cómo funciona** en el menú **⋮** o detrás del **?**.

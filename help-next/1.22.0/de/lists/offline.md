@@ -9,9 +9,11 @@ Kein Netz im Laden? Deine Listen öffnen sich trotzdem. Oben steht **Du bist off
 
 1. Tippe auf dem Startbildschirm auf **Einkaufen** oder **To-dos**. Tippe auf **+**, um eine neue Liste anzulegen, und fülle sie.
 2. Füg in einer Liste Einträge hinzu und hake sie ab. In einer Vorratsliste tippst du an, was knapp wird, fügst Einträge hinzu und änderst sie.
-3. Eine kleine Wolke markiert, was noch nicht gesendet ist.
+3. Ein kleiner Pfeil nach oben markiert, was noch nicht gesendet ist.
 4. Wieder online? Öffne daili. Es sendet alles von selbst.
 5. **Diese Liste konnte nicht gespeichert werden**? Tippe auf **Erneut versuchen** oder **Löschen**.
+
+![Eine Einkaufsliste ohne Internet. Der kleine Pfeil nach oben bei einem neuen Eintrag ist eingekreist.](lists-offline)
 
 Manches braucht Internet: Wunschlisten, Vorräte, **Im Vorrat behalten**, Vorlagen, Orte, Kategorien, Listeneinstellungen, Archiv, Sortieren, **Dringend**, Einträge verschieben, To-dos ändern und wiederkehrende abhaken.
 

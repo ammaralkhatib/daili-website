@@ -9,7 +9,7 @@ Ve vlaku není signál? Kalendář se stejně otevře. daili má v telefonu tent
 
 1. Na domovské obrazovce nebo na obrazovce **Kalendář** klepni na **+**. Vyplň událost a klepni na **Uložit**.
 2. Můžeš taky měnit, přesouvat a mazat události daili, i jeden den opakované události, nebo ten den a všechny po něm.
-3. Malý obláček označuje, co ještě není odeslané. Otevři událost a uvidíš **Čeká na odeslání**.
+3. Malá šipka nahoru označuje, co ještě není odeslané. Otevři událost a uvidíš **Čeká na odeslání**.
 4. Až budeš zase online, otevři daili. Všechno odešle samo.
 5. **Nepodařilo se uložit – klepnutím opravíš**? Klepni na to, zkontroluj událost a ulož ji znovu. Pokud to byla změna, **Zahodit** ji zruší.
 

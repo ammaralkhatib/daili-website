@@ -8,7 +8,7 @@ routes: /timetable
 tryIt: /timetable
 since: 1.21.0
 updated: 2027-01-02
-mediaPending: the Times and days sheet with Week A and B; the Days without school sheet
+media: calendar-timetable-weeks
 order: 19
 related: calendar-timetable, start-today
 ---
@@ -17,6 +17,8 @@ related: calendar-timetable, start-today
 3. Pick **Week A** or **Week B** above the boxes and fill in each week. Tap **Save**.
 4. A lesson is off? Tap it in the timetable, then **No lesson on this day**.
 5. Holidays? Tap **⋯** → **Days without school**. Set **From**, **To** and a **Name**, then tap **Add days off**.
+
+![Times and days with two weeks in turn. The choice Week A or Week B is circled.](calendar-timetable-weeks)
 
 More than one child? **For every timetable** adds the days off for all. Public holidays count by themselves.
 

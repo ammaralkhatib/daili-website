@@ -13,6 +13,8 @@ En opgave- eller indkøbsliste kan være for hele familien, for nogle personer e
 4. Ved **Udvalgte personer** sætter du flueben ved personerne og trykker på **Færdig**.
 5. Tryk på **Opret**.
 
+![Hvem kan se den med Udvalgte personer og to afkrydsede personer. Personerne er markeret med en cirkel.](lists-who-can-see)
+
 Senere: tryk på **⋯** på listen og så på **Rediger**, ændr **Hvem kan se den**, og tryk på **Gem**. Kun den, der oprettede listen, kan ændre det. Er listen ikke for alle, kan kun den person slette den.
 
 Ingen andre ser listen, ikke engang navnet. Opgaver givet til personer, der ikke længere kan se den, mister deres person; daili spørger først.

@@ -13,6 +13,8 @@ Kişiler, aileler, kategoriler, listeler, etiketler, müşteri kartları, bütç
 4. İki kaydırıcıyı oynat: **Renk** ve **Koyudan açığa**. Açık ve koyu modda nasıl göründüğünü hemen görürsün. **Bitti** düğmesine dokun.
 5. **Kaydet** düğmesine dokun.
 
+![Kendi rengin: açık ve koyu önizleme ile Renk ve Koyudan açığa kaydırıcıları. Pencere daire içine alınmış.](account-colours)
+
 Rengin başkasınınkine çok mu benziyor? daili altında bunu yazar, örneğin “Bu renk, Mia adlı kişinin rengine çok benziyor.”. Yine de tutabilirsin.
 
 > Note: Ailede başka birinin zaten kullandığı rengin üstü çizilidir.

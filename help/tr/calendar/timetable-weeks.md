@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Bir ders yapılmayacak mı? Programda derse, sonra **Bu gün bu ders yok** seçeneğine dokun.
 5. Tatil mi? **⋯** → **Okul olmayan günler**. **Başlangıç**, **Bitiş** ve bir **Ad** gir, sonra **Tatil günleri ekle** seçeneğine dokun.
 
+![Saatler ve günler: dönüşümlü iki hafta. A haftası veya B haftası seçimi daire içine alınmış.](calendar-timetable-weeks)
+
 Birden fazla çocuk mu var? **Tüm ders programları için** günleri hepsine ekler. Resmî tatiller kendiliğinden sayılır.
 
 **Bugün** sayfası her çocuğun okul gününü gösterir, örneğin “Okul 12:30 saatine kadar”. O çocuğun haftasını açmak için dokun.

@@ -1,0 +1,24 @@
+{
+  "w": 640,
+  "h": 1391,
+  "scenes": [
+    {"step": 1, "act": "start", "file": "00.webp", "box": [0, 0, 640, 1391], "enter": "cut"},
+    {"step": 1, "act": "tap", "at": [0.1478, 0.376], "hold": 0.6, "file": "01.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 1, "act": "tap", "at": [0.8977, 0.9174], "hold": 0.5, "file": "02.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.6255},
+    {"step": 1, "act": "tap", "at": [0.5, 0.7427], "hold": 0.6, "file": "03.webp", "box": [0, 0, 640, 1391], "enter": "push"},
+    {"step": 2, "act": "tap", "at": [0.5545, 0.2322]},
+    {"step": 2, "act": "type", "file": "05.webp", "box": [116, 300, 82, 48], "enter": "fade"},
+    {"step": 2, "act": "type", "file": "06.webp", "box": [180, 300, 72, 48], "enter": "fade"},
+    {"step": 2, "act": "type", "hold": 0.4, "file": "07.webp", "box": [44, 300, 248, 48], "enter": "fade"},
+    {"step": 2, "act": "scroll", "hold": 0.3},
+    {"step": 2, "act": "tap", "at": [0.5, 0.4221], "hold": 0.8, "file": "09.webp", "box": [0, 0, 640, 1391], "enter": "sheet", "sheetTop": 0.6276},
+    {"step": 3, "act": "point", "at": [0.5, 0.7385], "hold": 0.5},
+    {"step": 3, "act": "point", "at": [0.5, 0.8389], "hold": 0.5},
+    {"step": 3, "act": "tap", "at": [0.5, 0.7887], "hold": 0.8, "file": "12.webp", "box": [0, 462, 640, 743], "enter": "fade"},
+    {"step": 4, "act": "tap", "at": [0.5, 0.6925], "hold": 0.6, "file": "13.webp", "box": [90, 940, 528, 47], "enter": "fade"},
+    {"step": 4, "act": "point", "at": [0.5, 0.7479], "hold": 0.6},
+    {"step": 4, "act": "tap", "at": [0.8091, 0.9205], "hold": 0.8, "file": "15.webp", "box": [0, 0, 640, 1391], "enter": "fade"},
+    {"step": 5, "act": "tap", "at": [0.8393, 0.9205], "hold": 1.0, "file": "16.webp", "box": [0, 0, 640, 1391], "enter": "pop"},
+    {"step": 5, "act": "hold", "hold": 1.6, "file": "17.webp", "box": [0, 0, 640, 1391], "enter": "pop"}
+  ]
+}

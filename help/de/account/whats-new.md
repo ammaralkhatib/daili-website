@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Tippe auf **Was ist neu**. Die neueste Version steht oben, mit ihrem Datum.
 3. Lies unter **Neu**, **Geändert** und **Behoben**, was sie gebracht hat.
 
+![Was ist neu mit Version 1.21.0 ganz oben, ihrem Datum und den ersten Zeilen unter Neu.](account-whats-new)
+
 Es ist in deiner Sprache, und wenn du es einmal gesehen hast, öffnet es sich auch ohne Internet. Versionen vor 1.21.0 haben nur eine Liste.
 
 Wenn du einen Bereich zum ersten Mal öffnest, wie **Einkaufen**, **Kalender** oder **Gewohnheiten**, zeigt daili in wenigen kurzen Schritten, wie er funktioniert. Um das noch einmal zu sehen, tippe im Menü **⋮** oder hinter dem **?** auf **So funktioniert es**.

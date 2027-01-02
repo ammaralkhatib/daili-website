@@ -13,6 +13,8 @@ Rauhallinen tila hiljentää aloitusnäytön: tehtäväsi yksi kerrallaan ja seu
 4. Napauta **+**, niin voit lisätä kohdan **Tehtävä**, **Tapahtuma** tai **Ostokset**, yksi kysymys sivua kohden.
 5. Napauta **Näytä kaikki**, niin näet koko aloitusnäytön. **Rauhallinen tila** -ruutu tuo sinut takaisin.
 
+![Rauhallinen aloitusnäyttö, jossa on yksi tehtävä ja painikkeet Valmis ja Ei nyt. Kortti on ympyröity.](start-calm-mode)
+
 Pyyhkäise korttia, niin näet muut tehtäväsi. Se ei koskaan merkitse mitään tehdyksi.
 
 Kaikki tehty tältä päivältä? daili sanoo **Siinä kaikki tältä päivältä.** **Vielä yksi** näyttää seuraavan tehtävän.

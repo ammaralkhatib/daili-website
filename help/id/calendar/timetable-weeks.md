@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Ada pelajaran yang kosong? Ketuk di jadwal, lalu **Tidak ada pelajaran di tanggal ini**.
 5. Libur? Ketuk **⋯** → **Hari libur sekolah**. Isi **Dari**, **Sampai**, dan **Nama**, lalu ketuk **Tambah hari libur**.
 
+![Jam dan hari dengan dua pekan bergantian. Pilihan Pekan A atau Pekan B dilingkari.](calendar-timetable-weeks)
+
 Anak lebih dari satu? **Untuk semua jadwal pelajaran** menambahkan libur untuk semuanya. Hari libur nasional dihitung otomatis.
 
 Halaman **Hari ini** menunjukkan hari sekolah tiap anak, misalnya "Sekolah sampai pukul 12:30". Ketuk untuk membuka pekan anak itu.

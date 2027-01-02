@@ -13,6 +13,8 @@ Pentru lucrurile pe care nimeni nu are voie să le rateze, ca dentistul.
 4. Ești părinte? Apasă pe **Sună la** și alege copiii care trebuie să o audă și ei.
 5. Apasă pe **Salvează**.
 
+![Un eveniment nou cu Alarmă puternică pornită și Sună la dedesubt. Ambele sunt încercuite.](calendar-loud-alarm)
+
 La ultimul memento, telefonul sună, și pe silențios, până apeși pe **Oprește** sau pe **Amână 15 min**.
 
 Pe iPhone cu iOS 25 sau mai vechi, este în schimb un sunet mai lung, iar modul silențios îl oprește.

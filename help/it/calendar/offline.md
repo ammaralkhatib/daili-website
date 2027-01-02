@@ -9,7 +9,7 @@ Niente campo in treno? Il tuo calendario si apre lo stesso. daili tiene sul tele
 
 1. Nella schermata iniziale o in **Calendario**, tocca **+**. Compila l'evento e tocca **Salva**.
 2. Puoi anche modificare, spostare ed eliminare gli eventi di daili, persino un solo giorno di un evento ricorrente, o quel giorno e tutti quelli dopo.
-3. Una piccola nuvola segna ciò che non è ancora stato inviato. Apri l'evento e leggi **In attesa di invio**.
+3. Una piccola freccia in su segna ciò che non è ancora stato inviato. Apri l'evento e leggi **In attesa di invio**.
 4. Quando torni online, apri daili. Invia tutto da solo.
 5. **Salvataggio non riuscito – tocca per correggere**? Toccalo, controlla l'evento e salva di nuovo. Se era una modifica, **Scarta** la elimina.
 

@@ -13,6 +13,8 @@ Barvy vybíráš pro lidi, rodiny, kategorie, seznamy, štítky, zákaznické ka
 4. Posouvej dva posuvníky, **Barva** a **Od tmavé po světlou**. Hned vidíš, jak vypadá ve světlém i tmavém režimu. Klepni na **Hotovo**.
 5. Klepni na **Uložit**.
 
+![Vlastní barva: světlý a tmavý náhled a dva posuvníky Barva a Od tmavé po světlou. Okno je zakroužkované.](account-colours)
+
 Podobá se tvoje barva hodně barvě někoho jiného? daili to pod ní napíše, třeba „Tato barva je velmi podobná barvě, kterou má Mia.“. I tak si ji můžeš nechat.
 
 > Note: Barva, kterou už má někdo jiný z tvé rodiny, je přeškrtnutá.

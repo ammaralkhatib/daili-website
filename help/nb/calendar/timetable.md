@@ -13,6 +13,8 @@ Hvert barn får sin egen skoleuke. Timene havner aldri i kalenderen.
 4. Feil tider? Trykk på klokken øverst, endre **Start** og **Slutt**, og trykk på **Ferdig**.
 5. Trykk på **Lagre**.
 
+![Skoleuken til et barn, med et fag i hver rute. Uken er ringet inn.](calendar-timetable)
+
 Et bilde fyller ut uken for deg. Sjekk den, og lagre så. Senere kan du trykke på en time for å se rom og lærer.
 
 Alle i familien ser alle timeplanene. En admin kan endre alle, andre bare sin egen.

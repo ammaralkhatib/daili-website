@@ -721,6 +721,8 @@ export function mediaFor(help, id) {
  * only that version has: the page keeps the plain picture until then. A film
  * with `"until": "x.y.z"` beside its scenes shows screens that version no longer
  * has: from then on the page is back to the plain picture, until it is made new.
+ * `"next": { "version": "x.y.z", "w", "h", "scenes" }` is that new film: it takes
+ * over by itself from that version on. Its pictures lie in the same folder.
  * Returns a Map: article id -> { w, h, scenes }.
  */
 export function loadFilms({ root, locale, articles, errors, liveVersion }) {
@@ -734,8 +736,13 @@ export function loadFilms({ root, locale, articles, errors, liveVersion }) {
     const id = name.replace(/\.json$/, '');
     const article = articles.find((a) => a.id === id);
     if (!article) { at(`"${id}" is not an article of ${locale}`); continue; }
-    const film = readJson(path.join(dir, name), rel, errors, null);
-    if (!film) continue;
+    const file = readJson(path.join(dir, name), rel, errors, null);
+    if (!file) continue;
+    const { next, ...now } = file;
+    if (next && !/^\d+\.\d+\.\d+$/.test(next.version)) at('"next" needs a "version" like 1.21.0');
+    const { version, ...coming } = next || {};
+    const due = !!next && !!liveVersion && compareVersions(version, liveVersion) <= 0;
+    const film = due ? coming : now;
     const steps = article.blocks.find((b) => b.type === 'steps')?.items.length || 0;
     const all = Array.isArray(film.scenes) ? film.scenes : [];
     const later = (s) => s.since !== undefined && (!liveVersion || compareVersions(s.since, liveVersion) > 0);
@@ -751,7 +758,7 @@ export function loadFilms({ root, locale, articles, errors, liveVersion }) {
     }
     if (!Number.isInteger(film.w) || !Number.isInteger(film.h)) at('needs integer "w" and "h"');
     if (!all[0]?.file) at('its first scene has no picture');
-    const used = new Set(all.map((s) => s.file).filter(Boolean));
+    const used = new Set([...(now.scenes || []), ...(coming.scenes || [])].map((s) => s.file).filter(Boolean));
     const own = path.join(mediaDir, id);
     const there = fs.existsSync(own) ? fs.readdirSync(own).filter((f) => !f.startsWith('.')) : [];
     for (const f of used) if (!there.includes(f)) at(`names ${f}, which is not in static/help/media/${locale}/films/${id}/`);

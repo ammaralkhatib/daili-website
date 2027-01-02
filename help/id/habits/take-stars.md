@@ -15,6 +15,8 @@ Pengurangan bintang mati di awal. Untuk memakainya:
 4. Pilih jumlahnya dengan − dan +. Di bawah **Kenapa?**, ketuk sebuah alasan atau **Alasan lain…**.
 5. Ketuk **Kurangi 3 bintang**.
 
+![Kurangi bintang: 3 bintang dan alasan Tidak membantu. Alasannya dilingkari.](habits-take-stars)
+
 Anak itu, orang tua, dan layar dinding Anda melihat alasannya. Yang lain hanya melihat **Dikurangi**.
 
 Berubah pikiran? Ketuk **Urungkan** di baris itu, lalu **Urungkan** lagi. Bintangnya kembali.

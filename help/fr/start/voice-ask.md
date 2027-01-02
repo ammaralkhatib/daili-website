@@ -12,6 +12,8 @@ Ne cherche pas, demande.
 3. daili affiche **Voici ce que j'ai trouvé** avec jusqu'à cinq éléments. Touches-en un pour l'ouvrir.
 4. Rien ne convient ? daili dit **Je n'ai pas trouvé ça**. Essaie avec d'autres mots.
 
+![Voici ce que j'ai trouvé, avec trois rendez-vous chez le dentiste. La réponse est entourée.](start-voice-ask)
+
 daili cherche dans les événements (aussi des calendriers connectés), les tâches à faire et les articles de courses, les notes et les menus. Il ne trouve que ce que tu peux voir dans l'app.
 
 Ça peut être un événement ou une tâche, comme « Changement de pneus vendredi » ? daili demande **Événement ou tâche ?** Touche **Événement** ou **Tâche**.

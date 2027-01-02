@@ -8,7 +8,7 @@ routes: /lists/new, /lists/:id/edit
 tryIt: /lists/todos
 since: 1.21.0
 updated: 2027-01-02
-mediaPending: the Who can see it sheet with Chosen people and two people ticked
+media: lists-who-can-see
 order: 20
 related: lists-edit-list, lists-todos, lists-shopping
 ---
@@ -19,6 +19,8 @@ A to-do or shopping list can be for the whole family, for some people, or just f
 3. Pick **Everyone in the family**, **Chosen people** or **Only me**.
 4. For **Chosen people**, tick the people, then tap **Done**.
 5. Tap **Create**.
+
+![Who can see it with Chosen people picked and two people ticked. The people are circled.](lists-who-can-see)
 
 Later: tap **⋯** on the list, then **Edit**, change **Who can see it** and tap **Save**. Only its maker can change this. If the list is not for everyone, only they can delete it.
 

@@ -13,6 +13,8 @@ Una lista de tareas o de compras puede ser para toda la familia, para algunas pe
 4. Para **Personas elegidas**, marca a las personas y toca **Listo**.
 5. Toca **Crear**.
 
+![Quién puede verla con Personas elegidas y dos personas marcadas. Las personas están rodeadas con un círculo.](lists-who-can-see)
+
 Después: toca **⋯** en la lista, luego **Editar**, cambia **Quién puede verla** y toca **Guardar**. Solo quien la creó puede cambiarlo. Si la lista no es para todos, solo esa persona puede eliminarla.
 
 Nadie más ve la lista, ni siquiera su nombre. Las tareas asignadas a quien ya no puede verla se quedan sin persona; daili pregunta primero.

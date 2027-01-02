@@ -13,6 +13,8 @@ Je kiest kleuren voor personen, gezinnen, categorieën, lijsten, tags, klantenka
 4. Verschuif de twee balken, **Kleur** en **Donker naar licht**. Je ziet meteen hoe het eruitziet in de lichte en de donkere modus. Tik op **Klaar**.
 5. Tik op **Opslaan**.
 
+![Je eigen kleur: het lichte en donkere voorbeeld en de twee schuifregelaars Kleur en Donker naar licht. Het venster is omcirkeld.](account-colours)
+
 Lijkt jouw kleur erg op die van iemand anders? daili zegt het eronder, zoals „Deze kleur lijkt erg op die van Mia.” Je mag hem toch houden.
 
 > Note: Een kleur die iemand anders in je gezin al heeft, is doorgestreept.

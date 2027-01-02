@@ -13,6 +13,8 @@ Tu choisis des couleurs pour les personnes, les familles, les catégories, les l
 4. Déplace les deux curseurs, **Couleur** et **Du foncé au clair**. Tu vois tout de suite le rendu en mode clair et sombre. Touche **Terminé**.
 5. Touche **Enregistrer**.
 
+![Ta propre couleur : l'aperçu clair et l'aperçu foncé, et les deux curseurs Couleur et Du foncé au clair. La fenêtre est entourée.](account-colours)
+
 Ta couleur ressemble beaucoup à celle de quelqu'un d'autre ? daili le dit en dessous, comme « Cette couleur ressemble beaucoup à celle de Mia. ». Tu peux quand même la garder.
 
 > Note: Une couleur déjà prise par quelqu'un d'autre de ta famille est barrée.

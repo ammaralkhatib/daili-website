@@ -13,6 +13,8 @@ Fiecare copil are propria săptămână de școală. Orele nu intră niciodată 
 4. Orele sunt greșite? Apasă pe ceasul de sus, schimbă **Început** și **Sfârșit**, apoi apasă pe **Gata**.
 5. Apasă pe **Salvează**.
 
+![Săptămâna de școală a unui copil, cu o materie în fiecare căsuță. Săptămâna este încercuită.](calendar-timetable)
+
 O fotografie completează săptămâna în locul tău. Verific-o, apoi salvează. Mai târziu, apasă pe o oră ca să vezi sala și profesorul.
 
 Toată familia vede toate orarele. Un admin le poate schimba pe toate, ceilalți doar pe al lor.

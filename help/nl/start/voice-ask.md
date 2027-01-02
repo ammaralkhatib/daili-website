@@ -12,6 +12,8 @@ Niet zoeken, gewoon vragen.
 3. daili toont **Dit heb ik gevonden** met maximaal vijf dingen. Tik er een aan om het te openen.
 4. Past er niets? daili zegt **Dat heb ik niet gevonden**. Probeer andere woorden.
 
+![Dit heb ik gevonden, met drie tandartsafspraken. Het antwoord is omcirkeld.](start-voice-ask)
+
 daili zoekt in afspraken (ook uit gekoppelde agenda's), open taken en boodschappen, notities en het menu. Het vindt alleen wat je in de app kunt zien.
 
 Kan het een afspraak of een taak zijn, zoals „Banden wisselen op vrijdag”? daili vraagt **Afspraak of taak?** Tik op **Afspraak** of **Taak**.

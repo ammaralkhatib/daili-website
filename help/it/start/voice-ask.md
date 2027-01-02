@@ -12,6 +12,8 @@ Non cercare, chiedi.
 3. daili mostra **Ho trovato questo** con fino a cinque cose. Toccane una per aprirla.
 4. Niente che vada bene? daili dice **Non l'ho trovato**. Prova con altre parole.
 
+![Ho trovato questo, con tre appuntamenti dal dentista. La risposta è cerchiata.](start-voice-ask)
+
 daili cerca negli eventi (anche dei calendari collegati), nelle attività aperte e nella spesa, nelle note e nel menu. Trova solo ciò che puoi vedere nell'app.
 
 Può essere un evento o un'attività, come «Cambio gomme venerdì»? daili chiede **Evento o attività?** Tocca **Evento** o **Attività**.

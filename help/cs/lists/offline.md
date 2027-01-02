@@ -9,9 +9,11 @@ V obchodě není signál? Seznamy se stejně otevřou. Nahoře uvidíš **Jsi of
 
 1. Na domovské obrazovce klepni na **Nákupy** nebo **Úkoly**. Klepnutím na **+** založ nový seznam a naplň ho.
 2. V seznamu přidávej položky a odškrtávej je. V seznamu zásob klepni na to, co dochází, přidávej položky a měň je.
-3. Malý obláček označuje, co ještě není odeslané.
+3. Malá šipka nahoru označuje, co ještě není odeslané.
 4. Až budeš zase online, otevři daili. Všechno odešle samo.
 5. **Tento seznam se nepodařilo uložit**? Klepni na **Zkusit znovu**, nebo na **Smazat**.
+
+![Nákupní seznam bez internetu. Malá šipka nahoru u nové položky je zakroužkovaná.](lists-offline)
 
 Některé věci potřebují internet: seznamy přání, zásoby pro domácnost, **Držet v zásobách**, šablony, místa, kategorie, nastavení seznamu, archiv, řazení, **Naléhavé**, přesouvání položek, změny úkolů a odškrtávání opakovaných.
 

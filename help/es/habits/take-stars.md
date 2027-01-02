@@ -15,6 +15,8 @@ Quitar estrellas está desactivado al principio. Para usarlo:
 4. Elige cuántas con − y +. En **¿Por qué?**, toca un motivo o **Otro motivo…**.
 5. Toca **Quitar 3 estrellas**.
 
+![Quitar estrellas: 3 estrellas y el motivo No ayudó. Los motivos están marcados con un círculo.](habits-take-stars)
+
 El niño, los padres y tu pantalla de pared ven el motivo. Los demás solo ven **Estrellas quitadas**.
 
 ¿Cambiaste de opinión? Toca **Deshacer** en esa línea y otra vez **Deshacer**. Las estrellas vuelven.

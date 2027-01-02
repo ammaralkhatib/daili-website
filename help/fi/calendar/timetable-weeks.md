@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Onko tunti peruttu? Napauta sitä lukujärjestyksessä ja sitten **Peruttu tältä päivältä**.
 5. Loma? Napauta **⋯** → **Koulun vapaapäivät**. Valitse **Alkaen**, **Asti** ja **Nimi** ja napauta **Lisää vapaapäiviä**.
 
+![Ajat ja päivät, kun kaksi viikkoa vuorottelee. Valinta A-viikko tai B-viikko on ympyröity.](calendar-timetable-weeks)
+
 Onko lapsia enemmän kuin yksi? **Kaikkiin lukujärjestyksiin** lisää vapaapäivät kaikille. Pyhäpäivät huomioidaan itsestään.
 
 Näkymä **Tänään** näyttää jokaisen lapsen koulupäivän, esimerkiksi ”Koulua klo 12.30 asti”. Napauta sitä, niin lapsen viikko avautuu.

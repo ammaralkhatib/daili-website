@@ -8,7 +8,7 @@ routes: /timetable
 tryIt: /timetable
 since: 1.21.0
 updated: 2027-01-02
-mediaPending: the Timetable tile on Home; a child's week with subjects in the boxes
+media: calendar-timetable
 order: 18
 related: calendar-timetable-weeks, start-today
 ---
@@ -19,6 +19,8 @@ Each child gets their own school week. Lessons never go into the calendar.
 3. Tap a subject, like **Maths**, then tap its boxes. Tap again to remove. **Subject** adds your own, with room and teacher.
 4. Wrong times? Tap the clock at the top, change **Start** and **End**, tap **Done**.
 5. Tap **Save**.
+
+![A child's school week, a subject in each box. The week is circled.](calendar-timetable)
 
 A photo fills in the week for you. Check it, then save. Later, tap a lesson to see its room and teacher.
 

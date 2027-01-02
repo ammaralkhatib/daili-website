@@ -13,6 +13,8 @@ Jedes Kind bekommt seine eigene Schulwoche. Schulstunden landen nie im Kalender.
 4. Falsche Zeiten? Tippe oben auf die Uhr, ändere **Beginn** und **Ende** und tippe auf **Fertig**.
 5. Tippe auf **Speichern**.
 
+![Die Schulwoche eines Kindes, in jedem Feld ein Fach. Die Woche ist eingekreist.](calendar-timetable)
+
 Ein Foto füllt die Woche für dich aus. Prüfe sie und speichere dann. Später tippst du auf eine Stunde, um Raum und Lehrkraft zu sehen.
 
 Alle in der Familie sehen jeden Stundenplan. Ein Admin kann alle ändern, andere nur ihren eigenen.

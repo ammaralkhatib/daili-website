@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Er en time avlyst? Trykk på den i timeplanen, og så på **Avlyst denne dagen**.
 5. Ferie? Trykk på **⋯** → **Skolefrie dager**. Velg **Fra**, **Til** og et **Navn**, og trykk så på **Legg til fridager**.
 
+![Tider og dager med to uker som bytter på. Valget Uke A eller Uke B er ringet inn.](calendar-timetable-weeks)
+
 Mer enn ett barn? **For alle timeplaner** legger til fridagene for alle. Helligdager teller av seg selv.
 
 Siden **I dag** viser skoledagen til hvert barn, som «Skole til 12:30». Trykk på den for å åpne uken til barnet.

@@ -13,6 +13,8 @@ Tehtävä- tai ostoslista voi olla koko perheelle, joillekin henkilöille tai va
 4. Kun valitset **Valitut henkilöt**, merkitse henkilöt ja napauta **Valmis**.
 5. Napauta **Luo**.
 
+![Kuka voi nähdä sen: valittuna Valitut henkilöt ja kaksi henkilöä merkittynä. Henkilöt on ympyröity.](lists-who-can-see)
+
 Myöhemmin: napauta listassa **⋯** ja **Muokkaa**, muuta kohtaa **Kuka voi nähdä sen** ja napauta **Tallenna**. Vain listan tekijä voi muuttaa tätä. Jos lista ei ole kaikille, vain hän voi poistaa sen.
 
 Kukaan muu ei näe listaa, ei edes sen nimeä. Jos tehtävä on annettu jollekulle, joka ei enää näe sitä, tehtävältä poistuu henkilö; daili kysyy ensin.

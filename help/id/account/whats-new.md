@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Ketuk **Yang baru**. Versi terbaru ada di atas, dengan tanggalnya.
 3. Baca isinya di bawah **Baru**, **Diubah**, dan **Diperbaiki**.
 
+![Yang baru dengan versi 1.21.0 di atas, tanggalnya, dan baris pertama di bawah Baru.](account-whats-new)
+
 Isinya dalam bahasa Anda, dan setelah pernah dilihat, bisa dibuka tanpa internet. Versi sebelum 1.21.0 punya satu daftar.
 
 Saat pertama kali membuka sebuah bagian, seperti **Belanja**, **Kalender**, atau **Kebiasaan**, daili menunjukkan cara kerjanya dalam beberapa langkah pendek. Untuk melihatnya lagi, ketuk **Cara kerjanya** di menu **⋮** atau di balik **?**.

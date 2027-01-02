@@ -13,6 +13,8 @@ Sakin mod ana ekranı sadeleştirir: görevlerin teker teker ve sıradaki etkinl
 4. Her sayfada tek soruyla **Görev**, **Etkinlik** ya da **Alışveriş** eklemek için **+** simgesine dokun.
 5. Tam ana ekran için **Her şeyi göster** seçeneğine dokun. **Sakin mod** kutucuğu seni geri getirir.
 
+![Tek bir görev ile Bitti ve Şimdi değil düğmelerini gösteren sakin ana ekran. Kart daire içine alınmış.](start-calm-mode)
+
 Diğer görevlerini görmek için kartı kaydır. Bu hiçbir şeyi işaretlemez.
 
 Bugünlük her şey bitti mi? daili **Bugünlük bu kadar.** der. **Bir tane daha** sıradaki görevi gösterir.

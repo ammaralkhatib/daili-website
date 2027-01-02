@@ -9,12 +9,14 @@ tryIt: /settings/whats-new
 since: 1.21.0
 updated: 2027-01-02
 order: 15
-mediaPending: the What's new page with one version and its New, Changed and Fixed rows
+media: account-whats-new
 related: account-feedback, account-tips
 ---
 1. Open **Settings** and tap **About**.
 2. Tap **What's new**. The newest version is on top, with its date.
 3. Read what came with it under **New**, **Changed** and **Fixed**.
+
+![What's new with version 1.21.0 on top, its date and the first rows under New.](account-whats-new)
 
 It's in your language, and once you have seen it, it opens without internet too. Versions before 1.21.0 have one list.
 

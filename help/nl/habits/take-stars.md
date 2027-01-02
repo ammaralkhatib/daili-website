@@ -15,6 +15,8 @@ Sterren afnemen staat eerst uit. Zo gebruik je het:
 4. Kies met − en + hoeveel. Tik onder **Waarom?** op een reden of op **Eigen reden …**.
 5. Tik op **3 sterren afnemen**.
 
+![Sterren afnemen: 3 sterren en de reden Niet geholpen. De redenen zijn omcirkeld.](habits-take-stars)
+
 Het kind, de ouders en jullie wandscherm zien de reden. Anderen zien alleen **Afgenomen**.
 
 Toch niet? Tik op die regel op **Ongedaan maken** en dan nog eens op **Ongedaan maken**. De sterren komen terug.

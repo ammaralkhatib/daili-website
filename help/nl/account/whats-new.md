@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Tik op **Wat is er nieuw**. De nieuwste versie staat bovenaan, met de datum.
 3. Lees wat erbij kwam onder **Nieuw**, **Gewijzigd** en **Opgelost**.
 
+![Wat is er nieuw met versie 1.21.0 bovenaan, de datum en de eerste regels onder Nieuw.](account-whats-new)
+
 Het staat in jouw taal, en als je het één keer hebt gezien, opent het ook zonder internet. Versies vóór 1.21.0 hebben één lijst.
 
 Open je een onderdeel voor het eerst, zoals **Boodschappen**, **Agenda** of **Gewoontes**, dan laat daili in een paar korte stappen zien hoe het werkt. Wil je het nog eens zien, tik dan op **Zo werkt het** in het menu **⋮** of achter het **?**.

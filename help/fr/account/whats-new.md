@@ -9,6 +9,8 @@ translatedFrom: 2027-01-02
 2. Touche **Nouveautés**. La version la plus récente est en haut, avec sa date.
 3. Lis ce qu'elle apporte sous **Nouveau**, **Modifié** et **Corrigé**.
 
+![Nouveautés avec la version 1.21.0 en haut, sa date et les premières lignes sous Nouveau.](account-whats-new)
+
 C'est dans ta langue, et une fois que tu l'as vu, ça s'ouvre aussi sans Internet. Les versions avant la 1.21.0 n'ont qu'une liste.
 
 La première fois que tu ouvres un domaine, comme **Courses**, **Agenda** ou **Habitudes**, daili montre en quelques étapes comment il marche. Pour le revoir, touche **Comment ça marche** dans le menu **⋮** ou derrière le **?**.

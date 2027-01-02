@@ -15,6 +15,8 @@ Retirar estrelas vem desativado. Para usar:
 4. Escolha quantas com − e +. Em **Por quê?**, toque em um motivo ou em **Outro motivo…**.
 5. Toque em **Retirar 3 estrelas**.
 
+![Retirar estrelas: 3 estrelas e o motivo Não ajudou. Os motivos estão circulados.](habits-take-stars)
+
 A criança, os pais e a sua tela de parede veem o motivo. Os outros veem só **Estrelas retiradas**.
 
 Mudou de ideia? Toque em **Desfazer** naquela linha e depois em **Desfazer** de novo. As estrelas voltam.

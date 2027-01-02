@@ -9,9 +9,11 @@ translatedFrom: 2027-01-02
 
 1. En la pantalla de inicio, toca **Compras** o **Tareas**. Toca **+** para crear una lista y rellénala.
 2. En una lista, añade elementos y márcalos. En una lista de despensa, toca lo que se está acabando, añade elementos y cámbialos.
-3. Una nube pequeña marca lo que aún no se ha enviado.
+3. Una flecha pequeña hacia arriba marca lo que aún no se ha enviado.
 4. Cuando vuelvas a tener conexión, abre daili. Lo envía todo solo.
 5. ¿**No se pudo guardar esta lista**? Toca **Reintentar**, o **Eliminar**.
+
+![Una lista de la compra sin internet. La flecha pequeña hacia arriba de un artículo nuevo está marcada con un círculo.](lists-offline)
 
 Algunas cosas necesitan internet: listas de deseos, suministros, **Tener en la despensa**, plantillas, lugares, categorías, ajustes de lista, archivo, orden, **Urgente**, mover elementos, cambiar tareas y marcar las que se repiten.
 

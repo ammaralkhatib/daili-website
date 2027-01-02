@@ -13,6 +13,8 @@ Der Ruhige Modus macht den Startbildschirm ruhig: deine Aufgaben eine nach der a
 4. Tippe auf **+**, um eine **Aufgabe**, einen **Termin** oder etwas zum **Einkaufen** hinzuzufügen, eine Frage pro Seite.
 5. Tippe auf **Alles zeigen** für den ganzen Startbildschirm. Die Kachel **Ruhiger Modus** bringt dich zurück.
 
+![Der ruhige Startbildschirm mit einer Aufgabe und den Buttons Erledigt und Nicht jetzt. Die Karte ist eingekreist.](start-calm-mode)
+
 Wische über die Karte, um deine anderen Aufgaben zu sehen. Dabei wird nie etwas abgehakt.
 
 Alles für heute geschafft? daili sagt **Das war alles für heute.** **Noch eins** zeigt die nächste Aufgabe.

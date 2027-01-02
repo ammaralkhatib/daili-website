@@ -11,6 +11,8 @@ translatedFrom: 2027-01-02
 4. Salta una lezione? Toccala nell'orario, poi **Niente lezione in questo giorno**.
 5. Vacanze? Tocca **⋯** → **Giorni senza scuola**. Imposta **Dal**, **Al** e un **Nome**, poi tocca **Aggiungi giorni**.
 
+![Orari e giorni con due settimane alternate. La scelta Settimana A o Settimana B è cerchiata.](calendar-timetable-weeks)
+
 Più di un bambino? **Per tutti gli orari** aggiunge i giorni a tutti. I giorni festivi contano da soli.
 
 La pagina **Oggi** mostra la giornata di scuola di ogni bambino, come «Scuola fino alle 12:30». Toccala per aprire la settimana di quel bambino.

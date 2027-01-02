@@ -13,6 +13,8 @@ Ogni bambino ha la sua settimana di scuola. Le lezioni non vanno mai nel calenda
 4. Orari sbagliati? Tocca l'orologio in alto, cambia **Inizio** e **Fine**, tocca **Fatto**.
 5. Tocca **Salva**.
 
+![La settimana di scuola di un bambino, con una materia in ogni casella. La settimana è cerchiata.](calendar-timetable)
+
 Una foto compila la settimana per te. Controllala, poi salva. Più tardi, tocca una lezione per vedere aula e insegnante.
 
 Tutti in famiglia vedono ogni orario. Un admin può cambiarli tutti, gli altri solo il proprio.

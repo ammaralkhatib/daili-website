@@ -13,6 +13,8 @@ Anda memilih warna untuk orang, keluarga, kategori, daftar, tag, kartu pelanggan
 4. Geser dua penggeser, **Warna** dan **Gelap ke terang**. Hasilnya di mode terang dan gelap langsung terlihat. Ketuk **Selesai**.
 5. Ketuk **Simpan**.
 
+![Warna Anda sendiri: pratinjau terang dan gelap serta dua penggeser, Warna dan Gelap ke terang. Jendelanya dilingkari.](account-colours)
+
 Warna Anda sangat mirip dengan warna orang lain? daili memberi tahu di bawahnya, misalnya "Warna ini sangat mirip dengan warna Mia." Anda tetap bisa memakainya.
 
 > Note: Warna yang sudah dipakai orang lain di keluarga Anda dicoret.
