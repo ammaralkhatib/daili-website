@@ -6,6 +6,7 @@ summary: If food, eating or your body feels hard, you don't have to face it alon
 keywords: support, eating disorder, helpline, hotline, body image, anorexia, bulimia, binge eating, talk, worried, phone, help
 routes: /nutrition/settings
 since: 1.22.0
+early: the support page must be up before the first app that links to it (Ammar 2027-01-02)
 updated: 2026-12-07
 mediaPending: no pictures on this page
 order: 6

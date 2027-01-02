@@ -24,7 +24,7 @@ import {
   HELP_PUBLIC, LIVE_APP_VERSION, HELP_TOPICS, HELP_ICONS, HELP_LOCALES,
   WALL_GUIDE_PUBLIC,
 } from './site.config.mjs';
-import { loadAllHelp, visibleHelp, mediaFor } from './tools/help-lib.mjs';
+import { loadAllHelp, visibleHelp, earlyHelp, mediaFor } from './tools/help-lib.mjs';
 import { loadBlogUi, loadBlogTranslations } from './tools/blog-i18n.mjs';
 
 /** Where the help pages send their anonymous counts (api commit a19d079).
@@ -356,6 +356,8 @@ const helpByLocale = Object.fromEntries(helpAll.built.map((h) => [h.locale, h]))
  *  set is the same everywhere; only the words differ. */
 const helpShownByLocale = Object.fromEntries(helpAll.built.map((h) => [h.locale, visibleHelp(h, LIVE_APP_VERSION)]));
 const helpShown = helpShownByLocale.en;
+/** Pages that are up before their app version, with nothing leading to them (help-lib earlyHelp). */
+const helpEarly = earlyHelp(help, LIVE_APP_VERSION);
 /** '/help/' for English, '/de/help/', '/zh-hant/help/', … */
 const helpHome = (loc) => `${dirFor(loc)}help/`;
 const helpOut = (loc, rest) => `${helpHome(loc).slice(1)}${rest}`;
@@ -418,8 +420,9 @@ const helpPages = [
     },
     help: { kind: 'topic', topic: t },
   })),
-  ...helpShown.articles.map((en) => ({
+  ...[...helpShown.articles, ...helpEarly].map((en) => ({
     ...helpBase,
+    noindex: !HELP_PUBLIC || helpEarly.includes(en),
     id: `help:${en.id}`,
     template: 'helparticle.html',
     out: (loc) => helpOut(loc, `${en.topic}/${en.slug}/index.html`),
@@ -1578,8 +1581,10 @@ ${newOnes.map(row).join('\n')}
     filmScript: film ? `<script src="${helpFilmHref}" defer></script>` : '',
     turn: helpTurn(a, loc),
     id: a.id,
-    topicHref: `${helpHome(loc)}${a.topic}/`,
-    topicTitle: ui.topics[a.topic].title,
+    // The topic of an early page may have no page of its own yet.
+    topicCrumb: shownLoc.topics.includes(a.topic)
+      ? `<a href="${helpHome(loc)}${a.topic}/">${escapeHtml(ui.topics[a.topic].title)}</a>`
+      : escapeHtml(ui.topics[a.topic].title),
     title: a.title,
     summary: a.summary,
     body,
@@ -1599,6 +1604,7 @@ function helpTurn(a, loc) {
   const { ui } = helpByLocale[loc];
   const all = helpInOrder(loc);
   const i = all.findIndex((x) => x.id === a.id);
+  if (i < 0) return ''; // an early page stands in no order
   const link = (x, cls, label) => (x ? `    <a class="${cls}" href="${helpArticleUrl(x, loc)}"><small>${escapeHtml(label)}</small>${escapeHtml(x.title)}</a>\n` : '');
   return `  <div class="help-turn">\n${link(all[i - 1], 'help-prev', ui.previous)}${link(all[i + 1], 'help-next', ui.next)}  </div>`;
 }
@@ -1715,7 +1721,8 @@ function breadcrumbsFor(pg, loc) {
   if (pg.help.kind === 'topic') trail.push(topic(pg.help.topic));
   if (pg.help.kind === 'article') {
     const a = helpArticleIn(pg.help.id, loc);
-    trail.push(topic(a.topic), { name: a.title, url: BASE_URL + helpArticleUrl(a, loc) });
+    if (helpShownByLocale[loc].topics.includes(a.topic)) trail.push(topic(a.topic));
+    trail.push({ name: a.title, url: BASE_URL + helpArticleUrl(a, loc) });
   }
   return trail;
 }

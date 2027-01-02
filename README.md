@@ -128,6 +128,13 @@ writes `help/en.json`, which the app downloads for its Help screen and tips.
   keeps all) and `HELP_PUBLIC` (false = every help page noindex, not in the
   sitemap, no footer link).
 
+**A page that must be up before its app version.** `early: <reason>` in the
+English front matter builds the page of an article although its `since` is
+newer than `LIVE_APP_VERSION`, in every language: for a page whose address an
+app already carries. Nothing leads to it: noindex, not in the sitemap, in no
+list, topic, index or search (`check-build` proves it). From `since` on it is a
+normal article and the key does nothing; take it out then.
+
 **A changed article that needs a newer app.** `since` hides a new article, but
 not a change to an old one. Put the changed text, in every language, at
 `help-next/<x.y.z>/<locale>/<topic>/<slug>.md` (the whole file, same id, newer

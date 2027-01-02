@@ -7,7 +7,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { BASE_URL, LOCALES, DEFAULT_LOCALE, PAGES, RTL, dirFor, stores, MEMBERS_COUNT, REVIEWS, RATINGS, HERO_SCENES, HOME_FEATURES, FLOW_STEPS, FILM_LOCALES, BLOG_POSTS, BLOG_LOCALES, SHOT_LOCALE, APP_SHOTS, WATCH_SHOT_SOURCES, WEB_APP_URL, HELP_PUBLIC, LIVE_APP_VERSION, HELP_TOPICS, HELP_ICONS, HELP_LOCALES, WALL_GUIDE_PUBLIC } from '../site.config.mjs';
-import { loadAllHelp, visibleHelp, CHAR_LOCALES } from './help-lib.mjs';
+import { loadAllHelp, visibleHelp, earlyHelp, CHAR_LOCALES } from './help-lib.mjs';
 import { loadBlogUi, loadBlogTranslations, judgeTranslations, englishLeftovers } from './blog-i18n.mjs';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
@@ -112,6 +112,10 @@ const helpOutsFor = (loc) => {
 };
 const helpOuts = new Set(HELP_LOCALES.flatMap(helpOutsFor));
 for (const h of helpOuts) expected.add(h);
+// Articles whose page is up before their app version (`early:`), every locale.
+const helpEarlyOuts = new Map(HELP_LOCALES.flatMap((loc) => earlyHelp(helpAll.en, LIVE_APP_VERSION)
+  .map((a) => [`${dirFor(loc).slice(1)}help/${a.topic}/${a.slug}/index.html`, loc])));
+for (const h of helpEarlyOuts.keys()) expected.add(h);
 // The feature pages (2026-10-16/006): every page: true feature, every locale.
 const FEATURE_PAGES = HOME_FEATURES.filter((f) => f.page);
 // Since 2026-10-16/007 every feature has one: a new feature in the row must
@@ -1162,6 +1166,27 @@ for (const loc of LOCALES) {
     }
   }
 
+  // The early pages (2027-01-02): there, in their language, and nothing leads to
+  // them — noindex, no alternates, not in the sitemap, no link on any page, not
+  // in the search.
+  for (const [out, loc] of helpEarlyOuts) {
+    const file = path.join(DIST, out);
+    if (!fs.existsSync(file)) continue; // section 1 already reported it
+    const html = read(file);
+    const head = html.slice(0, html.indexOf('</head>'));
+    const url = `/${out.replace(/index\.html$/, '')}`;
+    if (!html.includes(`<html lang="${loc}"`)) fail(out, `is a ${loc} help page without <html lang="${loc}"`);
+    if (!head.includes('<meta name="robots" content="noindex">')) fail(out, 'is an early help page without noindex');
+    if (/hreflang=/.test(head)) fail(out, 'is an early help page, but its <head> claims alternates');
+    if (sitemap.includes(`<loc>${BASE_URL}${url}</loc>`)) fail('sitemap.xml', `lists ${url}, an early help page`);
+    if (html.includes('class="help-turn"')) fail(out, 'is an early help page, but shows an article before or after it');
+    for (const f of htmlFiles) {
+      if (rel(f) !== out && !helpEarlyOuts.has(rel(f)) && read(f).includes(`"${url}"`)) { fail(rel(f), `names ${url}, an early help page`); break; }
+    }
+    const index = fs.readdirSync(path.join(DIST, 'assets')).filter((f) => f.startsWith(`help-index.${loc}.`));
+    for (const f of index) if (read(path.join(DIST, 'assets', f)).includes(url)) fail(`assets/${f}`, `the search finds ${url}, an early help page`);
+  }
+
   // The films (2026-12-22): an article with one has its data and the player, and
   // every picture it names is there; no other help page loads the player.
   for (const loc of HELP_LOCALES) {
@@ -1495,7 +1520,7 @@ const isNoindex = (html) => /<meta name="robots" content="noindex">/.test(headOf
 // the root home page carries the one WebSite and the one Organization (Google
 // reads the site name from the domain root only), and no other page a WebSite.
 {
-  const crumbPages = new Set([...helpOuts, ...FEATURE_PAGES.flatMap((f) => LOCALES.map((l) => featureOut(f.slug, l)))]);
+  const crumbPages = new Set([...helpOuts, ...helpEarlyOuts.keys(), ...FEATURE_PAGES.flatMap((f) => LOCALES.map((l) => featureOut(f.slug, l)))]);
   for (const f of htmlFiles) {
     const out = rel(f);
     const html = read(f);

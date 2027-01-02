@@ -25,7 +25,7 @@ import path from 'node:path';
 /** Every front-matter key an article may carry. Anything else is a typo. */
 const KEYS = new Set([
   'id', 'topic', 'title', 'summary', 'keywords', 'routes', 'tryIt', 'since',
-  'updated', 'order', 'media', 'mediaPending', 'related',
+  'updated', 'order', 'media', 'mediaPending', 'related', 'early',
   'tipTitle', 'tipBody', 'tipSkipIf', 'tipPriority',
   'checklist', 'checklistDoneIf',
 ]);
@@ -40,7 +40,7 @@ const CHECKLIST_KEYS = ['checklist', 'checklistDoneIf'];
 export const LIMITS = {
   title: 70, summary: 140, keywordsMin: 1, keywordsMax: 12,
   steps: 7, images: 5, words: 150,
-  tipTitle: 60, tipBody: 120, topicSummary: 90, mediaPending: 80,
+  tipTitle: 60, tipBody: 120, topicSummary: 90, mediaPending: 80, early: 120,
 };
 
 /** The only front-matter keys a translation may carry. */
@@ -464,6 +464,11 @@ export function loadHelp({ root, locale = 'en', topics, icons, liveVersion }) {
     if (mediaPending !== null && mediaPending.length > LIMITS.mediaPending) {
       at('mediaPending', `mediaPending is ${mediaPending.length} chars, the limit is ${LIMITS.mediaPending}`);
     }
+    // early: <reason> — the page is built before the app of `since` is live
+    // (earlyHelp). The reason says who needs it that early.
+    const early = 'early' in meta ? meta.early : null;
+    if (early !== null && !early.trim()) at('early', 'early needs a reason: who needs this page before its app version is live');
+    if (early !== null && early.length > LIMITS.early) at('early', `early is ${early.length} chars, the limit is ${LIMITS.early}`);
     for (const b of blocks) {
       if (b.type === 'image' && !(b.media in media)) errors.push(`${rel}:${b.line}  image "${b.media}" is not in help/media.json`);
     }
@@ -510,6 +515,7 @@ export function loadHelp({ root, locale = 'en', topics, icons, liveVersion }) {
       media: mediaId,
       mediaPending,
       related: meta.related ? list(meta.related) : [],
+      early,
       tip,
       checklist,
       blocks: blocks.map(({ line, ...b }) => b),
@@ -854,6 +860,18 @@ export function visibleHelp(help, liveVersion) {
   const articles = help.articles.filter((a) => compareVersions(a.since, liveVersion) <= 0);
   const topics = Object.keys(help.topics).filter((t) => articles.some((a) => a.topic === t));
   return { articles, topics };
+}
+
+/**
+ * Articles whose page is up before their app version is (`early: <reason>` in
+ * the front matter), for a page that somebody already needs by its address.
+ * The page is there and nothing leads to it: noindex, not in the sitemap, in no
+ * list, index or search (Ammar 2027-01-02, the support page of Nutrition).
+ * Once `since` is live, visibleHelp() has it and this does not: the key then
+ * does nothing and can go.
+ */
+export function earlyHelp(help, liveVersion) {
+  return help.articles.filter((a) => a.early && compareVersions(a.since, liveVersion) > 0);
 }
 
 /**

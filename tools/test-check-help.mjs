@@ -13,7 +13,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { checkHelp, readAppRoutes } from './help-lib.mjs';
+import { checkHelp, readAppRoutes, visibleHelp, earlyHelp } from './help-lib.mjs';
 import { HELP_TOPICS, HELP_ICONS } from '../site.config.mjs';
 
 const REPO = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
@@ -418,6 +418,23 @@ expectClean('th title of 98 graphemes (more UTF-16 units)', (st) => {
   st.locales.push('th');
 });
 
+// ---- early: a page that is up before its app version ----------------------------
+const SOON = {
+  id: 'nutrition-soon', topic: 'nutrition', title: 'Coming soon', summary: 'For an app that is not out yet.',
+  keywords: 'soon', routes: '/', since: '99.0.0', updated: '2026-09-24', mediaPending: 'no picture', related: 'start-home',
+  early: 'somebody has its address already',
+};
+const SOON_DE = '---\nid: nutrition-soon\ntitle: Kommt bald\nsummary: Für eine App, die es noch nicht gibt.\nkeywords: bald\ntranslatedFrom: 2026-09-24\n---\nBald da.\n';
+expectFail('early without a reason', /invite\.md:\d+ .*early/, (st) => { st.fm.invite.early = ''; });
+expectFail('early reason too long', /early is 121 chars/, (st) => { st.fm.invite.early = 'x'.repeat(121); });
+{
+  const { help } = check(write((st) => { st.fm.invite.early = 'why'; }));
+  const at = (v) => [visibleHelp(help, v).articles, earlyHelp(help, v)].map((x) => x.map((a) => a.id).join()).join(' | ');
+  const got = ['1.2.0', '1.3.0'].map(at).join(' / ');
+  if (got === 'start-home | family-invite / start-home,family-invite | ') passed++;
+  else failures.push(`early: expected the page early before 1.3.0 and a normal one from 1.3.0 on, got: ${got}`);
+}
+
 // ---- the build: a translated locale renders pages and its json -----------------
 {
   const topicIds = Object.keys(HELP_TOPICS);
@@ -427,6 +444,8 @@ expectClean('th title of 98 graphemes (more UTF-16 units)', (st) => {
     st.localeMedia.de = { 'family-invite': { file: 'family-invite.webp', w: 720, h: 688, kind: 'image' } };
     st.localeMediaFiles.de = ['family-invite.webp'];
     st.gaps = { de: { 'start-home': 'not shot yet' } };
+    st.extra.push(['help/en/nutrition/soon.md', article(SOON, 'Soon.')]);
+    st.tr.de['nutrition/soon.md'] = SOON_DE;
   });
   const dist = path.join(TMP, 'dist');
   const b = spawnSync(process.execPath, [path.join(REPO, 'build.mjs')], {
@@ -447,6 +466,13 @@ expectClean('th title of 98 graphemes (more UTF-16 units)', (st) => {
         || !art.includes('<link rel="alternate" hreflang="x-default" href="https://daili.app/help/family/invite/">')) problems.push('German article has no hreflang cluster with x-default English');
     }
     if (!b.stdout.includes('help de: 1 picture(s) in English (listed gaps')) problems.push('build does not say "help de: 1 picture(s) in English (listed gaps…)"');
+    // The early page is there, and nothing leads to it.
+    const soon = page('de/help/nutrition/soon/index.html');
+    if (!soon.includes('<h1>Kommt bald</h1>')) problems.push('no early page de/help/nutrition/soon/ in German');
+    if (!soon.includes('<meta name="robots" content="noindex">') || /rel="alternate" hreflang=/.test(soon)) problems.push('the early page is not noindex without alternates');
+    if (soon.includes('/help/nutrition/"') || soon.includes('class="help-turn"')) problems.push('the early page links to a topic page that is not there, or to neighbours');
+    if (page('help/nutrition/index.html')) problems.push('the topic of an early page got a page of its own');
+    for (const rel of ['de/help/index.html', 'de/help/start/home/index.html', 'sitemap.xml']) if (page(rel).includes('nutrition/soon')) problems.push(`${rel} leads to the early page`);
     const home = page('de/help/start/home/index.html');
     if (!home.includes('src="/help/media/en/start-home.webp?v=')) problems.push('German article without its own picture does not fall back to English');
     if (!page('de/help/index.html').includes('DE How can we help?')) problems.push('German help home is not in German');
